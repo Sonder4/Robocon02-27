@@ -1,0 +1,18 @@
+* text=auto
+*.md text eol=lf
+*.csv -text
+*.blend binary
+*.pdf binary
+*.doc binary
+*.ppt binary
+*.xls binary
+*.dwg binary
+*.skp binary
+*.cdr binary
+*.step -text
+*.png binary
+*.gif binary
+*.jpg binary
+*.bmp binary
+*.txt -text
+SHA256SUMS text eol=lf
