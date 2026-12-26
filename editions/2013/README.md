@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2012](../2012/README.md)　[2014 ›](../2014/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2013 标志">
+
 第 12 届　·　The Green Planet　·　越南 · 岘港
 
 手动与自动机器人把树叶带到地球的南、北半球。完成种植任务后，自动机器人把花蕾送往月球。

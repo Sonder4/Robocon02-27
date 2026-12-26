@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2013](../2013/README.md)　[2015 ›](../2015/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2014 标志">
+
 第 13 届　·　A Salute to Parenthood　·　印度 · 浦那
 
 亲子机器人在游乐场里合作，依次挑战跷跷板、秋千、爬杆等设施，终点是中央攀爬架。

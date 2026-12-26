@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2016](../2016/README.md)　[2018 ›](../2018/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2017 标志">
+
 第 16 届　·　The Landing Disc　·　日本 · 东京
 
 从投掷区发射飞盘，打落七座圆台上的球。七台都落有本队飞盘时可实现 APPARE!。

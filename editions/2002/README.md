@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[2003 ›](../2003/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2002 标志">
+
 第 01 届　·　Reach for the Top of Mt. Fuji　·　日本 · 东京　·　中国赛《抢攀珠穆朗玛峰》
 
 将沙滩球投入山顶、山腰和山麓的 17 个圆筒。占据含山顶筒的五筒对角线可实现 REACH，决赛阶段另有球数要求。

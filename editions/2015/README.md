@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2014](../2014/README.md)　[2016 ›](../2016/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2015 标志">
+
 第 14 届　·　Robominton　·　印尼 · 日惹
 
 两台机器人搭档参加羽毛球双打。除了球场边界和发球区，模型还表现了网顶从两侧向中央下垂的高度差。

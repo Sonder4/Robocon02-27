@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2015](../2015/README.md)　[2017 ›](../2017/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2016 标志">
+
 第 15 届　·　Clean Energy Recharging the World　·　泰国 · 曼谷
 
 一台机器人驱动同伴通过坡丘、河流与弯道，随后完成风机叶片的安装。

@@ -1,3 +1,8 @@
+<p align="center">
+<img src="assets/ncu-roboteam.png" width="180" alt="南昌大学机器人队队徽"><br>
+<strong>南昌大学机器人队　NCURoboteam</strong>
+</p>
+
 # ROBOCON 2002–2027 · 历届赛场图鉴
 
 [English](README.en.md)　·　[中国 ROBOCON 官网](https://www.robocon.org.cn/)　·　[赛事规则公告](https://www.robocon.org.cn/sys-nr/?g=3)　·　[历届文件索引](editions/README.md)　·　[模型来源与致谢](CREDITS.md)
@@ -11,6 +16,49 @@
 用 Blender 4.5 LTS 打开[合辑](ROBOCON-2002-2027.blend)。第 0 帧显示全部场地，按 `→` 依次浏览第 1 至 26 届，按 `Shift + ←` 返回总览。右上角的场景选择器可以进入单届模型，另有 2026 年的 62 种武林秘籍箱。
 
 > **版本提示**　2002、2005 的中文入口是国际规则参考译本。2007 的中国赛《华夏之光》和国际赛《下龙湾探索》分开归档。2022、2026 模型采用中国赛版本，2027 采用 ABU V1.1。复建图中的推算值见各届说明。
+
+## 历届标志
+
+<table>
+<tr>
+<td align="center"><a href="editions/2002/README.md"><img src="editions/2002/logo.png" width="130" alt="ROBOCON 2002 标志"></a><br><sub>2002</sub></td>
+<td align="center"><a href="editions/2003/README.md"><img src="editions/2003/logo.png" width="130" alt="ROBOCON 2003 标志"></a><br><sub>2003</sub></td>
+<td align="center"><a href="editions/2004/README.md"><img src="editions/2004/logo.png" width="130" alt="ROBOCON 2004 标志"></a><br><sub>2004</sub></td>
+<td align="center"><a href="editions/2005/README.md"><img src="editions/2005/logo.png" width="130" alt="ROBOCON 2005 标志"></a><br><sub>2005</sub></td>
+<td align="center"><a href="editions/2006/README.md"><img src="editions/2006/logo.png" width="130" alt="ROBOCON 2006 标志"></a><br><sub>2006</sub></td>
+<td align="center"><a href="editions/2007/README.md"><img src="editions/2007/logo.png" width="130" alt="ROBOCON 2007 标志"></a><br><sub>2007</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="editions/2008/README.md"><img src="editions/2008/logo.png" width="130" alt="ROBOCON 2008 标志"></a><br><sub>2008</sub></td>
+<td align="center"><a href="editions/2009/README.md"><img src="editions/2009/logo.png" width="130" alt="ROBOCON 2009 标志"></a><br><sub>2009</sub></td>
+<td align="center"><a href="editions/2010/README.md"><img src="editions/2010/logo.png" width="130" alt="ROBOCON 2010 标志"></a><br><sub>2010</sub></td>
+<td align="center"><a href="editions/2011/README.md"><img src="editions/2011/logo.png" width="130" alt="ROBOCON 2011 标志"></a><br><sub>2011</sub></td>
+<td align="center"><a href="editions/2012/README.md"><img src="editions/2012/logo.png" width="130" alt="ROBOCON 2012 标志"></a><br><sub>2012</sub></td>
+<td align="center"><a href="editions/2013/README.md"><img src="editions/2013/logo.png" width="130" alt="ROBOCON 2013 标志"></a><br><sub>2013</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="editions/2014/README.md"><img src="editions/2014/logo.png" width="130" alt="ROBOCON 2014 标志"></a><br><sub>2014</sub></td>
+<td align="center"><a href="editions/2015/README.md"><img src="editions/2015/logo.png" width="130" alt="ROBOCON 2015 标志"></a><br><sub>2015</sub></td>
+<td align="center"><a href="editions/2016/README.md"><img src="editions/2016/logo.png" width="130" alt="ROBOCON 2016 标志"></a><br><sub>2016</sub></td>
+<td align="center"><a href="editions/2017/README.md"><img src="editions/2017/logo.png" width="130" alt="ROBOCON 2017 标志"></a><br><sub>2017</sub></td>
+<td align="center"><a href="editions/2018/README.md"><img src="editions/2018/logo.png" width="130" alt="ROBOCON 2018 标志"></a><br><sub>2018</sub></td>
+<td align="center"><a href="editions/2019/README.md"><img src="editions/2019/logo.png" width="130" alt="ROBOCON 2019 标志"></a><br><sub>2019</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="editions/2020/README.md"><img src="editions/2020/logo.png" width="130" alt="ROBOCON 2020 标志"></a><br><sub>2020</sub></td>
+<td align="center"><a href="editions/2021/README.md"><img src="editions/2021/logo.png" width="130" alt="ROBOCON 2021 标志"></a><br><sub>2021</sub></td>
+<td align="center"><a href="editions/2022/README.md"><img src="editions/2022/logo.png" width="130" alt="ROBOCON 2022 标志"></a><br><sub>2022</sub></td>
+<td align="center"><a href="editions/2023/README.md"><img src="editions/2023/logo.png" width="130" alt="ROBOCON 2023 标志"></a><br><sub>2023</sub></td>
+<td align="center"><a href="editions/2024/README.md"><img src="editions/2024/logo.png" width="130" alt="ROBOCON 2024 标志"></a><br><sub>2024</sub></td>
+<td align="center"><a href="editions/2025/README.md"><img src="editions/2025/logo.png" width="130" alt="ROBOCON 2025 标志"></a><br><sub>2025</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="editions/2026/README.md"><img src="editions/2026/logo.png" width="130" alt="ROBOCON 2026 标志"></a><br><sub>2026</sub></td>
+<td align="center"><a href="editions/2027/README.md"><img src="editions/2027/logo.png" width="130" alt="ROBOCON 2027 标志"></a><br><sub>2027</sub></td>
+</tr>
+</table>
+
+点击标志进入对应年份。2023 年使用中国赛标志，其余为 ABU 国际赛标志，来源见[致谢页](CREDITS.md#历届标志)。
 
 [2002–2009](#2002-2009)　/　[2010–2019](#2010-2019)　/　[2020–2027](#2020-2027)　/　[只查规则和图纸](editions/README.md)
 

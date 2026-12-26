@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2007](../2007/README.md)　[2009 ›](../2009/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2008 标志">
+
 第 07 届　·　Govinda　·　印度 · 浦那
 
 手动与自动机器人争抢高处的黄油块和奶酪球。直接从碗里取出三块黄油并同时举在空中，可达成 GOVINDA。

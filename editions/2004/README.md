@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2003](../2003/README.md)　[2005 ›](../2005/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2004 标志">
+
 第 03 届　·　Reunion of Separated Lovers　·　韩国 · 首尔
 
 两条桥各留有三处缺口。参赛队在银河两侧收集礼物、补齐桥面，并由自动机器人把金色礼物送往织女台。

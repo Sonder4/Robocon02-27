@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2025](../2025/README.md)　[2027 ›](../2027/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2026 标志">
+
 第 25 届　·　Kung Fu Quest　·　中国 · 香港
 
 机器人组装兵器、穿越高低相间的梅林，收集武林秘籍并在九宫格排阵。中国赛模型采用规则 V6、图册 V3。

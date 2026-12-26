@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2009](../2009/README.md)　[2011 ›](../2011/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2010 标志">
+
 第 09 届　·　Robo-Pharaohs Build Pyramids　·　埃及 · 开罗　·　中国赛《辉煌金塔》
 
 手动与自动机器人分工运送石块，在三座塔基上逐层搭建金字塔。模型保留开场石块与可切换的完工示例。

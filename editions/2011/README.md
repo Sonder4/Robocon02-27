@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2010](../2010/README.md)　[2012 ›](../2012/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2011 标志">
+
 第 10 届　·　Loy Krathong, Lighting Happiness with Friendship　·　泰国 · 曼谷
 
 在平台上依次组合灯座、花瓣和烛芯，把荷灯送到河面上，再放置象征火焰的部件。

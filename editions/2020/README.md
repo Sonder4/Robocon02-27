@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2019](../2019/README.md)　[2021 ›](../2021/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2020 标志">
+
 第 19 届　·　Robo Rugby 7s　·　斐济 · 苏瓦
 
 传球与达阵机器人相互配合，在障碍柱间传递橄榄球，完成达阵和踢球射门。此处复建双队现场方案。

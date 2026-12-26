@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2018](../2018/README.md)　[2020 ›](../2020/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2019 标志">
+
 第 18 届　·　Great Urtuu　·　蒙古 · 乌兰巴托
 
 机器人穿过林杆、桥梁和沙丘，交接令牌并投掷兽骨。四足机器人登上高地，举起令牌完成任务。

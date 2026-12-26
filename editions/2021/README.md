@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2020](../2020/README.md)　[2022 ›](../2022/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2021 标志">
+
 第 20 届　·　Throwing Arrows into Pots　·　中国 · 即墨
 
 两台机器人拾取并投掷箭矢，争夺不同口径和高度的五只壶。这里按双队现场规则还原。

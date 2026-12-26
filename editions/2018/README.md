@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2017](../2017/README.md)　[2019 ›](../2019/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2018 标志">
+
 第 17 届　·　Ném Còn　·　越南 · 宁平
 
 一台机器人传球，另一台将绣球抛过高环。金色绣球穿过金环后还须落入金杯。

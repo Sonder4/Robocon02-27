@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2004](../2004/README.md)　[2006 ›](../2006/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2005 标志">
+
 第 04 届　·　Climb on the Great Wall, Light the Holy Fire　·　中国 · 北京
 
 自动机器人爬上中央烽火台，把燃料球投入主火炬。达成提前获胜条件还要兼顾对角的两个外围火炬及四个篝火盘。

@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2002](../2002/README.md)　[2004 ›](../2004/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2003 标志">
+
 第 02 届　·　Takraw Space Conqueror　·　泰国 · 曼谷
 
 向不同高度的九组三面篮投射藤球。篮组悬挂在交叉桁架上，俯视图隐藏了它们，便于读出地面标线。

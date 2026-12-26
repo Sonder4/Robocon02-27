@@ -1,3 +1,8 @@
+<p align="center">
+<img src="assets/ncu-roboteam.png" width="180" alt="Emblem of the Nanchang University Robot Team"><br>
+<strong>Nanchang University Robot Team · NCURoboteam</strong>
+</p>
+
 # ROBOCON 2002–2027 · Field archive
 
 [中文图鉴](README.md) · [ROBOCON China](https://www.robocon.org.cn/) · [Rule notices](https://www.robocon.org.cn/sys-nr/?g=3) · [Sources](SOURCES.csv) · [Credits](CREDITS.md)
@@ -11,6 +16,49 @@ Explore 26 competition fields at a common scale. Each year links to a field over
 Use Blender 4.5 LTS. Frame 0 shows every field. The arrow keys step through 2002 to 2027 on frames 1–26. Use the scene selector to edit a year or open the 2026 KFS collection. All textures are packed.
 
 The 2022 and 2026 models follow the Chinese competition. The 2027 scene follows ABU V1.1. The 2002 reconstruction uses the 19.8 m side documented by the Chinese event and a 900 mm grid pitch estimated from the rule animation. Chinese texts for 2002 and 2005 are unofficial translations of the ABU rules. Chinese domestic rules can differ from their international counterparts.
+
+## Logos
+
+<table>
+<tr>
+<td align="center"><a href="editions/2002/README.md"><img src="editions/2002/logo.png" width="130" alt="ROBOCON 2002 logo"></a><br><sub>2002</sub></td>
+<td align="center"><a href="editions/2003/README.md"><img src="editions/2003/logo.png" width="130" alt="ROBOCON 2003 logo"></a><br><sub>2003</sub></td>
+<td align="center"><a href="editions/2004/README.md"><img src="editions/2004/logo.png" width="130" alt="ROBOCON 2004 logo"></a><br><sub>2004</sub></td>
+<td align="center"><a href="editions/2005/README.md"><img src="editions/2005/logo.png" width="130" alt="ROBOCON 2005 logo"></a><br><sub>2005</sub></td>
+<td align="center"><a href="editions/2006/README.md"><img src="editions/2006/logo.png" width="130" alt="ROBOCON 2006 logo"></a><br><sub>2006</sub></td>
+<td align="center"><a href="editions/2007/README.md"><img src="editions/2007/logo.png" width="130" alt="ROBOCON 2007 logo"></a><br><sub>2007</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="editions/2008/README.md"><img src="editions/2008/logo.png" width="130" alt="ROBOCON 2008 logo"></a><br><sub>2008</sub></td>
+<td align="center"><a href="editions/2009/README.md"><img src="editions/2009/logo.png" width="130" alt="ROBOCON 2009 logo"></a><br><sub>2009</sub></td>
+<td align="center"><a href="editions/2010/README.md"><img src="editions/2010/logo.png" width="130" alt="ROBOCON 2010 logo"></a><br><sub>2010</sub></td>
+<td align="center"><a href="editions/2011/README.md"><img src="editions/2011/logo.png" width="130" alt="ROBOCON 2011 logo"></a><br><sub>2011</sub></td>
+<td align="center"><a href="editions/2012/README.md"><img src="editions/2012/logo.png" width="130" alt="ROBOCON 2012 logo"></a><br><sub>2012</sub></td>
+<td align="center"><a href="editions/2013/README.md"><img src="editions/2013/logo.png" width="130" alt="ROBOCON 2013 logo"></a><br><sub>2013</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="editions/2014/README.md"><img src="editions/2014/logo.png" width="130" alt="ROBOCON 2014 logo"></a><br><sub>2014</sub></td>
+<td align="center"><a href="editions/2015/README.md"><img src="editions/2015/logo.png" width="130" alt="ROBOCON 2015 logo"></a><br><sub>2015</sub></td>
+<td align="center"><a href="editions/2016/README.md"><img src="editions/2016/logo.png" width="130" alt="ROBOCON 2016 logo"></a><br><sub>2016</sub></td>
+<td align="center"><a href="editions/2017/README.md"><img src="editions/2017/logo.png" width="130" alt="ROBOCON 2017 logo"></a><br><sub>2017</sub></td>
+<td align="center"><a href="editions/2018/README.md"><img src="editions/2018/logo.png" width="130" alt="ROBOCON 2018 logo"></a><br><sub>2018</sub></td>
+<td align="center"><a href="editions/2019/README.md"><img src="editions/2019/logo.png" width="130" alt="ROBOCON 2019 logo"></a><br><sub>2019</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="editions/2020/README.md"><img src="editions/2020/logo.png" width="130" alt="ROBOCON 2020 logo"></a><br><sub>2020</sub></td>
+<td align="center"><a href="editions/2021/README.md"><img src="editions/2021/logo.png" width="130" alt="ROBOCON 2021 logo"></a><br><sub>2021</sub></td>
+<td align="center"><a href="editions/2022/README.md"><img src="editions/2022/logo.png" width="130" alt="ROBOCON 2022 logo"></a><br><sub>2022</sub></td>
+<td align="center"><a href="editions/2023/README.md"><img src="editions/2023/logo.png" width="130" alt="ROBOCON 2023 logo"></a><br><sub>2023</sub></td>
+<td align="center"><a href="editions/2024/README.md"><img src="editions/2024/logo.png" width="130" alt="ROBOCON 2024 logo"></a><br><sub>2024</sub></td>
+<td align="center"><a href="editions/2025/README.md"><img src="editions/2025/logo.png" width="130" alt="ROBOCON 2025 logo"></a><br><sub>2025</sub></td>
+</tr>
+<tr>
+<td align="center"><a href="editions/2026/README.md"><img src="editions/2026/logo.png" width="130" alt="ROBOCON 2026 logo"></a><br><sub>2026</sub></td>
+<td align="center"><a href="editions/2027/README.md"><img src="editions/2027/logo.png" width="130" alt="ROBOCON 2027 logo"></a><br><sub>2027</sub></td>
+</tr>
+</table>
+
+2023 shows the logo of the Chinese contest; the others are ABU contest logos. [Sources](CREDITS.md#历届标志).
 
 | Edition | ABU theme | Host | Rules | Drawings | Field |
 | --- | --- | --- | --- | --- | --- |

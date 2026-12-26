@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2022](../2022/README.md)　[2024 ›](../2024/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2023 标志">
+
 第 22 届　·　Casting Flowers over Angkor Wat　·　柬埔寨 · 金边
 
 两台机器人把圆环投向护城河内不同高度的立柱，在吴哥区域争夺计分位置。

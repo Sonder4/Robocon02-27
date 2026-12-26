@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2011](../2011/README.md)　[2013 ›](../2013/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2012 标志">
+
 第 11 届　·　Peng On Dai Gat　·　中国 · 香港
 
 比赛路线穿过隧道与桥梁，通向岛上的三层包山。收集机器人要把各层的指定包送进篮子。

@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2026](../2026/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2027 标志">
+
 第 26 届　·　The Pursuit of Mustika Nusantara　·　印尼 · 梭罗
 
 运输机器人与建造机器人交接大地积木，逐层建塔并安放宝珠。国际赛 V1.1 第 9.1.2 条规定不提前结束，最终以计时归零时的得分判胜。

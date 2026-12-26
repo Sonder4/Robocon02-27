@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2005](../2005/README.md)　[2007 ›](../2007/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2006 标志">
+
 第 05 届　·　Building the World’s Tallest Twin Towers　·　马来西亚 · 吉隆坡
 
 把有开口的积木套上立杆，建成本方高塔和天桥桥墩。模型展示开赛储存区，未预装在机器人上的积木按每侧 2、3、2 摆放。

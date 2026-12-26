@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2024](../2024/README.md)　[2026 ›](../2026/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2025 标志">
+
 第 24 届　·　Robot Basketball　·　蒙古 · 乌兰巴托
 
 两台机器人配合运球、传球、投篮或扣篮。球场按比赛图纸布置，篮圈上沿距地 2 430 mm。

@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2023](../2023/README.md)　[2025 ›](../2025/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2024 标志">
+
 第 23 届　·　Harvest Day　·　越南 · 广宁
 
 两台机器人分工育秧、插秧和收获。比赛场地沿坡道逐级升高，末端是储存稻谷的谷仓。

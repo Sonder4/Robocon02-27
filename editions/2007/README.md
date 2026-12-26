@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2006](../2006/README.md)　[2008 ›](../2008/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2007 标志">
+
 第 06 届　·　Ha Long Bay Discovery　·　越南 · 河内　·　中国赛《华夏之光》
 
 国际场地以十边形引导线连接岛屿。机器人搬运珍珠，争取在中央排出 V 形。中国赛《华夏之光》另有规则，图纸与模型均对应国际赛。

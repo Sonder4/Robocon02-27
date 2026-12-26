@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2008](../2008/README.md)　[2010 ›](../2010/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2009 标志">
+
 第 08 届　·　Travel Together for the Victory Drums　·　日本 · 东京
 
 两台轿夫机器人抬着轿子越过山道和树林，送行者机器人前往终点鼓台。

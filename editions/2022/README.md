@@ -2,6 +2,8 @@
 
 [← 返回图鉴](../../README.md)　[历届文件索引](../README.md)　[‹ 2021](../2021/README.md)　[2023 ›](../2023/README.md)
 
+<img src="logo.png" align="right" width="180" alt="ROBOCON 2022 标志">
+
 第 21 届　·　Lagori　·　印度 · 新德里
 
 双方轮流攻守，一方将积木塔击倒后按顺序重建，另一方用球干扰。此处按中国赛《同创辉煌》复建。

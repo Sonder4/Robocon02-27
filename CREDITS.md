@@ -4,6 +4,8 @@
 
 本项目是独立的赛事资料整理与场地复建。感谢 ABU、各地主办及承办单位、全国大学生机器人大赛组委会和保存历年资料的参赛队。比赛设计、规则、图纸、标识和第三方资产分别归原权利人。仓库没有给这些材料统一指定开源许可证。
 
+整理与发布：**南昌大学机器人队（NCURoboteam）**。队徽归该队所有。
+
 ## 2026　武林探秘
 
 **感谢重庆邮电大学 HXC 战队与 [ConQU2026/rc2026_field](https://github.com/ConQU2026/rc2026_field)。** 上游说明记载了 HXC 战队提供的 Blender 场地，以及导出至 Gazebo Classic 并制作 KFS 的过程。
@@ -45,3 +47,36 @@
 ## 补档与更正
 
 欢迎通过 [Issues](https://github.com/Sonder4/Robocon02-27/issues/new) 提供历年赛事官网、规则原件或更清晰的工程图。请附年份、赛区、版本日期、原图页码和具体差异。版权及署名更正也可在此联系维护者。
+
+## 历届标志
+
+各标志归 ABU、主办方及原权利人所有。图片没有重画，做过裁边、白底和缩放处理；部分早年原图很小，放大后偏软。2023 年未找到清晰的国际赛版本，使用中国赛标志。
+
+| 年份 | 来源 |
+|---|---|
+| 2002 | [robocon.org.cn 历届页](https://www.robocon.org.cn/h-col-101.html) |
+| 2003 | 中国赛官网历届 LOGO `http://www.cnrobocon.net/sys-por/3.html` |
+| 2004 | [robocon.org.cn 历届页](https://www.robocon.org.cn/h-col-101.html) |
+| 2005 | [robocon.org.cn 历届页](https://www.robocon.org.cn/h-col-101.html) |
+| 2006 | 中国赛官网历届赛事 `http://www.cnrobocon.net/h-col-143.html` |
+| 2007 | 本仓库该年 ABU 英文规则 |
+| 2008 | 中国赛官网历届 LOGO `http://www.cnrobocon.net/sys-por/3.html` |
+| 2009 | 中国赛官网历届 LOGO `http://www.cnrobocon.net/sys-por/3.html` |
+| 2010 | 本仓库该年 ABU 英文规则 |
+| 2011 | 本仓库该年 ABU 英文规则 |
+| 2012 | 中国赛官网历届赛事 `http://www.cnrobocon.net/h-col-143.html` |
+| 2013 | 中国赛官网历届 LOGO `http://www.cnrobocon.net/sys-por/3.html` |
+| 2014 | 本仓库该年 ABU 英文规则 |
+| 2015 | 本仓库该年 ABU 英文规则 |
+| 2016 | 本仓库该年 ABU 英文规则 |
+| 2017 | 本仓库该年 ABU 英文规则 |
+| 2018 | 中国赛官网历届 LOGO `http://www.cnrobocon.net/sys-por/3.html` |
+| 2019 | 中国赛官网历届 LOGO `http://www.cnrobocon.net/sys-por/3.html` |
+| 2020 | 本仓库该年 ABU 英文规则 |
+| 2021 | 中国赛官网历届 LOGO `http://www.cnrobocon.net/sys-por/3.html` |
+| 2022 | 本仓库该年 ABU 英文规则 |
+| 2023 | 本仓库 2023 中国赛规则封面 |
+| 2024 | 中国赛官网历届 LOGO `http://www.cnrobocon.net/sys-por/3.html` |
+| 2025 | 中国赛官网历届 LOGO `http://www.cnrobocon.net/sys-por/3.html` |
+| 2026 | 本仓库该年 ABU 英文规则 |
+| 2027 | 本仓库该年 ABU 英文规则 |
