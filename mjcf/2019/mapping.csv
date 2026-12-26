@@ -1,0 +1,297 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2019_c0058_painted_wood
+落地区,01 · 场地,surface/detail,,0,
+杭盖驿站,01 · 场地,surface/detail,,0,
+河流,01 · 场地,surface/detail,,0,
+桥面,01 · 场地,surface/detail,,0,
+戈壁,01 · 场地,surface/detail,,0,
+戈壁驿站,01 · 场地,surface/detail,,0,
+投掷区,01 · 场地,surface/detail,,0,
+草甸,01 · 场地,surface/detail,,0,
+山地驿站,01 · 场地,surface/detail,,0,
+Uukhai 终点,01 · 场地,extrusion,painted_wood,1,rc2019_c0059_painted_wood
+山坡,01 · 场地,convex approx,painted_wood,1,rc2019_c0060_painted_wood
+杭盖驿站.001,01 · 场地,surface/detail,,0,
+河流.001,01 · 场地,surface/detail,,0,
+桥面.001,01 · 场地,surface/detail,,0,
+戈壁.001,01 · 场地,surface/detail,,0,
+戈壁驿站.001,01 · 场地,surface/detail,,0,
+投掷区.001,01 · 场地,surface/detail,,0,
+草甸.001,01 · 场地,surface/detail,,0,
+山地驿站.001,01 · 场地,surface/detail,,0,
+Uukhai 终点.001,01 · 场地,extrusion,painted_wood,1,rc2019_c0061_painted_wood
+山坡.001,01 · 场地,convex approx,painted_wood,1,rc2019_c0062_painted_wood
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2019_c0063_painted_wood rc2019_c0064_painted_wood rc2019_c0065_painted_wood rc2019_c0066_painted_wood
+隔栏,03 · 围栏,convex approx,painted_wood,1,rc2019_c0067_painted_wood
+界栏,03 · 围栏,extrusion,painted_wood,3,rc2019_c0068_painted_wood rc2019_c0069_painted_wood rc2019_c0070_painted_wood
+落地围栏,03 · 围栏,extrusion,painted_wood,4,rc2019_c0071_painted_wood rc2019_c0072_painted_wood rc2019_c0073_painted_wood rc2019_c0074_painted_wood
+山坡挡边,03 · 围栏,convex approx,painted_wood,1,rc2019_c0075_painted_wood
+高台边,03 · 围栏,convex approx,painted_wood,1,rc2019_c0076_painted_wood
+山坡挡边.001,03 · 围栏,convex approx,painted_wood,1,rc2019_c0077_painted_wood
+高台边.001,03 · 围栏,convex approx,painted_wood,1,rc2019_c0078_painted_wood
+隔栏.001,03 · 围栏,convex approx,painted_wood,1,rc2019_c0079_painted_wood
+界栏.001,03 · 围栏,extrusion,painted_wood,3,rc2019_c0080_painted_wood rc2019_c0081_painted_wood rc2019_c0082_painted_wood
+落地围栏.001,03 · 围栏,extrusion,painted_wood,4,rc2019_c0083_painted_wood rc2019_c0084_painted_wood rc2019_c0085_painted_wood rc2019_c0086_painted_wood
+山坡挡边.002,03 · 围栏,convex approx,painted_wood,1,rc2019_c0087_painted_wood
+高台边.002,03 · 围栏,convex approx,painted_wood,1,rc2019_c0088_painted_wood
+山坡挡边.003,03 · 围栏,convex approx,painted_wood,1,rc2019_c0089_painted_wood
+高台边.003,03 · 围栏,convex approx,painted_wood,1,rc2019_c0090_painted_wood
+山顶隔板,03 · 围栏,convex approx,painted_wood,1,rc2019_c0091_painted_wood
+传令路线,02 · 标线,graphic/detail,,0,
+杭盖横线,02 · 标线,graphic/detail,,0,
+桥横线,02 · 标线,graphic/detail,,0,
+戈壁横线,02 · 标线,graphic/detail,,0,
+投掷区纵线,02 · 标线,graphic/detail,,0,
+投掷横线,02 · 标线,graphic/detail,,0,
+投掷横线.001,02 · 标线,graphic/detail,,0,
+投掷横线.002,02 · 标线,graphic/detail,,0,
+投掷横线.003,02 · 标线,graphic/detail,,0,
+一线,02 · 标线,graphic/detail,,0,
+二线,02 · 标线,graphic/detail,,0,
+三线,02 · 标线,graphic/detail,,0,
+顶台线,02 · 标线,graphic/detail,,0,
+登山线,02 · 标线,graphic/detail,,0,
+山地纵线,02 · 标线,graphic/detail,,0,
+山地横线,02 · 标线,graphic/detail,,0,
+传令路线.001,02 · 标线,graphic/detail,,0,
+杭盖横线.001,02 · 标线,graphic/detail,,0,
+桥横线.001,02 · 标线,graphic/detail,,0,
+戈壁横线.001,02 · 标线,graphic/detail,,0,
+投掷区纵线.001,02 · 标线,graphic/detail,,0,
+投掷横线.004,02 · 标线,graphic/detail,,0,
+投掷横线.005,02 · 标线,graphic/detail,,0,
+投掷横线.006,02 · 标线,graphic/detail,,0,
+投掷横线.007,02 · 标线,graphic/detail,,0,
+一线.001,02 · 标线,graphic/detail,,0,
+二线.001,02 · 标线,graphic/detail,,0,
+三线.001,02 · 标线,graphic/detail,,0,
+顶台线.001,02 · 标线,graphic/detail,,0,
+登山线.001,02 · 标线,graphic/detail,,0,
+山地纵线.001,02 · 标线,graphic/detail,,0,
+山地横线.001,02 · 标线,graphic/detail,,0,
+柱座,04 · 设施,round post,painted_wood,1,rc2019_c0092_painted_wood
+场地杆,04 · 设施,round post,steel,1,rc2019_c0093_steel
+加劲片,04 · 设施,convex approx,steel,1,rc2019_c0094_steel
+加劲片.001,04 · 设施,convex approx,steel,1,rc2019_c0095_steel
+加劲片.002,04 · 设施,convex approx,steel,1,rc2019_c0096_steel
+柱座.001,04 · 设施,round post,painted_wood,1,rc2019_c0097_painted_wood
+场地杆.001,04 · 设施,round post,steel,1,rc2019_c0098_steel
+加劲片.003,04 · 设施,convex approx,steel,1,rc2019_c0099_steel
+加劲片.004,04 · 设施,convex approx,steel,1,rc2019_c0100_steel
+加劲片.005,04 · 设施,convex approx,steel,1,rc2019_c0101_steel
+柱座.002,04 · 设施,round post,painted_wood,1,rc2019_c0102_painted_wood
+场地杆.002,04 · 设施,round post,steel,1,rc2019_c0103_steel
+加劲片.006,04 · 设施,convex approx,steel,1,rc2019_c0104_steel
+加劲片.007,04 · 设施,convex approx,steel,1,rc2019_c0105_steel
+加劲片.008,04 · 设施,convex approx,steel,1,rc2019_c0106_steel
+柱座.003,04 · 设施,round post,painted_wood,1,rc2019_c0107_painted_wood
+场地杆.003,04 · 设施,round post,steel,1,rc2019_c0108_steel
+加劲片.009,04 · 设施,convex approx,steel,1,rc2019_c0109_steel
+加劲片.010,04 · 设施,convex approx,steel,1,rc2019_c0110_steel
+加劲片.011,04 · 设施,convex approx,steel,1,rc2019_c0111_steel
+桥绳结,04 · 设施,convex approx,plastic,1,rc2019_c0112_plastic
+桥绳结.001,04 · 设施,convex approx,plastic,1,rc2019_c0113_plastic
+桥绳结.002,04 · 设施,convex approx,plastic,1,rc2019_c0114_plastic
+柱座.004,04 · 设施,round post,painted_wood,1,rc2019_c0115_painted_wood
+场地杆.004,04 · 设施,round post,steel,1,rc2019_c0116_steel
+加劲片.012,04 · 设施,convex approx,steel,1,rc2019_c0117_steel
+加劲片.013,04 · 设施,convex approx,steel,1,rc2019_c0118_steel
+加劲片.014,04 · 设施,convex approx,steel,1,rc2019_c0119_steel
+桥绳结.003,04 · 设施,convex approx,plastic,1,rc2019_c0120_plastic
+桥绳结.004,04 · 设施,convex approx,plastic,1,rc2019_c0121_plastic
+桥绳结.005,04 · 设施,convex approx,plastic,1,rc2019_c0122_plastic
+柱座.005,04 · 设施,round post,painted_wood,1,rc2019_c0123_painted_wood
+场地杆.005,04 · 设施,round post,steel,1,rc2019_c0124_steel
+加劲片.015,04 · 设施,convex approx,steel,1,rc2019_c0125_steel
+加劲片.016,04 · 设施,convex approx,steel,1,rc2019_c0126_steel
+加劲片.017,04 · 设施,convex approx,steel,1,rc2019_c0127_steel
+桥绳结.006,04 · 设施,convex approx,plastic,1,rc2019_c0128_plastic
+桥绳结.007,04 · 设施,convex approx,plastic,1,rc2019_c0129_plastic
+桥绳结.008,04 · 设施,convex approx,plastic,1,rc2019_c0130_plastic
+柱座.006,04 · 设施,round post,painted_wood,1,rc2019_c0131_painted_wood
+场地杆.006,04 · 设施,round post,steel,1,rc2019_c0132_steel
+加劲片.018,04 · 设施,convex approx,steel,1,rc2019_c0133_steel
+加劲片.019,04 · 设施,convex approx,steel,1,rc2019_c0134_steel
+加劲片.020,04 · 设施,convex approx,steel,1,rc2019_c0135_steel
+桥绳结.009,04 · 设施,convex approx,plastic,1,rc2019_c0136_plastic
+桥绳结.010,04 · 设施,convex approx,plastic,1,rc2019_c0137_plastic
+桥绳结.011,04 · 设施,convex approx,plastic,1,rc2019_c0138_plastic
+桥绳,04 · 设施,segmented rod,plastic,16,rc2019_c0139_plastic rc2019_c0140_plastic rc2019_c0141_plastic rc2019_c0142_plastic rc2019_c0143_plastic rc2019_c0144_plastic rc2019_c0145_plastic rc2019_c0146_plastic rc2019_c0147_plastic rc2019_c0148_plastic rc2019_c0149_plastic rc2019_c0150_plastic rc2019_c0151_plastic rc2019_c0152_plastic rc2019_c0153_plastic rc2019_c0154_plastic
+桥绳.001,04 · 设施,segmented rod,plastic,16,rc2019_c0155_plastic rc2019_c0156_plastic rc2019_c0157_plastic rc2019_c0158_plastic rc2019_c0159_plastic rc2019_c0160_plastic rc2019_c0161_plastic rc2019_c0162_plastic rc2019_c0163_plastic rc2019_c0164_plastic rc2019_c0165_plastic rc2019_c0166_plastic rc2019_c0167_plastic rc2019_c0168_plastic rc2019_c0169_plastic rc2019_c0170_plastic
+桥绳.002,04 · 设施,segmented rod,plastic,16,rc2019_c0171_plastic rc2019_c0172_plastic rc2019_c0173_plastic rc2019_c0174_plastic rc2019_c0175_plastic rc2019_c0176_plastic rc2019_c0177_plastic rc2019_c0178_plastic rc2019_c0179_plastic rc2019_c0180_plastic rc2019_c0181_plastic rc2019_c0182_plastic rc2019_c0183_plastic rc2019_c0184_plastic rc2019_c0185_plastic rc2019_c0186_plastic
+柱座.007,04 · 设施,round post,painted_wood,1,rc2019_c0187_painted_wood
+场地杆.007,04 · 设施,round post,steel,1,rc2019_c0188_steel
+加劲片.021,04 · 设施,convex approx,steel,1,rc2019_c0189_steel
+加劲片.022,04 · 设施,convex approx,steel,1,rc2019_c0190_steel
+加劲片.023,04 · 设施,convex approx,steel,1,rc2019_c0191_steel
+桥绳结.012,04 · 设施,convex approx,plastic,1,rc2019_c0192_plastic
+桥绳结.013,04 · 设施,convex approx,plastic,1,rc2019_c0193_plastic
+桥绳结.014,04 · 设施,convex approx,plastic,1,rc2019_c0194_plastic
+柱座.008,04 · 设施,round post,painted_wood,1,rc2019_c0195_painted_wood
+场地杆.008,04 · 设施,round post,steel,1,rc2019_c0196_steel
+加劲片.024,04 · 设施,convex approx,steel,1,rc2019_c0197_steel
+加劲片.025,04 · 设施,convex approx,steel,1,rc2019_c0198_steel
+加劲片.026,04 · 设施,convex approx,steel,1,rc2019_c0199_steel
+桥绳结.015,04 · 设施,convex approx,plastic,1,rc2019_c0200_plastic
+桥绳结.016,04 · 设施,convex approx,plastic,1,rc2019_c0201_plastic
+桥绳结.017,04 · 设施,convex approx,plastic,1,rc2019_c0202_plastic
+柱座.009,04 · 设施,round post,painted_wood,1,rc2019_c0203_painted_wood
+场地杆.009,04 · 设施,round post,steel,1,rc2019_c0204_steel
+加劲片.027,04 · 设施,convex approx,steel,1,rc2019_c0205_steel
+加劲片.028,04 · 设施,convex approx,steel,1,rc2019_c0206_steel
+加劲片.029,04 · 设施,convex approx,steel,1,rc2019_c0207_steel
+桥绳结.018,04 · 设施,convex approx,plastic,1,rc2019_c0208_plastic
+桥绳结.019,04 · 设施,convex approx,plastic,1,rc2019_c0209_plastic
+桥绳结.020,04 · 设施,convex approx,plastic,1,rc2019_c0210_plastic
+柱座.010,04 · 设施,round post,painted_wood,1,rc2019_c0211_painted_wood
+场地杆.010,04 · 设施,round post,steel,1,rc2019_c0212_steel
+加劲片.030,04 · 设施,convex approx,steel,1,rc2019_c0213_steel
+加劲片.031,04 · 设施,convex approx,steel,1,rc2019_c0214_steel
+加劲片.032,04 · 设施,convex approx,steel,1,rc2019_c0215_steel
+桥绳结.021,04 · 设施,convex approx,plastic,1,rc2019_c0216_plastic
+桥绳结.022,04 · 设施,convex approx,plastic,1,rc2019_c0217_plastic
+桥绳结.023,04 · 设施,convex approx,plastic,1,rc2019_c0218_plastic
+桥绳.003,04 · 设施,segmented rod,plastic,16,rc2019_c0219_plastic rc2019_c0220_plastic rc2019_c0221_plastic rc2019_c0222_plastic rc2019_c0223_plastic rc2019_c0224_plastic rc2019_c0225_plastic rc2019_c0226_plastic rc2019_c0227_plastic rc2019_c0228_plastic rc2019_c0229_plastic rc2019_c0230_plastic rc2019_c0231_plastic rc2019_c0232_plastic rc2019_c0233_plastic rc2019_c0234_plastic
+桥绳.004,04 · 设施,segmented rod,plastic,16,rc2019_c0235_plastic rc2019_c0236_plastic rc2019_c0237_plastic rc2019_c0238_plastic rc2019_c0239_plastic rc2019_c0240_plastic rc2019_c0241_plastic rc2019_c0242_plastic rc2019_c0243_plastic rc2019_c0244_plastic rc2019_c0245_plastic rc2019_c0246_plastic rc2019_c0247_plastic rc2019_c0248_plastic rc2019_c0249_plastic rc2019_c0250_plastic
+桥绳.005,04 · 设施,segmented rod,plastic,16,rc2019_c0251_plastic rc2019_c0252_plastic rc2019_c0253_plastic rc2019_c0254_plastic rc2019_c0255_plastic rc2019_c0256_plastic rc2019_c0257_plastic rc2019_c0258_plastic rc2019_c0259_plastic rc2019_c0260_plastic rc2019_c0261_plastic rc2019_c0262_plastic rc2019_c0263_plastic rc2019_c0264_plastic rc2019_c0265_plastic rc2019_c0266_plastic
+柱座.011,04 · 设施,round post,painted_wood,1,rc2019_c0267_painted_wood
+场地杆.011,04 · 设施,round post,steel,1,rc2019_c0268_steel
+加劲片.033,04 · 设施,convex approx,steel,1,rc2019_c0269_steel
+加劲片.034,04 · 设施,convex approx,steel,1,rc2019_c0270_steel
+加劲片.035,04 · 设施,convex approx,steel,1,rc2019_c0271_steel
+柱座.012,04 · 设施,round post,painted_wood,1,rc2019_c0272_painted_wood
+场地杆.012,04 · 设施,round post,steel,1,rc2019_c0273_steel
+加劲片.036,04 · 设施,convex approx,steel,1,rc2019_c0274_steel
+加劲片.037,04 · 设施,convex approx,steel,1,rc2019_c0275_steel
+加劲片.038,04 · 设施,convex approx,steel,1,rc2019_c0276_steel
+草甸绳,04 · 设施,segmented rod,plastic,32,rc2019_c0277_plastic rc2019_c0278_plastic rc2019_c0279_plastic rc2019_c0280_plastic rc2019_c0281_plastic rc2019_c0282_plastic rc2019_c0283_plastic rc2019_c0284_plastic rc2019_c0285_plastic rc2019_c0286_plastic rc2019_c0287_plastic rc2019_c0288_plastic rc2019_c0289_plastic rc2019_c0290_plastic rc2019_c0291_plastic rc2019_c0292_plastic rc2019_c0293_plastic rc2019_c0294_plastic rc2019_c0295_plastic rc2019_c0296_plastic rc2019_c0297_plastic rc2019_c0298_plastic rc2019_c0299_plastic rc2019_c0300_plastic rc2019_c0301_plastic rc2019_c0302_plastic rc2019_c0303_plastic rc2019_c0304_plastic rc2019_c0305_plastic rc2019_c0306_plastic rc2019_c0307_plastic rc2019_c0308_plastic
+柱座.013,04 · 设施,round post,painted_wood,1,rc2019_c0309_painted_wood
+场地杆.013,04 · 设施,round post,steel,1,rc2019_c0310_steel
+加劲片.039,04 · 设施,convex approx,steel,1,rc2019_c0311_steel
+加劲片.040,04 · 设施,convex approx,steel,1,rc2019_c0312_steel
+加劲片.041,04 · 设施,convex approx,steel,1,rc2019_c0313_steel
+柱座.014,04 · 设施,round post,painted_wood,1,rc2019_c0314_painted_wood
+场地杆.014,04 · 设施,round post,steel,1,rc2019_c0315_steel
+加劲片.042,04 · 设施,convex approx,steel,1,rc2019_c0316_steel
+加劲片.043,04 · 设施,convex approx,steel,1,rc2019_c0317_steel
+加劲片.044,04 · 设施,convex approx,steel,1,rc2019_c0318_steel
+草甸绳.001,04 · 设施,segmented rod,plastic,32,rc2019_c0319_plastic rc2019_c0320_plastic rc2019_c0321_plastic rc2019_c0322_plastic rc2019_c0323_plastic rc2019_c0324_plastic rc2019_c0325_plastic rc2019_c0326_plastic rc2019_c0327_plastic rc2019_c0328_plastic rc2019_c0329_plastic rc2019_c0330_plastic rc2019_c0331_plastic rc2019_c0332_plastic rc2019_c0333_plastic rc2019_c0334_plastic rc2019_c0335_plastic rc2019_c0336_plastic rc2019_c0337_plastic rc2019_c0338_plastic rc2019_c0339_plastic rc2019_c0340_plastic rc2019_c0341_plastic rc2019_c0342_plastic rc2019_c0343_plastic rc2019_c0344_plastic rc2019_c0345_plastic rc2019_c0346_plastic rc2019_c0347_plastic rc2019_c0348_plastic rc2019_c0349_plastic rc2019_c0350_plastic
+沙丘,04 · 设施,extrusion,painted_wood,1,rc2019_c0351_painted_wood
+沙丘白线,04 · 设施,graphic/detail,,0,
+柱座.015,04 · 设施,round post,painted_wood,1,rc2019_c0352_painted_wood
+场地杆.015,04 · 设施,round post,steel,1,rc2019_c0353_steel
+加劲片.045,04 · 设施,convex approx,steel,1,rc2019_c0354_steel
+加劲片.046,04 · 设施,convex approx,steel,1,rc2019_c0355_steel
+加劲片.047,04 · 设施,convex approx,steel,1,rc2019_c0356_steel
+柱座.016,04 · 设施,round post,painted_wood,1,rc2019_c0357_painted_wood
+场地杆.016,04 · 设施,round post,steel,1,rc2019_c0358_steel
+加劲片.048,04 · 设施,convex approx,steel,1,rc2019_c0359_steel
+加劲片.049,04 · 设施,convex approx,steel,1,rc2019_c0360_steel
+加劲片.050,04 · 设施,convex approx,steel,1,rc2019_c0361_steel
+柱座.017,04 · 设施,round post,painted_wood,1,rc2019_c0362_painted_wood
+场地杆.017,04 · 设施,round post,steel,1,rc2019_c0363_steel
+加劲片.051,04 · 设施,convex approx,steel,1,rc2019_c0364_steel
+加劲片.052,04 · 设施,convex approx,steel,1,rc2019_c0365_steel
+加劲片.053,04 · 设施,convex approx,steel,1,rc2019_c0366_steel
+柱座.018,04 · 设施,round post,painted_wood,1,rc2019_c0367_painted_wood
+场地杆.018,04 · 设施,round post,steel,1,rc2019_c0368_steel
+加劲片.054,04 · 设施,convex approx,steel,1,rc2019_c0369_steel
+加劲片.055,04 · 设施,convex approx,steel,1,rc2019_c0370_steel
+加劲片.056,04 · 设施,convex approx,steel,1,rc2019_c0371_steel
+桥绳结.024,04 · 设施,convex approx,plastic,1,rc2019_c0372_plastic
+桥绳结.025,04 · 设施,convex approx,plastic,1,rc2019_c0373_plastic
+桥绳结.026,04 · 设施,convex approx,plastic,1,rc2019_c0374_plastic
+柱座.019,04 · 设施,round post,painted_wood,1,rc2019_c0375_painted_wood
+场地杆.019,04 · 设施,round post,steel,1,rc2019_c0376_steel
+加劲片.057,04 · 设施,convex approx,steel,1,rc2019_c0377_steel
+加劲片.058,04 · 设施,convex approx,steel,1,rc2019_c0378_steel
+加劲片.059,04 · 设施,convex approx,steel,1,rc2019_c0379_steel
+桥绳结.027,04 · 设施,convex approx,plastic,1,rc2019_c0380_plastic
+桥绳结.028,04 · 设施,convex approx,plastic,1,rc2019_c0381_plastic
+桥绳结.029,04 · 设施,convex approx,plastic,1,rc2019_c0382_plastic
+柱座.020,04 · 设施,round post,painted_wood,1,rc2019_c0383_painted_wood
+场地杆.020,04 · 设施,round post,steel,1,rc2019_c0384_steel
+加劲片.060,04 · 设施,convex approx,steel,1,rc2019_c0385_steel
+加劲片.061,04 · 设施,convex approx,steel,1,rc2019_c0386_steel
+加劲片.062,04 · 设施,convex approx,steel,1,rc2019_c0387_steel
+桥绳结.030,04 · 设施,convex approx,plastic,1,rc2019_c0388_plastic
+桥绳结.031,04 · 设施,convex approx,plastic,1,rc2019_c0389_plastic
+桥绳结.032,04 · 设施,convex approx,plastic,1,rc2019_c0390_plastic
+柱座.021,04 · 设施,round post,painted_wood,1,rc2019_c0391_painted_wood
+场地杆.021,04 · 设施,round post,steel,1,rc2019_c0392_steel
+加劲片.063,04 · 设施,convex approx,steel,1,rc2019_c0393_steel
+加劲片.064,04 · 设施,convex approx,steel,1,rc2019_c0394_steel
+加劲片.065,04 · 设施,convex approx,steel,1,rc2019_c0395_steel
+桥绳结.033,04 · 设施,convex approx,plastic,1,rc2019_c0396_plastic
+桥绳结.034,04 · 设施,convex approx,plastic,1,rc2019_c0397_plastic
+桥绳结.035,04 · 设施,convex approx,plastic,1,rc2019_c0398_plastic
+桥绳.006,04 · 设施,segmented rod,plastic,16,rc2019_c0399_plastic rc2019_c0400_plastic rc2019_c0401_plastic rc2019_c0402_plastic rc2019_c0403_plastic rc2019_c0404_plastic rc2019_c0405_plastic rc2019_c0406_plastic rc2019_c0407_plastic rc2019_c0408_plastic rc2019_c0409_plastic rc2019_c0410_plastic rc2019_c0411_plastic rc2019_c0412_plastic rc2019_c0413_plastic rc2019_c0414_plastic
+桥绳.007,04 · 设施,segmented rod,plastic,16,rc2019_c0415_plastic rc2019_c0416_plastic rc2019_c0417_plastic rc2019_c0418_plastic rc2019_c0419_plastic rc2019_c0420_plastic rc2019_c0421_plastic rc2019_c0422_plastic rc2019_c0423_plastic rc2019_c0424_plastic rc2019_c0425_plastic rc2019_c0426_plastic rc2019_c0427_plastic rc2019_c0428_plastic rc2019_c0429_plastic rc2019_c0430_plastic
+桥绳.008,04 · 设施,segmented rod,plastic,16,rc2019_c0431_plastic rc2019_c0432_plastic rc2019_c0433_plastic rc2019_c0434_plastic rc2019_c0435_plastic rc2019_c0436_plastic rc2019_c0437_plastic rc2019_c0438_plastic rc2019_c0439_plastic rc2019_c0440_plastic rc2019_c0441_plastic rc2019_c0442_plastic rc2019_c0443_plastic rc2019_c0444_plastic rc2019_c0445_plastic rc2019_c0446_plastic
+柱座.022,04 · 设施,round post,painted_wood,1,rc2019_c0447_painted_wood
+场地杆.022,04 · 设施,round post,steel,1,rc2019_c0448_steel
+加劲片.066,04 · 设施,convex approx,steel,1,rc2019_c0449_steel
+加劲片.067,04 · 设施,convex approx,steel,1,rc2019_c0450_steel
+加劲片.068,04 · 设施,convex approx,steel,1,rc2019_c0451_steel
+桥绳结.036,04 · 设施,convex approx,plastic,1,rc2019_c0452_plastic
+桥绳结.037,04 · 设施,convex approx,plastic,1,rc2019_c0453_plastic
+桥绳结.038,04 · 设施,convex approx,plastic,1,rc2019_c0454_plastic
+柱座.023,04 · 设施,round post,painted_wood,1,rc2019_c0455_painted_wood
+场地杆.023,04 · 设施,round post,steel,1,rc2019_c0456_steel
+加劲片.069,04 · 设施,convex approx,steel,1,rc2019_c0457_steel
+加劲片.070,04 · 设施,convex approx,steel,1,rc2019_c0458_steel
+加劲片.071,04 · 设施,convex approx,steel,1,rc2019_c0459_steel
+桥绳结.039,04 · 设施,convex approx,plastic,1,rc2019_c0460_plastic
+桥绳结.040,04 · 设施,convex approx,plastic,1,rc2019_c0461_plastic
+桥绳结.041,04 · 设施,convex approx,plastic,1,rc2019_c0462_plastic
+柱座.024,04 · 设施,round post,painted_wood,1,rc2019_c0463_painted_wood
+场地杆.024,04 · 设施,round post,steel,1,rc2019_c0464_steel
+加劲片.072,04 · 设施,convex approx,steel,1,rc2019_c0465_steel
+加劲片.073,04 · 设施,convex approx,steel,1,rc2019_c0466_steel
+加劲片.074,04 · 设施,convex approx,steel,1,rc2019_c0467_steel
+桥绳结.042,04 · 设施,convex approx,plastic,1,rc2019_c0468_plastic
+桥绳结.043,04 · 设施,convex approx,plastic,1,rc2019_c0469_plastic
+桥绳结.044,04 · 设施,convex approx,plastic,1,rc2019_c0470_plastic
+柱座.025,04 · 设施,round post,painted_wood,1,rc2019_c0471_painted_wood
+场地杆.025,04 · 设施,round post,steel,1,rc2019_c0472_steel
+加劲片.075,04 · 设施,convex approx,steel,1,rc2019_c0473_steel
+加劲片.076,04 · 设施,convex approx,steel,1,rc2019_c0474_steel
+加劲片.077,04 · 设施,convex approx,steel,1,rc2019_c0475_steel
+桥绳结.045,04 · 设施,convex approx,plastic,1,rc2019_c0476_plastic
+桥绳结.046,04 · 设施,convex approx,plastic,1,rc2019_c0477_plastic
+桥绳结.047,04 · 设施,convex approx,plastic,1,rc2019_c0478_plastic
+桥绳.009,04 · 设施,segmented rod,plastic,16,rc2019_c0479_plastic rc2019_c0480_plastic rc2019_c0481_plastic rc2019_c0482_plastic rc2019_c0483_plastic rc2019_c0484_plastic rc2019_c0485_plastic rc2019_c0486_plastic rc2019_c0487_plastic rc2019_c0488_plastic rc2019_c0489_plastic rc2019_c0490_plastic rc2019_c0491_plastic rc2019_c0492_plastic rc2019_c0493_plastic rc2019_c0494_plastic
+桥绳.010,04 · 设施,segmented rod,plastic,16,rc2019_c0495_plastic rc2019_c0496_plastic rc2019_c0497_plastic rc2019_c0498_plastic rc2019_c0499_plastic rc2019_c0500_plastic rc2019_c0501_plastic rc2019_c0502_plastic rc2019_c0503_plastic rc2019_c0504_plastic rc2019_c0505_plastic rc2019_c0506_plastic rc2019_c0507_plastic rc2019_c0508_plastic rc2019_c0509_plastic rc2019_c0510_plastic
+桥绳.011,04 · 设施,segmented rod,plastic,16,rc2019_c0511_plastic rc2019_c0512_plastic rc2019_c0513_plastic rc2019_c0514_plastic rc2019_c0515_plastic rc2019_c0516_plastic rc2019_c0517_plastic rc2019_c0518_plastic rc2019_c0519_plastic rc2019_c0520_plastic rc2019_c0521_plastic rc2019_c0522_plastic rc2019_c0523_plastic rc2019_c0524_plastic rc2019_c0525_plastic rc2019_c0526_plastic
+柱座.026,04 · 设施,round post,painted_wood,1,rc2019_c0527_painted_wood
+场地杆.026,04 · 设施,round post,steel,1,rc2019_c0528_steel
+加劲片.078,04 · 设施,convex approx,steel,1,rc2019_c0529_steel
+加劲片.079,04 · 设施,convex approx,steel,1,rc2019_c0530_steel
+加劲片.080,04 · 设施,convex approx,steel,1,rc2019_c0531_steel
+柱座.027,04 · 设施,round post,painted_wood,1,rc2019_c0532_painted_wood
+场地杆.027,04 · 设施,round post,steel,1,rc2019_c0533_steel
+加劲片.081,04 · 设施,convex approx,steel,1,rc2019_c0534_steel
+加劲片.082,04 · 设施,convex approx,steel,1,rc2019_c0535_steel
+加劲片.083,04 · 设施,convex approx,steel,1,rc2019_c0536_steel
+草甸绳.002,04 · 设施,segmented rod,plastic,32,rc2019_c0537_plastic rc2019_c0538_plastic rc2019_c0539_plastic rc2019_c0540_plastic rc2019_c0541_plastic rc2019_c0542_plastic rc2019_c0543_plastic rc2019_c0544_plastic rc2019_c0545_plastic rc2019_c0546_plastic rc2019_c0547_plastic rc2019_c0548_plastic rc2019_c0549_plastic rc2019_c0550_plastic rc2019_c0551_plastic rc2019_c0552_plastic rc2019_c0553_plastic rc2019_c0554_plastic rc2019_c0555_plastic rc2019_c0556_plastic rc2019_c0557_plastic rc2019_c0558_plastic rc2019_c0559_plastic rc2019_c0560_plastic rc2019_c0561_plastic rc2019_c0562_plastic rc2019_c0563_plastic rc2019_c0564_plastic rc2019_c0565_plastic rc2019_c0566_plastic rc2019_c0567_plastic rc2019_c0568_plastic
+柱座.028,04 · 设施,round post,painted_wood,1,rc2019_c0569_painted_wood
+场地杆.028,04 · 设施,round post,steel,1,rc2019_c0570_steel
+加劲片.084,04 · 设施,convex approx,steel,1,rc2019_c0571_steel
+加劲片.085,04 · 设施,convex approx,steel,1,rc2019_c0572_steel
+加劲片.086,04 · 设施,convex approx,steel,1,rc2019_c0573_steel
+柱座.029,04 · 设施,round post,painted_wood,1,rc2019_c0574_painted_wood
+场地杆.029,04 · 设施,round post,steel,1,rc2019_c0575_steel
+加劲片.087,04 · 设施,convex approx,steel,1,rc2019_c0576_steel
+加劲片.088,04 · 设施,convex approx,steel,1,rc2019_c0577_steel
+加劲片.089,04 · 设施,convex approx,steel,1,rc2019_c0578_steel
+草甸绳.003,04 · 设施,segmented rod,plastic,32,rc2019_c0579_plastic rc2019_c0580_plastic rc2019_c0581_plastic rc2019_c0582_plastic rc2019_c0583_plastic rc2019_c0584_plastic rc2019_c0585_plastic rc2019_c0586_plastic rc2019_c0587_plastic rc2019_c0588_plastic rc2019_c0589_plastic rc2019_c0590_plastic rc2019_c0591_plastic rc2019_c0592_plastic rc2019_c0593_plastic rc2019_c0594_plastic rc2019_c0595_plastic rc2019_c0596_plastic rc2019_c0597_plastic rc2019_c0598_plastic rc2019_c0599_plastic rc2019_c0600_plastic rc2019_c0601_plastic rc2019_c0602_plastic rc2019_c0603_plastic rc2019_c0604_plastic rc2019_c0605_plastic rc2019_c0606_plastic rc2019_c0607_plastic rc2019_c0608_plastic rc2019_c0609_plastic rc2019_c0610_plastic
+沙丘.001,04 · 设施,extrusion,painted_wood,1,rc2019_c0611_painted_wood
+沙丘白线.001,04 · 设施,graphic/detail,,0,
+令牌,05 · 道具,dynamic gerege_01,brass,20,rc2019_c0000_brass rc2019_c0001_brass rc2019_c0002_brass rc2019_c0003_brass rc2019_c0004_brass rc2019_c0005_brass rc2019_c0006_brass rc2019_c0007_brass rc2019_c0008_brass rc2019_c0009_brass rc2019_c0010_brass rc2019_c0011_brass rc2019_c0012_brass rc2019_c0013_brass rc2019_c0014_brass rc2019_c0015_brass rc2019_c0016_brass rc2019_c0017_brass rc2019_c0018_brass rc2019_c0019_brass
+沙盖,05 · 道具,dynamic shagai_01,foam,3,rc2019_c0040_foam rc2019_c0041_foam rc2019_c0042_foam
+沙盖.001,05 · 道具,dynamic shagai_02,foam,3,rc2019_c0043_foam rc2019_c0044_foam rc2019_c0045_foam
+沙盖.002,05 · 道具,dynamic shagai_03,foam,3,rc2019_c0046_foam rc2019_c0047_foam rc2019_c0048_foam
+令牌.001,05 · 道具,dynamic gerege_02,brass,20,rc2019_c0020_brass rc2019_c0021_brass rc2019_c0022_brass rc2019_c0023_brass rc2019_c0024_brass rc2019_c0025_brass rc2019_c0026_brass rc2019_c0027_brass rc2019_c0028_brass rc2019_c0029_brass rc2019_c0030_brass rc2019_c0031_brass rc2019_c0032_brass rc2019_c0033_brass rc2019_c0034_brass rc2019_c0035_brass rc2019_c0036_brass rc2019_c0037_brass rc2019_c0038_brass rc2019_c0039_brass
+沙盖.003,05 · 道具,dynamic shagai_04,foam,3,rc2019_c0049_foam rc2019_c0050_foam rc2019_c0051_foam
+沙盖.004,05 · 道具,dynamic shagai_05,foam,3,rc2019_c0052_foam rc2019_c0053_foam rc2019_c0054_foam
+沙盖.005,05 · 道具,dynamic shagai_06,foam,3,rc2019_c0055_foam rc2019_c0056_foam rc2019_c0057_foam

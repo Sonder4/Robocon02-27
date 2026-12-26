@@ -8,7 +8,7 @@
 
 亲子机器人在游乐场里合作，依次挑战跷跷板、秋千、爬杆等设施，终点是中央攀爬架。
 
-**[中国赛](rules/zh/2014-China-Rulebook.pdf)**　·　**[English rules](rules/en/2014-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2014-ABU-Field-pp19-26.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2014/model/ROBOCON-2014.blend)
+**[中国赛](rules/zh/2014-China-Rulebook.pdf)**　·　**[English rules](rules/en/2014-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2014-ABU-Field-pp19-26.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2014/model/ROBOCON-2014.blend)　·　[MuJoCo MJCF](../../mjcf/2014/)
 
 [![2014 年舐犊情深比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

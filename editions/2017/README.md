@@ -8,7 +8,7 @@
 
 从投掷区发射飞盘，打落七座圆台上的球。七台都落有本队飞盘时可实现 APPARE!。
 
-**[中国赛](rules/zh/2017-China-Rulebook.pdf)**　·　**[English rules](rules/en/2017-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2017-ABU-Field-Figures.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2017/model/ROBOCON-2017.blend)
+**[中国赛](rules/zh/2017-China-Rulebook.pdf)**　·　**[English rules](rules/en/2017-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2017-ABU-Field-Figures.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2017/model/ROBOCON-2017.blend)　·　[MuJoCo MJCF](../../mjcf/2017/)
 
 [![2017 年舞盘雅乐比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

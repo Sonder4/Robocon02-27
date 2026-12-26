@@ -1,0 +1,140 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2007_c0640_painted_wood
+下龙湾,01 · 场地,surface/detail,,0,
+拜子龙湾,01 · 场地,surface/detail,,0,
+手动起点,01 · 场地,surface/detail,,0,
+自动起点,01 · 场地,surface/detail,,0,
+珍珠储存区,01 · 场地,surface/detail,,0,
+胜利V线,01 · 场地,surface/detail,,0,
+手动起点.001,01 · 场地,surface/detail,,0,
+自动起点.001,01 · 场地,surface/detail,,0,
+珍珠储存区.001,01 · 场地,surface/detail,,0,
+胜利V线.001,01 · 场地,surface/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2007_c0641_painted_wood rc2007_c0642_painted_wood rc2007_c0643_painted_wood rc2007_c0644_painted_wood
+十边形围栏,03 · 围栏,extrusion,painted_wood,10,rc2007_c0645_painted_wood rc2007_c0646_painted_wood rc2007_c0647_painted_wood rc2007_c0648_painted_wood rc2007_c0649_painted_wood rc2007_c0650_painted_wood rc2007_c0651_painted_wood rc2007_c0652_painted_wood rc2007_c0653_painted_wood rc2007_c0654_painted_wood
+十边形白线,02 · 标线,graphic/detail,,0,
+十边形白线.001,02 · 标线,graphic/detail,,0,
+十边形白线.002,02 · 标线,graphic/detail,,0,
+十边形白线.003,02 · 标线,graphic/detail,,0,
+十边形白线.004,02 · 标线,graphic/detail,,0,
+十边形白线.005,02 · 标线,graphic/detail,,0,
+径向白线,02 · 标线,graphic/detail,,0,
+径向白线.001,02 · 标线,graphic/detail,,0,
+径向白线.002,02 · 标线,graphic/detail,,0,
+径向白线.003,02 · 标线,graphic/detail,,0,
+径向白线.004,02 · 标线,graphic/detail,,0,
+径向白线.005,02 · 标线,graphic/detail,,0,
+径向白线.006,02 · 标线,graphic/detail,,0,
+径向白线.007,02 · 标线,graphic/detail,,0,
+径向白线.008,02 · 标线,graphic/detail,,0,
+径向白线.009,02 · 标线,graphic/detail,,0,
+径向白线.010,02 · 标线,graphic/detail,,0,
+径向白线.011,02 · 标线,graphic/detail,,0,
+径向白线.012,02 · 标线,graphic/detail,,0,
+径向白线.013,02 · 标线,graphic/detail,,0,
+径向白线.014,02 · 标线,graphic/detail,,0,
+径向白线.015,02 · 标线,graphic/detail,,0,
+径向白线.016,02 · 标线,graphic/detail,,0,
+径向白线.017,02 · 标线,graphic/detail,,0,
+径向白线.018,02 · 标线,graphic/detail,,0,
+径向白线.019,02 · 标线,graphic/detail,,0,
+珍珠块,05 · 道具,dynamic rc2007_pearl_01,foam,16,rc2007_c0000_foam rc2007_c0001_foam rc2007_c0002_foam rc2007_c0003_foam rc2007_c0004_foam rc2007_c0005_foam rc2007_c0006_foam rc2007_c0007_foam rc2007_c0008_foam rc2007_c0009_foam rc2007_c0010_foam rc2007_c0011_foam rc2007_c0012_foam rc2007_c0013_foam rc2007_c0014_foam rc2007_c0015_foam
+珍珠块.001,05 · 道具,dynamic rc2007_pearl_02,foam,16,rc2007_c0016_foam rc2007_c0017_foam rc2007_c0018_foam rc2007_c0019_foam rc2007_c0020_foam rc2007_c0021_foam rc2007_c0022_foam rc2007_c0023_foam rc2007_c0024_foam rc2007_c0025_foam rc2007_c0026_foam rc2007_c0027_foam rc2007_c0028_foam rc2007_c0029_foam rc2007_c0030_foam rc2007_c0031_foam
+珍珠块.002,05 · 道具,dynamic rc2007_pearl_03,foam,16,rc2007_c0032_foam rc2007_c0033_foam rc2007_c0034_foam rc2007_c0035_foam rc2007_c0036_foam rc2007_c0037_foam rc2007_c0038_foam rc2007_c0039_foam rc2007_c0040_foam rc2007_c0041_foam rc2007_c0042_foam rc2007_c0043_foam rc2007_c0044_foam rc2007_c0045_foam rc2007_c0046_foam rc2007_c0047_foam
+珍珠块.003,05 · 道具,dynamic rc2007_pearl_04,foam,16,rc2007_c0048_foam rc2007_c0049_foam rc2007_c0050_foam rc2007_c0051_foam rc2007_c0052_foam rc2007_c0053_foam rc2007_c0054_foam rc2007_c0055_foam rc2007_c0056_foam rc2007_c0057_foam rc2007_c0058_foam rc2007_c0059_foam rc2007_c0060_foam rc2007_c0061_foam rc2007_c0062_foam rc2007_c0063_foam
+珍珠块.004,05 · 道具,dynamic rc2007_pearl_05,foam,16,rc2007_c0064_foam rc2007_c0065_foam rc2007_c0066_foam rc2007_c0067_foam rc2007_c0068_foam rc2007_c0069_foam rc2007_c0070_foam rc2007_c0071_foam rc2007_c0072_foam rc2007_c0073_foam rc2007_c0074_foam rc2007_c0075_foam rc2007_c0076_foam rc2007_c0077_foam rc2007_c0078_foam rc2007_c0079_foam
+珍珠块.005,05 · 道具,dynamic rc2007_pearl_06,foam,16,rc2007_c0080_foam rc2007_c0081_foam rc2007_c0082_foam rc2007_c0083_foam rc2007_c0084_foam rc2007_c0085_foam rc2007_c0086_foam rc2007_c0087_foam rc2007_c0088_foam rc2007_c0089_foam rc2007_c0090_foam rc2007_c0091_foam rc2007_c0092_foam rc2007_c0093_foam rc2007_c0094_foam rc2007_c0095_foam
+珍珠块.006,05 · 道具,dynamic rc2007_pearl_07,foam,16,rc2007_c0096_foam rc2007_c0097_foam rc2007_c0098_foam rc2007_c0099_foam rc2007_c0100_foam rc2007_c0101_foam rc2007_c0102_foam rc2007_c0103_foam rc2007_c0104_foam rc2007_c0105_foam rc2007_c0106_foam rc2007_c0107_foam rc2007_c0108_foam rc2007_c0109_foam rc2007_c0110_foam rc2007_c0111_foam
+珍珠块.007,05 · 道具,dynamic rc2007_pearl_08,foam,16,rc2007_c0112_foam rc2007_c0113_foam rc2007_c0114_foam rc2007_c0115_foam rc2007_c0116_foam rc2007_c0117_foam rc2007_c0118_foam rc2007_c0119_foam rc2007_c0120_foam rc2007_c0121_foam rc2007_c0122_foam rc2007_c0123_foam rc2007_c0124_foam rc2007_c0125_foam rc2007_c0126_foam rc2007_c0127_foam
+珍珠块.008,05 · 道具,dynamic rc2007_pearl_09,foam,16,rc2007_c0128_foam rc2007_c0129_foam rc2007_c0130_foam rc2007_c0131_foam rc2007_c0132_foam rc2007_c0133_foam rc2007_c0134_foam rc2007_c0135_foam rc2007_c0136_foam rc2007_c0137_foam rc2007_c0138_foam rc2007_c0139_foam rc2007_c0140_foam rc2007_c0141_foam rc2007_c0142_foam rc2007_c0143_foam
+珍珠块.009,05 · 道具,dynamic rc2007_pearl_10,foam,16,rc2007_c0144_foam rc2007_c0145_foam rc2007_c0146_foam rc2007_c0147_foam rc2007_c0148_foam rc2007_c0149_foam rc2007_c0150_foam rc2007_c0151_foam rc2007_c0152_foam rc2007_c0153_foam rc2007_c0154_foam rc2007_c0155_foam rc2007_c0156_foam rc2007_c0157_foam rc2007_c0158_foam rc2007_c0159_foam
+珍珠块.010,05 · 道具,dynamic rc2007_pearl_11,foam,16,rc2007_c0160_foam rc2007_c0161_foam rc2007_c0162_foam rc2007_c0163_foam rc2007_c0164_foam rc2007_c0165_foam rc2007_c0166_foam rc2007_c0167_foam rc2007_c0168_foam rc2007_c0169_foam rc2007_c0170_foam rc2007_c0171_foam rc2007_c0172_foam rc2007_c0173_foam rc2007_c0174_foam rc2007_c0175_foam
+珍珠块.011,05 · 道具,dynamic rc2007_pearl_12,foam,16,rc2007_c0176_foam rc2007_c0177_foam rc2007_c0178_foam rc2007_c0179_foam rc2007_c0180_foam rc2007_c0181_foam rc2007_c0182_foam rc2007_c0183_foam rc2007_c0184_foam rc2007_c0185_foam rc2007_c0186_foam rc2007_c0187_foam rc2007_c0188_foam rc2007_c0189_foam rc2007_c0190_foam rc2007_c0191_foam
+珍珠块.012,05 · 道具,dynamic rc2007_pearl_13,foam,16,rc2007_c0192_foam rc2007_c0193_foam rc2007_c0194_foam rc2007_c0195_foam rc2007_c0196_foam rc2007_c0197_foam rc2007_c0198_foam rc2007_c0199_foam rc2007_c0200_foam rc2007_c0201_foam rc2007_c0202_foam rc2007_c0203_foam rc2007_c0204_foam rc2007_c0205_foam rc2007_c0206_foam rc2007_c0207_foam
+珍珠块.013,05 · 道具,dynamic rc2007_pearl_14,foam,16,rc2007_c0208_foam rc2007_c0209_foam rc2007_c0210_foam rc2007_c0211_foam rc2007_c0212_foam rc2007_c0213_foam rc2007_c0214_foam rc2007_c0215_foam rc2007_c0216_foam rc2007_c0217_foam rc2007_c0218_foam rc2007_c0219_foam rc2007_c0220_foam rc2007_c0221_foam rc2007_c0222_foam rc2007_c0223_foam
+珍珠块.014,05 · 道具,dynamic rc2007_pearl_15,foam,16,rc2007_c0224_foam rc2007_c0225_foam rc2007_c0226_foam rc2007_c0227_foam rc2007_c0228_foam rc2007_c0229_foam rc2007_c0230_foam rc2007_c0231_foam rc2007_c0232_foam rc2007_c0233_foam rc2007_c0234_foam rc2007_c0235_foam rc2007_c0236_foam rc2007_c0237_foam rc2007_c0238_foam rc2007_c0239_foam
+珍珠块.015,05 · 道具,dynamic rc2007_pearl_16,foam,16,rc2007_c0240_foam rc2007_c0241_foam rc2007_c0242_foam rc2007_c0243_foam rc2007_c0244_foam rc2007_c0245_foam rc2007_c0246_foam rc2007_c0247_foam rc2007_c0248_foam rc2007_c0249_foam rc2007_c0250_foam rc2007_c0251_foam rc2007_c0252_foam rc2007_c0253_foam rc2007_c0254_foam rc2007_c0255_foam
+珍珠块.016,05 · 道具,dynamic rc2007_pearl_17,foam,16,rc2007_c0256_foam rc2007_c0257_foam rc2007_c0258_foam rc2007_c0259_foam rc2007_c0260_foam rc2007_c0261_foam rc2007_c0262_foam rc2007_c0263_foam rc2007_c0264_foam rc2007_c0265_foam rc2007_c0266_foam rc2007_c0267_foam rc2007_c0268_foam rc2007_c0269_foam rc2007_c0270_foam rc2007_c0271_foam
+珍珠块.017,05 · 道具,dynamic rc2007_pearl_18,foam,16,rc2007_c0272_foam rc2007_c0273_foam rc2007_c0274_foam rc2007_c0275_foam rc2007_c0276_foam rc2007_c0277_foam rc2007_c0278_foam rc2007_c0279_foam rc2007_c0280_foam rc2007_c0281_foam rc2007_c0282_foam rc2007_c0283_foam rc2007_c0284_foam rc2007_c0285_foam rc2007_c0286_foam rc2007_c0287_foam
+珍珠块.018,05 · 道具,dynamic rc2007_pearl_19,foam,16,rc2007_c0288_foam rc2007_c0289_foam rc2007_c0290_foam rc2007_c0291_foam rc2007_c0292_foam rc2007_c0293_foam rc2007_c0294_foam rc2007_c0295_foam rc2007_c0296_foam rc2007_c0297_foam rc2007_c0298_foam rc2007_c0299_foam rc2007_c0300_foam rc2007_c0301_foam rc2007_c0302_foam rc2007_c0303_foam
+珍珠块.019,05 · 道具,dynamic rc2007_pearl_20,foam,16,rc2007_c0304_foam rc2007_c0305_foam rc2007_c0306_foam rc2007_c0307_foam rc2007_c0308_foam rc2007_c0309_foam rc2007_c0310_foam rc2007_c0311_foam rc2007_c0312_foam rc2007_c0313_foam rc2007_c0314_foam rc2007_c0315_foam rc2007_c0316_foam rc2007_c0317_foam rc2007_c0318_foam rc2007_c0319_foam
+珍珠块.020,05 · 道具,dynamic rc2007_pearl_21,foam,16,rc2007_c0320_foam rc2007_c0321_foam rc2007_c0322_foam rc2007_c0323_foam rc2007_c0324_foam rc2007_c0325_foam rc2007_c0326_foam rc2007_c0327_foam rc2007_c0328_foam rc2007_c0329_foam rc2007_c0330_foam rc2007_c0331_foam rc2007_c0332_foam rc2007_c0333_foam rc2007_c0334_foam rc2007_c0335_foam
+珍珠块.021,05 · 道具,dynamic rc2007_pearl_22,foam,16,rc2007_c0336_foam rc2007_c0337_foam rc2007_c0338_foam rc2007_c0339_foam rc2007_c0340_foam rc2007_c0341_foam rc2007_c0342_foam rc2007_c0343_foam rc2007_c0344_foam rc2007_c0345_foam rc2007_c0346_foam rc2007_c0347_foam rc2007_c0348_foam rc2007_c0349_foam rc2007_c0350_foam rc2007_c0351_foam
+珍珠块.022,05 · 道具,dynamic rc2007_pearl_23,foam,16,rc2007_c0352_foam rc2007_c0353_foam rc2007_c0354_foam rc2007_c0355_foam rc2007_c0356_foam rc2007_c0357_foam rc2007_c0358_foam rc2007_c0359_foam rc2007_c0360_foam rc2007_c0361_foam rc2007_c0362_foam rc2007_c0363_foam rc2007_c0364_foam rc2007_c0365_foam rc2007_c0366_foam rc2007_c0367_foam
+珍珠块.023,05 · 道具,dynamic rc2007_pearl_24,foam,16,rc2007_c0368_foam rc2007_c0369_foam rc2007_c0370_foam rc2007_c0371_foam rc2007_c0372_foam rc2007_c0373_foam rc2007_c0374_foam rc2007_c0375_foam rc2007_c0376_foam rc2007_c0377_foam rc2007_c0378_foam rc2007_c0379_foam rc2007_c0380_foam rc2007_c0381_foam rc2007_c0382_foam rc2007_c0383_foam
+珍珠块.024,05 · 道具,dynamic rc2007_pearl_25,foam,16,rc2007_c0384_foam rc2007_c0385_foam rc2007_c0386_foam rc2007_c0387_foam rc2007_c0388_foam rc2007_c0389_foam rc2007_c0390_foam rc2007_c0391_foam rc2007_c0392_foam rc2007_c0393_foam rc2007_c0394_foam rc2007_c0395_foam rc2007_c0396_foam rc2007_c0397_foam rc2007_c0398_foam rc2007_c0399_foam
+珍珠块.025,05 · 道具,dynamic rc2007_pearl_26,foam,16,rc2007_c0400_foam rc2007_c0401_foam rc2007_c0402_foam rc2007_c0403_foam rc2007_c0404_foam rc2007_c0405_foam rc2007_c0406_foam rc2007_c0407_foam rc2007_c0408_foam rc2007_c0409_foam rc2007_c0410_foam rc2007_c0411_foam rc2007_c0412_foam rc2007_c0413_foam rc2007_c0414_foam rc2007_c0415_foam
+珍珠块.026,05 · 道具,dynamic rc2007_pearl_27,foam,16,rc2007_c0416_foam rc2007_c0417_foam rc2007_c0418_foam rc2007_c0419_foam rc2007_c0420_foam rc2007_c0421_foam rc2007_c0422_foam rc2007_c0423_foam rc2007_c0424_foam rc2007_c0425_foam rc2007_c0426_foam rc2007_c0427_foam rc2007_c0428_foam rc2007_c0429_foam rc2007_c0430_foam rc2007_c0431_foam
+珍珠块.027,05 · 道具,dynamic rc2007_pearl_28,foam,16,rc2007_c0432_foam rc2007_c0433_foam rc2007_c0434_foam rc2007_c0435_foam rc2007_c0436_foam rc2007_c0437_foam rc2007_c0438_foam rc2007_c0439_foam rc2007_c0440_foam rc2007_c0441_foam rc2007_c0442_foam rc2007_c0443_foam rc2007_c0444_foam rc2007_c0445_foam rc2007_c0446_foam rc2007_c0447_foam
+珍珠块.028,05 · 道具,dynamic rc2007_pearl_29,foam,16,rc2007_c0448_foam rc2007_c0449_foam rc2007_c0450_foam rc2007_c0451_foam rc2007_c0452_foam rc2007_c0453_foam rc2007_c0454_foam rc2007_c0455_foam rc2007_c0456_foam rc2007_c0457_foam rc2007_c0458_foam rc2007_c0459_foam rc2007_c0460_foam rc2007_c0461_foam rc2007_c0462_foam rc2007_c0463_foam
+珍珠块.029,05 · 道具,dynamic rc2007_pearl_30,foam,16,rc2007_c0464_foam rc2007_c0465_foam rc2007_c0466_foam rc2007_c0467_foam rc2007_c0468_foam rc2007_c0469_foam rc2007_c0470_foam rc2007_c0471_foam rc2007_c0472_foam rc2007_c0473_foam rc2007_c0474_foam rc2007_c0475_foam rc2007_c0476_foam rc2007_c0477_foam rc2007_c0478_foam rc2007_c0479_foam
+珍珠块.030,05 · 道具,dynamic rc2007_pearl_31,foam,16,rc2007_c0480_foam rc2007_c0481_foam rc2007_c0482_foam rc2007_c0483_foam rc2007_c0484_foam rc2007_c0485_foam rc2007_c0486_foam rc2007_c0487_foam rc2007_c0488_foam rc2007_c0489_foam rc2007_c0490_foam rc2007_c0491_foam rc2007_c0492_foam rc2007_c0493_foam rc2007_c0494_foam rc2007_c0495_foam
+珍珠块.031,05 · 道具,dynamic rc2007_pearl_32,foam,16,rc2007_c0496_foam rc2007_c0497_foam rc2007_c0498_foam rc2007_c0499_foam rc2007_c0500_foam rc2007_c0501_foam rc2007_c0502_foam rc2007_c0503_foam rc2007_c0504_foam rc2007_c0505_foam rc2007_c0506_foam rc2007_c0507_foam rc2007_c0508_foam rc2007_c0509_foam rc2007_c0510_foam rc2007_c0511_foam
+珍珠块.032,05 · 道具,dynamic rc2007_pearl_33,foam,16,rc2007_c0512_foam rc2007_c0513_foam rc2007_c0514_foam rc2007_c0515_foam rc2007_c0516_foam rc2007_c0517_foam rc2007_c0518_foam rc2007_c0519_foam rc2007_c0520_foam rc2007_c0521_foam rc2007_c0522_foam rc2007_c0523_foam rc2007_c0524_foam rc2007_c0525_foam rc2007_c0526_foam rc2007_c0527_foam
+珍珠块.033,05 · 道具,dynamic rc2007_pearl_34,foam,16,rc2007_c0528_foam rc2007_c0529_foam rc2007_c0530_foam rc2007_c0531_foam rc2007_c0532_foam rc2007_c0533_foam rc2007_c0534_foam rc2007_c0535_foam rc2007_c0536_foam rc2007_c0537_foam rc2007_c0538_foam rc2007_c0539_foam rc2007_c0540_foam rc2007_c0541_foam rc2007_c0542_foam rc2007_c0543_foam
+珍珠块.034,05 · 道具,dynamic rc2007_pearl_35,foam,16,rc2007_c0544_foam rc2007_c0545_foam rc2007_c0546_foam rc2007_c0547_foam rc2007_c0548_foam rc2007_c0549_foam rc2007_c0550_foam rc2007_c0551_foam rc2007_c0552_foam rc2007_c0553_foam rc2007_c0554_foam rc2007_c0555_foam rc2007_c0556_foam rc2007_c0557_foam rc2007_c0558_foam rc2007_c0559_foam
+珍珠块.035,05 · 道具,dynamic rc2007_pearl_36,foam,16,rc2007_c0560_foam rc2007_c0561_foam rc2007_c0562_foam rc2007_c0563_foam rc2007_c0564_foam rc2007_c0565_foam rc2007_c0566_foam rc2007_c0567_foam rc2007_c0568_foam rc2007_c0569_foam rc2007_c0570_foam rc2007_c0571_foam rc2007_c0572_foam rc2007_c0573_foam rc2007_c0574_foam rc2007_c0575_foam
+珍珠块.036,05 · 道具,dynamic rc2007_pearl_37,foam,16,rc2007_c0576_foam rc2007_c0577_foam rc2007_c0578_foam rc2007_c0579_foam rc2007_c0580_foam rc2007_c0581_foam rc2007_c0582_foam rc2007_c0583_foam rc2007_c0584_foam rc2007_c0585_foam rc2007_c0586_foam rc2007_c0587_foam rc2007_c0588_foam rc2007_c0589_foam rc2007_c0590_foam rc2007_c0591_foam
+珍珠块.037,05 · 道具,dynamic rc2007_pearl_38,foam,16,rc2007_c0592_foam rc2007_c0593_foam rc2007_c0594_foam rc2007_c0595_foam rc2007_c0596_foam rc2007_c0597_foam rc2007_c0598_foam rc2007_c0599_foam rc2007_c0600_foam rc2007_c0601_foam rc2007_c0602_foam rc2007_c0603_foam rc2007_c0604_foam rc2007_c0605_foam rc2007_c0606_foam rc2007_c0607_foam
+珍珠块.038,05 · 道具,dynamic rc2007_pearl_39,foam,16,rc2007_c0608_foam rc2007_c0609_foam rc2007_c0610_foam rc2007_c0611_foam rc2007_c0612_foam rc2007_c0613_foam rc2007_c0614_foam rc2007_c0615_foam rc2007_c0616_foam rc2007_c0617_foam rc2007_c0618_foam rc2007_c0619_foam rc2007_c0620_foam rc2007_c0621_foam rc2007_c0622_foam rc2007_c0623_foam
+珍珠块.039,05 · 道具,dynamic rc2007_pearl_40,foam,16,rc2007_c0624_foam rc2007_c0625_foam rc2007_c0626_foam rc2007_c0627_foam rc2007_c0628_foam rc2007_c0629_foam rc2007_c0630_foam rc2007_c0631_foam rc2007_c0632_foam rc2007_c0633_foam rc2007_c0634_foam rc2007_c0635_foam rc2007_c0636_foam rc2007_c0637_foam rc2007_c0638_foam rc2007_c0639_foam
+岛台,04 · 设施,round post,painted_wood,1,rc2007_c0655_painted_wood
+岛杆,04 · 设施,round post,painted_wood,1,rc2007_c0656_painted_wood
+岛杆端球,04 · 设施,sphere,painted_wood,1,rc2007_c0657_painted_wood
+岛台.001,04 · 设施,round post,painted_wood,1,rc2007_c0658_painted_wood
+岛杆.001,04 · 设施,round post,painted_wood,1,rc2007_c0659_painted_wood
+岛杆端球.001,04 · 设施,sphere,painted_wood,1,rc2007_c0660_painted_wood
+岛台.002,04 · 设施,round post,painted_wood,1,rc2007_c0661_painted_wood
+岛杆.002,04 · 设施,round post,painted_wood,1,rc2007_c0662_painted_wood
+岛杆端球.002,04 · 设施,sphere,painted_wood,1,rc2007_c0663_painted_wood
+岛台.003,04 · 设施,round post,painted_wood,1,rc2007_c0664_painted_wood
+岛杆.003,04 · 设施,round post,painted_wood,1,rc2007_c0665_painted_wood
+岛杆端球.003,04 · 设施,sphere,painted_wood,1,rc2007_c0666_painted_wood
+岛台.004,04 · 设施,round post,painted_wood,1,rc2007_c0667_painted_wood
+岛杆.004,04 · 设施,round post,painted_wood,1,rc2007_c0668_painted_wood
+岛杆端球.004,04 · 设施,sphere,painted_wood,1,rc2007_c0669_painted_wood
+岛台.005,04 · 设施,round post,painted_wood,1,rc2007_c0670_painted_wood
+岛杆.005,04 · 设施,round post,painted_wood,1,rc2007_c0671_painted_wood
+岛杆端球.005,04 · 设施,sphere,painted_wood,1,rc2007_c0672_painted_wood
+岛台.006,04 · 设施,round post,painted_wood,1,rc2007_c0673_painted_wood
+岛杆.006,04 · 设施,round post,painted_wood,1,rc2007_c0674_painted_wood
+岛杆端球.006,04 · 设施,sphere,painted_wood,1,rc2007_c0675_painted_wood
+岛台.007,04 · 设施,round post,painted_wood,1,rc2007_c0676_painted_wood
+岛杆.007,04 · 设施,round post,painted_wood,1,rc2007_c0677_painted_wood
+岛杆端球.007,04 · 设施,sphere,painted_wood,1,rc2007_c0678_painted_wood
+岛台.008,04 · 设施,round post,painted_wood,1,rc2007_c0679_painted_wood
+岛杆.008,04 · 设施,round post,painted_wood,1,rc2007_c0680_painted_wood
+岛杆端球.008,04 · 设施,sphere,painted_wood,1,rc2007_c0681_painted_wood
+岛台.009,04 · 设施,round post,painted_wood,1,rc2007_c0682_painted_wood
+岛杆.009,04 · 设施,round post,painted_wood,1,rc2007_c0683_painted_wood
+岛杆端球.009,04 · 设施,sphere,painted_wood,1,rc2007_c0684_painted_wood
+岛台.010,04 · 设施,round post,painted_wood,1,rc2007_c0685_painted_wood
+岛杆.010,04 · 设施,round post,painted_wood,1,rc2007_c0686_painted_wood
+岛杆端球.010,04 · 设施,sphere,painted_wood,1,rc2007_c0687_painted_wood
+岛台.011,04 · 设施,round post,painted_wood,1,rc2007_c0688_painted_wood
+岛杆.011,04 · 设施,round post,painted_wood,1,rc2007_c0689_painted_wood
+岛杆端球.011,04 · 设施,sphere,painted_wood,1,rc2007_c0690_painted_wood
+岛台.012,04 · 设施,round post,painted_wood,1,rc2007_c0691_painted_wood
+岛杆.012,04 · 设施,round post,painted_wood,1,rc2007_c0692_painted_wood
+岛杆端球.012,04 · 设施,sphere,painted_wood,1,rc2007_c0693_painted_wood
+岛台.013,04 · 设施,round post,painted_wood,1,rc2007_c0694_painted_wood
+岛杆.013,04 · 设施,round post,painted_wood,1,rc2007_c0695_painted_wood
+岛杆端球.013,04 · 设施,sphere,painted_wood,1,rc2007_c0696_painted_wood
+岛台.014,04 · 设施,round post,painted_wood,1,rc2007_c0697_painted_wood
+岛杆.014,04 · 设施,round post,painted_wood,1,rc2007_c0698_painted_wood
+岛杆端球.014,04 · 设施,sphere,painted_wood,1,rc2007_c0699_painted_wood
+岛台.015,04 · 设施,round post,painted_wood,1,rc2007_c0700_painted_wood
+岛杆.015,04 · 设施,round post,painted_wood,1,rc2007_c0701_painted_wood
+岛杆端球.015,04 · 设施,sphere,painted_wood,1,rc2007_c0702_painted_wood
+岛台.016,04 · 设施,round post,painted_wood,1,rc2007_c0703_painted_wood
+岛杆.016,04 · 设施,round post,painted_wood,1,rc2007_c0704_painted_wood
+岛杆端球.016,04 · 设施,sphere,painted_wood,1,rc2007_c0705_painted_wood
+岛台.017,04 · 设施,round post,painted_wood,1,rc2007_c0706_painted_wood
+岛杆.017,04 · 设施,round post,painted_wood,1,rc2007_c0707_painted_wood
+岛杆端球.017,04 · 设施,sphere,painted_wood,1,rc2007_c0708_painted_wood
+岛台.018,04 · 设施,round post,painted_wood,1,rc2007_c0709_painted_wood
+岛杆.018,04 · 设施,round post,painted_wood,1,rc2007_c0710_painted_wood
+岛杆端球.018,04 · 设施,sphere,painted_wood,1,rc2007_c0711_painted_wood
+岛台.019,04 · 设施,round post,painted_wood,1,rc2007_c0712_painted_wood
+岛杆.019,04 · 设施,round post,painted_wood,1,rc2007_c0713_painted_wood
+岛杆端球.019,04 · 设施,sphere,painted_wood,1,rc2007_c0714_painted_wood

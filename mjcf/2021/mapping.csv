@@ -1,0 +1,362 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2021_c0842_painted_wood
+外区红,01 · 场地,surface/detail,,0,
+内区,01 · 场地,surface/detail,,0,
+TR 起点,01 · 场地,surface/detail,,0,
+DR 起点,01 · 场地,surface/detail,,0,
+重试区,01 · 场地,surface/detail,,0,
+箭架区,01 · 场地,surface/detail,,0,
+内区.001,01 · 场地,surface/detail,,0,
+TR 起点.001,01 · 场地,surface/detail,,0,
+DR 起点.001,01 · 场地,surface/detail,,0,
+重试区.001,01 · 场地,surface/detail,,0,
+箭架区.001,01 · 场地,surface/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2021_c0843_painted_wood rc2021_c0844_painted_wood rc2021_c0845_painted_wood rc2021_c0846_painted_wood
+八边挡板,03 · 围栏,extrusion,painted_wood,5,rc2021_c0847_painted_wood rc2021_c0848_painted_wood rc2021_c0849_painted_wood rc2021_c0850_painted_wood rc2021_c0851_painted_wood
+分区挡板,03 · 围栏,convex approx,painted_wood,1,rc2021_c0852_painted_wood
+八边挡板.001,03 · 围栏,extrusion,painted_wood,5,rc2021_c0853_painted_wood rc2021_c0854_painted_wood rc2021_c0855_painted_wood rc2021_c0856_painted_wood rc2021_c0857_painted_wood
+分区挡板.001,03 · 围栏,convex approx,painted_wood,1,rc2021_c0858_painted_wood
+中心隔板,03 · 围栏,convex approx,painted_wood,1,rc2021_c0859_painted_wood
+中心隔板.001,03 · 围栏,convex approx,painted_wood,1,rc2021_c0860_painted_wood
+中心隔板.002,03 · 围栏,convex approx,painted_wood,1,rc2021_c0861_painted_wood
+中心隔板.003,03 · 围栏,convex approx,painted_wood,1,rc2021_c0862_painted_wood
+起点竖线,02 · 标线,graphic/detail,,0,
+起点竖线.001,02 · 标线,graphic/detail,,0,
+起点横线,02 · 标线,graphic/detail,,0,
+投掷区横线,02 · 标线,graphic/detail,,0,
+投掷区纵线,02 · 标线,graphic/detail,,0,
+DR 中线,02 · 标线,graphic/detail,,0,
+出口横线,02 · 标线,graphic/detail,,0,
+重试入口,02 · 标线,graphic/detail,,0,
+内场路线,02 · 标线,graphic/detail,,0,
+内场斜线,02 · 标线,graphic/detail,,0,
+内场横线,02 · 标线,graphic/detail,,0,
+起点竖线.002,02 · 标线,graphic/detail,,0,
+起点竖线.003,02 · 标线,graphic/detail,,0,
+起点横线.001,02 · 标线,graphic/detail,,0,
+投掷区横线.001,02 · 标线,graphic/detail,,0,
+投掷区纵线.001,02 · 标线,graphic/detail,,0,
+DR 中线.001,02 · 标线,graphic/detail,,0,
+出口横线.001,02 · 标线,graphic/detail,,0,
+重试入口.001,02 · 标线,graphic/detail,,0,
+内场路线.001,02 · 标线,graphic/detail,,0,
+内场斜线.001,02 · 标线,graphic/detail,,0,
+内场横线.001,02 · 标线,graphic/detail,,0,
+架腿,06 · 箭架,convex approx,steel,1,rc2021_c0863_steel
+架柱,06 · 箭架,convex approx,steel,1,rc2021_c0864_steel
+架腿.001,06 · 箭架,convex approx,steel,1,rc2021_c0865_steel
+架柱.001,06 · 箭架,convex approx,steel,1,rc2021_c0866_steel
+架横梁,06 · 箭架,convex approx,steel,1,rc2021_c0867_steel
+插箭板,06 · 箭架,extrusion,steel,76,rc2021_c0868_steel rc2021_c0869_steel rc2021_c0870_steel rc2021_c0871_steel rc2021_c0872_steel rc2021_c0873_steel rc2021_c0874_steel rc2021_c0875_steel rc2021_c0876_steel rc2021_c0877_steel rc2021_c0878_steel rc2021_c0879_steel rc2021_c0880_steel rc2021_c0881_steel rc2021_c0882_steel rc2021_c0883_steel rc2021_c0884_steel rc2021_c0885_steel rc2021_c0886_steel rc2021_c0887_steel rc2021_c0888_steel rc2021_c0889_steel rc2021_c0890_steel rc2021_c0891_steel rc2021_c0892_steel rc2021_c0893_steel rc2021_c0894_steel rc2021_c0895_steel rc2021_c0896_steel rc2021_c0897_steel rc2021_c0898_steel rc2021_c0899_steel rc2021_c0900_steel rc2021_c0901_steel rc2021_c0902_steel rc2021_c0903_steel rc2021_c0904_steel rc2021_c0905_steel rc2021_c0906_steel rc2021_c0907_steel rc2021_c0908_steel rc2021_c0909_steel rc2021_c0910_steel rc2021_c0911_steel rc2021_c0912_steel rc2021_c0913_steel rc2021_c0914_steel rc2021_c0915_steel rc2021_c0916_steel rc2021_c0917_steel rc2021_c0918_steel rc2021_c0919_steel rc2021_c0920_steel rc2021_c0921_steel rc2021_c0922_steel rc2021_c0923_steel rc2021_c0924_steel rc2021_c0925_steel rc2021_c0926_steel rc2021_c0927_steel rc2021_c0928_steel rc2021_c0929_steel rc2021_c0930_steel rc2021_c0931_steel rc2021_c0932_steel rc2021_c0933_steel rc2021_c0934_steel rc2021_c0935_steel rc2021_c0936_steel rc2021_c0937_steel rc2021_c0938_steel rc2021_c0939_steel rc2021_c0940_steel rc2021_c0941_steel rc2021_c0942_steel rc2021_c0943_steel
+架横梁.001,06 · 箭架,convex approx,steel,1,rc2021_c0944_steel
+插箭板.001,06 · 箭架,extrusion,steel,76,rc2021_c0945_steel rc2021_c0946_steel rc2021_c0947_steel rc2021_c0948_steel rc2021_c0949_steel rc2021_c0950_steel rc2021_c0951_steel rc2021_c0952_steel rc2021_c0953_steel rc2021_c0954_steel rc2021_c0955_steel rc2021_c0956_steel rc2021_c0957_steel rc2021_c0958_steel rc2021_c0959_steel rc2021_c0960_steel rc2021_c0961_steel rc2021_c0962_steel rc2021_c0963_steel rc2021_c0964_steel rc2021_c0965_steel rc2021_c0966_steel rc2021_c0967_steel rc2021_c0968_steel rc2021_c0969_steel rc2021_c0970_steel rc2021_c0971_steel rc2021_c0972_steel rc2021_c0973_steel rc2021_c0974_steel rc2021_c0975_steel rc2021_c0976_steel rc2021_c0977_steel rc2021_c0978_steel rc2021_c0979_steel rc2021_c0980_steel rc2021_c0981_steel rc2021_c0982_steel rc2021_c0983_steel rc2021_c0984_steel rc2021_c0985_steel rc2021_c0986_steel rc2021_c0987_steel rc2021_c0988_steel rc2021_c0989_steel rc2021_c0990_steel rc2021_c0991_steel rc2021_c0992_steel rc2021_c0993_steel rc2021_c0994_steel rc2021_c0995_steel rc2021_c0996_steel rc2021_c0997_steel rc2021_c0998_steel rc2021_c0999_steel rc2021_c1000_steel rc2021_c1001_steel rc2021_c1002_steel rc2021_c1003_steel rc2021_c1004_steel rc2021_c1005_steel rc2021_c1006_steel rc2021_c1007_steel rc2021_c1008_steel rc2021_c1009_steel rc2021_c1010_steel rc2021_c1011_steel rc2021_c1012_steel rc2021_c1013_steel rc2021_c1014_steel rc2021_c1015_steel rc2021_c1016_steel rc2021_c1017_steel rc2021_c1018_steel rc2021_c1019_steel rc2021_c1020_steel
+架腿.002,06 · 箭架,convex approx,steel,1,rc2021_c1021_steel
+架柱.002,06 · 箭架,convex approx,steel,1,rc2021_c1022_steel
+架腿.003,06 · 箭架,convex approx,steel,1,rc2021_c1023_steel
+架柱.003,06 · 箭架,convex approx,steel,1,rc2021_c1024_steel
+架横梁.002,06 · 箭架,convex approx,steel,1,rc2021_c1025_steel
+插箭板.002,06 · 箭架,extrusion,steel,76,rc2021_c1026_steel rc2021_c1027_steel rc2021_c1028_steel rc2021_c1029_steel rc2021_c1030_steel rc2021_c1031_steel rc2021_c1032_steel rc2021_c1033_steel rc2021_c1034_steel rc2021_c1035_steel rc2021_c1036_steel rc2021_c1037_steel rc2021_c1038_steel rc2021_c1039_steel rc2021_c1040_steel rc2021_c1041_steel rc2021_c1042_steel rc2021_c1043_steel rc2021_c1044_steel rc2021_c1045_steel rc2021_c1046_steel rc2021_c1047_steel rc2021_c1048_steel rc2021_c1049_steel rc2021_c1050_steel rc2021_c1051_steel rc2021_c1052_steel rc2021_c1053_steel rc2021_c1054_steel rc2021_c1055_steel rc2021_c1056_steel rc2021_c1057_steel rc2021_c1058_steel rc2021_c1059_steel rc2021_c1060_steel rc2021_c1061_steel rc2021_c1062_steel rc2021_c1063_steel rc2021_c1064_steel rc2021_c1065_steel rc2021_c1066_steel rc2021_c1067_steel rc2021_c1068_steel rc2021_c1069_steel rc2021_c1070_steel rc2021_c1071_steel rc2021_c1072_steel rc2021_c1073_steel rc2021_c1074_steel rc2021_c1075_steel rc2021_c1076_steel rc2021_c1077_steel rc2021_c1078_steel rc2021_c1079_steel rc2021_c1080_steel rc2021_c1081_steel rc2021_c1082_steel rc2021_c1083_steel rc2021_c1084_steel rc2021_c1085_steel rc2021_c1086_steel rc2021_c1087_steel rc2021_c1088_steel rc2021_c1089_steel rc2021_c1090_steel rc2021_c1091_steel rc2021_c1092_steel rc2021_c1093_steel rc2021_c1094_steel rc2021_c1095_steel rc2021_c1096_steel rc2021_c1097_steel rc2021_c1098_steel rc2021_c1099_steel rc2021_c1100_steel rc2021_c1101_steel
+架横梁.003,06 · 箭架,convex approx,steel,1,rc2021_c1102_steel
+插箭板.003,06 · 箭架,extrusion,steel,76,rc2021_c1103_steel rc2021_c1104_steel rc2021_c1105_steel rc2021_c1106_steel rc2021_c1107_steel rc2021_c1108_steel rc2021_c1109_steel rc2021_c1110_steel rc2021_c1111_steel rc2021_c1112_steel rc2021_c1113_steel rc2021_c1114_steel rc2021_c1115_steel rc2021_c1116_steel rc2021_c1117_steel rc2021_c1118_steel rc2021_c1119_steel rc2021_c1120_steel rc2021_c1121_steel rc2021_c1122_steel rc2021_c1123_steel rc2021_c1124_steel rc2021_c1125_steel rc2021_c1126_steel rc2021_c1127_steel rc2021_c1128_steel rc2021_c1129_steel rc2021_c1130_steel rc2021_c1131_steel rc2021_c1132_steel rc2021_c1133_steel rc2021_c1134_steel rc2021_c1135_steel rc2021_c1136_steel rc2021_c1137_steel rc2021_c1138_steel rc2021_c1139_steel rc2021_c1140_steel rc2021_c1141_steel rc2021_c1142_steel rc2021_c1143_steel rc2021_c1144_steel rc2021_c1145_steel rc2021_c1146_steel rc2021_c1147_steel rc2021_c1148_steel rc2021_c1149_steel rc2021_c1150_steel rc2021_c1151_steel rc2021_c1152_steel rc2021_c1153_steel rc2021_c1154_steel rc2021_c1155_steel rc2021_c1156_steel rc2021_c1157_steel rc2021_c1158_steel rc2021_c1159_steel rc2021_c1160_steel rc2021_c1161_steel rc2021_c1162_steel rc2021_c1163_steel rc2021_c1164_steel rc2021_c1165_steel rc2021_c1166_steel rc2021_c1167_steel rc2021_c1168_steel rc2021_c1169_steel rc2021_c1170_steel rc2021_c1171_steel rc2021_c1172_steel rc2021_c1173_steel rc2021_c1174_steel rc2021_c1175_steel rc2021_c1176_steel rc2021_c1177_steel rc2021_c1178_steel
+箭杆,05 · 道具,dynamic arrow_01,carbon_tube,1,rc2021_c0002_carbon_tube
+箭头,05 · 道具,detail arrow_01,silicone,1,rc2021_c0003_silicone
+箭羽,05 · 道具,detail arrow_01,plastic,1,rc2021_c0004_plastic
+箭羽.001,05 · 道具,detail arrow_01,plastic,1,rc2021_c0005_plastic
+箭羽.002,05 · 道具,detail arrow_01,plastic,1,rc2021_c0006_plastic
+箭羽.003,05 · 道具,detail arrow_01,plastic,1,rc2021_c0007_plastic
+箭杆.001,05 · 道具,dynamic arrow_02,carbon_tube,1,rc2021_c0008_carbon_tube
+箭头.001,05 · 道具,detail arrow_02,silicone,1,rc2021_c0009_silicone
+箭羽.004,05 · 道具,detail arrow_02,plastic,1,rc2021_c0010_plastic
+箭羽.005,05 · 道具,detail arrow_02,plastic,1,rc2021_c0011_plastic
+箭羽.006,05 · 道具,detail arrow_02,plastic,1,rc2021_c0012_plastic
+箭羽.007,05 · 道具,detail arrow_02,plastic,1,rc2021_c0013_plastic
+箭杆.002,05 · 道具,dynamic arrow_03,carbon_tube,1,rc2021_c0014_carbon_tube
+箭头.002,05 · 道具,detail arrow_03,silicone,1,rc2021_c0015_silicone
+箭羽.008,05 · 道具,detail arrow_03,plastic,1,rc2021_c0016_plastic
+箭羽.009,05 · 道具,detail arrow_03,plastic,1,rc2021_c0017_plastic
+箭羽.010,05 · 道具,detail arrow_03,plastic,1,rc2021_c0018_plastic
+箭羽.011,05 · 道具,detail arrow_03,plastic,1,rc2021_c0019_plastic
+箭杆.003,05 · 道具,dynamic arrow_04,carbon_tube,1,rc2021_c0020_carbon_tube
+箭头.003,05 · 道具,detail arrow_04,silicone,1,rc2021_c0021_silicone
+箭羽.012,05 · 道具,detail arrow_04,plastic,1,rc2021_c0022_plastic
+箭羽.013,05 · 道具,detail arrow_04,plastic,1,rc2021_c0023_plastic
+箭羽.014,05 · 道具,detail arrow_04,plastic,1,rc2021_c0024_plastic
+箭羽.015,05 · 道具,detail arrow_04,plastic,1,rc2021_c0025_plastic
+箭杆.004,05 · 道具,dynamic arrow_05,carbon_tube,1,rc2021_c0026_carbon_tube
+箭头.004,05 · 道具,detail arrow_05,silicone,1,rc2021_c0027_silicone
+箭羽.016,05 · 道具,detail arrow_05,plastic,1,rc2021_c0028_plastic
+箭羽.017,05 · 道具,detail arrow_05,plastic,1,rc2021_c0029_plastic
+箭羽.018,05 · 道具,detail arrow_05,plastic,1,rc2021_c0030_plastic
+箭羽.019,05 · 道具,detail arrow_05,plastic,1,rc2021_c0031_plastic
+箭杆.005,05 · 道具,dynamic arrow_06,carbon_tube,1,rc2021_c0032_carbon_tube
+箭头.005,05 · 道具,detail arrow_06,silicone,1,rc2021_c0033_silicone
+箭羽.020,05 · 道具,detail arrow_06,plastic,1,rc2021_c0034_plastic
+箭羽.021,05 · 道具,detail arrow_06,plastic,1,rc2021_c0035_plastic
+箭羽.022,05 · 道具,detail arrow_06,plastic,1,rc2021_c0036_plastic
+箭羽.023,05 · 道具,detail arrow_06,plastic,1,rc2021_c0037_plastic
+箭杆.006,05 · 道具,dynamic arrow_07,carbon_tube,1,rc2021_c0038_carbon_tube
+箭头.006,05 · 道具,detail arrow_07,silicone,1,rc2021_c0039_silicone
+箭羽.024,05 · 道具,detail arrow_07,plastic,1,rc2021_c0040_plastic
+箭羽.025,05 · 道具,detail arrow_07,plastic,1,rc2021_c0041_plastic
+箭羽.026,05 · 道具,detail arrow_07,plastic,1,rc2021_c0042_plastic
+箭羽.027,05 · 道具,detail arrow_07,plastic,1,rc2021_c0043_plastic
+箭杆.007,05 · 道具,dynamic arrow_08,carbon_tube,1,rc2021_c0044_carbon_tube
+箭头.007,05 · 道具,detail arrow_08,silicone,1,rc2021_c0045_silicone
+箭羽.028,05 · 道具,detail arrow_08,plastic,1,rc2021_c0046_plastic
+箭羽.029,05 · 道具,detail arrow_08,plastic,1,rc2021_c0047_plastic
+箭羽.030,05 · 道具,detail arrow_08,plastic,1,rc2021_c0048_plastic
+箭羽.031,05 · 道具,detail arrow_08,plastic,1,rc2021_c0049_plastic
+箭杆.008,05 · 道具,dynamic arrow_09,carbon_tube,1,rc2021_c0050_carbon_tube
+箭头.008,05 · 道具,detail arrow_09,silicone,1,rc2021_c0051_silicone
+箭羽.032,05 · 道具,detail arrow_09,plastic,1,rc2021_c0052_plastic
+箭羽.033,05 · 道具,detail arrow_09,plastic,1,rc2021_c0053_plastic
+箭羽.034,05 · 道具,detail arrow_09,plastic,1,rc2021_c0054_plastic
+箭羽.035,05 · 道具,detail arrow_09,plastic,1,rc2021_c0055_plastic
+箭杆.009,05 · 道具,dynamic arrow_10,carbon_tube,1,rc2021_c0056_carbon_tube
+箭头.009,05 · 道具,detail arrow_10,silicone,1,rc2021_c0057_silicone
+箭羽.036,05 · 道具,detail arrow_10,plastic,1,rc2021_c0058_plastic
+箭羽.037,05 · 道具,detail arrow_10,plastic,1,rc2021_c0059_plastic
+箭羽.038,05 · 道具,detail arrow_10,plastic,1,rc2021_c0060_plastic
+箭羽.039,05 · 道具,detail arrow_10,plastic,1,rc2021_c0061_plastic
+一型壶台,07 · 固定壶台,extrusion,plastic,1,rc2021_c1179_plastic
+台面色,07 · 固定壶台,graphic/detail,,0,
+投壶,07 · 固定壶台,annulus,plastic,20,rc2021_c1180_plastic rc2021_c1181_plastic rc2021_c1182_plastic rc2021_c1183_plastic rc2021_c1184_plastic rc2021_c1185_plastic rc2021_c1186_plastic rc2021_c1187_plastic rc2021_c1188_plastic rc2021_c1189_plastic rc2021_c1190_plastic rc2021_c1191_plastic rc2021_c1192_plastic rc2021_c1193_plastic rc2021_c1194_plastic rc2021_c1195_plastic rc2021_c1196_plastic rc2021_c1197_plastic rc2021_c1198_plastic rc2021_c1199_plastic
+缓冲垫,07 · 固定壶台,round post,foam,1,rc2021_c1200_foam
+投壶.001,07 · 固定壶台,annulus,plastic,20,rc2021_c1201_plastic rc2021_c1202_plastic rc2021_c1203_plastic rc2021_c1204_plastic rc2021_c1205_plastic rc2021_c1206_plastic rc2021_c1207_plastic rc2021_c1208_plastic rc2021_c1209_plastic rc2021_c1210_plastic rc2021_c1211_plastic rc2021_c1212_plastic rc2021_c1213_plastic rc2021_c1214_plastic rc2021_c1215_plastic rc2021_c1216_plastic rc2021_c1217_plastic rc2021_c1218_plastic rc2021_c1219_plastic rc2021_c1220_plastic
+缓冲垫.001,07 · 固定壶台,round post,foam,1,rc2021_c1221_foam
+一型壶台.001,07 · 固定壶台,extrusion,plastic,1,rc2021_c1222_plastic
+台面色.001,07 · 固定壶台,graphic/detail,,0,
+投壶.002,07 · 固定壶台,annulus,plastic,20,rc2021_c1223_plastic rc2021_c1224_plastic rc2021_c1225_plastic rc2021_c1226_plastic rc2021_c1227_plastic rc2021_c1228_plastic rc2021_c1229_plastic rc2021_c1230_plastic rc2021_c1231_plastic rc2021_c1232_plastic rc2021_c1233_plastic rc2021_c1234_plastic rc2021_c1235_plastic rc2021_c1236_plastic rc2021_c1237_plastic rc2021_c1238_plastic rc2021_c1239_plastic rc2021_c1240_plastic rc2021_c1241_plastic rc2021_c1242_plastic
+缓冲垫.002,07 · 固定壶台,round post,foam,1,rc2021_c1243_foam
+投壶.003,07 · 固定壶台,annulus,plastic,20,rc2021_c1244_plastic rc2021_c1245_plastic rc2021_c1246_plastic rc2021_c1247_plastic rc2021_c1248_plastic rc2021_c1249_plastic rc2021_c1250_plastic rc2021_c1251_plastic rc2021_c1252_plastic rc2021_c1253_plastic rc2021_c1254_plastic rc2021_c1255_plastic rc2021_c1256_plastic rc2021_c1257_plastic rc2021_c1258_plastic rc2021_c1259_plastic rc2021_c1260_plastic rc2021_c1261_plastic rc2021_c1262_plastic rc2021_c1263_plastic
+缓冲垫.003,07 · 固定壶台,round post,foam,1,rc2021_c1264_foam
+转台底,08 · 中央壶台 -2500,support rc2021_field,steel,1,rc2021_c0242_steel
+转台轴,08 · 中央壶台 -2500,support rc2021_field,steel,1,rc2021_c0243_steel
+法兰,08 · 中央壶台 -2500,support rc2021_field,steel,1,rc2021_c0244_steel
+旋转台面,08 · 中央壶台 -2500,hinge pot_table_01,painted_wood,1,rc2021_c0245_painted_wood
+颈箍,08 · 中央壶台 -2500,detail pot_table_01,steel,20,rc2021_c0246_steel rc2021_c0247_steel rc2021_c0248_steel rc2021_c0249_steel rc2021_c0250_steel rc2021_c0251_steel rc2021_c0252_steel rc2021_c0253_steel rc2021_c0254_steel rc2021_c0255_steel rc2021_c0256_steel rc2021_c0257_steel rc2021_c0258_steel rc2021_c0259_steel rc2021_c0260_steel rc2021_c0261_steel rc2021_c0262_steel rc2021_c0263_steel rc2021_c0264_steel rc2021_c0265_steel
+投壶.004,08 · 中央壶台 -2500,detail pot_table_01,plastic,72,rc2021_c0266_plastic rc2021_c0267_plastic rc2021_c0268_plastic rc2021_c0269_plastic rc2021_c0270_plastic rc2021_c0271_plastic rc2021_c0272_plastic rc2021_c0273_plastic rc2021_c0274_plastic rc2021_c0275_plastic rc2021_c0276_plastic rc2021_c0277_plastic rc2021_c0278_plastic rc2021_c0279_plastic rc2021_c0280_plastic rc2021_c0281_plastic rc2021_c0282_plastic rc2021_c0283_plastic rc2021_c0284_plastic rc2021_c0285_plastic rc2021_c0286_plastic rc2021_c0287_plastic rc2021_c0288_plastic rc2021_c0289_plastic rc2021_c0290_plastic rc2021_c0291_plastic rc2021_c0292_plastic rc2021_c0293_plastic rc2021_c0294_plastic rc2021_c0295_plastic rc2021_c0296_plastic rc2021_c0297_plastic rc2021_c0298_plastic rc2021_c0299_plastic rc2021_c0300_plastic rc2021_c0301_plastic rc2021_c0302_plastic rc2021_c0303_plastic rc2021_c0304_plastic rc2021_c0305_plastic rc2021_c0306_plastic rc2021_c0307_plastic rc2021_c0308_plastic rc2021_c0309_plastic rc2021_c0310_plastic rc2021_c0311_plastic rc2021_c0312_plastic rc2021_c0313_plastic rc2021_c0314_plastic rc2021_c0315_plastic rc2021_c0316_plastic rc2021_c0317_plastic rc2021_c0318_plastic rc2021_c0319_plastic rc2021_c0320_plastic rc2021_c0321_plastic rc2021_c0322_plastic rc2021_c0323_plastic rc2021_c0324_plastic rc2021_c0325_plastic rc2021_c0326_plastic rc2021_c0327_plastic rc2021_c0328_plastic rc2021_c0329_plastic rc2021_c0330_plastic rc2021_c0331_plastic rc2021_c0332_plastic rc2021_c0333_plastic rc2021_c0334_plastic rc2021_c0335_plastic rc2021_c0336_plastic rc2021_c0337_plastic
+缓冲垫.004,08 · 中央壶台 -2500,detail pot_table_01,foam,1,rc2021_c0338_foam
+把手,08 · 中央壶台 -2500,detail pot_table_01,steel,3,rc2021_c0339_steel rc2021_c0340_steel rc2021_c0341_steel
+橡胶握套,08 · 中央壶台 -2500,detail pot_table_01,rubber,1,rc2021_c0342_rubber
+橡胶握套.001,08 · 中央壶台 -2500,detail pot_table_01,rubber,1,rc2021_c0343_rubber
+颈箍.001,08 · 中央壶台 -2500,detail pot_table_01,steel,20,rc2021_c0344_steel rc2021_c0345_steel rc2021_c0346_steel rc2021_c0347_steel rc2021_c0348_steel rc2021_c0349_steel rc2021_c0350_steel rc2021_c0351_steel rc2021_c0352_steel rc2021_c0353_steel rc2021_c0354_steel rc2021_c0355_steel rc2021_c0356_steel rc2021_c0357_steel rc2021_c0358_steel rc2021_c0359_steel rc2021_c0360_steel rc2021_c0361_steel rc2021_c0362_steel rc2021_c0363_steel
+投壶.005,08 · 中央壶台 -2500,detail pot_table_01,plastic,72,rc2021_c0364_plastic rc2021_c0365_plastic rc2021_c0366_plastic rc2021_c0367_plastic rc2021_c0368_plastic rc2021_c0369_plastic rc2021_c0370_plastic rc2021_c0371_plastic rc2021_c0372_plastic rc2021_c0373_plastic rc2021_c0374_plastic rc2021_c0375_plastic rc2021_c0376_plastic rc2021_c0377_plastic rc2021_c0378_plastic rc2021_c0379_plastic rc2021_c0380_plastic rc2021_c0381_plastic rc2021_c0382_plastic rc2021_c0383_plastic rc2021_c0384_plastic rc2021_c0385_plastic rc2021_c0386_plastic rc2021_c0387_plastic rc2021_c0388_plastic rc2021_c0389_plastic rc2021_c0390_plastic rc2021_c0391_plastic rc2021_c0392_plastic rc2021_c0393_plastic rc2021_c0394_plastic rc2021_c0395_plastic rc2021_c0396_plastic rc2021_c0397_plastic rc2021_c0398_plastic rc2021_c0399_plastic rc2021_c0400_plastic rc2021_c0401_plastic rc2021_c0402_plastic rc2021_c0403_plastic rc2021_c0404_plastic rc2021_c0405_plastic rc2021_c0406_plastic rc2021_c0407_plastic rc2021_c0408_plastic rc2021_c0409_plastic rc2021_c0410_plastic rc2021_c0411_plastic rc2021_c0412_plastic rc2021_c0413_plastic rc2021_c0414_plastic rc2021_c0415_plastic rc2021_c0416_plastic rc2021_c0417_plastic rc2021_c0418_plastic rc2021_c0419_plastic rc2021_c0420_plastic rc2021_c0421_plastic rc2021_c0422_plastic rc2021_c0423_plastic rc2021_c0424_plastic rc2021_c0425_plastic rc2021_c0426_plastic rc2021_c0427_plastic rc2021_c0428_plastic rc2021_c0429_plastic rc2021_c0430_plastic rc2021_c0431_plastic rc2021_c0432_plastic rc2021_c0433_plastic rc2021_c0434_plastic rc2021_c0435_plastic
+缓冲垫.005,08 · 中央壶台 -2500,detail pot_table_01,foam,1,rc2021_c0436_foam
+把手.001,08 · 中央壶台 -2500,detail pot_table_01,steel,3,rc2021_c0437_steel rc2021_c0438_steel rc2021_c0439_steel
+橡胶握套.002,08 · 中央壶台 -2500,detail pot_table_01,rubber,1,rc2021_c0440_rubber
+橡胶握套.003,08 · 中央壶台 -2500,detail pot_table_01,rubber,1,rc2021_c0441_rubber
+转台底.001,08 · 中央壶台 0,support rc2021_field,steel,1,rc2021_c0442_steel
+转台轴.001,08 · 中央壶台 0,support rc2021_field,steel,1,rc2021_c0443_steel
+法兰.001,08 · 中央壶台 0,support rc2021_field,steel,1,rc2021_c0444_steel
+旋转台面.001,08 · 中央壶台 0,hinge pot_table_02,painted_wood,1,rc2021_c0445_painted_wood
+颈箍.002,08 · 中央壶台 0,detail pot_table_02,steel,20,rc2021_c0446_steel rc2021_c0447_steel rc2021_c0448_steel rc2021_c0449_steel rc2021_c0450_steel rc2021_c0451_steel rc2021_c0452_steel rc2021_c0453_steel rc2021_c0454_steel rc2021_c0455_steel rc2021_c0456_steel rc2021_c0457_steel rc2021_c0458_steel rc2021_c0459_steel rc2021_c0460_steel rc2021_c0461_steel rc2021_c0462_steel rc2021_c0463_steel rc2021_c0464_steel rc2021_c0465_steel
+投壶.006,08 · 中央壶台 0,detail pot_table_02,plastic,72,rc2021_c0466_plastic rc2021_c0467_plastic rc2021_c0468_plastic rc2021_c0469_plastic rc2021_c0470_plastic rc2021_c0471_plastic rc2021_c0472_plastic rc2021_c0473_plastic rc2021_c0474_plastic rc2021_c0475_plastic rc2021_c0476_plastic rc2021_c0477_plastic rc2021_c0478_plastic rc2021_c0479_plastic rc2021_c0480_plastic rc2021_c0481_plastic rc2021_c0482_plastic rc2021_c0483_plastic rc2021_c0484_plastic rc2021_c0485_plastic rc2021_c0486_plastic rc2021_c0487_plastic rc2021_c0488_plastic rc2021_c0489_plastic rc2021_c0490_plastic rc2021_c0491_plastic rc2021_c0492_plastic rc2021_c0493_plastic rc2021_c0494_plastic rc2021_c0495_plastic rc2021_c0496_plastic rc2021_c0497_plastic rc2021_c0498_plastic rc2021_c0499_plastic rc2021_c0500_plastic rc2021_c0501_plastic rc2021_c0502_plastic rc2021_c0503_plastic rc2021_c0504_plastic rc2021_c0505_plastic rc2021_c0506_plastic rc2021_c0507_plastic rc2021_c0508_plastic rc2021_c0509_plastic rc2021_c0510_plastic rc2021_c0511_plastic rc2021_c0512_plastic rc2021_c0513_plastic rc2021_c0514_plastic rc2021_c0515_plastic rc2021_c0516_plastic rc2021_c0517_plastic rc2021_c0518_plastic rc2021_c0519_plastic rc2021_c0520_plastic rc2021_c0521_plastic rc2021_c0522_plastic rc2021_c0523_plastic rc2021_c0524_plastic rc2021_c0525_plastic rc2021_c0526_plastic rc2021_c0527_plastic rc2021_c0528_plastic rc2021_c0529_plastic rc2021_c0530_plastic rc2021_c0531_plastic rc2021_c0532_plastic rc2021_c0533_plastic rc2021_c0534_plastic rc2021_c0535_plastic rc2021_c0536_plastic rc2021_c0537_plastic
+缓冲垫.006,08 · 中央壶台 0,detail pot_table_02,foam,1,rc2021_c0538_foam
+把手.002,08 · 中央壶台 0,detail pot_table_02,steel,3,rc2021_c0539_steel rc2021_c0540_steel rc2021_c0541_steel
+橡胶握套.004,08 · 中央壶台 0,detail pot_table_02,rubber,1,rc2021_c0542_rubber
+橡胶握套.005,08 · 中央壶台 0,detail pot_table_02,rubber,1,rc2021_c0543_rubber
+颈箍.003,08 · 中央壶台 0,detail pot_table_02,steel,20,rc2021_c0544_steel rc2021_c0545_steel rc2021_c0546_steel rc2021_c0547_steel rc2021_c0548_steel rc2021_c0549_steel rc2021_c0550_steel rc2021_c0551_steel rc2021_c0552_steel rc2021_c0553_steel rc2021_c0554_steel rc2021_c0555_steel rc2021_c0556_steel rc2021_c0557_steel rc2021_c0558_steel rc2021_c0559_steel rc2021_c0560_steel rc2021_c0561_steel rc2021_c0562_steel rc2021_c0563_steel
+投壶.007,08 · 中央壶台 0,detail pot_table_02,plastic,72,rc2021_c0564_plastic rc2021_c0565_plastic rc2021_c0566_plastic rc2021_c0567_plastic rc2021_c0568_plastic rc2021_c0569_plastic rc2021_c0570_plastic rc2021_c0571_plastic rc2021_c0572_plastic rc2021_c0573_plastic rc2021_c0574_plastic rc2021_c0575_plastic rc2021_c0576_plastic rc2021_c0577_plastic rc2021_c0578_plastic rc2021_c0579_plastic rc2021_c0580_plastic rc2021_c0581_plastic rc2021_c0582_plastic rc2021_c0583_plastic rc2021_c0584_plastic rc2021_c0585_plastic rc2021_c0586_plastic rc2021_c0587_plastic rc2021_c0588_plastic rc2021_c0589_plastic rc2021_c0590_plastic rc2021_c0591_plastic rc2021_c0592_plastic rc2021_c0593_plastic rc2021_c0594_plastic rc2021_c0595_plastic rc2021_c0596_plastic rc2021_c0597_plastic rc2021_c0598_plastic rc2021_c0599_plastic rc2021_c0600_plastic rc2021_c0601_plastic rc2021_c0602_plastic rc2021_c0603_plastic rc2021_c0604_plastic rc2021_c0605_plastic rc2021_c0606_plastic rc2021_c0607_plastic rc2021_c0608_plastic rc2021_c0609_plastic rc2021_c0610_plastic rc2021_c0611_plastic rc2021_c0612_plastic rc2021_c0613_plastic rc2021_c0614_plastic rc2021_c0615_plastic rc2021_c0616_plastic rc2021_c0617_plastic rc2021_c0618_plastic rc2021_c0619_plastic rc2021_c0620_plastic rc2021_c0621_plastic rc2021_c0622_plastic rc2021_c0623_plastic rc2021_c0624_plastic rc2021_c0625_plastic rc2021_c0626_plastic rc2021_c0627_plastic rc2021_c0628_plastic rc2021_c0629_plastic rc2021_c0630_plastic rc2021_c0631_plastic rc2021_c0632_plastic rc2021_c0633_plastic rc2021_c0634_plastic rc2021_c0635_plastic
+缓冲垫.007,08 · 中央壶台 0,detail pot_table_02,foam,1,rc2021_c0636_foam
+把手.003,08 · 中央壶台 0,detail pot_table_02,steel,3,rc2021_c0637_steel rc2021_c0638_steel rc2021_c0639_steel
+橡胶握套.006,08 · 中央壶台 0,detail pot_table_02,rubber,1,rc2021_c0640_rubber
+橡胶握套.007,08 · 中央壶台 0,detail pot_table_02,rubber,1,rc2021_c0641_rubber
+转台底.002,08 · 中央壶台 2500,support rc2021_field,steel,1,rc2021_c0642_steel
+转台轴.002,08 · 中央壶台 2500,support rc2021_field,steel,1,rc2021_c0643_steel
+法兰.002,08 · 中央壶台 2500,support rc2021_field,steel,1,rc2021_c0644_steel
+旋转台面.002,08 · 中央壶台 2500,hinge pot_table_03,painted_wood,1,rc2021_c0645_painted_wood
+颈箍.004,08 · 中央壶台 2500,detail pot_table_03,steel,20,rc2021_c0646_steel rc2021_c0647_steel rc2021_c0648_steel rc2021_c0649_steel rc2021_c0650_steel rc2021_c0651_steel rc2021_c0652_steel rc2021_c0653_steel rc2021_c0654_steel rc2021_c0655_steel rc2021_c0656_steel rc2021_c0657_steel rc2021_c0658_steel rc2021_c0659_steel rc2021_c0660_steel rc2021_c0661_steel rc2021_c0662_steel rc2021_c0663_steel rc2021_c0664_steel rc2021_c0665_steel
+投壶.008,08 · 中央壶台 2500,detail pot_table_03,plastic,72,rc2021_c0666_plastic rc2021_c0667_plastic rc2021_c0668_plastic rc2021_c0669_plastic rc2021_c0670_plastic rc2021_c0671_plastic rc2021_c0672_plastic rc2021_c0673_plastic rc2021_c0674_plastic rc2021_c0675_plastic rc2021_c0676_plastic rc2021_c0677_plastic rc2021_c0678_plastic rc2021_c0679_plastic rc2021_c0680_plastic rc2021_c0681_plastic rc2021_c0682_plastic rc2021_c0683_plastic rc2021_c0684_plastic rc2021_c0685_plastic rc2021_c0686_plastic rc2021_c0687_plastic rc2021_c0688_plastic rc2021_c0689_plastic rc2021_c0690_plastic rc2021_c0691_plastic rc2021_c0692_plastic rc2021_c0693_plastic rc2021_c0694_plastic rc2021_c0695_plastic rc2021_c0696_plastic rc2021_c0697_plastic rc2021_c0698_plastic rc2021_c0699_plastic rc2021_c0700_plastic rc2021_c0701_plastic rc2021_c0702_plastic rc2021_c0703_plastic rc2021_c0704_plastic rc2021_c0705_plastic rc2021_c0706_plastic rc2021_c0707_plastic rc2021_c0708_plastic rc2021_c0709_plastic rc2021_c0710_plastic rc2021_c0711_plastic rc2021_c0712_plastic rc2021_c0713_plastic rc2021_c0714_plastic rc2021_c0715_plastic rc2021_c0716_plastic rc2021_c0717_plastic rc2021_c0718_plastic rc2021_c0719_plastic rc2021_c0720_plastic rc2021_c0721_plastic rc2021_c0722_plastic rc2021_c0723_plastic rc2021_c0724_plastic rc2021_c0725_plastic rc2021_c0726_plastic rc2021_c0727_plastic rc2021_c0728_plastic rc2021_c0729_plastic rc2021_c0730_plastic rc2021_c0731_plastic rc2021_c0732_plastic rc2021_c0733_plastic rc2021_c0734_plastic rc2021_c0735_plastic rc2021_c0736_plastic rc2021_c0737_plastic
+缓冲垫.008,08 · 中央壶台 2500,detail pot_table_03,foam,1,rc2021_c0738_foam
+把手.004,08 · 中央壶台 2500,detail pot_table_03,steel,3,rc2021_c0739_steel rc2021_c0740_steel rc2021_c0741_steel
+橡胶握套.008,08 · 中央壶台 2500,detail pot_table_03,rubber,1,rc2021_c0742_rubber
+橡胶握套.009,08 · 中央壶台 2500,detail pot_table_03,rubber,1,rc2021_c0743_rubber
+颈箍.005,08 · 中央壶台 2500,detail pot_table_03,steel,20,rc2021_c0744_steel rc2021_c0745_steel rc2021_c0746_steel rc2021_c0747_steel rc2021_c0748_steel rc2021_c0749_steel rc2021_c0750_steel rc2021_c0751_steel rc2021_c0752_steel rc2021_c0753_steel rc2021_c0754_steel rc2021_c0755_steel rc2021_c0756_steel rc2021_c0757_steel rc2021_c0758_steel rc2021_c0759_steel rc2021_c0760_steel rc2021_c0761_steel rc2021_c0762_steel rc2021_c0763_steel
+投壶.009,08 · 中央壶台 2500,detail pot_table_03,plastic,72,rc2021_c0764_plastic rc2021_c0765_plastic rc2021_c0766_plastic rc2021_c0767_plastic rc2021_c0768_plastic rc2021_c0769_plastic rc2021_c0770_plastic rc2021_c0771_plastic rc2021_c0772_plastic rc2021_c0773_plastic rc2021_c0774_plastic rc2021_c0775_plastic rc2021_c0776_plastic rc2021_c0777_plastic rc2021_c0778_plastic rc2021_c0779_plastic rc2021_c0780_plastic rc2021_c0781_plastic rc2021_c0782_plastic rc2021_c0783_plastic rc2021_c0784_plastic rc2021_c0785_plastic rc2021_c0786_plastic rc2021_c0787_plastic rc2021_c0788_plastic rc2021_c0789_plastic rc2021_c0790_plastic rc2021_c0791_plastic rc2021_c0792_plastic rc2021_c0793_plastic rc2021_c0794_plastic rc2021_c0795_plastic rc2021_c0796_plastic rc2021_c0797_plastic rc2021_c0798_plastic rc2021_c0799_plastic rc2021_c0800_plastic rc2021_c0801_plastic rc2021_c0802_plastic rc2021_c0803_plastic rc2021_c0804_plastic rc2021_c0805_plastic rc2021_c0806_plastic rc2021_c0807_plastic rc2021_c0808_plastic rc2021_c0809_plastic rc2021_c0810_plastic rc2021_c0811_plastic rc2021_c0812_plastic rc2021_c0813_plastic rc2021_c0814_plastic rc2021_c0815_plastic rc2021_c0816_plastic rc2021_c0817_plastic rc2021_c0818_plastic rc2021_c0819_plastic rc2021_c0820_plastic rc2021_c0821_plastic rc2021_c0822_plastic rc2021_c0823_plastic rc2021_c0824_plastic rc2021_c0825_plastic rc2021_c0826_plastic rc2021_c0827_plastic rc2021_c0828_plastic rc2021_c0829_plastic rc2021_c0830_plastic rc2021_c0831_plastic rc2021_c0832_plastic rc2021_c0833_plastic rc2021_c0834_plastic rc2021_c0835_plastic
+缓冲垫.009,08 · 中央壶台 2500,detail pot_table_03,foam,1,rc2021_c0836_foam
+把手.005,08 · 中央壶台 2500,detail pot_table_03,steel,3,rc2021_c0837_steel rc2021_c0838_steel rc2021_c0839_steel
+橡胶握套.010,08 · 中央壶台 2500,detail pot_table_03,rubber,1,rc2021_c0840_rubber
+橡胶握套.011,08 · 中央壶台 2500,detail pot_table_03,rubber,1,rc2021_c0841_rubber
+arrow_shelf_-1,added,support rc2021_field,painted_wood,1,rc2021_c0000_painted_wood
+arrow_shelf_1,added,support rc2021_field,painted_wood,1,rc2021_c0001_painted_wood
+箭杆 备件1,added,dynamic arrow_11,carbon_tube,1,rc2021_c0062_carbon_tube
+箭头 备件1,added,detail arrow_11,silicone,1,rc2021_c0063_silicone
+箭羽 备件1,added,detail arrow_11,plastic,1,rc2021_c0064_plastic
+箭羽.001 备件1,added,detail arrow_11,plastic,1,rc2021_c0065_plastic
+箭羽.002 备件1,added,detail arrow_11,plastic,1,rc2021_c0066_plastic
+箭羽.003 备件1,added,detail arrow_11,plastic,1,rc2021_c0067_plastic
+箭杆.001 备件1,added,dynamic arrow_12,carbon_tube,1,rc2021_c0068_carbon_tube
+箭头.001 备件1,added,detail arrow_12,silicone,1,rc2021_c0069_silicone
+箭羽.004 备件1,added,detail arrow_12,plastic,1,rc2021_c0070_plastic
+箭羽.005 备件1,added,detail arrow_12,plastic,1,rc2021_c0071_plastic
+箭羽.006 备件1,added,detail arrow_12,plastic,1,rc2021_c0072_plastic
+箭羽.007 备件1,added,detail arrow_12,plastic,1,rc2021_c0073_plastic
+箭杆.002 备件1,added,dynamic arrow_13,carbon_tube,1,rc2021_c0074_carbon_tube
+箭头.002 备件1,added,detail arrow_13,silicone,1,rc2021_c0075_silicone
+箭羽.008 备件1,added,detail arrow_13,plastic,1,rc2021_c0076_plastic
+箭羽.009 备件1,added,detail arrow_13,plastic,1,rc2021_c0077_plastic
+箭羽.010 备件1,added,detail arrow_13,plastic,1,rc2021_c0078_plastic
+箭羽.011 备件1,added,detail arrow_13,plastic,1,rc2021_c0079_plastic
+箭杆.003 备件1,added,dynamic arrow_14,carbon_tube,1,rc2021_c0080_carbon_tube
+箭头.003 备件1,added,detail arrow_14,silicone,1,rc2021_c0081_silicone
+箭羽.012 备件1,added,detail arrow_14,plastic,1,rc2021_c0082_plastic
+箭羽.013 备件1,added,detail arrow_14,plastic,1,rc2021_c0083_plastic
+箭羽.014 备件1,added,detail arrow_14,plastic,1,rc2021_c0084_plastic
+箭羽.015 备件1,added,detail arrow_14,plastic,1,rc2021_c0085_plastic
+箭杆.004 备件1,added,dynamic arrow_15,carbon_tube,1,rc2021_c0086_carbon_tube
+箭头.004 备件1,added,detail arrow_15,silicone,1,rc2021_c0087_silicone
+箭羽.016 备件1,added,detail arrow_15,plastic,1,rc2021_c0088_plastic
+箭羽.017 备件1,added,detail arrow_15,plastic,1,rc2021_c0089_plastic
+箭羽.018 备件1,added,detail arrow_15,plastic,1,rc2021_c0090_plastic
+箭羽.019 备件1,added,detail arrow_15,plastic,1,rc2021_c0091_plastic
+箭杆.005 备件1,added,dynamic arrow_16,carbon_tube,1,rc2021_c0092_carbon_tube
+箭头.005 备件1,added,detail arrow_16,silicone,1,rc2021_c0093_silicone
+箭羽.020 备件1,added,detail arrow_16,plastic,1,rc2021_c0094_plastic
+箭羽.021 备件1,added,detail arrow_16,plastic,1,rc2021_c0095_plastic
+箭羽.022 备件1,added,detail arrow_16,plastic,1,rc2021_c0096_plastic
+箭羽.023 备件1,added,detail arrow_16,plastic,1,rc2021_c0097_plastic
+箭杆.006 备件1,added,dynamic arrow_17,carbon_tube,1,rc2021_c0098_carbon_tube
+箭头.006 备件1,added,detail arrow_17,silicone,1,rc2021_c0099_silicone
+箭羽.024 备件1,added,detail arrow_17,plastic,1,rc2021_c0100_plastic
+箭羽.025 备件1,added,detail arrow_17,plastic,1,rc2021_c0101_plastic
+箭羽.026 备件1,added,detail arrow_17,plastic,1,rc2021_c0102_plastic
+箭羽.027 备件1,added,detail arrow_17,plastic,1,rc2021_c0103_plastic
+箭杆.007 备件1,added,dynamic arrow_18,carbon_tube,1,rc2021_c0104_carbon_tube
+箭头.007 备件1,added,detail arrow_18,silicone,1,rc2021_c0105_silicone
+箭羽.028 备件1,added,detail arrow_18,plastic,1,rc2021_c0106_plastic
+箭羽.029 备件1,added,detail arrow_18,plastic,1,rc2021_c0107_plastic
+箭羽.030 备件1,added,detail arrow_18,plastic,1,rc2021_c0108_plastic
+箭羽.031 备件1,added,detail arrow_18,plastic,1,rc2021_c0109_plastic
+箭杆.008 备件1,added,dynamic arrow_19,carbon_tube,1,rc2021_c0110_carbon_tube
+箭头.008 备件1,added,detail arrow_19,silicone,1,rc2021_c0111_silicone
+箭羽.032 备件1,added,detail arrow_19,plastic,1,rc2021_c0112_plastic
+箭羽.033 备件1,added,detail arrow_19,plastic,1,rc2021_c0113_plastic
+箭羽.034 备件1,added,detail arrow_19,plastic,1,rc2021_c0114_plastic
+箭羽.035 备件1,added,detail arrow_19,plastic,1,rc2021_c0115_plastic
+箭杆.009 备件1,added,dynamic arrow_20,carbon_tube,1,rc2021_c0116_carbon_tube
+箭头.009 备件1,added,detail arrow_20,silicone,1,rc2021_c0117_silicone
+箭羽.036 备件1,added,detail arrow_20,plastic,1,rc2021_c0118_plastic
+箭羽.037 备件1,added,detail arrow_20,plastic,1,rc2021_c0119_plastic
+箭羽.038 备件1,added,detail arrow_20,plastic,1,rc2021_c0120_plastic
+箭羽.039 备件1,added,detail arrow_20,plastic,1,rc2021_c0121_plastic
+箭杆 备件2,added,dynamic arrow_21,carbon_tube,1,rc2021_c0122_carbon_tube
+箭头 备件2,added,detail arrow_21,silicone,1,rc2021_c0123_silicone
+箭羽 备件2,added,detail arrow_21,plastic,1,rc2021_c0124_plastic
+箭羽.001 备件2,added,detail arrow_21,plastic,1,rc2021_c0125_plastic
+箭羽.002 备件2,added,detail arrow_21,plastic,1,rc2021_c0126_plastic
+箭羽.003 备件2,added,detail arrow_21,plastic,1,rc2021_c0127_plastic
+箭杆.001 备件2,added,dynamic arrow_22,carbon_tube,1,rc2021_c0128_carbon_tube
+箭头.001 备件2,added,detail arrow_22,silicone,1,rc2021_c0129_silicone
+箭羽.004 备件2,added,detail arrow_22,plastic,1,rc2021_c0130_plastic
+箭羽.005 备件2,added,detail arrow_22,plastic,1,rc2021_c0131_plastic
+箭羽.006 备件2,added,detail arrow_22,plastic,1,rc2021_c0132_plastic
+箭羽.007 备件2,added,detail arrow_22,plastic,1,rc2021_c0133_plastic
+箭杆.002 备件2,added,dynamic arrow_23,carbon_tube,1,rc2021_c0134_carbon_tube
+箭头.002 备件2,added,detail arrow_23,silicone,1,rc2021_c0135_silicone
+箭羽.008 备件2,added,detail arrow_23,plastic,1,rc2021_c0136_plastic
+箭羽.009 备件2,added,detail arrow_23,plastic,1,rc2021_c0137_plastic
+箭羽.010 备件2,added,detail arrow_23,plastic,1,rc2021_c0138_plastic
+箭羽.011 备件2,added,detail arrow_23,plastic,1,rc2021_c0139_plastic
+箭杆.003 备件2,added,dynamic arrow_24,carbon_tube,1,rc2021_c0140_carbon_tube
+箭头.003 备件2,added,detail arrow_24,silicone,1,rc2021_c0141_silicone
+箭羽.012 备件2,added,detail arrow_24,plastic,1,rc2021_c0142_plastic
+箭羽.013 备件2,added,detail arrow_24,plastic,1,rc2021_c0143_plastic
+箭羽.014 备件2,added,detail arrow_24,plastic,1,rc2021_c0144_plastic
+箭羽.015 备件2,added,detail arrow_24,plastic,1,rc2021_c0145_plastic
+箭杆.004 备件2,added,dynamic arrow_25,carbon_tube,1,rc2021_c0146_carbon_tube
+箭头.004 备件2,added,detail arrow_25,silicone,1,rc2021_c0147_silicone
+箭羽.016 备件2,added,detail arrow_25,plastic,1,rc2021_c0148_plastic
+箭羽.017 备件2,added,detail arrow_25,plastic,1,rc2021_c0149_plastic
+箭羽.018 备件2,added,detail arrow_25,plastic,1,rc2021_c0150_plastic
+箭羽.019 备件2,added,detail arrow_25,plastic,1,rc2021_c0151_plastic
+箭杆.005 备件2,added,dynamic arrow_26,carbon_tube,1,rc2021_c0152_carbon_tube
+箭头.005 备件2,added,detail arrow_26,silicone,1,rc2021_c0153_silicone
+箭羽.020 备件2,added,detail arrow_26,plastic,1,rc2021_c0154_plastic
+箭羽.021 备件2,added,detail arrow_26,plastic,1,rc2021_c0155_plastic
+箭羽.022 备件2,added,detail arrow_26,plastic,1,rc2021_c0156_plastic
+箭羽.023 备件2,added,detail arrow_26,plastic,1,rc2021_c0157_plastic
+箭杆.006 备件2,added,dynamic arrow_27,carbon_tube,1,rc2021_c0158_carbon_tube
+箭头.006 备件2,added,detail arrow_27,silicone,1,rc2021_c0159_silicone
+箭羽.024 备件2,added,detail arrow_27,plastic,1,rc2021_c0160_plastic
+箭羽.025 备件2,added,detail arrow_27,plastic,1,rc2021_c0161_plastic
+箭羽.026 备件2,added,detail arrow_27,plastic,1,rc2021_c0162_plastic
+箭羽.027 备件2,added,detail arrow_27,plastic,1,rc2021_c0163_plastic
+箭杆.007 备件2,added,dynamic arrow_28,carbon_tube,1,rc2021_c0164_carbon_tube
+箭头.007 备件2,added,detail arrow_28,silicone,1,rc2021_c0165_silicone
+箭羽.028 备件2,added,detail arrow_28,plastic,1,rc2021_c0166_plastic
+箭羽.029 备件2,added,detail arrow_28,plastic,1,rc2021_c0167_plastic
+箭羽.030 备件2,added,detail arrow_28,plastic,1,rc2021_c0168_plastic
+箭羽.031 备件2,added,detail arrow_28,plastic,1,rc2021_c0169_plastic
+箭杆.008 备件2,added,dynamic arrow_29,carbon_tube,1,rc2021_c0170_carbon_tube
+箭头.008 备件2,added,detail arrow_29,silicone,1,rc2021_c0171_silicone
+箭羽.032 备件2,added,detail arrow_29,plastic,1,rc2021_c0172_plastic
+箭羽.033 备件2,added,detail arrow_29,plastic,1,rc2021_c0173_plastic
+箭羽.034 备件2,added,detail arrow_29,plastic,1,rc2021_c0174_plastic
+箭羽.035 备件2,added,detail arrow_29,plastic,1,rc2021_c0175_plastic
+箭杆.009 备件2,added,dynamic arrow_30,carbon_tube,1,rc2021_c0176_carbon_tube
+箭头.009 备件2,added,detail arrow_30,silicone,1,rc2021_c0177_silicone
+箭羽.036 备件2,added,detail arrow_30,plastic,1,rc2021_c0178_plastic
+箭羽.037 备件2,added,detail arrow_30,plastic,1,rc2021_c0179_plastic
+箭羽.038 备件2,added,detail arrow_30,plastic,1,rc2021_c0180_plastic
+箭羽.039 备件2,added,detail arrow_30,plastic,1,rc2021_c0181_plastic
+箭杆 备件3,added,dynamic arrow_31,carbon_tube,1,rc2021_c0182_carbon_tube
+箭头 备件3,added,detail arrow_31,silicone,1,rc2021_c0183_silicone
+箭羽 备件3,added,detail arrow_31,plastic,1,rc2021_c0184_plastic
+箭羽.001 备件3,added,detail arrow_31,plastic,1,rc2021_c0185_plastic
+箭羽.002 备件3,added,detail arrow_31,plastic,1,rc2021_c0186_plastic
+箭羽.003 备件3,added,detail arrow_31,plastic,1,rc2021_c0187_plastic
+箭杆.001 备件3,added,dynamic arrow_32,carbon_tube,1,rc2021_c0188_carbon_tube
+箭头.001 备件3,added,detail arrow_32,silicone,1,rc2021_c0189_silicone
+箭羽.004 备件3,added,detail arrow_32,plastic,1,rc2021_c0190_plastic
+箭羽.005 备件3,added,detail arrow_32,plastic,1,rc2021_c0191_plastic
+箭羽.006 备件3,added,detail arrow_32,plastic,1,rc2021_c0192_plastic
+箭羽.007 备件3,added,detail arrow_32,plastic,1,rc2021_c0193_plastic
+箭杆.002 备件3,added,dynamic arrow_33,carbon_tube,1,rc2021_c0194_carbon_tube
+箭头.002 备件3,added,detail arrow_33,silicone,1,rc2021_c0195_silicone
+箭羽.008 备件3,added,detail arrow_33,plastic,1,rc2021_c0196_plastic
+箭羽.009 备件3,added,detail arrow_33,plastic,1,rc2021_c0197_plastic
+箭羽.010 备件3,added,detail arrow_33,plastic,1,rc2021_c0198_plastic
+箭羽.011 备件3,added,detail arrow_33,plastic,1,rc2021_c0199_plastic
+箭杆.003 备件3,added,dynamic arrow_34,carbon_tube,1,rc2021_c0200_carbon_tube
+箭头.003 备件3,added,detail arrow_34,silicone,1,rc2021_c0201_silicone
+箭羽.012 备件3,added,detail arrow_34,plastic,1,rc2021_c0202_plastic
+箭羽.013 备件3,added,detail arrow_34,plastic,1,rc2021_c0203_plastic
+箭羽.014 备件3,added,detail arrow_34,plastic,1,rc2021_c0204_plastic
+箭羽.015 备件3,added,detail arrow_34,plastic,1,rc2021_c0205_plastic
+箭杆.004 备件3,added,dynamic arrow_35,carbon_tube,1,rc2021_c0206_carbon_tube
+箭头.004 备件3,added,detail arrow_35,silicone,1,rc2021_c0207_silicone
+箭羽.016 备件3,added,detail arrow_35,plastic,1,rc2021_c0208_plastic
+箭羽.017 备件3,added,detail arrow_35,plastic,1,rc2021_c0209_plastic
+箭羽.018 备件3,added,detail arrow_35,plastic,1,rc2021_c0210_plastic
+箭羽.019 备件3,added,detail arrow_35,plastic,1,rc2021_c0211_plastic
+箭杆.005 备件3,added,dynamic arrow_36,carbon_tube,1,rc2021_c0212_carbon_tube
+箭头.005 备件3,added,detail arrow_36,silicone,1,rc2021_c0213_silicone
+箭羽.020 备件3,added,detail arrow_36,plastic,1,rc2021_c0214_plastic
+箭羽.021 备件3,added,detail arrow_36,plastic,1,rc2021_c0215_plastic
+箭羽.022 备件3,added,detail arrow_36,plastic,1,rc2021_c0216_plastic
+箭羽.023 备件3,added,detail arrow_36,plastic,1,rc2021_c0217_plastic
+箭杆.006 备件3,added,dynamic arrow_37,carbon_tube,1,rc2021_c0218_carbon_tube
+箭头.006 备件3,added,detail arrow_37,silicone,1,rc2021_c0219_silicone
+箭羽.024 备件3,added,detail arrow_37,plastic,1,rc2021_c0220_plastic
+箭羽.025 备件3,added,detail arrow_37,plastic,1,rc2021_c0221_plastic
+箭羽.026 备件3,added,detail arrow_37,plastic,1,rc2021_c0222_plastic
+箭羽.027 备件3,added,detail arrow_37,plastic,1,rc2021_c0223_plastic
+箭杆.007 备件3,added,dynamic arrow_38,carbon_tube,1,rc2021_c0224_carbon_tube
+箭头.007 备件3,added,detail arrow_38,silicone,1,rc2021_c0225_silicone
+箭羽.028 备件3,added,detail arrow_38,plastic,1,rc2021_c0226_plastic
+箭羽.029 备件3,added,detail arrow_38,plastic,1,rc2021_c0227_plastic
+箭羽.030 备件3,added,detail arrow_38,plastic,1,rc2021_c0228_plastic
+箭羽.031 备件3,added,detail arrow_38,plastic,1,rc2021_c0229_plastic
+箭杆.008 备件3,added,dynamic arrow_39,carbon_tube,1,rc2021_c0230_carbon_tube
+箭头.008 备件3,added,detail arrow_39,silicone,1,rc2021_c0231_silicone
+箭羽.032 备件3,added,detail arrow_39,plastic,1,rc2021_c0232_plastic
+箭羽.033 备件3,added,detail arrow_39,plastic,1,rc2021_c0233_plastic
+箭羽.034 备件3,added,detail arrow_39,plastic,1,rc2021_c0234_plastic
+箭羽.035 备件3,added,detail arrow_39,plastic,1,rc2021_c0235_plastic
+箭杆.009 备件3,added,dynamic arrow_40,carbon_tube,1,rc2021_c0236_carbon_tube
+箭头.009 备件3,added,detail arrow_40,silicone,1,rc2021_c0237_silicone
+箭羽.036 备件3,added,detail arrow_40,plastic,1,rc2021_c0238_plastic
+箭羽.037 备件3,added,detail arrow_40,plastic,1,rc2021_c0239_plastic
+箭羽.038 备件3,added,detail arrow_40,plastic,1,rc2021_c0240_plastic
+箭羽.039 备件3,added,detail arrow_40,plastic,1,rc2021_c0241_plastic

@@ -1,0 +1,395 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2018_c0120_painted_wood
+禁入区,01 · 场地,surface/detail,,0,
+装载区,01 · 场地,surface/detail,,0,
+手动起点,01 · 场地,surface/detail,,0,
+自动起点,01 · 场地,surface/detail,,0,
+近投区,01 · 场地,surface/detail,,0,
+远投区,01 · 场地,surface/detail,,0,
+装载区.001,01 · 场地,surface/detail,,0,
+手动起点.001,01 · 场地,surface/detail,,0,
+自动起点.001,01 · 场地,surface/detail,,0,
+近投区.001,01 · 场地,surface/detail,,0,
+远投区.001,01 · 场地,surface/detail,,0,
+外场栏,03 · 围栏,extrusion,steel,2,rc2018_c0121_steel rc2018_c0122_steel
+中段围挡,03 · 围栏,convex approx,steel,1,rc2018_c0123_steel
+底边栏,03 · 围栏,convex approx,steel,1,rc2018_c0124_steel
+禁区围栏,03 · 围栏,extrusion,steel,7,rc2018_c0125_steel rc2018_c0126_steel rc2018_c0127_steel rc2018_c0128_steel rc2018_c0129_steel rc2018_c0130_steel rc2018_c0131_steel
+外场栏.001,03 · 围栏,extrusion,steel,2,rc2018_c0132_steel rc2018_c0133_steel
+中段围挡.001,03 · 围栏,convex approx,steel,1,rc2018_c0134_steel
+底边栏.001,03 · 围栏,convex approx,steel,1,rc2018_c0135_steel
+禁区围栏.001,03 · 围栏,extrusion,steel,7,rc2018_c0136_steel rc2018_c0137_steel rc2018_c0138_steel rc2018_c0139_steel rc2018_c0140_steel rc2018_c0141_steel rc2018_c0142_steel
+投掷区边界,02 · 标线,graphic/detail,,0,
+投掷区分界,02 · 标线,graphic/detail,,0,
+引导线,02 · 标线,graphic/detail,,0,
+起点线,02 · 标线,graphic/detail,,0,
+通道,02 · 标线,graphic/detail,,0,
+投掷横线,02 · 标线,graphic/detail,,0,
+定位短线,02 · 标线,graphic/detail,,0,
+纵分区,02 · 标线,graphic/detail,,0,
+定位短线.001,02 · 标线,graphic/detail,,0,
+投掷横线.001,02 · 标线,graphic/detail,,0,
+定位短线.002,02 · 标线,graphic/detail,,0,
+纵分区.001,02 · 标线,graphic/detail,,0,
+定位短线.003,02 · 标线,graphic/detail,,0,
+纵分区.002,02 · 标线,graphic/detail,,0,
+定位短线.004,02 · 标线,graphic/detail,,0,
+纵分区.003,02 · 标线,graphic/detail,,0,
+定位短线.005,02 · 标线,graphic/detail,,0,
+投掷区边界.001,02 · 标线,graphic/detail,,0,
+投掷区分界.001,02 · 标线,graphic/detail,,0,
+引导线.001,02 · 标线,graphic/detail,,0,
+起点线.001,02 · 标线,graphic/detail,,0,
+通道.001,02 · 标线,graphic/detail,,0,
+投掷横线.002,02 · 标线,graphic/detail,,0,
+定位短线.006,02 · 标线,graphic/detail,,0,
+纵分区.004,02 · 标线,graphic/detail,,0,
+定位短线.007,02 · 标线,graphic/detail,,0,
+投掷横线.003,02 · 标线,graphic/detail,,0,
+定位短线.008,02 · 标线,graphic/detail,,0,
+纵分区.005,02 · 标线,graphic/detail,,0,
+定位短线.009,02 · 标线,graphic/detail,,0,
+纵分区.006,02 · 标线,graphic/detail,,0,
+定位短线.010,02 · 标线,graphic/detail,,0,
+纵分区.007,02 · 标线,graphic/detail,,0,
+定位短线.011,02 · 标线,graphic/detail,,0,
+杯底座,04 · 设施,round post,painted_wood,1,rc2018_c0143_painted_wood
+杯柱,04 · 设施,round post,painted_wood,1,rc2018_c0144_painted_wood
+金杯盘,04 · 设施,extrusion,painted_wood,1,rc2018_c0145_painted_wood
+杯心,04 · 设施,surface/detail,,0,
+杯壁,04 · 设施,annulus,painted_wood,32,rc2018_c0146_painted_wood rc2018_c0147_painted_wood rc2018_c0148_painted_wood rc2018_c0149_painted_wood rc2018_c0150_painted_wood rc2018_c0151_painted_wood rc2018_c0152_painted_wood rc2018_c0153_painted_wood rc2018_c0154_painted_wood rc2018_c0155_painted_wood rc2018_c0156_painted_wood rc2018_c0157_painted_wood rc2018_c0158_painted_wood rc2018_c0159_painted_wood rc2018_c0160_painted_wood rc2018_c0161_painted_wood rc2018_c0162_painted_wood rc2018_c0163_painted_wood rc2018_c0164_painted_wood rc2018_c0165_painted_wood rc2018_c0166_painted_wood rc2018_c0167_painted_wood rc2018_c0168_painted_wood rc2018_c0169_painted_wood rc2018_c0170_painted_wood rc2018_c0171_painted_wood rc2018_c0172_painted_wood rc2018_c0173_painted_wood rc2018_c0174_painted_wood rc2018_c0175_painted_wood rc2018_c0176_painted_wood rc2018_c0177_painted_wood
+杯底肋,04 · 设施,convex approx,painted_wood,1,rc2018_c0178_painted_wood
+杯底肋.001,04 · 设施,convex approx,painted_wood,1,rc2018_c0179_painted_wood
+杯底肋.002,04 · 设施,convex approx,painted_wood,1,rc2018_c0180_painted_wood
+杯底肋.003,04 · 设施,convex approx,painted_wood,1,rc2018_c0181_painted_wood
+杯底座.001,04 · 设施,round post,painted_wood,1,rc2018_c0182_painted_wood
+杯柱.001,04 · 设施,round post,painted_wood,1,rc2018_c0183_painted_wood
+金杯盘.001,04 · 设施,extrusion,painted_wood,1,rc2018_c0184_painted_wood
+杯心.001,04 · 设施,surface/detail,,0,
+杯壁.001,04 · 设施,annulus,painted_wood,32,rc2018_c0185_painted_wood rc2018_c0186_painted_wood rc2018_c0187_painted_wood rc2018_c0188_painted_wood rc2018_c0189_painted_wood rc2018_c0190_painted_wood rc2018_c0191_painted_wood rc2018_c0192_painted_wood rc2018_c0193_painted_wood rc2018_c0194_painted_wood rc2018_c0195_painted_wood rc2018_c0196_painted_wood rc2018_c0197_painted_wood rc2018_c0198_painted_wood rc2018_c0199_painted_wood rc2018_c0200_painted_wood rc2018_c0201_painted_wood rc2018_c0202_painted_wood rc2018_c0203_painted_wood rc2018_c0204_painted_wood rc2018_c0205_painted_wood rc2018_c0206_painted_wood rc2018_c0207_painted_wood rc2018_c0208_painted_wood rc2018_c0209_painted_wood rc2018_c0210_painted_wood rc2018_c0211_painted_wood rc2018_c0212_painted_wood rc2018_c0213_painted_wood rc2018_c0214_painted_wood rc2018_c0215_painted_wood rc2018_c0216_painted_wood
+杯底肋.004,04 · 设施,convex approx,painted_wood,1,rc2018_c0217_painted_wood
+杯底肋.005,04 · 设施,convex approx,painted_wood,1,rc2018_c0218_painted_wood
+杯底肋.006,04 · 设施,convex approx,painted_wood,1,rc2018_c0219_painted_wood
+杯底肋.007,04 · 设施,convex approx,painted_wood,1,rc2018_c0220_painted_wood
+架腿,05 · 道具,round post,painted_wood,1,rc2018_c0221_painted_wood
+架腿.001,05 · 道具,round post,painted_wood,1,rc2018_c0222_painted_wood
+架梁,05 · 道具,round post,painted_wood,1,rc2018_c0223_painted_wood
+架腿.002,05 · 道具,round post,painted_wood,1,rc2018_c0224_painted_wood
+架腿.003,05 · 道具,round post,painted_wood,1,rc2018_c0225_painted_wood
+架梁.001,05 · 道具,round post,painted_wood,1,rc2018_c0226_painted_wood
+架梁.002,05 · 道具,round post,painted_wood,1,rc2018_c0227_painted_wood
+架梁.003,05 · 道具,round post,painted_wood,1,rc2018_c0228_painted_wood
+球托,05 · 道具,round post,painted_wood,1,rc2018_c0229_painted_wood
+球托.001,05 · 道具,round post,painted_wood,1,rc2018_c0230_painted_wood
+绣球球体,05 · 道具,dynamic embroidered_01,rubber,1,rc2018_c0000_rubber
+缨穗,05 · 道具,detail embroidered_01_cord0,,0,
+缨穗.001,05 · 道具,detail embroidered_01_cord0,,0,
+缨穗.002,05 · 道具,detail embroidered_01_cord0,,0,
+缨穗.003,05 · 道具,detail embroidered_01_cord0,,0,
+缨穗.004,05 · 道具,detail embroidered_01_cord0,,0,
+球绳,05 · 道具,ball embroidered_01_cord0,carpet,1,rc2018_c0001_carpet
+绣球球体.001,05 · 道具,dynamic embroidered_02,rubber,1,rc2018_c0004_rubber
+缨穗.005,05 · 道具,detail embroidered_02_cord0,,0,
+缨穗.006,05 · 道具,detail embroidered_02_cord0,,0,
+缨穗.007,05 · 道具,detail embroidered_02_cord0,,0,
+缨穗.008,05 · 道具,detail embroidered_02_cord0,,0,
+缨穗.009,05 · 道具,detail embroidered_02_cord0,,0,
+球绳.001,05 · 道具,ball embroidered_02_cord0,carpet,1,rc2018_c0005_carpet
+绣球球体.002,05 · 道具,dynamic embroidered_03,rubber,1,rc2018_c0008_rubber
+缨穗.010,05 · 道具,detail embroidered_03_cord0,,0,
+缨穗.011,05 · 道具,detail embroidered_03_cord0,,0,
+缨穗.012,05 · 道具,detail embroidered_03_cord0,,0,
+缨穗.013,05 · 道具,detail embroidered_03_cord0,,0,
+缨穗.014,05 · 道具,detail embroidered_03_cord0,,0,
+球绳.002,05 · 道具,ball embroidered_03_cord0,carpet,1,rc2018_c0009_carpet
+绣球球体.003,05 · 道具,dynamic embroidered_04,rubber,1,rc2018_c0012_rubber
+缨穗.015,05 · 道具,detail embroidered_04_cord0,,0,
+缨穗.016,05 · 道具,detail embroidered_04_cord0,,0,
+缨穗.017,05 · 道具,detail embroidered_04_cord0,,0,
+缨穗.018,05 · 道具,detail embroidered_04_cord0,,0,
+缨穗.019,05 · 道具,detail embroidered_04_cord0,,0,
+球绳.003,05 · 道具,ball embroidered_04_cord0,carpet,1,rc2018_c0013_carpet
+绣球球体.004,05 · 道具,dynamic embroidered_05,rubber,1,rc2018_c0016_rubber
+缨穗.020,05 · 道具,detail embroidered_05_cord0,,0,
+缨穗.021,05 · 道具,detail embroidered_05_cord0,,0,
+缨穗.022,05 · 道具,detail embroidered_05_cord0,,0,
+缨穗.023,05 · 道具,detail embroidered_05_cord0,,0,
+缨穗.024,05 · 道具,detail embroidered_05_cord0,,0,
+球绳.004,05 · 道具,ball embroidered_05_cord0,carpet,1,rc2018_c0017_carpet
+球托.002,05 · 道具,round post,painted_wood,1,rc2018_c0231_painted_wood
+球托.003,05 · 道具,round post,painted_wood,1,rc2018_c0232_painted_wood
+绣球球体.005,05 · 道具,dynamic embroidered_06,rubber,1,rc2018_c0020_rubber
+缨穗.025,05 · 道具,detail embroidered_06_cord0,,0,
+缨穗.026,05 · 道具,detail embroidered_06_cord0,,0,
+缨穗.027,05 · 道具,detail embroidered_06_cord0,,0,
+缨穗.028,05 · 道具,detail embroidered_06_cord0,,0,
+缨穗.029,05 · 道具,detail embroidered_06_cord0,,0,
+球绳.005,05 · 道具,ball embroidered_06_cord0,carpet,1,rc2018_c0021_carpet
+绣球球体.006,05 · 道具,dynamic embroidered_07,rubber,1,rc2018_c0024_rubber
+缨穗.030,05 · 道具,detail embroidered_07_cord0,,0,
+缨穗.031,05 · 道具,detail embroidered_07_cord0,,0,
+缨穗.032,05 · 道具,detail embroidered_07_cord0,,0,
+缨穗.033,05 · 道具,detail embroidered_07_cord0,,0,
+缨穗.034,05 · 道具,detail embroidered_07_cord0,,0,
+球绳.006,05 · 道具,ball embroidered_07_cord0,carpet,1,rc2018_c0025_carpet
+绣球球体.007,05 · 道具,dynamic embroidered_08,rubber,1,rc2018_c0028_rubber
+缨穗.035,05 · 道具,detail embroidered_08_cord0,,0,
+缨穗.036,05 · 道具,detail embroidered_08_cord0,,0,
+缨穗.037,05 · 道具,detail embroidered_08_cord0,,0,
+缨穗.038,05 · 道具,detail embroidered_08_cord0,,0,
+缨穗.039,05 · 道具,detail embroidered_08_cord0,,0,
+球绳.007,05 · 道具,ball embroidered_08_cord0,carpet,1,rc2018_c0029_carpet
+绣球球体.008,05 · 道具,dynamic embroidered_09,rubber,1,rc2018_c0032_rubber
+缨穗.040,05 · 道具,detail embroidered_09_cord0,,0,
+缨穗.041,05 · 道具,detail embroidered_09_cord0,,0,
+缨穗.042,05 · 道具,detail embroidered_09_cord0,,0,
+缨穗.043,05 · 道具,detail embroidered_09_cord0,,0,
+缨穗.044,05 · 道具,detail embroidered_09_cord0,,0,
+球绳.008,05 · 道具,ball embroidered_09_cord0,carpet,1,rc2018_c0033_carpet
+绣球球体.009,05 · 道具,dynamic embroidered_10,rubber,1,rc2018_c0036_rubber
+缨穗.045,05 · 道具,detail embroidered_10_cord0,,0,
+缨穗.046,05 · 道具,detail embroidered_10_cord0,,0,
+缨穗.047,05 · 道具,detail embroidered_10_cord0,,0,
+缨穗.048,05 · 道具,detail embroidered_10_cord0,,0,
+缨穗.049,05 · 道具,detail embroidered_10_cord0,,0,
+球绳.009,05 · 道具,ball embroidered_10_cord0,carpet,1,rc2018_c0037_carpet
+球托.004,05 · 道具,round post,painted_wood,1,rc2018_c0233_painted_wood
+球托.005,05 · 道具,round post,painted_wood,1,rc2018_c0234_painted_wood
+绣球球体.010,05 · 道具,dynamic embroidered_11,rubber,1,rc2018_c0040_rubber
+缨穗.050,05 · 道具,detail embroidered_11_cord0,,0,
+缨穗.051,05 · 道具,detail embroidered_11_cord0,,0,
+缨穗.052,05 · 道具,detail embroidered_11_cord0,,0,
+缨穗.053,05 · 道具,detail embroidered_11_cord0,,0,
+缨穗.054,05 · 道具,detail embroidered_11_cord0,,0,
+球绳.010,05 · 道具,ball embroidered_11_cord0,carpet,1,rc2018_c0041_carpet
+绣球球体.011,05 · 道具,dynamic embroidered_12,rubber,1,rc2018_c0044_rubber
+缨穗.055,05 · 道具,detail embroidered_12_cord0,,0,
+缨穗.056,05 · 道具,detail embroidered_12_cord0,,0,
+缨穗.057,05 · 道具,detail embroidered_12_cord0,,0,
+缨穗.058,05 · 道具,detail embroidered_12_cord0,,0,
+缨穗.059,05 · 道具,detail embroidered_12_cord0,,0,
+球绳.011,05 · 道具,ball embroidered_12_cord0,carpet,1,rc2018_c0045_carpet
+绣球球体.012,05 · 道具,dynamic embroidered_13,rubber,1,rc2018_c0048_rubber
+缨穗.060,05 · 道具,detail embroidered_13_cord0,,0,
+缨穗.061,05 · 道具,detail embroidered_13_cord0,,0,
+缨穗.062,05 · 道具,detail embroidered_13_cord0,,0,
+缨穗.063,05 · 道具,detail embroidered_13_cord0,,0,
+缨穗.064,05 · 道具,detail embroidered_13_cord0,,0,
+球绳.012,05 · 道具,ball embroidered_13_cord0,carpet,1,rc2018_c0049_carpet
+绣球球体.013,05 · 道具,dynamic embroidered_14,rubber,1,rc2018_c0052_rubber
+缨穗.065,05 · 道具,detail embroidered_14_cord0,,0,
+缨穗.066,05 · 道具,detail embroidered_14_cord0,,0,
+缨穗.067,05 · 道具,detail embroidered_14_cord0,,0,
+缨穗.068,05 · 道具,detail embroidered_14_cord0,,0,
+缨穗.069,05 · 道具,detail embroidered_14_cord0,,0,
+球绳.013,05 · 道具,ball embroidered_14_cord0,carpet,1,rc2018_c0053_carpet
+绣球球体.014,05 · 道具,dynamic embroidered_15,rubber,1,rc2018_c0056_rubber
+缨穗.070,05 · 道具,detail embroidered_15_cord0,,0,
+缨穗.071,05 · 道具,detail embroidered_15_cord0,,0,
+缨穗.072,05 · 道具,detail embroidered_15_cord0,,0,
+缨穗.073,05 · 道具,detail embroidered_15_cord0,,0,
+缨穗.074,05 · 道具,detail embroidered_15_cord0,,0,
+球绳.014,05 · 道具,ball embroidered_15_cord0,carpet,1,rc2018_c0057_carpet
+架腿.004,05 · 道具,round post,painted_wood,1,rc2018_c0235_painted_wood
+架腿.005,05 · 道具,round post,painted_wood,1,rc2018_c0236_painted_wood
+架梁.004,05 · 道具,round post,painted_wood,1,rc2018_c0237_painted_wood
+架腿.006,05 · 道具,round post,painted_wood,1,rc2018_c0238_painted_wood
+架腿.007,05 · 道具,round post,painted_wood,1,rc2018_c0239_painted_wood
+架梁.005,05 · 道具,round post,painted_wood,1,rc2018_c0240_painted_wood
+架梁.006,05 · 道具,round post,painted_wood,1,rc2018_c0241_painted_wood
+架梁.007,05 · 道具,round post,painted_wood,1,rc2018_c0242_painted_wood
+球托.006,05 · 道具,round post,painted_wood,1,rc2018_c0243_painted_wood
+球托.007,05 · 道具,round post,painted_wood,1,rc2018_c0244_painted_wood
+绣球球体.015,05 · 道具,dynamic embroidered_16,rubber,1,rc2018_c0060_rubber
+缨穗.075,05 · 道具,detail embroidered_16_cord0,,0,
+缨穗.076,05 · 道具,detail embroidered_16_cord0,,0,
+缨穗.077,05 · 道具,detail embroidered_16_cord0,,0,
+缨穗.078,05 · 道具,detail embroidered_16_cord0,,0,
+缨穗.079,05 · 道具,detail embroidered_16_cord0,,0,
+球绳.015,05 · 道具,ball embroidered_16_cord0,carpet,1,rc2018_c0061_carpet
+绣球球体.016,05 · 道具,dynamic embroidered_17,rubber,1,rc2018_c0064_rubber
+缨穗.080,05 · 道具,detail embroidered_17_cord0,,0,
+缨穗.081,05 · 道具,detail embroidered_17_cord0,,0,
+缨穗.082,05 · 道具,detail embroidered_17_cord0,,0,
+缨穗.083,05 · 道具,detail embroidered_17_cord0,,0,
+缨穗.084,05 · 道具,detail embroidered_17_cord0,,0,
+球绳.016,05 · 道具,ball embroidered_17_cord0,carpet,1,rc2018_c0065_carpet
+绣球球体.017,05 · 道具,dynamic embroidered_18,rubber,1,rc2018_c0068_rubber
+缨穗.085,05 · 道具,detail embroidered_18_cord0,,0,
+缨穗.086,05 · 道具,detail embroidered_18_cord0,,0,
+缨穗.087,05 · 道具,detail embroidered_18_cord0,,0,
+缨穗.088,05 · 道具,detail embroidered_18_cord0,,0,
+缨穗.089,05 · 道具,detail embroidered_18_cord0,,0,
+球绳.017,05 · 道具,ball embroidered_18_cord0,carpet,1,rc2018_c0069_carpet
+绣球球体.018,05 · 道具,dynamic embroidered_19,rubber,1,rc2018_c0072_rubber
+缨穗.090,05 · 道具,detail embroidered_19_cord0,,0,
+缨穗.091,05 · 道具,detail embroidered_19_cord0,,0,
+缨穗.092,05 · 道具,detail embroidered_19_cord0,,0,
+缨穗.093,05 · 道具,detail embroidered_19_cord0,,0,
+缨穗.094,05 · 道具,detail embroidered_19_cord0,,0,
+球绳.018,05 · 道具,ball embroidered_19_cord0,carpet,1,rc2018_c0073_carpet
+绣球球体.019,05 · 道具,dynamic embroidered_20,rubber,1,rc2018_c0076_rubber
+缨穗.095,05 · 道具,detail embroidered_20_cord0,,0,
+缨穗.096,05 · 道具,detail embroidered_20_cord0,,0,
+缨穗.097,05 · 道具,detail embroidered_20_cord0,,0,
+缨穗.098,05 · 道具,detail embroidered_20_cord0,,0,
+缨穗.099,05 · 道具,detail embroidered_20_cord0,,0,
+球绳.019,05 · 道具,ball embroidered_20_cord0,carpet,1,rc2018_c0077_carpet
+球托.008,05 · 道具,round post,painted_wood,1,rc2018_c0245_painted_wood
+球托.009,05 · 道具,round post,painted_wood,1,rc2018_c0246_painted_wood
+绣球球体.020,05 · 道具,dynamic embroidered_21,rubber,1,rc2018_c0080_rubber
+缨穗.100,05 · 道具,detail embroidered_21_cord0,,0,
+缨穗.101,05 · 道具,detail embroidered_21_cord0,,0,
+缨穗.102,05 · 道具,detail embroidered_21_cord0,,0,
+缨穗.103,05 · 道具,detail embroidered_21_cord0,,0,
+缨穗.104,05 · 道具,detail embroidered_21_cord0,,0,
+球绳.020,05 · 道具,ball embroidered_21_cord0,carpet,1,rc2018_c0081_carpet
+绣球球体.021,05 · 道具,dynamic embroidered_22,rubber,1,rc2018_c0084_rubber
+缨穗.105,05 · 道具,detail embroidered_22_cord0,,0,
+缨穗.106,05 · 道具,detail embroidered_22_cord0,,0,
+缨穗.107,05 · 道具,detail embroidered_22_cord0,,0,
+缨穗.108,05 · 道具,detail embroidered_22_cord0,,0,
+缨穗.109,05 · 道具,detail embroidered_22_cord0,,0,
+球绳.021,05 · 道具,ball embroidered_22_cord0,carpet,1,rc2018_c0085_carpet
+绣球球体.022,05 · 道具,dynamic embroidered_23,rubber,1,rc2018_c0088_rubber
+缨穗.110,05 · 道具,detail embroidered_23_cord0,,0,
+缨穗.111,05 · 道具,detail embroidered_23_cord0,,0,
+缨穗.112,05 · 道具,detail embroidered_23_cord0,,0,
+缨穗.113,05 · 道具,detail embroidered_23_cord0,,0,
+缨穗.114,05 · 道具,detail embroidered_23_cord0,,0,
+球绳.022,05 · 道具,ball embroidered_23_cord0,carpet,1,rc2018_c0089_carpet
+绣球球体.023,05 · 道具,dynamic embroidered_24,rubber,1,rc2018_c0092_rubber
+缨穗.115,05 · 道具,detail embroidered_24_cord0,,0,
+缨穗.116,05 · 道具,detail embroidered_24_cord0,,0,
+缨穗.117,05 · 道具,detail embroidered_24_cord0,,0,
+缨穗.118,05 · 道具,detail embroidered_24_cord0,,0,
+缨穗.119,05 · 道具,detail embroidered_24_cord0,,0,
+球绳.023,05 · 道具,ball embroidered_24_cord0,carpet,1,rc2018_c0093_carpet
+绣球球体.024,05 · 道具,dynamic embroidered_25,rubber,1,rc2018_c0096_rubber
+缨穗.120,05 · 道具,detail embroidered_25_cord0,,0,
+缨穗.121,05 · 道具,detail embroidered_25_cord0,,0,
+缨穗.122,05 · 道具,detail embroidered_25_cord0,,0,
+缨穗.123,05 · 道具,detail embroidered_25_cord0,,0,
+缨穗.124,05 · 道具,detail embroidered_25_cord0,,0,
+球绳.024,05 · 道具,ball embroidered_25_cord0,carpet,1,rc2018_c0097_carpet
+球托.010,05 · 道具,round post,painted_wood,1,rc2018_c0247_painted_wood
+球托.011,05 · 道具,round post,painted_wood,1,rc2018_c0248_painted_wood
+绣球球体.025,05 · 道具,dynamic embroidered_26,rubber,1,rc2018_c0100_rubber
+缨穗.125,05 · 道具,detail embroidered_26_cord0,,0,
+缨穗.126,05 · 道具,detail embroidered_26_cord0,,0,
+缨穗.127,05 · 道具,detail embroidered_26_cord0,,0,
+缨穗.128,05 · 道具,detail embroidered_26_cord0,,0,
+缨穗.129,05 · 道具,detail embroidered_26_cord0,,0,
+球绳.025,05 · 道具,ball embroidered_26_cord0,carpet,1,rc2018_c0101_carpet
+绣球球体.026,05 · 道具,dynamic embroidered_27,rubber,1,rc2018_c0104_rubber
+缨穗.130,05 · 道具,detail embroidered_27_cord0,,0,
+缨穗.131,05 · 道具,detail embroidered_27_cord0,,0,
+缨穗.132,05 · 道具,detail embroidered_27_cord0,,0,
+缨穗.133,05 · 道具,detail embroidered_27_cord0,,0,
+缨穗.134,05 · 道具,detail embroidered_27_cord0,,0,
+球绳.026,05 · 道具,ball embroidered_27_cord0,carpet,1,rc2018_c0105_carpet
+绣球球体.027,05 · 道具,dynamic embroidered_28,rubber,1,rc2018_c0108_rubber
+缨穗.135,05 · 道具,detail embroidered_28_cord0,,0,
+缨穗.136,05 · 道具,detail embroidered_28_cord0,,0,
+缨穗.137,05 · 道具,detail embroidered_28_cord0,,0,
+缨穗.138,05 · 道具,detail embroidered_28_cord0,,0,
+缨穗.139,05 · 道具,detail embroidered_28_cord0,,0,
+球绳.027,05 · 道具,ball embroidered_28_cord0,carpet,1,rc2018_c0109_carpet
+绣球球体.028,05 · 道具,dynamic embroidered_29,rubber,1,rc2018_c0112_rubber
+缨穗.140,05 · 道具,detail embroidered_29_cord0,,0,
+缨穗.141,05 · 道具,detail embroidered_29_cord0,,0,
+缨穗.142,05 · 道具,detail embroidered_29_cord0,,0,
+缨穗.143,05 · 道具,detail embroidered_29_cord0,,0,
+缨穗.144,05 · 道具,detail embroidered_29_cord0,,0,
+球绳.028,05 · 道具,ball embroidered_29_cord0,carpet,1,rc2018_c0113_carpet
+绣球球体.029,05 · 道具,dynamic embroidered_30,rubber,1,rc2018_c0116_rubber
+缨穗.145,05 · 道具,detail embroidered_30_cord0,,0,
+缨穗.146,05 · 道具,detail embroidered_30_cord0,,0,
+缨穗.147,05 · 道具,detail embroidered_30_cord0,,0,
+缨穗.148,05 · 道具,detail embroidered_30_cord0,,0,
+缨穗.149,05 · 道具,detail embroidered_30_cord0,,0,
+球绳.029,05 · 道具,ball embroidered_30_cord0,carpet,1,rc2018_c0117_carpet
+圆环底座,06 · 彩环,round post,steel,1,rc2018_c0249_steel
+加强套,06 · 彩环,round post,steel,1,rc2018_c0250_steel
+环柱,06 · 彩环,round post,steel,1,rc2018_c0251_steel
+绣球圈,06 · 彩环,oriented hoop,steel,32,rc2018_c0252_steel rc2018_c0253_steel rc2018_c0254_steel rc2018_c0255_steel rc2018_c0256_steel rc2018_c0257_steel rc2018_c0258_steel rc2018_c0259_steel rc2018_c0260_steel rc2018_c0261_steel rc2018_c0262_steel rc2018_c0263_steel rc2018_c0264_steel rc2018_c0265_steel rc2018_c0266_steel rc2018_c0267_steel rc2018_c0268_steel rc2018_c0269_steel rc2018_c0270_steel rc2018_c0271_steel rc2018_c0272_steel rc2018_c0273_steel rc2018_c0274_steel rc2018_c0275_steel rc2018_c0276_steel rc2018_c0277_steel rc2018_c0278_steel rc2018_c0279_steel rc2018_c0280_steel rc2018_c0281_steel rc2018_c0282_steel rc2018_c0283_steel
+绣球圈.001,06 · 彩环,oriented hoop,steel,32,rc2018_c0284_steel rc2018_c0285_steel rc2018_c0286_steel rc2018_c0287_steel rc2018_c0288_steel rc2018_c0289_steel rc2018_c0290_steel rc2018_c0291_steel rc2018_c0292_steel rc2018_c0293_steel rc2018_c0294_steel rc2018_c0295_steel rc2018_c0296_steel rc2018_c0297_steel rc2018_c0298_steel rc2018_c0299_steel rc2018_c0300_steel rc2018_c0301_steel rc2018_c0302_steel rc2018_c0303_steel rc2018_c0304_steel rc2018_c0305_steel rc2018_c0306_steel rc2018_c0307_steel rc2018_c0308_steel rc2018_c0309_steel rc2018_c0310_steel rc2018_c0311_steel rc2018_c0312_steel rc2018_c0313_steel rc2018_c0314_steel rc2018_c0315_steel
+环连接件,06 · 彩环,round post,steel,1,rc2018_c0316_steel
+环连接件.001,06 · 彩环,round post,steel,1,rc2018_c0317_steel
+环连接件.002,06 · 彩环,round post,steel,1,rc2018_c0318_steel
+圆环底座.001,06 · 彩环,round post,steel,1,rc2018_c0319_steel
+加强套.001,06 · 彩环,round post,steel,1,rc2018_c0320_steel
+环柱.001,06 · 彩环,round post,steel,1,rc2018_c0321_steel
+绣球圈.002,06 · 彩环,oriented hoop,steel,32,rc2018_c0322_steel rc2018_c0323_steel rc2018_c0324_steel rc2018_c0325_steel rc2018_c0326_steel rc2018_c0327_steel rc2018_c0328_steel rc2018_c0329_steel rc2018_c0330_steel rc2018_c0331_steel rc2018_c0332_steel rc2018_c0333_steel rc2018_c0334_steel rc2018_c0335_steel rc2018_c0336_steel rc2018_c0337_steel rc2018_c0338_steel rc2018_c0339_steel rc2018_c0340_steel rc2018_c0341_steel rc2018_c0342_steel rc2018_c0343_steel rc2018_c0344_steel rc2018_c0345_steel rc2018_c0346_steel rc2018_c0347_steel rc2018_c0348_steel rc2018_c0349_steel rc2018_c0350_steel rc2018_c0351_steel rc2018_c0352_steel rc2018_c0353_steel
+绣球圈.003,06 · 彩环,oriented hoop,steel,32,rc2018_c0354_steel rc2018_c0355_steel rc2018_c0356_steel rc2018_c0357_steel rc2018_c0358_steel rc2018_c0359_steel rc2018_c0360_steel rc2018_c0361_steel rc2018_c0362_steel rc2018_c0363_steel rc2018_c0364_steel rc2018_c0365_steel rc2018_c0366_steel rc2018_c0367_steel rc2018_c0368_steel rc2018_c0369_steel rc2018_c0370_steel rc2018_c0371_steel rc2018_c0372_steel rc2018_c0373_steel rc2018_c0374_steel rc2018_c0375_steel rc2018_c0376_steel rc2018_c0377_steel rc2018_c0378_steel rc2018_c0379_steel rc2018_c0380_steel rc2018_c0381_steel rc2018_c0382_steel rc2018_c0383_steel rc2018_c0384_steel rc2018_c0385_steel
+环连接件.003,06 · 彩环,round post,steel,1,rc2018_c0386_steel
+环连接件.004,06 · 彩环,round post,steel,1,rc2018_c0387_steel
+环连接件.005,06 · 彩环,round post,steel,1,rc2018_c0388_steel
+圆环底座.002,06 · 彩环,round post,steel,1,rc2018_c0389_steel
+加强套.002,06 · 彩环,round post,steel,1,rc2018_c0390_steel
+环柱.002,06 · 彩环,round post,steel,1,rc2018_c0391_steel
+绣球圈.004,06 · 彩环,oriented hoop,steel,32,rc2018_c0392_steel rc2018_c0393_steel rc2018_c0394_steel rc2018_c0395_steel rc2018_c0396_steel rc2018_c0397_steel rc2018_c0398_steel rc2018_c0399_steel rc2018_c0400_steel rc2018_c0401_steel rc2018_c0402_steel rc2018_c0403_steel rc2018_c0404_steel rc2018_c0405_steel rc2018_c0406_steel rc2018_c0407_steel rc2018_c0408_steel rc2018_c0409_steel rc2018_c0410_steel rc2018_c0411_steel rc2018_c0412_steel rc2018_c0413_steel rc2018_c0414_steel rc2018_c0415_steel rc2018_c0416_steel rc2018_c0417_steel rc2018_c0418_steel rc2018_c0419_steel rc2018_c0420_steel rc2018_c0421_steel rc2018_c0422_steel rc2018_c0423_steel
+绣球圈.005,06 · 彩环,oriented hoop,steel,32,rc2018_c0424_steel rc2018_c0425_steel rc2018_c0426_steel rc2018_c0427_steel rc2018_c0428_steel rc2018_c0429_steel rc2018_c0430_steel rc2018_c0431_steel rc2018_c0432_steel rc2018_c0433_steel rc2018_c0434_steel rc2018_c0435_steel rc2018_c0436_steel rc2018_c0437_steel rc2018_c0438_steel rc2018_c0439_steel rc2018_c0440_steel rc2018_c0441_steel rc2018_c0442_steel rc2018_c0443_steel rc2018_c0444_steel rc2018_c0445_steel rc2018_c0446_steel rc2018_c0447_steel rc2018_c0448_steel rc2018_c0449_steel rc2018_c0450_steel rc2018_c0451_steel rc2018_c0452_steel rc2018_c0453_steel rc2018_c0454_steel rc2018_c0455_steel
+环连接件.006,06 · 彩环,round post,steel,1,rc2018_c0456_steel
+环连接件.007,06 · 彩环,round post,steel,1,rc2018_c0457_steel
+环连接件.008,06 · 彩环,round post,steel,1,rc2018_c0458_steel
+embroidered_01_link1,added,ball embroidered_01_cord1,carpet,1,rc2018_c0002_carpet
+embroidered_01_link2,added,ball embroidered_01_cord2,carpet,1,rc2018_c0003_carpet
+embroidered_02_link1,added,ball embroidered_02_cord1,carpet,1,rc2018_c0006_carpet
+embroidered_02_link2,added,ball embroidered_02_cord2,carpet,1,rc2018_c0007_carpet
+embroidered_03_link1,added,ball embroidered_03_cord1,carpet,1,rc2018_c0010_carpet
+embroidered_03_link2,added,ball embroidered_03_cord2,carpet,1,rc2018_c0011_carpet
+embroidered_04_link1,added,ball embroidered_04_cord1,carpet,1,rc2018_c0014_carpet
+embroidered_04_link2,added,ball embroidered_04_cord2,carpet,1,rc2018_c0015_carpet
+embroidered_05_link1,added,ball embroidered_05_cord1,carpet,1,rc2018_c0018_carpet
+embroidered_05_link2,added,ball embroidered_05_cord2,carpet,1,rc2018_c0019_carpet
+embroidered_06_link1,added,ball embroidered_06_cord1,carpet,1,rc2018_c0022_carpet
+embroidered_06_link2,added,ball embroidered_06_cord2,carpet,1,rc2018_c0023_carpet
+embroidered_07_link1,added,ball embroidered_07_cord1,carpet,1,rc2018_c0026_carpet
+embroidered_07_link2,added,ball embroidered_07_cord2,carpet,1,rc2018_c0027_carpet
+embroidered_08_link1,added,ball embroidered_08_cord1,carpet,1,rc2018_c0030_carpet
+embroidered_08_link2,added,ball embroidered_08_cord2,carpet,1,rc2018_c0031_carpet
+embroidered_09_link1,added,ball embroidered_09_cord1,carpet,1,rc2018_c0034_carpet
+embroidered_09_link2,added,ball embroidered_09_cord2,carpet,1,rc2018_c0035_carpet
+embroidered_10_link1,added,ball embroidered_10_cord1,carpet,1,rc2018_c0038_carpet
+embroidered_10_link2,added,ball embroidered_10_cord2,carpet,1,rc2018_c0039_carpet
+embroidered_11_link1,added,ball embroidered_11_cord1,carpet,1,rc2018_c0042_carpet
+embroidered_11_link2,added,ball embroidered_11_cord2,carpet,1,rc2018_c0043_carpet
+embroidered_12_link1,added,ball embroidered_12_cord1,carpet,1,rc2018_c0046_carpet
+embroidered_12_link2,added,ball embroidered_12_cord2,carpet,1,rc2018_c0047_carpet
+embroidered_13_link1,added,ball embroidered_13_cord1,carpet,1,rc2018_c0050_carpet
+embroidered_13_link2,added,ball embroidered_13_cord2,carpet,1,rc2018_c0051_carpet
+embroidered_14_link1,added,ball embroidered_14_cord1,carpet,1,rc2018_c0054_carpet
+embroidered_14_link2,added,ball embroidered_14_cord2,carpet,1,rc2018_c0055_carpet
+embroidered_15_link1,added,ball embroidered_15_cord1,carpet,1,rc2018_c0058_carpet
+embroidered_15_link2,added,ball embroidered_15_cord2,carpet,1,rc2018_c0059_carpet
+embroidered_16_link1,added,ball embroidered_16_cord1,carpet,1,rc2018_c0062_carpet
+embroidered_16_link2,added,ball embroidered_16_cord2,carpet,1,rc2018_c0063_carpet
+embroidered_17_link1,added,ball embroidered_17_cord1,carpet,1,rc2018_c0066_carpet
+embroidered_17_link2,added,ball embroidered_17_cord2,carpet,1,rc2018_c0067_carpet
+embroidered_18_link1,added,ball embroidered_18_cord1,carpet,1,rc2018_c0070_carpet
+embroidered_18_link2,added,ball embroidered_18_cord2,carpet,1,rc2018_c0071_carpet
+embroidered_19_link1,added,ball embroidered_19_cord1,carpet,1,rc2018_c0074_carpet
+embroidered_19_link2,added,ball embroidered_19_cord2,carpet,1,rc2018_c0075_carpet
+embroidered_20_link1,added,ball embroidered_20_cord1,carpet,1,rc2018_c0078_carpet
+embroidered_20_link2,added,ball embroidered_20_cord2,carpet,1,rc2018_c0079_carpet
+embroidered_21_link1,added,ball embroidered_21_cord1,carpet,1,rc2018_c0082_carpet
+embroidered_21_link2,added,ball embroidered_21_cord2,carpet,1,rc2018_c0083_carpet
+embroidered_22_link1,added,ball embroidered_22_cord1,carpet,1,rc2018_c0086_carpet
+embroidered_22_link2,added,ball embroidered_22_cord2,carpet,1,rc2018_c0087_carpet
+embroidered_23_link1,added,ball embroidered_23_cord1,carpet,1,rc2018_c0090_carpet
+embroidered_23_link2,added,ball embroidered_23_cord2,carpet,1,rc2018_c0091_carpet
+embroidered_24_link1,added,ball embroidered_24_cord1,carpet,1,rc2018_c0094_carpet
+embroidered_24_link2,added,ball embroidered_24_cord2,carpet,1,rc2018_c0095_carpet
+embroidered_25_link1,added,ball embroidered_25_cord1,carpet,1,rc2018_c0098_carpet
+embroidered_25_link2,added,ball embroidered_25_cord2,carpet,1,rc2018_c0099_carpet
+embroidered_26_link1,added,ball embroidered_26_cord1,carpet,1,rc2018_c0102_carpet
+embroidered_26_link2,added,ball embroidered_26_cord2,carpet,1,rc2018_c0103_carpet
+embroidered_27_link1,added,ball embroidered_27_cord1,carpet,1,rc2018_c0106_carpet
+embroidered_27_link2,added,ball embroidered_27_cord2,carpet,1,rc2018_c0107_carpet
+embroidered_28_link1,added,ball embroidered_28_cord1,carpet,1,rc2018_c0110_carpet
+embroidered_28_link2,added,ball embroidered_28_cord2,carpet,1,rc2018_c0111_carpet
+embroidered_29_link1,added,ball embroidered_29_cord1,carpet,1,rc2018_c0114_carpet
+embroidered_29_link2,added,ball embroidered_29_cord2,carpet,1,rc2018_c0115_carpet
+embroidered_30_link1,added,ball embroidered_30_cord1,carpet,1,rc2018_c0118_carpet
+embroidered_30_link2,added,ball embroidered_30_cord2,carpet,1,rc2018_c0119_carpet

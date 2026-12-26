@@ -8,7 +8,7 @@
 
 两台机器人分工育秧、插秧和收获。比赛场地沿坡道逐级升高，末端是储存稻谷的谷仓。
 
-**[中国赛 V4](rules/zh/2024-China-Rulebook-V4.pdf)**　·　**[English rules](rules/en/2024-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2024-VTV-Field-Master-Plan.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2024/model/ROBOCON-2024.blend)
+**[中国赛 V4](rules/zh/2024-China-Rulebook-V4.pdf)**　·　**[English rules](rules/en/2024-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2024-VTV-Field-Master-Plan.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2024/model/ROBOCON-2024.blend)　·　[MuJoCo MJCF](../../mjcf/2024/)
 
 [![2024 年颗粒归仓比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

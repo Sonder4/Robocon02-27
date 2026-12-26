@@ -1,0 +1,138 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2004_c0060_painted_wood
+手动共用区,01 · 场地,surface/detail,,0,
+牛郎区,01 · 场地,surface/detail,,0,
+自动起点,01 · 场地,surface/detail,,0,
+手动起点,01 · 场地,surface/detail,,0,
+手动共用区边线,01 · 场地,graphic/detail,,0,
+自动起点.001,01 · 场地,surface/detail,,0,
+手动起点.001,01 · 场地,surface/detail,,0,
+手动共用区边线.001,01 · 场地,graphic/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2004_c0061_painted_wood rc2004_c0062_painted_wood rc2004_c0063_painted_wood rc2004_c0064_painted_wood
+牛郎区隔栏,03 · 围栏,convex approx,painted_wood,1,rc2004_c0065_painted_wood
+牛郎区隔栏.001,03 · 围栏,convex approx,painted_wood,1,rc2004_c0066_painted_wood
+牛郎区隔栏.002,03 · 围栏,convex approx,painted_wood,1,rc2004_c0067_painted_wood
+银河分隔线,02 · 标线,graphic/detail,,0,
+纵向引导线,02 · 标线,graphic/detail,,0,
+纵向引导线.001,02 · 标线,graphic/detail,,0,
+纵向引导线.002,02 · 标线,graphic/detail,,0,
+纵向引导线.003,02 · 标线,graphic/detail,,0,
+纵向引导线.004,02 · 标线,graphic/detail,,0,
+纵向引导线.005,02 · 标线,graphic/detail,,0,
+纵向引导线.006,02 · 标线,graphic/detail,,0,
+纵向引导线.007,02 · 标线,graphic/detail,,0,
+纵向引导线.008,02 · 标线,graphic/detail,,0,
+纵向引导线.009,02 · 标线,graphic/detail,,0,
+纵向引导线.010,02 · 标线,graphic/detail,,0,
+纵向引导线.011,02 · 标线,graphic/detail,,0,
+纵向引导线.012,02 · 标线,graphic/detail,,0,
+纵向引导线.013,02 · 标线,graphic/detail,,0,
+纵向引导线.014,02 · 标线,graphic/detail,,0,
+纵向引导线.015,02 · 标线,graphic/detail,,0,
+纵向引导线.016,02 · 标线,graphic/detail,,0,
+纵向引导线.017,02 · 标线,graphic/detail,,0,
+纵向引导线.018,02 · 标线,graphic/detail,,0,
+横向引导线,02 · 标线,graphic/detail,,0,
+横向引导线.001,02 · 标线,graphic/detail,,0,
+横向引导线.002,02 · 标线,graphic/detail,,0,
+横向引导线.003,02 · 标线,graphic/detail,,0,
+横向引导线.004,02 · 标线,graphic/detail,,0,
+横向引导线.005,02 · 标线,graphic/detail,,0,
+横向引导线.006,02 · 标线,graphic/detail,,0,
+横向引导线.007,02 · 标线,graphic/detail,,0,
+横向引导线.008,02 · 标线,graphic/detail,,0,
+一分箱,04 · 设施,extrusion,plastic,4,rc2004_c0068_plastic rc2004_c0069_plastic rc2004_c0070_plastic rc2004_c0071_plastic
+一分箱上口,04 · 设施,surface/detail,,0,
+桥头斜坡,04 · 设施,convex approx,painted_wood,1,rc2004_c0072_painted_wood
+坡道中心线,04 · 设施,graphic/detail,,0,
+直桥,04 · 设施,extrusion,painted_wood,1,rc2004_c0073_painted_wood
+桥上横线,04 · 设施,graphic/detail,,0,
+桥上纵线,04 · 设施,graphic/detail,,0,
+固定鹊桥,04 · 设施,extrusion,painted_wood,1,rc2004_c0074_painted_wood
+桥上横线.001,04 · 设施,graphic/detail,,0,
+桥上纵线.001,04 · 设施,graphic/detail,,0,
+固定鹊桥.001,04 · 设施,extrusion,painted_wood,1,rc2004_c0075_painted_wood
+桥上横线.002,04 · 设施,graphic/detail,,0,
+桥上纵线.002,04 · 设施,graphic/detail,,0,
+固定鹊桥.002,04 · 设施,extrusion,painted_wood,1,rc2004_c0076_painted_wood
+桥上横线.003,04 · 设施,graphic/detail,,0,
+桥上纵线.003,04 · 设施,graphic/detail,,0,
+一分箱.001,04 · 设施,extrusion,plastic,4,rc2004_c0077_plastic rc2004_c0078_plastic rc2004_c0079_plastic rc2004_c0080_plastic
+一分箱上口.001,04 · 设施,surface/detail,,0,
+桥头斜坡.001,04 · 设施,convex approx,painted_wood,1,rc2004_c0081_painted_wood
+坡道中心线.001,04 · 设施,graphic/detail,,0,
+直桥.001,04 · 设施,extrusion,painted_wood,1,rc2004_c0082_painted_wood
+桥上横线.004,04 · 设施,graphic/detail,,0,
+桥上纵线.004,04 · 设施,graphic/detail,,0,
+固定鹊桥.003,04 · 设施,extrusion,painted_wood,1,rc2004_c0083_painted_wood
+桥上横线.005,04 · 设施,graphic/detail,,0,
+桥上纵线.005,04 · 设施,graphic/detail,,0,
+固定鹊桥.004,04 · 设施,extrusion,painted_wood,1,rc2004_c0084_painted_wood
+桥上横线.006,04 · 设施,graphic/detail,,0,
+桥上纵线.006,04 · 设施,graphic/detail,,0,
+固定鹊桥.005,04 · 设施,extrusion,painted_wood,1,rc2004_c0085_painted_wood
+桥上横线.007,04 · 设施,graphic/detail,,0,
+桥上纵线.007,04 · 设施,graphic/detail,,0,
+织女台,04 · 设施,round post,painted_wood,1,rc2004_c0086_painted_wood
+二分箱,04 · 设施,annulus,plastic,32,rc2004_c0087_plastic rc2004_c0088_plastic rc2004_c0089_plastic rc2004_c0090_plastic rc2004_c0091_plastic rc2004_c0092_plastic rc2004_c0093_plastic rc2004_c0094_plastic rc2004_c0095_plastic rc2004_c0096_plastic rc2004_c0097_plastic rc2004_c0098_plastic rc2004_c0099_plastic rc2004_c0100_plastic rc2004_c0101_plastic rc2004_c0102_plastic rc2004_c0103_plastic rc2004_c0104_plastic rc2004_c0105_plastic rc2004_c0106_plastic rc2004_c0107_plastic rc2004_c0108_plastic rc2004_c0109_plastic rc2004_c0110_plastic rc2004_c0111_plastic rc2004_c0112_plastic rc2004_c0113_plastic rc2004_c0114_plastic rc2004_c0115_plastic rc2004_c0116_plastic rc2004_c0117_plastic rc2004_c0118_plastic
+二分箱上口,04 · 设施,surface/detail,,0,
+织女台立柱,04 · 设施,round post,steel,1,rc2004_c0119_steel
+织女之手,04 · 设施,round post,painted_wood,1,rc2004_c0120_painted_wood
+金礼物,05 · 道具,dynamic rc2004_gold_01,foam,1,rc2004_c0000_foam
+普通礼物,05 · 道具,dynamic rc2004_gift_01,foam,1,rc2004_c0001_foam
+普通礼物.001,05 · 道具,dynamic rc2004_gift_02,foam,1,rc2004_c0002_foam
+普通礼物.002,05 · 道具,dynamic rc2004_gift_03,foam,1,rc2004_c0003_foam
+普通礼物.003,05 · 道具,dynamic rc2004_gift_04,foam,1,rc2004_c0004_foam
+普通礼物.004,05 · 道具,dynamic rc2004_gift_05,foam,1,rc2004_c0005_foam
+普通礼物.005,05 · 道具,dynamic rc2004_gift_06,foam,1,rc2004_c0006_foam
+普通礼物.006,05 · 道具,dynamic rc2004_gift_07,foam,1,rc2004_c0007_foam
+普通礼物.007,05 · 道具,dynamic rc2004_gift_08,foam,1,rc2004_c0008_foam
+普通礼物.008,05 · 道具,dynamic rc2004_gift_09,foam,1,rc2004_c0009_foam
+普通礼物.009,05 · 道具,dynamic rc2004_gift_10,foam,1,rc2004_c0010_foam
+普通礼物.010,05 · 道具,dynamic rc2004_gift_11,foam,1,rc2004_c0011_foam
+普通礼物.011,05 · 道具,dynamic rc2004_gift_12,foam,1,rc2004_c0012_foam
+普通礼物.012,05 · 道具,dynamic rc2004_gift_13,foam,1,rc2004_c0013_foam
+普通礼物.013,05 · 道具,dynamic rc2004_gift_14,foam,1,rc2004_c0014_foam
+普通礼物.014,05 · 道具,dynamic rc2004_gift_15,foam,1,rc2004_c0015_foam
+普通礼物.015,05 · 道具,dynamic rc2004_gift_16,foam,1,rc2004_c0016_foam
+普通礼物.016,05 · 道具,dynamic rc2004_gift_17,foam,1,rc2004_c0017_foam
+普通礼物.017,05 · 道具,dynamic rc2004_gift_18,foam,1,rc2004_c0018_foam
+普通礼物.018,05 · 道具,dynamic rc2004_gift_19,foam,1,rc2004_c0019_foam
+普通礼物.019,05 · 道具,dynamic rc2004_gift_20,foam,1,rc2004_c0020_foam
+金礼物.001,05 · 道具,dynamic rc2004_gold_02,foam,1,rc2004_c0021_foam
+普通礼物.020,05 · 道具,dynamic rc2004_gift_21,foam,1,rc2004_c0022_foam
+普通礼物.021,05 · 道具,dynamic rc2004_gift_22,foam,1,rc2004_c0023_foam
+普通礼物.022,05 · 道具,dynamic rc2004_gift_23,foam,1,rc2004_c0024_foam
+普通礼物.023,05 · 道具,dynamic rc2004_gift_24,foam,1,rc2004_c0025_foam
+普通礼物.024,05 · 道具,dynamic rc2004_gift_25,foam,1,rc2004_c0026_foam
+普通礼物.025,05 · 道具,dynamic rc2004_gift_26,foam,1,rc2004_c0027_foam
+普通礼物.026,05 · 道具,dynamic rc2004_gift_27,foam,1,rc2004_c0028_foam
+普通礼物.027,05 · 道具,dynamic rc2004_gift_28,foam,1,rc2004_c0029_foam
+普通礼物.028,05 · 道具,dynamic rc2004_gift_29,foam,1,rc2004_c0030_foam
+普通礼物.029,05 · 道具,dynamic rc2004_gift_30,foam,1,rc2004_c0031_foam
+普通礼物.030,05 · 道具,dynamic rc2004_gift_31,foam,1,rc2004_c0032_foam
+普通礼物.031,05 · 道具,dynamic rc2004_gift_32,foam,1,rc2004_c0033_foam
+普通礼物.032,05 · 道具,dynamic rc2004_gift_33,foam,1,rc2004_c0034_foam
+普通礼物.033,05 · 道具,dynamic rc2004_gift_34,foam,1,rc2004_c0035_foam
+普通礼物.034,05 · 道具,dynamic rc2004_gift_35,foam,1,rc2004_c0036_foam
+普通礼物.035,05 · 道具,dynamic rc2004_gift_36,foam,1,rc2004_c0037_foam
+普通礼物.036,05 · 道具,dynamic rc2004_gift_37,foam,1,rc2004_c0038_foam
+普通礼物.037,05 · 道具,dynamic rc2004_gift_38,foam,1,rc2004_c0039_foam
+普通礼物.038,05 · 道具,dynamic rc2004_gift_39,foam,1,rc2004_c0040_foam
+普通礼物.039,05 · 道具,dynamic rc2004_gift_40,foam,1,rc2004_c0041_foam
+大桥块,05 · 道具,dynamic rc2004_bridge_01,foam,2,rc2004_c0042_foam rc2004_c0043_foam
+桥块白线,05 · 道具,detail rc2004_bridge_02,,0,
+大桥块.001,05 · 道具,dynamic rc2004_bridge_02,foam,2,rc2004_c0044_foam rc2004_c0045_foam
+桥块白线.001,05 · 道具,detail rc2004_bridge_02,,0,
+大桥块.002,05 · 道具,dynamic rc2004_bridge_03,foam,2,rc2004_c0046_foam rc2004_c0047_foam
+桥块白线.002,05 · 道具,detail rc2004_bridge_03,,0,
+大桥块.003,05 · 道具,dynamic rc2004_bridge_04,foam,2,rc2004_c0048_foam rc2004_c0049_foam
+桥块白线.003,05 · 道具,detail rc2004_bridge_05,,0,
+大桥块.004,05 · 道具,dynamic rc2004_bridge_05,foam,2,rc2004_c0050_foam rc2004_c0051_foam
+桥块白线.004,05 · 道具,detail rc2004_bridge_05,,0,
+分拆桥块,05 · 道具,dynamic rc2004_partial_01,foam,2,rc2004_c0052_foam rc2004_c0053_foam
+桥块白线.005,05 · 道具,detail rc2004_partial_01,,0,
+分拆桥块.001,05 · 道具,dynamic rc2004_partial_02,foam,2,rc2004_c0054_foam rc2004_c0055_foam
+分拆桥块.002,05 · 道具,dynamic rc2004_partial_03,foam,2,rc2004_c0056_foam rc2004_c0057_foam
+桥块白线.006,05 · 道具,detail rc2004_partial_03,,0,
+分拆桥块.003,05 · 道具,dynamic rc2004_partial_04,foam,2,rc2004_c0058_foam rc2004_c0059_foam

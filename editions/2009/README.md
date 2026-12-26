@@ -8,7 +8,7 @@
 
 两台轿夫机器人抬着轿子越过山道和树林，送行者机器人前往终点鼓台。
 
-**[中国赛](rules/zh/2009-China-CCTV-20080908.pdf)**　·　**[English rules](rules/en/2009-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2009-ABU-Drawing-01.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2009/model/ROBOCON-2009.blend)
+**[中国赛](rules/zh/2009-China-CCTV-20080908.pdf)**　·　**[English rules](rules/en/2009-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2009-ABU-Drawing-01.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2009/model/ROBOCON-2009.blend)　·　[MuJoCo MJCF](../../mjcf/2009/)
 
 [![2009 年胜利鼓比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

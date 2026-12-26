@@ -1,0 +1,147 @@
+﻿source,collection,mode,profile,count,collision_geoms
+梅林南亚克力挡板,03 · 围栏,extrusion,acrylic,1,rc2026_c0000_acrylic
+外边栏,03 · 围栏,convex approx,painted_wood,1,rc2026_c0001_painted_wood
+坡道栏,03 · 围栏,convex approx,painted_wood,1,rc2026_c0002_painted_wood
+三区外栏,03 · 围栏,convex approx,painted_wood,1,rc2026_c0003_painted_wood
+三区前栏,03 · 围栏,convex approx,painted_wood,1,rc2026_c0004_painted_wood
+外边栏.001,03 · 围栏,convex approx,painted_wood,1,rc2026_c0005_painted_wood
+坡道栏.001,03 · 围栏,convex approx,painted_wood,1,rc2026_c0006_painted_wood
+三区外栏.001,03 · 围栏,convex approx,painted_wood,1,rc2026_c0007_painted_wood
+三区前栏.001,03 · 围栏,convex approx,painted_wood,1,rc2026_c0008_painted_wood
+武馆北栏,03 · 围栏,convex approx,painted_wood,1,rc2026_c0009_painted_wood
+对抗区南栏,03 · 围栏,convex approx,painted_wood,1,rc2026_c0010_painted_wood
+中隔木栏,03 · 围栏,convex approx,painted_wood,1,rc2026_c0011_painted_wood
+中隔木栏.001,03 · 围栏,convex approx,painted_wood,1,rc2026_c0012_painted_wood
+中隔高栏,03 · 围栏,convex approx,painted_wood,1,rc2026_c0013_painted_wood
+中隔高栏.001,03 · 围栏,convex approx,painted_wood,1,rc2026_c0014_painted_wood
+九宫格底座,06 · 九宫格,extrusion,painted_wood,1,rc2026_c0015_painted_wood
+九宫格亚克力,06 · 九宫格,9 bores,acrylic,16,rc2026_c0016_acrylic rc2026_c0017_acrylic rc2026_c0018_acrylic rc2026_c0019_acrylic rc2026_c0020_acrylic rc2026_c0021_acrylic rc2026_c0022_acrylic rc2026_c0023_acrylic rc2026_c0024_acrylic rc2026_c0025_acrylic rc2026_c0026_acrylic rc2026_c0027_acrylic rc2026_c0028_acrylic rc2026_c0029_acrylic rc2026_c0030_acrylic rc2026_c0031_acrylic
+格口黑胶带,06 · 九宫格,graphic/detail,,0,
+矛尖,05 · 兵器架,split spear_*,,0,
+掌,05 · 兵器架,split palm_*,,0,
+拳,05 · 兵器架,split fist_*,,0,
+长杆架,05 · 兵器架,split rack / detail proxy,steel,12,rc2026_c0032_steel rc2026_c0033_steel rc2026_c0034_steel rc2026_c0035_steel rc2026_c0036_steel rc2026_c0037_steel rc2026_c0038_steel rc2026_c0039_steel rc2026_c0040_steel rc2026_c0041_steel rc2026_c0042_steel rc2026_c0043_steel
+端头定位针,05 · 兵器架,6 locating pins,steel,6,rc2026_c0044_steel rc2026_c0045_steel rc2026_c0046_steel rc2026_c0047_steel rc2026_c0048_steel rc2026_c0049_steel
+端头架,05 · 兵器架,convex approx,painted_wood,1,rc2026_c0050_painted_wood
+快接头,05 · 兵器架,split into rod_red_* and rod_blue_*,,0,
+长杆,05 · 兵器架,split into rod_red_* and rod_blue_*,,0,
+端头套接件,05 · 兵器架,detail spear_a,,0,
+端头套接件.001,05 · 兵器架,detail fist_a,,0,
+端头套接件.002,05 · 兵器架,detail palm_a,,0,
+端头套接件.003,05 · 兵器架,detail palm_b,,0,
+端头套接件.004,05 · 兵器架,detail fist_b,,0,
+端头套接件.005,05 · 兵器架,detail spear_b,,0,
+二区通道 Red,01 · 场地,deck,painted_wood,1,rc2026_c0051_painted_wood
+武馆 Red,01 · 场地,deck,painted_wood,1,rc2026_c0052_painted_wood
+三区 Red,01 · 场地,extrusion,painted_wood,1,rc2026_c0053_painted_wood
+坡顶 Red,01 · 场地,extrusion,painted_wood,1,rc2026_c0054_painted_wood
+坡道 Red,01 · 场地,convex approx,painted_wood,1,rc2026_c0055_painted_wood
+二区通道 Blue,01 · 场地,deck,painted_wood,1,rc2026_c0056_painted_wood
+武馆 Blue,01 · 场地,deck,painted_wood,1,rc2026_c0057_painted_wood
+三区 Blue,01 · 场地,extrusion,painted_wood,1,rc2026_c0058_painted_wood
+坡顶 Blue,01 · 场地,extrusion,painted_wood,1,rc2026_c0059_painted_wood
+坡道 Blue,01 · 场地,convex approx,painted_wood,1,rc2026_c0060_painted_wood
+启动及重试 Red,02 · 标线,graphic/detail,,0,
+启动及重试 Red.001,02 · 标线,graphic/detail,,0,
+启动及重试 Red.002,02 · 标线,graphic/detail,,0,
+已用兵器区,02 · 标线,graphic/detail,,0,
+武馆边线,02 · 标线,graphic/detail,,0,
+入口边线,02 · 标线,graphic/detail,,0,
+入口边线.001,02 · 标线,graphic/detail,,0,
+出口边线,02 · 标线,graphic/detail,,0,
+横向边线,02 · 标线,graphic/detail,,0,
+启动及重试 Blue,02 · 标线,graphic/detail,,0,
+启动及重试 Blue.001,02 · 标线,graphic/detail,,0,
+启动及重试 Blue.002,02 · 标线,graphic/detail,,0,
+已用兵器区.001,02 · 标线,graphic/detail,,0,
+武馆边线.001,02 · 标线,graphic/detail,,0,
+入口边线.002,02 · 标线,graphic/detail,,0,
+入口边线.003,02 · 标线,graphic/detail,,0,
+出口边线.001,02 · 标线,graphic/detail,,0,
+横向边线.001,02 · 标线,graphic/detail,,0,
+梅林 Red 01,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0061_painted_wood
+白框 Red 01,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 02,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0062_painted_wood
+白框 Red 02,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 03,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0063_painted_wood
+白框 Red 03,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 04,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0064_painted_wood
+白框 Red 04,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 05,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0065_painted_wood
+白框 Red 05,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 06,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0066_painted_wood
+白框 Red 06,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 07,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0067_painted_wood
+白框 Red 07,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 08,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0068_painted_wood
+白框 Red 08,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 09,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0069_painted_wood
+白框 Red 09,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 10,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0070_painted_wood
+白框 Red 10,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 11,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0071_painted_wood
+白框 Red 11,04 · 梅林 Red,graphic/detail,,0,
+梅林 Red 12,04 · 梅林 Red,extrusion,painted_wood,1,rc2026_c0072_painted_wood
+白框 Red 12,04 · 梅林 Red,graphic/detail,,0,
+KFS Red 01 R1KFS,07 · KFS 比赛摆放,dynamic rc2026_p084,cardboard,1,rc2026_c0073_cardboard
+KFS Red 03 TrueKFS01,07 · KFS 比赛摆放,dynamic rc2026_p085,cardboard,1,rc2026_c0074_cardboard
+KFS Red 04 TrueKFS08,07 · KFS 比赛摆放,dynamic rc2026_p086,cardboard,1,rc2026_c0075_cardboard
+KFS Red 05 FakeKFS01,07 · KFS 比赛摆放,dynamic rc2026_p087,cardboard,1,rc2026_c0076_cardboard
+KFS Red 06 R1KFS,07 · KFS 比赛摆放,dynamic rc2026_p088,cardboard,1,rc2026_c0077_cardboard
+KFS Red 08 TrueKFS11,07 · KFS 比赛摆放,dynamic rc2026_p089,cardboard,1,rc2026_c0078_cardboard
+KFS Red 10 R1KFS,07 · KFS 比赛摆放,dynamic rc2026_p090,cardboard,1,rc2026_c0079_cardboard
+KFS Red 11 TrueKFS14,07 · KFS 比赛摆放,dynamic rc2026_p091,cardboard,1,rc2026_c0080_cardboard
+KFS Blue 01 TrueKFS02,07 · KFS 比赛摆放,dynamic rc2026_p092,cardboard,1,rc2026_c0081_cardboard
+KFS Blue 03 R1KFS,07 · KFS 比赛摆放,dynamic rc2026_p093,cardboard,1,rc2026_c0082_cardboard
+KFS Blue 04 R1KFS,07 · KFS 比赛摆放,dynamic rc2026_p094,cardboard,1,rc2026_c0083_cardboard
+KFS Blue 05 TrueKFS09,07 · KFS 比赛摆放,dynamic rc2026_p095,cardboard,1,rc2026_c0084_cardboard
+KFS Blue 07 TrueKFS10,07 · KFS 比赛摆放,dynamic rc2026_p096,cardboard,1,rc2026_c0085_cardboard
+KFS Blue 08 FakeKFS02,07 · KFS 比赛摆放,dynamic rc2026_p097,cardboard,1,rc2026_c0086_cardboard
+KFS Blue 11 TrueKFS13,07 · KFS 比赛摆放,dynamic rc2026_p098,cardboard,1,rc2026_c0087_cardboard
+KFS Blue 12 R1KFS,07 · KFS 比赛摆放,dynamic rc2026_p099,cardboard,1,rc2026_c0088_cardboard
+梅林 Blue 01,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0089_painted_wood
+白框 Blue 01,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 02,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0090_painted_wood
+白框 Blue 02,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 03,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0091_painted_wood
+白框 Blue 03,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 04,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0092_painted_wood
+白框 Blue 04,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 05,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0093_painted_wood
+白框 Blue 05,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 06,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0094_painted_wood
+白框 Blue 06,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 07,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0095_painted_wood
+白框 Blue 07,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 08,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0096_painted_wood
+白框 Blue 08,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 09,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0097_painted_wood
+白框 Blue 09,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 10,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0098_painted_wood
+白框 Blue 10,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 11,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0099_painted_wood
+白框 Blue 11,04 · 梅林 Blue,graphic/detail,,0,
+梅林 Blue 12,04 · 梅林 Blue,extrusion,painted_wood,1,rc2026_c0100_painted_wood
+白框 Blue 12,04 · 梅林 Blue,graphic/detail,,0,
+rod_red_1,added,dynamic rod_red_1,PVC pipe + POM,2,rod_red_1_pvc rod_red_1_pom
+rod_red_1_lip,added,rack support,steel,1,rod_red_1_stop
+rod_red_2,added,dynamic rod_red_2,PVC pipe + POM,2,rod_red_2_pvc rod_red_2_pom
+rod_red_2_lip,added,rack support,steel,1,rod_red_2_stop
+rod_red_3,added,dynamic rod_red_3,PVC pipe + POM,2,rod_red_3_pvc rod_red_3_pom
+rod_red_3_lip,added,rack support,steel,1,rod_red_3_stop
+rod_red_4,added,dynamic rod_red_4,PVC pipe + POM,2,rod_red_4_pvc rod_red_4_pom
+rod_red_4_lip,added,rack support,steel,1,rod_red_4_stop
+rod_blue_1,added,dynamic rod_blue_1,PVC pipe + POM,2,rod_blue_1_pvc rod_blue_1_pom
+rod_blue_1_lip,added,rack support,steel,1,rod_blue_1_stop
+rod_blue_2,added,dynamic rod_blue_2,PVC pipe + POM,2,rod_blue_2_pvc rod_blue_2_pom
+rod_blue_2_lip,added,rack support,steel,1,rod_blue_2_stop
+rod_blue_3,added,dynamic rod_blue_3,PVC pipe + POM,2,rod_blue_3_pvc rod_blue_3_pom
+rod_blue_3_lip,added,rack support,steel,1,rod_blue_3_stop
+rod_blue_4,added,dynamic rod_blue_4,PVC pipe + POM,2,rod_blue_4_pvc rod_blue_4_pom
+rod_blue_4_lip,added,rack support,steel,1,rod_blue_4_stop
+spear_a,added,dynamic spear_a,PLA shell + POM,13,spear_a_pla spear_a_pom0 spear_a_pom1 spear_a_pom2 spear_a_pom3 spear_a_pom4 spear_a_pom5 spear_a_pom6 spear_a_pom7 spear_a_pom8 spear_a_pom9 spear_a_pom10 spear_a_pom11
+spear_b,added,dynamic spear_b,PLA shell + POM,13,spear_b_pla spear_b_pom0 spear_b_pom1 spear_b_pom2 spear_b_pom3 spear_b_pom4 spear_b_pom5 spear_b_pom6 spear_b_pom7 spear_b_pom8 spear_b_pom9 spear_b_pom10 spear_b_pom11
+fist_a,added,dynamic fist_a,PLA shell + POM,13,fist_a_pla fist_a_pom0 fist_a_pom1 fist_a_pom2 fist_a_pom3 fist_a_pom4 fist_a_pom5 fist_a_pom6 fist_a_pom7 fist_a_pom8 fist_a_pom9 fist_a_pom10 fist_a_pom11
+fist_b,added,dynamic fist_b,PLA shell + POM,13,fist_b_pla fist_b_pom0 fist_b_pom1 fist_b_pom2 fist_b_pom3 fist_b_pom4 fist_b_pom5 fist_b_pom6 fist_b_pom7 fist_b_pom8 fist_b_pom9 fist_b_pom10 fist_b_pom11
+palm_a,added,dynamic palm_a,PLA shell + POM,13,palm_a_pla palm_a_pom0 palm_a_pom1 palm_a_pom2 palm_a_pom3 palm_a_pom4 palm_a_pom5 palm_a_pom6 palm_a_pom7 palm_a_pom8 palm_a_pom9 palm_a_pom10 palm_a_pom11
+palm_b,added,dynamic palm_b,PLA shell + POM,13,palm_b_pla palm_b_pom0 palm_b_pom1 palm_b_pom2 palm_b_pom3 palm_b_pom4 palm_b_pom5 palm_b_pom6 palm_b_pom7 palm_b_pom8 palm_b_pom9 palm_b_pom10 palm_b_pom11

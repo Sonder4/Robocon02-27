@@ -8,7 +8,7 @@
 
 两台机器人搭档参加羽毛球双打。除了球场边界和发球区，模型还表现了网顶从两侧向中央下垂的高度差。
 
-**[中国赛](rules/zh/2015-China-Rulebook.pdf)**　·　**[English rules](rules/en/2015-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2015-ABU-Field-pp11-22.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2015/model/ROBOCON-2015.blend)
+**[中国赛](rules/zh/2015-China-Rulebook.pdf)**　·　**[English rules](rules/en/2015-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2015-ABU-Field-pp11-22.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2015/model/ROBOCON-2015.blend)　·　[MuJoCo MJCF](../../mjcf/2015/)
 
 [![2015 年羽球双雄比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

@@ -1,0 +1,49 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2022_c0000_painted_wood
+队伍行驶区,01 · 场地,surface/detail,,0,
+放球区,01 · 场地,surface/detail,,0,
+队伍行驶区.001,01 · 场地,surface/detail,,0,
+放球区.001,01 · 场地,surface/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2022_c0001_painted_wood rc2022_c0002_painted_wood rc2022_c0003_painted_wood rc2022_c0004_painted_wood
+木塔区纵界,02 · 标线,graphic/detail,,0,
+木塔区横界,02 · 标线,graphic/detail,,0,
+R1 启动区,02 · 标线,graphic/detail,,0,
+R2 启动区,02 · 标线,graphic/detail,,0,
+木塔区纵界.001,02 · 标线,graphic/detail,,0,
+木塔区横界.001,02 · 标线,graphic/detail,,0,
+R1 启动区.001,02 · 标线,graphic/detail,,0,
+R2 启动区.001,02 · 标线,graphic/detail,,0,
+球架,04 · 设施,ball seats,painted_wood,90,rc2022_c0005_painted_wood rc2022_c0006_painted_wood rc2022_c0007_painted_wood rc2022_c0008_painted_wood rc2022_c0009_painted_wood rc2022_c0010_painted_wood rc2022_c0011_painted_wood rc2022_c0012_painted_wood rc2022_c0013_painted_wood rc2022_c0014_painted_wood rc2022_c0015_painted_wood rc2022_c0016_painted_wood rc2022_c0017_painted_wood rc2022_c0018_painted_wood rc2022_c0019_painted_wood rc2022_c0020_painted_wood rc2022_c0021_painted_wood rc2022_c0022_painted_wood rc2022_c0023_painted_wood rc2022_c0024_painted_wood rc2022_c0025_painted_wood rc2022_c0026_painted_wood rc2022_c0027_painted_wood rc2022_c0028_painted_wood rc2022_c0029_painted_wood rc2022_c0030_painted_wood rc2022_c0031_painted_wood rc2022_c0032_painted_wood rc2022_c0033_painted_wood rc2022_c0034_painted_wood rc2022_c0035_painted_wood rc2022_c0036_painted_wood rc2022_c0037_painted_wood rc2022_c0038_painted_wood rc2022_c0039_painted_wood rc2022_c0040_painted_wood rc2022_c0041_painted_wood rc2022_c0042_painted_wood rc2022_c0043_painted_wood rc2022_c0044_painted_wood rc2022_c0045_painted_wood rc2022_c0046_painted_wood rc2022_c0047_painted_wood rc2022_c0048_painted_wood rc2022_c0049_painted_wood rc2022_c0050_painted_wood rc2022_c0051_painted_wood rc2022_c0052_painted_wood rc2022_c0053_painted_wood rc2022_c0054_painted_wood rc2022_c0055_painted_wood rc2022_c0056_painted_wood rc2022_c0057_painted_wood rc2022_c0058_painted_wood rc2022_c0059_painted_wood rc2022_c0060_painted_wood rc2022_c0061_painted_wood rc2022_c0062_painted_wood rc2022_c0063_painted_wood rc2022_c0064_painted_wood rc2022_c0065_painted_wood rc2022_c0066_painted_wood rc2022_c0067_painted_wood rc2022_c0068_painted_wood rc2022_c0069_painted_wood rc2022_c0070_painted_wood rc2022_c0071_painted_wood rc2022_c0072_painted_wood rc2022_c0073_painted_wood rc2022_c0074_painted_wood rc2022_c0075_painted_wood rc2022_c0076_painted_wood rc2022_c0077_painted_wood rc2022_c0078_painted_wood rc2022_c0079_painted_wood rc2022_c0080_painted_wood rc2022_c0081_painted_wood rc2022_c0082_painted_wood rc2022_c0083_painted_wood rc2022_c0084_painted_wood rc2022_c0085_painted_wood rc2022_c0086_painted_wood rc2022_c0087_painted_wood rc2022_c0088_painted_wood rc2022_c0089_painted_wood rc2022_c0090_painted_wood rc2022_c0091_painted_wood rc2022_c0092_painted_wood rc2022_c0093_painted_wood rc2022_c0094_painted_wood
+塔基,04 · 设施,convex approx,rubber,1,rc2022_c0095_rubber
+塔色圆标,04 · 设施,graphic/detail,,0,
+塔色圆标.001,04 · 设施,graphic/detail,,0,
+塔色圆标.002,04 · 设施,graphic/detail,,0,
+塔色圆标.003,04 · 设施,graphic/detail,,0,
+球架.001,04 · 设施,ball seats,painted_wood,90,rc2022_c0096_painted_wood rc2022_c0097_painted_wood rc2022_c0098_painted_wood rc2022_c0099_painted_wood rc2022_c0100_painted_wood rc2022_c0101_painted_wood rc2022_c0102_painted_wood rc2022_c0103_painted_wood rc2022_c0104_painted_wood rc2022_c0105_painted_wood rc2022_c0106_painted_wood rc2022_c0107_painted_wood rc2022_c0108_painted_wood rc2022_c0109_painted_wood rc2022_c0110_painted_wood rc2022_c0111_painted_wood rc2022_c0112_painted_wood rc2022_c0113_painted_wood rc2022_c0114_painted_wood rc2022_c0115_painted_wood rc2022_c0116_painted_wood rc2022_c0117_painted_wood rc2022_c0118_painted_wood rc2022_c0119_painted_wood rc2022_c0120_painted_wood rc2022_c0121_painted_wood rc2022_c0122_painted_wood rc2022_c0123_painted_wood rc2022_c0124_painted_wood rc2022_c0125_painted_wood rc2022_c0126_painted_wood rc2022_c0127_painted_wood rc2022_c0128_painted_wood rc2022_c0129_painted_wood rc2022_c0130_painted_wood rc2022_c0131_painted_wood rc2022_c0132_painted_wood rc2022_c0133_painted_wood rc2022_c0134_painted_wood rc2022_c0135_painted_wood rc2022_c0136_painted_wood rc2022_c0137_painted_wood rc2022_c0138_painted_wood rc2022_c0139_painted_wood rc2022_c0140_painted_wood rc2022_c0141_painted_wood rc2022_c0142_painted_wood rc2022_c0143_painted_wood rc2022_c0144_painted_wood rc2022_c0145_painted_wood rc2022_c0146_painted_wood rc2022_c0147_painted_wood rc2022_c0148_painted_wood rc2022_c0149_painted_wood rc2022_c0150_painted_wood rc2022_c0151_painted_wood rc2022_c0152_painted_wood rc2022_c0153_painted_wood rc2022_c0154_painted_wood rc2022_c0155_painted_wood rc2022_c0156_painted_wood rc2022_c0157_painted_wood rc2022_c0158_painted_wood rc2022_c0159_painted_wood rc2022_c0160_painted_wood rc2022_c0161_painted_wood rc2022_c0162_painted_wood rc2022_c0163_painted_wood rc2022_c0164_painted_wood rc2022_c0165_painted_wood rc2022_c0166_painted_wood rc2022_c0167_painted_wood rc2022_c0168_painted_wood rc2022_c0169_painted_wood rc2022_c0170_painted_wood rc2022_c0171_painted_wood rc2022_c0172_painted_wood rc2022_c0173_painted_wood rc2022_c0174_painted_wood rc2022_c0175_painted_wood rc2022_c0176_painted_wood rc2022_c0177_painted_wood rc2022_c0178_painted_wood rc2022_c0179_painted_wood rc2022_c0180_painted_wood rc2022_c0181_painted_wood rc2022_c0182_painted_wood rc2022_c0183_painted_wood rc2022_c0184_painted_wood rc2022_c0185_painted_wood
+塔基.001,04 · 设施,convex approx,rubber,1,rc2022_c0186_rubber
+塔色圆标.004,04 · 设施,graphic/detail,,0,
+塔色圆标.005,04 · 设施,graphic/detail,,0,
+塔色圆标.006,04 · 设施,graphic/detail,,0,
+塔色圆标.007,04 · 设施,graphic/detail,,0,
+投掷球,05 · 道具,dynamic rc2022_p026,rubber shell,1,rc2022_p026_ball
+投掷球.001,05 · 道具,dynamic rc2022_p027,rubber shell,1,rc2022_p027_ball
+投掷球.002,05 · 道具,dynamic rc2022_p028,rubber shell,1,rc2022_p028_ball
+投掷球.003,05 · 道具,dynamic rc2022_p029,rubber shell,1,rc2022_p029_ball
+投掷球.004,05 · 道具,dynamic rc2022_p030,rubber shell,1,rc2022_p030_ball
+投掷球.005,05 · 道具,dynamic rc2022_p031,rubber shell,1,rc2022_p031_ball
+投掷球.006,05 · 道具,dynamic rc2022_p032,rubber shell,1,rc2022_p032_ball
+投掷球.007,05 · 道具,dynamic rc2022_p033,rubber shell,1,rc2022_p033_ball
+投掷球.008,05 · 道具,dynamic rc2022_p034,rubber shell,1,rc2022_p034_ball
+投掷球.009,05 · 道具,dynamic rc2022_p035,rubber shell,1,rc2022_p035_ball
+投掷球.010,05 · 道具,dynamic rc2022_p036,rubber shell,1,rc2022_p036_ball
+投掷球.011,05 · 道具,dynamic rc2022_p037,rubber shell,1,rc2022_p037_ball
+积木 #5,06 · 红塔积木,dynamic rc2022_p038,PU skin + foam,1,rc2022_p038_skin
+积木 #4,06 · 红塔积木,dynamic rc2022_p039,PU skin + foam,1,rc2022_p039_skin
+积木 #3,06 · 红塔积木,dynamic rc2022_p040,PU skin + foam,1,rc2022_p040_skin
+积木 #2,06 · 红塔积木,dynamic rc2022_p041,PU skin + foam,1,rc2022_p041_skin
+积木 #1,06 · 红塔积木,dynamic rc2022_p042,PU skin + foam,1,rc2022_p042_skin
+积木 #5.001,07 · 蓝塔积木,dynamic rc2022_p043,PU skin + foam,1,rc2022_p043_skin
+积木 #4.001,07 · 蓝塔积木,dynamic rc2022_p044,PU skin + foam,1,rc2022_p044_skin
+积木 #3.001,07 · 蓝塔积木,dynamic rc2022_p045,PU skin + foam,1,rc2022_p045_skin
+积木 #2.001,07 · 蓝塔积木,dynamic rc2022_p046,PU skin + foam,1,rc2022_p046_skin
+积木 #1.001,07 · 蓝塔积木,dynamic rc2022_p047,PU skin + foam,1,rc2022_p047_skin

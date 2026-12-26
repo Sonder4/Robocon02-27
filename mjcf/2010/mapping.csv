@@ -1,0 +1,505 @@
+﻿source,collection,mode,profile,count,collision_geoms
+自动一区,01 · 场地,deck,painted_wood,2,rc2010_c1228_painted_wood rc2010_c1229_painted_wood
+自动二区,01 · 场地,deck,painted_wood,1,rc2010_c1230_painted_wood
+手动红区,01 · 场地,deck,painted_wood,1,rc2010_c1231_painted_wood
+手动蓝区,01 · 场地,deck,painted_wood,1,rc2010_c1232_painted_wood
+起点,01 · 场地,surface/detail,,0,
+起点.001,01 · 场地,surface/detail,,0,
+起点.002,01 · 场地,surface/detail,,0,
+起点.003,01 · 场地,surface/detail,,0,
+起点.004,01 · 场地,surface/detail,,0,
+起点.005,01 · 场地,surface/detail,,0,
+起点.006,01 · 场地,surface/detail,,0,
+起点.007,01 · 场地,surface/detail,,0,
+塔基队色,01 · 场地,surface/detail,,0,
+塔基队色.001,01 · 场地,surface/detail,,0,
+塔基队色.002,01 · 场地,surface/detail,,0,
+塔基队色.003,01 · 场地,surface/detail,,0,
+塔基队色.004,01 · 场地,surface/detail,,0,
+塔基队色.005,01 · 场地,surface/detail,,0,
+塔基队色.006,01 · 场地,surface/detail,,0,
+塔基队色.007,01 · 场地,surface/detail,,0,
+塔基队色.008,01 · 场地,surface/detail,,0,
+塔基队色.009,01 · 场地,surface/detail,,0,
+塔基队色.010,01 · 场地,surface/detail,,0,
+塔基队色.011,01 · 场地,surface/detail,,0,
+塔基队色.012,01 · 场地,surface/detail,,0,
+塔基队色.013,01 · 场地,surface/detail,,0,
+储存区,01 · 场地,surface/detail,,0,
+储存区.001,01 · 场地,surface/detail,,0,
+储存区.002,01 · 场地,surface/detail,,0,
+储存区.003,01 · 场地,surface/detail,,0,
+储存区.004,01 · 场地,surface/detail,,0,
+储存区.005,01 · 场地,surface/detail,,0,
+纵向网格,02 · 标线,graphic/detail,,0,
+纵向网格.001,02 · 标线,graphic/detail,,0,
+纵向网格.002,02 · 标线,graphic/detail,,0,
+纵向网格.003,02 · 标线,graphic/detail,,0,
+纵向网格.004,02 · 标线,graphic/detail,,0,
+纵向网格.005,02 · 标线,graphic/detail,,0,
+纵向网格.006,02 · 标线,graphic/detail,,0,
+横向网格,02 · 标线,graphic/detail,,0,
+横向网格.001,02 · 标线,graphic/detail,,0,
+横向网格.002,02 · 标线,graphic/detail,,0,
+横向网格.003,02 · 标线,graphic/detail,,0,
+横向网格.004,02 · 标线,graphic/detail,,0,
+横向网格.005,02 · 标线,graphic/detail,,0,
+横向网格.006,02 · 标线,graphic/detail,,0,
+主区纵线,02 · 标线,graphic/detail,,0,
+主区纵线.001,02 · 标线,graphic/detail,,0,
+主区纵线.002,02 · 标线,graphic/detail,,0,
+主区纵线.003,02 · 标线,graphic/detail,,0,
+主区纵线.004,02 · 标线,graphic/detail,,0,
+主区纵线.005,02 · 标线,graphic/detail,,0,
+主区纵线.006,02 · 标线,graphic/detail,,0,
+主区纵线.007,02 · 标线,graphic/detail,,0,
+主区纵线.008,02 · 标线,graphic/detail,,0,
+主区纵线.009,02 · 标线,graphic/detail,,0,
+主区纵线.010,02 · 标线,graphic/detail,,0,
+主区纵线.011,02 · 标线,graphic/detail,,0,
+主区纵线.012,02 · 标线,graphic/detail,,0,
+主区纵线.013,02 · 标线,graphic/detail,,0,
+主区纵线.014,02 · 标线,graphic/detail,,0,
+主区横线,02 · 标线,graphic/detail,,0,
+主区横线.001,02 · 标线,graphic/detail,,0,
+主区横线.002,02 · 标线,graphic/detail,,0,
+主区横线.003,02 · 标线,graphic/detail,,0,
+主区横线.004,02 · 标线,graphic/detail,,0,
+主区横线.005,02 · 标线,graphic/detail,,0,
+主区横线.006,02 · 标线,graphic/detail,,0,
+主区横线.007,02 · 标线,graphic/detail,,0,
+主区横线.008,02 · 标线,graphic/detail,,0,
+主区横线.009,02 · 标线,graphic/detail,,0,
+主区横线.010,02 · 标线,graphic/detail,,0,
+主区横线.011,02 · 标线,graphic/detail,,0,
+主区横线.012,02 · 标线,graphic/detail,,0,
+主区横线.013,02 · 标线,graphic/detail,,0,
+外场隔板,03 · 围栏,extrusion,painted_wood,6,rc2010_c1233_painted_wood rc2010_c1234_painted_wood rc2010_c1235_painted_wood rc2010_c1236_painted_wood rc2010_c1237_painted_wood rc2010_c1238_painted_wood
+二区隔板,03 · 围栏,extrusion,painted_wood,4,rc2010_c1239_painted_wood rc2010_c1240_painted_wood rc2010_c1241_painted_wood rc2010_c1242_painted_wood
+手动区隔板,03 · 围栏,convex approx,painted_wood,1,rc2010_c1243_painted_wood
+FG 宽围挡,03 · 围栏,extrusion,painted_wood,2,rc2010_c1244_painted_wood rc2010_c1245_painted_wood
+分队隔板,03 · 围栏,convex approx,painted_wood,1,rc2010_c1246_painted_wood
+分队隔板.001,03 · 围栏,convex approx,painted_wood,1,rc2010_c1247_painted_wood
+分队隔板.002,03 · 围栏,convex approx,painted_wood,1,rc2010_c1248_painted_wood
+分队隔板.003,03 · 围栏,convex approx,painted_wood,1,rc2010_c1249_painted_wood
+Khufu,04 · 设施,pyramid base,painted_wood,1,rc2010_c1250_painted_wood
+塔基中线,04 · 设施,graphic/detail,,0,
+塔基中线.001,04 · 设施,graphic/detail,,0,
+塔基中线.002,04 · 设施,graphic/detail,,0,
+塔基中线.003,04 · 设施,graphic/detail,,0,
+预装石块,04 · 设施,convex approx,foam,1,rc2010_c1251_foam
+定位杆端,04 · 设施,surface/detail,,0,
+定位杆端.001,04 · 设施,surface/detail,,0,
+预装石块.001,04 · 设施,convex approx,foam,1,rc2010_c1252_foam
+定位杆端.002,04 · 设施,surface/detail,,0,
+定位杆端.003,04 · 设施,surface/detail,,0,
+预装石块.002,04 · 设施,convex approx,foam,1,rc2010_c1253_foam
+定位杆端.004,04 · 设施,surface/detail,,0,
+定位杆端.005,04 · 设施,surface/detail,,0,
+预装石块.003,04 · 设施,convex approx,foam,1,rc2010_c1254_foam
+定位杆端.006,04 · 设施,surface/detail,,0,
+定位杆端.007,04 · 设施,surface/detail,,0,
+预装石块.004,04 · 设施,convex approx,foam,1,rc2010_c1255_foam
+定位杆端.008,04 · 设施,surface/detail,,0,
+定位杆端.009,04 · 设施,surface/detail,,0,
+预装石块.005,04 · 设施,convex approx,foam,1,rc2010_c1256_foam
+定位杆端.010,04 · 设施,surface/detail,,0,
+定位杆端.011,04 · 设施,surface/detail,,0,
+预装石块.006,04 · 设施,convex approx,foam,1,rc2010_c1257_foam
+定位杆端.012,04 · 设施,surface/detail,,0,
+定位杆端.013,04 · 设施,surface/detail,,0,
+预装石块.007,04 · 设施,convex approx,foam,1,rc2010_c1258_foam
+定位杆端.014,04 · 设施,surface/detail,,0,
+定位杆端.015,04 · 设施,surface/detail,,0,
+预装石块.008,04 · 设施,convex approx,foam,1,rc2010_c1259_foam
+定位杆端.016,04 · 设施,surface/detail,,0,
+定位杆端.017,04 · 设施,surface/detail,,0,
+预装石块.009,04 · 设施,convex approx,foam,1,rc2010_c1260_foam
+定位杆端.018,04 · 设施,surface/detail,,0,
+定位杆端.019,04 · 设施,surface/detail,,0,
+预装石块.010,04 · 设施,convex approx,foam,1,rc2010_c1261_foam
+定位杆端.020,04 · 设施,surface/detail,,0,
+定位杆端.021,04 · 设施,surface/detail,,0,
+预装石块.011,04 · 设施,convex approx,foam,1,rc2010_c1262_foam
+定位杆端.022,04 · 设施,surface/detail,,0,
+定位杆端.023,04 · 设施,surface/detail,,0,
+预装石块.012,04 · 设施,convex approx,foam,1,rc2010_c1263_foam
+定位杆端.024,04 · 设施,surface/detail,,0,
+定位杆端.025,04 · 设施,surface/detail,,0,
+预装石块.013,04 · 设施,convex approx,foam,1,rc2010_c1264_foam
+定位杆端.026,04 · 设施,surface/detail,,0,
+定位杆端.027,04 · 设施,surface/detail,,0,
+预装石块.014,04 · 设施,convex approx,foam,1,rc2010_c1265_foam
+定位杆端.028,04 · 设施,surface/detail,,0,
+定位杆端.029,04 · 设施,surface/detail,,0,
+塔尖底板,04 · 设施,convex approx,painted_wood,1,rc2010_c1266_painted_wood
+塔尖销,04 · 设施,round post,painted_wood,1,rc2010_c1267_painted_wood
+Khafraa,04 · 设施,pyramid base,painted_wood,1,rc2010_c1268_painted_wood
+塔基中线.004,04 · 设施,graphic/detail,,0,
+塔基中线.005,04 · 设施,graphic/detail,,0,
+塔基中线.006,04 · 设施,graphic/detail,,0,
+塔基中线.007,04 · 设施,graphic/detail,,0,
+预装石块.015,04 · 设施,convex approx,foam,1,rc2010_c1269_foam
+定位杆端.030,04 · 设施,surface/detail,,0,
+定位杆端.031,04 · 设施,surface/detail,,0,
+预装石块.016,04 · 设施,convex approx,foam,1,rc2010_c1270_foam
+定位杆端.032,04 · 设施,surface/detail,,0,
+定位杆端.033,04 · 设施,surface/detail,,0,
+预装石块.017,04 · 设施,convex approx,foam,1,rc2010_c1271_foam
+定位杆端.034,04 · 设施,surface/detail,,0,
+定位杆端.035,04 · 设施,surface/detail,,0,
+预装石块.018,04 · 设施,convex approx,foam,1,rc2010_c1272_foam
+定位杆端.036,04 · 设施,surface/detail,,0,
+定位杆端.037,04 · 设施,surface/detail,,0,
+预装石块.019,04 · 设施,convex approx,foam,1,rc2010_c1273_foam
+定位杆端.038,04 · 设施,surface/detail,,0,
+定位杆端.039,04 · 设施,surface/detail,,0,
+预装石块.020,04 · 设施,convex approx,foam,1,rc2010_c1274_foam
+定位杆端.040,04 · 设施,surface/detail,,0,
+定位杆端.041,04 · 设施,surface/detail,,0,
+预装石块.021,04 · 设施,convex approx,foam,1,rc2010_c1275_foam
+定位杆端.042,04 · 设施,surface/detail,,0,
+定位杆端.043,04 · 设施,surface/detail,,0,
+预装石块.022,04 · 设施,convex approx,foam,1,rc2010_c1276_foam
+定位杆端.044,04 · 设施,surface/detail,,0,
+定位杆端.045,04 · 设施,surface/detail,,0,
+预装石块.023,04 · 设施,convex approx,foam,1,rc2010_c1277_foam
+定位杆端.046,04 · 设施,surface/detail,,0,
+定位杆端.047,04 · 设施,surface/detail,,0,
+预装石块.024,04 · 设施,convex approx,foam,1,rc2010_c1278_foam
+定位杆端.048,04 · 设施,surface/detail,,0,
+定位杆端.049,04 · 设施,surface/detail,,0,
+预装石块.025,04 · 设施,convex approx,foam,1,rc2010_c1279_foam
+定位杆端.050,04 · 设施,surface/detail,,0,
+定位杆端.051,04 · 设施,surface/detail,,0,
+预装石块.026,04 · 设施,convex approx,foam,1,rc2010_c1280_foam
+定位杆端.052,04 · 设施,surface/detail,,0,
+定位杆端.053,04 · 设施,surface/detail,,0,
+预装石块.027,04 · 设施,convex approx,foam,1,rc2010_c1281_foam
+定位杆端.054,04 · 设施,surface/detail,,0,
+定位杆端.055,04 · 设施,surface/detail,,0,
+预装石块.028,04 · 设施,convex approx,foam,1,rc2010_c1282_foam
+定位杆端.056,04 · 设施,surface/detail,,0,
+定位杆端.057,04 · 设施,surface/detail,,0,
+预装石块.029,04 · 设施,convex approx,foam,1,rc2010_c1283_foam
+定位杆端.058,04 · 设施,surface/detail,,0,
+定位杆端.059,04 · 设施,surface/detail,,0,
+塔尖底板.001,04 · 设施,convex approx,painted_wood,1,rc2010_c1284_painted_wood
+塔尖销.001,04 · 设施,round post,painted_wood,1,rc2010_c1285_painted_wood
+Mankaura,04 · 设施,pyramid base,painted_wood,1,rc2010_c1286_painted_wood
+塔基中线.008,04 · 设施,graphic/detail,,0,
+塔基中线.009,04 · 设施,graphic/detail,,0,
+塔基中线.010,04 · 设施,graphic/detail,,0,
+塔基中线.011,04 · 设施,graphic/detail,,0,
+预装石块.030,04 · 设施,convex approx,foam,1,rc2010_c1287_foam
+定位杆端.060,04 · 设施,surface/detail,,0,
+定位杆端.061,04 · 设施,surface/detail,,0,
+预装石块.031,04 · 设施,convex approx,foam,1,rc2010_c1288_foam
+定位杆端.062,04 · 设施,surface/detail,,0,
+定位杆端.063,04 · 设施,surface/detail,,0,
+塔尖底板.002,04 · 设施,convex approx,painted_wood,1,rc2010_c1289_painted_wood
+塔尖销.002,04 · 设施,round post,painted_wood,1,rc2010_c1290_painted_wood
+队伍石块.030,05 · 道具,dynamic stone_01,foam,22,rc2010_c0000_foam rc2010_c0001_foam rc2010_c0002_foam rc2010_c0003_foam rc2010_c0004_foam rc2010_c0005_foam rc2010_c0006_foam rc2010_c0007_foam rc2010_c0008_foam rc2010_c0009_foam rc2010_c0010_foam rc2010_c0011_foam rc2010_c0012_foam rc2010_c0013_foam rc2010_c0014_foam rc2010_c0015_foam rc2010_c0016_foam rc2010_c0017_foam rc2010_c0018_foam rc2010_c0019_foam rc2010_c0020_foam rc2010_c0021_foam
+队色面.030,05 · 道具,detail stone_01,,0,
+队色底面.030,05 · 道具,detail stone_01,,0,
+抓孔口.120,05 · 道具,detail stone_01,,0,
+抓孔口.121,05 · 道具,detail stone_01,,0,
+抓孔口.122,05 · 道具,detail stone_01,,0,
+抓孔口.123,05 · 道具,detail stone_01,,0,
+队伍石块.031,05 · 道具,dynamic stone_02,foam,22,rc2010_c0022_foam rc2010_c0023_foam rc2010_c0024_foam rc2010_c0025_foam rc2010_c0026_foam rc2010_c0027_foam rc2010_c0028_foam rc2010_c0029_foam rc2010_c0030_foam rc2010_c0031_foam rc2010_c0032_foam rc2010_c0033_foam rc2010_c0034_foam rc2010_c0035_foam rc2010_c0036_foam rc2010_c0037_foam rc2010_c0038_foam rc2010_c0039_foam rc2010_c0040_foam rc2010_c0041_foam rc2010_c0042_foam rc2010_c0043_foam
+队色面.031,05 · 道具,detail stone_02,,0,
+队色底面.031,05 · 道具,detail stone_02,,0,
+抓孔口.124,05 · 道具,detail stone_02,,0,
+抓孔口.125,05 · 道具,detail stone_02,,0,
+抓孔口.126,05 · 道具,detail stone_02,,0,
+抓孔口.127,05 · 道具,detail stone_02,,0,
+队伍石块.032,05 · 道具,dynamic stone_03,foam,22,rc2010_c0044_foam rc2010_c0045_foam rc2010_c0046_foam rc2010_c0047_foam rc2010_c0048_foam rc2010_c0049_foam rc2010_c0050_foam rc2010_c0051_foam rc2010_c0052_foam rc2010_c0053_foam rc2010_c0054_foam rc2010_c0055_foam rc2010_c0056_foam rc2010_c0057_foam rc2010_c0058_foam rc2010_c0059_foam rc2010_c0060_foam rc2010_c0061_foam rc2010_c0062_foam rc2010_c0063_foam rc2010_c0064_foam rc2010_c0065_foam
+队色面.032,05 · 道具,detail stone_03,,0,
+队色底面.032,05 · 道具,detail stone_03,,0,
+抓孔口.128,05 · 道具,detail stone_03,,0,
+抓孔口.129,05 · 道具,detail stone_03,,0,
+抓孔口.130,05 · 道具,detail stone_03,,0,
+抓孔口.131,05 · 道具,detail stone_03,,0,
+队伍石块.033,05 · 道具,dynamic stone_04,foam,22,rc2010_c0066_foam rc2010_c0067_foam rc2010_c0068_foam rc2010_c0069_foam rc2010_c0070_foam rc2010_c0071_foam rc2010_c0072_foam rc2010_c0073_foam rc2010_c0074_foam rc2010_c0075_foam rc2010_c0076_foam rc2010_c0077_foam rc2010_c0078_foam rc2010_c0079_foam rc2010_c0080_foam rc2010_c0081_foam rc2010_c0082_foam rc2010_c0083_foam rc2010_c0084_foam rc2010_c0085_foam rc2010_c0086_foam rc2010_c0087_foam
+队色面.033,05 · 道具,detail stone_04,,0,
+队色底面.033,05 · 道具,detail stone_04,,0,
+抓孔口.132,05 · 道具,detail stone_04,,0,
+抓孔口.133,05 · 道具,detail stone_04,,0,
+抓孔口.134,05 · 道具,detail stone_04,,0,
+抓孔口.135,05 · 道具,detail stone_04,,0,
+队伍石块.034,05 · 道具,dynamic stone_05,foam,22,rc2010_c0088_foam rc2010_c0089_foam rc2010_c0090_foam rc2010_c0091_foam rc2010_c0092_foam rc2010_c0093_foam rc2010_c0094_foam rc2010_c0095_foam rc2010_c0096_foam rc2010_c0097_foam rc2010_c0098_foam rc2010_c0099_foam rc2010_c0100_foam rc2010_c0101_foam rc2010_c0102_foam rc2010_c0103_foam rc2010_c0104_foam rc2010_c0105_foam rc2010_c0106_foam rc2010_c0107_foam rc2010_c0108_foam rc2010_c0109_foam
+队色面.034,05 · 道具,detail stone_05,,0,
+队色底面.034,05 · 道具,detail stone_05,,0,
+抓孔口.136,05 · 道具,detail stone_05,,0,
+抓孔口.137,05 · 道具,detail stone_05,,0,
+抓孔口.138,05 · 道具,detail stone_05,,0,
+抓孔口.139,05 · 道具,detail stone_05,,0,
+队伍石块.035,05 · 道具,dynamic stone_06,foam,22,rc2010_c0110_foam rc2010_c0111_foam rc2010_c0112_foam rc2010_c0113_foam rc2010_c0114_foam rc2010_c0115_foam rc2010_c0116_foam rc2010_c0117_foam rc2010_c0118_foam rc2010_c0119_foam rc2010_c0120_foam rc2010_c0121_foam rc2010_c0122_foam rc2010_c0123_foam rc2010_c0124_foam rc2010_c0125_foam rc2010_c0126_foam rc2010_c0127_foam rc2010_c0128_foam rc2010_c0129_foam rc2010_c0130_foam rc2010_c0131_foam
+队色面.035,05 · 道具,detail stone_06,,0,
+队色底面.035,05 · 道具,detail stone_06,,0,
+抓孔口.140,05 · 道具,detail stone_06,,0,
+抓孔口.141,05 · 道具,detail stone_06,,0,
+抓孔口.142,05 · 道具,detail stone_06,,0,
+抓孔口.143,05 · 道具,detail stone_06,,0,
+队伍石块.036,05 · 道具,dynamic stone_07,foam,22,rc2010_c0132_foam rc2010_c0133_foam rc2010_c0134_foam rc2010_c0135_foam rc2010_c0136_foam rc2010_c0137_foam rc2010_c0138_foam rc2010_c0139_foam rc2010_c0140_foam rc2010_c0141_foam rc2010_c0142_foam rc2010_c0143_foam rc2010_c0144_foam rc2010_c0145_foam rc2010_c0146_foam rc2010_c0147_foam rc2010_c0148_foam rc2010_c0149_foam rc2010_c0150_foam rc2010_c0151_foam rc2010_c0152_foam rc2010_c0153_foam
+队色面.036,05 · 道具,detail stone_07,,0,
+队色底面.036,05 · 道具,detail stone_07,,0,
+抓孔口.144,05 · 道具,detail stone_07,,0,
+抓孔口.145,05 · 道具,detail stone_07,,0,
+抓孔口.146,05 · 道具,detail stone_07,,0,
+抓孔口.147,05 · 道具,detail stone_07,,0,
+队伍石块.037,05 · 道具,dynamic stone_08,foam,22,rc2010_c0154_foam rc2010_c0155_foam rc2010_c0156_foam rc2010_c0157_foam rc2010_c0158_foam rc2010_c0159_foam rc2010_c0160_foam rc2010_c0161_foam rc2010_c0162_foam rc2010_c0163_foam rc2010_c0164_foam rc2010_c0165_foam rc2010_c0166_foam rc2010_c0167_foam rc2010_c0168_foam rc2010_c0169_foam rc2010_c0170_foam rc2010_c0171_foam rc2010_c0172_foam rc2010_c0173_foam rc2010_c0174_foam rc2010_c0175_foam
+队色面.037,05 · 道具,detail stone_08,,0,
+队色底面.037,05 · 道具,detail stone_08,,0,
+抓孔口.148,05 · 道具,detail stone_08,,0,
+抓孔口.149,05 · 道具,detail stone_08,,0,
+抓孔口.150,05 · 道具,detail stone_08,,0,
+抓孔口.151,05 · 道具,detail stone_08,,0,
+金顶底面.003,05 · 道具,dynamic gold_09,foam,29,rc2010_c0176_foam rc2010_c0177_foam rc2010_c0178_foam rc2010_c0179_foam rc2010_c0180_foam rc2010_c0181_foam rc2010_c0182_foam rc2010_c0183_foam rc2010_c0184_foam rc2010_c0185_foam rc2010_c0186_foam rc2010_c0187_foam rc2010_c0188_foam rc2010_c0189_foam rc2010_c0190_foam rc2010_c0191_foam rc2010_c0192_foam rc2010_c0193_foam rc2010_c0194_foam rc2010_c0195_foam rc2010_c0196_foam rc2010_c0197_foam rc2010_c0198_foam rc2010_c0199_foam rc2010_c0200_foam rc2010_c0201_foam rc2010_c0202_foam rc2010_c0203_foam rc2010_c0204_foam
+金色塔尖.003,05 · 道具,detail gold_09,,0,
+队伍石块.038,05 · 道具,dynamic stone_10,foam,22,rc2010_c0205_foam rc2010_c0206_foam rc2010_c0207_foam rc2010_c0208_foam rc2010_c0209_foam rc2010_c0210_foam rc2010_c0211_foam rc2010_c0212_foam rc2010_c0213_foam rc2010_c0214_foam rc2010_c0215_foam rc2010_c0216_foam rc2010_c0217_foam rc2010_c0218_foam rc2010_c0219_foam rc2010_c0220_foam rc2010_c0221_foam rc2010_c0222_foam rc2010_c0223_foam rc2010_c0224_foam rc2010_c0225_foam rc2010_c0226_foam
+队色面.038,05 · 道具,detail stone_10,,0,
+队色底面.038,05 · 道具,detail stone_10,,0,
+抓孔口.152,05 · 道具,detail stone_10,,0,
+抓孔口.153,05 · 道具,detail stone_10,,0,
+抓孔口.154,05 · 道具,detail stone_10,,0,
+抓孔口.155,05 · 道具,detail stone_10,,0,
+金顶底面.004,05 · 道具,dynamic gold_11,foam,29,rc2010_c0227_foam rc2010_c0228_foam rc2010_c0229_foam rc2010_c0230_foam rc2010_c0231_foam rc2010_c0232_foam rc2010_c0233_foam rc2010_c0234_foam rc2010_c0235_foam rc2010_c0236_foam rc2010_c0237_foam rc2010_c0238_foam rc2010_c0239_foam rc2010_c0240_foam rc2010_c0241_foam rc2010_c0242_foam rc2010_c0243_foam rc2010_c0244_foam rc2010_c0245_foam rc2010_c0246_foam rc2010_c0247_foam rc2010_c0248_foam rc2010_c0249_foam rc2010_c0250_foam rc2010_c0251_foam rc2010_c0252_foam rc2010_c0253_foam rc2010_c0254_foam rc2010_c0255_foam
+金色塔尖.004,05 · 道具,detail gold_11,,0,
+队伍石块.039,05 · 道具,dynamic stone_12,foam,22,rc2010_c0256_foam rc2010_c0257_foam rc2010_c0258_foam rc2010_c0259_foam rc2010_c0260_foam rc2010_c0261_foam rc2010_c0262_foam rc2010_c0263_foam rc2010_c0264_foam rc2010_c0265_foam rc2010_c0266_foam rc2010_c0267_foam rc2010_c0268_foam rc2010_c0269_foam rc2010_c0270_foam rc2010_c0271_foam rc2010_c0272_foam rc2010_c0273_foam rc2010_c0274_foam rc2010_c0275_foam rc2010_c0276_foam rc2010_c0277_foam
+队色面.039,05 · 道具,detail stone_12,,0,
+队色底面.039,05 · 道具,detail stone_12,,0,
+抓孔口.156,05 · 道具,detail stone_12,,0,
+抓孔口.157,05 · 道具,detail stone_12,,0,
+抓孔口.158,05 · 道具,detail stone_12,,0,
+抓孔口.159,05 · 道具,detail stone_12,,0,
+队伍石块.040,05 · 道具,dynamic stone_13,foam,22,rc2010_c0278_foam rc2010_c0279_foam rc2010_c0280_foam rc2010_c0281_foam rc2010_c0282_foam rc2010_c0283_foam rc2010_c0284_foam rc2010_c0285_foam rc2010_c0286_foam rc2010_c0287_foam rc2010_c0288_foam rc2010_c0289_foam rc2010_c0290_foam rc2010_c0291_foam rc2010_c0292_foam rc2010_c0293_foam rc2010_c0294_foam rc2010_c0295_foam rc2010_c0296_foam rc2010_c0297_foam rc2010_c0298_foam rc2010_c0299_foam
+队色面.040,05 · 道具,detail stone_13,,0,
+队色底面.040,05 · 道具,detail stone_13,,0,
+抓孔口.160,05 · 道具,detail stone_13,,0,
+抓孔口.161,05 · 道具,detail stone_13,,0,
+抓孔口.162,05 · 道具,detail stone_13,,0,
+抓孔口.163,05 · 道具,detail stone_13,,0,
+队伍石块.041,05 · 道具,dynamic stone_14,foam,22,rc2010_c0300_foam rc2010_c0301_foam rc2010_c0302_foam rc2010_c0303_foam rc2010_c0304_foam rc2010_c0305_foam rc2010_c0306_foam rc2010_c0307_foam rc2010_c0308_foam rc2010_c0309_foam rc2010_c0310_foam rc2010_c0311_foam rc2010_c0312_foam rc2010_c0313_foam rc2010_c0314_foam rc2010_c0315_foam rc2010_c0316_foam rc2010_c0317_foam rc2010_c0318_foam rc2010_c0319_foam rc2010_c0320_foam rc2010_c0321_foam
+队色面.041,05 · 道具,detail stone_14,,0,
+队色底面.041,05 · 道具,detail stone_14,,0,
+抓孔口.164,05 · 道具,detail stone_14,,0,
+抓孔口.165,05 · 道具,detail stone_14,,0,
+抓孔口.166,05 · 道具,detail stone_14,,0,
+抓孔口.167,05 · 道具,detail stone_14,,0,
+队伍石块.042,05 · 道具,dynamic stone_15,foam,22,rc2010_c0322_foam rc2010_c0323_foam rc2010_c0324_foam rc2010_c0325_foam rc2010_c0326_foam rc2010_c0327_foam rc2010_c0328_foam rc2010_c0329_foam rc2010_c0330_foam rc2010_c0331_foam rc2010_c0332_foam rc2010_c0333_foam rc2010_c0334_foam rc2010_c0335_foam rc2010_c0336_foam rc2010_c0337_foam rc2010_c0338_foam rc2010_c0339_foam rc2010_c0340_foam rc2010_c0341_foam rc2010_c0342_foam rc2010_c0343_foam
+队色面.042,05 · 道具,detail stone_15,,0,
+队色底面.042,05 · 道具,detail stone_15,,0,
+抓孔口.168,05 · 道具,detail stone_15,,0,
+抓孔口.169,05 · 道具,detail stone_15,,0,
+抓孔口.170,05 · 道具,detail stone_15,,0,
+抓孔口.171,05 · 道具,detail stone_15,,0,
+队伍石块.043,05 · 道具,dynamic stone_16,foam,22,rc2010_c0344_foam rc2010_c0345_foam rc2010_c0346_foam rc2010_c0347_foam rc2010_c0348_foam rc2010_c0349_foam rc2010_c0350_foam rc2010_c0351_foam rc2010_c0352_foam rc2010_c0353_foam rc2010_c0354_foam rc2010_c0355_foam rc2010_c0356_foam rc2010_c0357_foam rc2010_c0358_foam rc2010_c0359_foam rc2010_c0360_foam rc2010_c0361_foam rc2010_c0362_foam rc2010_c0363_foam rc2010_c0364_foam rc2010_c0365_foam
+队色面.043,05 · 道具,detail stone_16,,0,
+队色底面.043,05 · 道具,detail stone_16,,0,
+抓孔口.172,05 · 道具,detail stone_16,,0,
+抓孔口.173,05 · 道具,detail stone_16,,0,
+抓孔口.174,05 · 道具,detail stone_16,,0,
+抓孔口.175,05 · 道具,detail stone_16,,0,
+队伍石块.044,05 · 道具,dynamic stone_17,foam,22,rc2010_c0366_foam rc2010_c0367_foam rc2010_c0368_foam rc2010_c0369_foam rc2010_c0370_foam rc2010_c0371_foam rc2010_c0372_foam rc2010_c0373_foam rc2010_c0374_foam rc2010_c0375_foam rc2010_c0376_foam rc2010_c0377_foam rc2010_c0378_foam rc2010_c0379_foam rc2010_c0380_foam rc2010_c0381_foam rc2010_c0382_foam rc2010_c0383_foam rc2010_c0384_foam rc2010_c0385_foam rc2010_c0386_foam rc2010_c0387_foam
+队色面.044,05 · 道具,detail stone_17,,0,
+队色底面.044,05 · 道具,detail stone_17,,0,
+抓孔口.176,05 · 道具,detail stone_17,,0,
+抓孔口.177,05 · 道具,detail stone_17,,0,
+抓孔口.178,05 · 道具,detail stone_17,,0,
+抓孔口.179,05 · 道具,detail stone_17,,0,
+队伍石块.045,05 · 道具,dynamic stone_18,foam,22,rc2010_c0388_foam rc2010_c0389_foam rc2010_c0390_foam rc2010_c0391_foam rc2010_c0392_foam rc2010_c0393_foam rc2010_c0394_foam rc2010_c0395_foam rc2010_c0396_foam rc2010_c0397_foam rc2010_c0398_foam rc2010_c0399_foam rc2010_c0400_foam rc2010_c0401_foam rc2010_c0402_foam rc2010_c0403_foam rc2010_c0404_foam rc2010_c0405_foam rc2010_c0406_foam rc2010_c0407_foam rc2010_c0408_foam rc2010_c0409_foam
+队色面.045,05 · 道具,detail stone_18,,0,
+队色底面.045,05 · 道具,detail stone_18,,0,
+抓孔口.180,05 · 道具,detail stone_18,,0,
+抓孔口.181,05 · 道具,detail stone_18,,0,
+抓孔口.182,05 · 道具,detail stone_18,,0,
+抓孔口.183,05 · 道具,detail stone_18,,0,
+金顶底面.005,05 · 道具,dynamic gold_19,foam,29,rc2010_c0410_foam rc2010_c0411_foam rc2010_c0412_foam rc2010_c0413_foam rc2010_c0414_foam rc2010_c0415_foam rc2010_c0416_foam rc2010_c0417_foam rc2010_c0418_foam rc2010_c0419_foam rc2010_c0420_foam rc2010_c0421_foam rc2010_c0422_foam rc2010_c0423_foam rc2010_c0424_foam rc2010_c0425_foam rc2010_c0426_foam rc2010_c0427_foam rc2010_c0428_foam rc2010_c0429_foam rc2010_c0430_foam rc2010_c0431_foam rc2010_c0432_foam rc2010_c0433_foam rc2010_c0434_foam rc2010_c0435_foam rc2010_c0436_foam rc2010_c0437_foam rc2010_c0438_foam
+金色塔尖.005,05 · 道具,detail gold_19,,0,
+队伍石块.046,05 · 道具,dynamic stone_20,foam,22,rc2010_c0439_foam rc2010_c0440_foam rc2010_c0441_foam rc2010_c0442_foam rc2010_c0443_foam rc2010_c0444_foam rc2010_c0445_foam rc2010_c0446_foam rc2010_c0447_foam rc2010_c0448_foam rc2010_c0449_foam rc2010_c0450_foam rc2010_c0451_foam rc2010_c0452_foam rc2010_c0453_foam rc2010_c0454_foam rc2010_c0455_foam rc2010_c0456_foam rc2010_c0457_foam rc2010_c0458_foam rc2010_c0459_foam rc2010_c0460_foam
+队色面.046,05 · 道具,detail stone_20,,0,
+队色底面.046,05 · 道具,detail stone_20,,0,
+抓孔口.184,05 · 道具,detail stone_20,,0,
+抓孔口.185,05 · 道具,detail stone_20,,0,
+抓孔口.186,05 · 道具,detail stone_20,,0,
+抓孔口.187,05 · 道具,detail stone_20,,0,
+队伍石块.047,05 · 道具,dynamic stone_21,foam,22,rc2010_c0461_foam rc2010_c0462_foam rc2010_c0463_foam rc2010_c0464_foam rc2010_c0465_foam rc2010_c0466_foam rc2010_c0467_foam rc2010_c0468_foam rc2010_c0469_foam rc2010_c0470_foam rc2010_c0471_foam rc2010_c0472_foam rc2010_c0473_foam rc2010_c0474_foam rc2010_c0475_foam rc2010_c0476_foam rc2010_c0477_foam rc2010_c0478_foam rc2010_c0479_foam rc2010_c0480_foam rc2010_c0481_foam rc2010_c0482_foam
+队色面.047,05 · 道具,detail stone_21,,0,
+队色底面.047,05 · 道具,detail stone_21,,0,
+抓孔口.188,05 · 道具,detail stone_21,,0,
+抓孔口.189,05 · 道具,detail stone_21,,0,
+抓孔口.190,05 · 道具,detail stone_21,,0,
+抓孔口.191,05 · 道具,detail stone_21,,0,
+金顶底面.006,05 · 道具,dynamic gold_22,foam,29,rc2010_c0483_foam rc2010_c0484_foam rc2010_c0485_foam rc2010_c0486_foam rc2010_c0487_foam rc2010_c0488_foam rc2010_c0489_foam rc2010_c0490_foam rc2010_c0491_foam rc2010_c0492_foam rc2010_c0493_foam rc2010_c0494_foam rc2010_c0495_foam rc2010_c0496_foam rc2010_c0497_foam rc2010_c0498_foam rc2010_c0499_foam rc2010_c0500_foam rc2010_c0501_foam rc2010_c0502_foam rc2010_c0503_foam rc2010_c0504_foam rc2010_c0505_foam rc2010_c0506_foam rc2010_c0507_foam rc2010_c0508_foam rc2010_c0509_foam rc2010_c0510_foam rc2010_c0511_foam
+金色塔尖.006,05 · 道具,detail gold_22,,0,
+队伍石块.048,05 · 道具,dynamic stone_23,foam,22,rc2010_c0512_foam rc2010_c0513_foam rc2010_c0514_foam rc2010_c0515_foam rc2010_c0516_foam rc2010_c0517_foam rc2010_c0518_foam rc2010_c0519_foam rc2010_c0520_foam rc2010_c0521_foam rc2010_c0522_foam rc2010_c0523_foam rc2010_c0524_foam rc2010_c0525_foam rc2010_c0526_foam rc2010_c0527_foam rc2010_c0528_foam rc2010_c0529_foam rc2010_c0530_foam rc2010_c0531_foam rc2010_c0532_foam rc2010_c0533_foam
+队色面.048,05 · 道具,detail stone_23,,0,
+队色底面.048,05 · 道具,detail stone_23,,0,
+抓孔口.192,05 · 道具,detail stone_23,,0,
+抓孔口.193,05 · 道具,detail stone_23,,0,
+抓孔口.194,05 · 道具,detail stone_23,,0,
+抓孔口.195,05 · 道具,detail stone_23,,0,
+金顶底面.007,05 · 道具,dynamic gold_24,foam,29,rc2010_c0534_foam rc2010_c0535_foam rc2010_c0536_foam rc2010_c0537_foam rc2010_c0538_foam rc2010_c0539_foam rc2010_c0540_foam rc2010_c0541_foam rc2010_c0542_foam rc2010_c0543_foam rc2010_c0544_foam rc2010_c0545_foam rc2010_c0546_foam rc2010_c0547_foam rc2010_c0548_foam rc2010_c0549_foam rc2010_c0550_foam rc2010_c0551_foam rc2010_c0552_foam rc2010_c0553_foam rc2010_c0554_foam rc2010_c0555_foam rc2010_c0556_foam rc2010_c0557_foam rc2010_c0558_foam rc2010_c0559_foam rc2010_c0560_foam rc2010_c0561_foam rc2010_c0562_foam
+金色塔尖.007,05 · 道具,detail gold_24,,0,
+队伍石块.049,05 · 道具,dynamic stone_25,foam,22,rc2010_c0563_foam rc2010_c0564_foam rc2010_c0565_foam rc2010_c0566_foam rc2010_c0567_foam rc2010_c0568_foam rc2010_c0569_foam rc2010_c0570_foam rc2010_c0571_foam rc2010_c0572_foam rc2010_c0573_foam rc2010_c0574_foam rc2010_c0575_foam rc2010_c0576_foam rc2010_c0577_foam rc2010_c0578_foam rc2010_c0579_foam rc2010_c0580_foam rc2010_c0581_foam rc2010_c0582_foam rc2010_c0583_foam rc2010_c0584_foam
+队色面.049,05 · 道具,detail stone_25,,0,
+队色底面.049,05 · 道具,detail stone_25,,0,
+抓孔口.196,05 · 道具,detail stone_25,,0,
+抓孔口.197,05 · 道具,detail stone_25,,0,
+抓孔口.198,05 · 道具,detail stone_25,,0,
+抓孔口.199,05 · 道具,detail stone_25,,0,
+金顶底面.008,05 · 道具,dynamic gold_26,foam,29,rc2010_c0585_foam rc2010_c0586_foam rc2010_c0587_foam rc2010_c0588_foam rc2010_c0589_foam rc2010_c0590_foam rc2010_c0591_foam rc2010_c0592_foam rc2010_c0593_foam rc2010_c0594_foam rc2010_c0595_foam rc2010_c0596_foam rc2010_c0597_foam rc2010_c0598_foam rc2010_c0599_foam rc2010_c0600_foam rc2010_c0601_foam rc2010_c0602_foam rc2010_c0603_foam rc2010_c0604_foam rc2010_c0605_foam rc2010_c0606_foam rc2010_c0607_foam rc2010_c0608_foam rc2010_c0609_foam rc2010_c0610_foam rc2010_c0611_foam rc2010_c0612_foam rc2010_c0613_foam
+金色塔尖.008,05 · 道具,detail gold_26,,0,
+队伍石块.050,05 · 道具,dynamic stone_27,foam,22,rc2010_c0614_foam rc2010_c0615_foam rc2010_c0616_foam rc2010_c0617_foam rc2010_c0618_foam rc2010_c0619_foam rc2010_c0620_foam rc2010_c0621_foam rc2010_c0622_foam rc2010_c0623_foam rc2010_c0624_foam rc2010_c0625_foam rc2010_c0626_foam rc2010_c0627_foam rc2010_c0628_foam rc2010_c0629_foam rc2010_c0630_foam rc2010_c0631_foam rc2010_c0632_foam rc2010_c0633_foam rc2010_c0634_foam rc2010_c0635_foam
+队色面.050,05 · 道具,detail stone_27,,0,
+队色底面.050,05 · 道具,detail stone_27,,0,
+抓孔口.200,05 · 道具,detail stone_27,,0,
+抓孔口.201,05 · 道具,detail stone_27,,0,
+抓孔口.202,05 · 道具,detail stone_27,,0,
+抓孔口.203,05 · 道具,detail stone_27,,0,
+队伍石块.051,05 · 道具,dynamic stone_28,foam,22,rc2010_c0636_foam rc2010_c0637_foam rc2010_c0638_foam rc2010_c0639_foam rc2010_c0640_foam rc2010_c0641_foam rc2010_c0642_foam rc2010_c0643_foam rc2010_c0644_foam rc2010_c0645_foam rc2010_c0646_foam rc2010_c0647_foam rc2010_c0648_foam rc2010_c0649_foam rc2010_c0650_foam rc2010_c0651_foam rc2010_c0652_foam rc2010_c0653_foam rc2010_c0654_foam rc2010_c0655_foam rc2010_c0656_foam rc2010_c0657_foam
+队色面.051,05 · 道具,detail stone_28,,0,
+队色底面.051,05 · 道具,detail stone_28,,0,
+抓孔口.204,05 · 道具,detail stone_28,,0,
+抓孔口.205,05 · 道具,detail stone_28,,0,
+抓孔口.206,05 · 道具,detail stone_28,,0,
+抓孔口.207,05 · 道具,detail stone_28,,0,
+队伍石块.052,05 · 道具,dynamic stone_29,foam,22,rc2010_c0658_foam rc2010_c0659_foam rc2010_c0660_foam rc2010_c0661_foam rc2010_c0662_foam rc2010_c0663_foam rc2010_c0664_foam rc2010_c0665_foam rc2010_c0666_foam rc2010_c0667_foam rc2010_c0668_foam rc2010_c0669_foam rc2010_c0670_foam rc2010_c0671_foam rc2010_c0672_foam rc2010_c0673_foam rc2010_c0674_foam rc2010_c0675_foam rc2010_c0676_foam rc2010_c0677_foam rc2010_c0678_foam rc2010_c0679_foam
+队色面.052,05 · 道具,detail stone_29,,0,
+队色底面.052,05 · 道具,detail stone_29,,0,
+抓孔口.208,05 · 道具,detail stone_29,,0,
+抓孔口.209,05 · 道具,detail stone_29,,0,
+抓孔口.210,05 · 道具,detail stone_29,,0,
+抓孔口.211,05 · 道具,detail stone_29,,0,
+队伍石块.053,05 · 道具,dynamic stone_30,foam,22,rc2010_c0680_foam rc2010_c0681_foam rc2010_c0682_foam rc2010_c0683_foam rc2010_c0684_foam rc2010_c0685_foam rc2010_c0686_foam rc2010_c0687_foam rc2010_c0688_foam rc2010_c0689_foam rc2010_c0690_foam rc2010_c0691_foam rc2010_c0692_foam rc2010_c0693_foam rc2010_c0694_foam rc2010_c0695_foam rc2010_c0696_foam rc2010_c0697_foam rc2010_c0698_foam rc2010_c0699_foam rc2010_c0700_foam rc2010_c0701_foam
+队色面.053,05 · 道具,detail stone_30,,0,
+队色底面.053,05 · 道具,detail stone_30,,0,
+抓孔口.212,05 · 道具,detail stone_30,,0,
+抓孔口.213,05 · 道具,detail stone_30,,0,
+抓孔口.214,05 · 道具,detail stone_30,,0,
+抓孔口.215,05 · 道具,detail stone_30,,0,
+队伍石块.054,05 · 道具,dynamic stone_31,foam,22,rc2010_c0702_foam rc2010_c0703_foam rc2010_c0704_foam rc2010_c0705_foam rc2010_c0706_foam rc2010_c0707_foam rc2010_c0708_foam rc2010_c0709_foam rc2010_c0710_foam rc2010_c0711_foam rc2010_c0712_foam rc2010_c0713_foam rc2010_c0714_foam rc2010_c0715_foam rc2010_c0716_foam rc2010_c0717_foam rc2010_c0718_foam rc2010_c0719_foam rc2010_c0720_foam rc2010_c0721_foam rc2010_c0722_foam rc2010_c0723_foam
+队色面.054,05 · 道具,detail stone_31,,0,
+队色底面.054,05 · 道具,detail stone_31,,0,
+抓孔口.216,05 · 道具,detail stone_31,,0,
+抓孔口.217,05 · 道具,detail stone_31,,0,
+抓孔口.218,05 · 道具,detail stone_31,,0,
+抓孔口.219,05 · 道具,detail stone_31,,0,
+队伍石块.055,05 · 道具,dynamic stone_32,foam,22,rc2010_c0724_foam rc2010_c0725_foam rc2010_c0726_foam rc2010_c0727_foam rc2010_c0728_foam rc2010_c0729_foam rc2010_c0730_foam rc2010_c0731_foam rc2010_c0732_foam rc2010_c0733_foam rc2010_c0734_foam rc2010_c0735_foam rc2010_c0736_foam rc2010_c0737_foam rc2010_c0738_foam rc2010_c0739_foam rc2010_c0740_foam rc2010_c0741_foam rc2010_c0742_foam rc2010_c0743_foam rc2010_c0744_foam rc2010_c0745_foam
+队色面.055,05 · 道具,detail stone_32,,0,
+队色底面.055,05 · 道具,detail stone_32,,0,
+抓孔口.220,05 · 道具,detail stone_32,,0,
+抓孔口.221,05 · 道具,detail stone_32,,0,
+抓孔口.222,05 · 道具,detail stone_32,,0,
+抓孔口.223,05 · 道具,detail stone_32,,0,
+队伍石块.056,05 · 道具,dynamic stone_33,foam,22,rc2010_c0746_foam rc2010_c0747_foam rc2010_c0748_foam rc2010_c0749_foam rc2010_c0750_foam rc2010_c0751_foam rc2010_c0752_foam rc2010_c0753_foam rc2010_c0754_foam rc2010_c0755_foam rc2010_c0756_foam rc2010_c0757_foam rc2010_c0758_foam rc2010_c0759_foam rc2010_c0760_foam rc2010_c0761_foam rc2010_c0762_foam rc2010_c0763_foam rc2010_c0764_foam rc2010_c0765_foam rc2010_c0766_foam rc2010_c0767_foam
+队色面.056,05 · 道具,detail stone_33,,0,
+队色底面.056,05 · 道具,detail stone_33,,0,
+抓孔口.224,05 · 道具,detail stone_33,,0,
+抓孔口.225,05 · 道具,detail stone_33,,0,
+抓孔口.226,05 · 道具,detail stone_33,,0,
+抓孔口.227,05 · 道具,detail stone_33,,0,
+队伍石块.057,05 · 道具,dynamic stone_34,foam,22,rc2010_c0768_foam rc2010_c0769_foam rc2010_c0770_foam rc2010_c0771_foam rc2010_c0772_foam rc2010_c0773_foam rc2010_c0774_foam rc2010_c0775_foam rc2010_c0776_foam rc2010_c0777_foam rc2010_c0778_foam rc2010_c0779_foam rc2010_c0780_foam rc2010_c0781_foam rc2010_c0782_foam rc2010_c0783_foam rc2010_c0784_foam rc2010_c0785_foam rc2010_c0786_foam rc2010_c0787_foam rc2010_c0788_foam rc2010_c0789_foam
+队色面.057,05 · 道具,detail stone_34,,0,
+队色底面.057,05 · 道具,detail stone_34,,0,
+抓孔口.228,05 · 道具,detail stone_34,,0,
+抓孔口.229,05 · 道具,detail stone_34,,0,
+抓孔口.230,05 · 道具,detail stone_34,,0,
+抓孔口.231,05 · 道具,detail stone_34,,0,
+金顶底面.009,05 · 道具,dynamic gold_35,foam,29,rc2010_c0790_foam rc2010_c0791_foam rc2010_c0792_foam rc2010_c0793_foam rc2010_c0794_foam rc2010_c0795_foam rc2010_c0796_foam rc2010_c0797_foam rc2010_c0798_foam rc2010_c0799_foam rc2010_c0800_foam rc2010_c0801_foam rc2010_c0802_foam rc2010_c0803_foam rc2010_c0804_foam rc2010_c0805_foam rc2010_c0806_foam rc2010_c0807_foam rc2010_c0808_foam rc2010_c0809_foam rc2010_c0810_foam rc2010_c0811_foam rc2010_c0812_foam rc2010_c0813_foam rc2010_c0814_foam rc2010_c0815_foam rc2010_c0816_foam rc2010_c0817_foam rc2010_c0818_foam
+金色塔尖.009,05 · 道具,detail gold_35,,0,
+队伍石块.058,05 · 道具,dynamic stone_36,foam,22,rc2010_c0819_foam rc2010_c0820_foam rc2010_c0821_foam rc2010_c0822_foam rc2010_c0823_foam rc2010_c0824_foam rc2010_c0825_foam rc2010_c0826_foam rc2010_c0827_foam rc2010_c0828_foam rc2010_c0829_foam rc2010_c0830_foam rc2010_c0831_foam rc2010_c0832_foam rc2010_c0833_foam rc2010_c0834_foam rc2010_c0835_foam rc2010_c0836_foam rc2010_c0837_foam rc2010_c0838_foam rc2010_c0839_foam rc2010_c0840_foam
+队色面.058,05 · 道具,detail stone_36,,0,
+队色底面.058,05 · 道具,detail stone_36,,0,
+抓孔口.232,05 · 道具,detail stone_36,,0,
+抓孔口.233,05 · 道具,detail stone_36,,0,
+抓孔口.234,05 · 道具,detail stone_36,,0,
+抓孔口.235,05 · 道具,detail stone_36,,0,
+金顶底面.010,05 · 道具,dynamic gold_37,foam,29,rc2010_c0841_foam rc2010_c0842_foam rc2010_c0843_foam rc2010_c0844_foam rc2010_c0845_foam rc2010_c0846_foam rc2010_c0847_foam rc2010_c0848_foam rc2010_c0849_foam rc2010_c0850_foam rc2010_c0851_foam rc2010_c0852_foam rc2010_c0853_foam rc2010_c0854_foam rc2010_c0855_foam rc2010_c0856_foam rc2010_c0857_foam rc2010_c0858_foam rc2010_c0859_foam rc2010_c0860_foam rc2010_c0861_foam rc2010_c0862_foam rc2010_c0863_foam rc2010_c0864_foam rc2010_c0865_foam rc2010_c0866_foam rc2010_c0867_foam rc2010_c0868_foam rc2010_c0869_foam
+金色塔尖.010,05 · 道具,detail gold_37,,0,
+队伍石块.059,05 · 道具,dynamic stone_38,foam,22,rc2010_c0870_foam rc2010_c0871_foam rc2010_c0872_foam rc2010_c0873_foam rc2010_c0874_foam rc2010_c0875_foam rc2010_c0876_foam rc2010_c0877_foam rc2010_c0878_foam rc2010_c0879_foam rc2010_c0880_foam rc2010_c0881_foam rc2010_c0882_foam rc2010_c0883_foam rc2010_c0884_foam rc2010_c0885_foam rc2010_c0886_foam rc2010_c0887_foam rc2010_c0888_foam rc2010_c0889_foam rc2010_c0890_foam rc2010_c0891_foam
+队色面.059,05 · 道具,detail stone_38,,0,
+队色底面.059,05 · 道具,detail stone_38,,0,
+抓孔口.236,05 · 道具,detail stone_38,,0,
+抓孔口.237,05 · 道具,detail stone_38,,0,
+抓孔口.238,05 · 道具,detail stone_38,,0,
+抓孔口.239,05 · 道具,detail stone_38,,0,
+队伍石块.060,05 · 道具,dynamic stone_39,foam,22,rc2010_c0892_foam rc2010_c0893_foam rc2010_c0894_foam rc2010_c0895_foam rc2010_c0896_foam rc2010_c0897_foam rc2010_c0898_foam rc2010_c0899_foam rc2010_c0900_foam rc2010_c0901_foam rc2010_c0902_foam rc2010_c0903_foam rc2010_c0904_foam rc2010_c0905_foam rc2010_c0906_foam rc2010_c0907_foam rc2010_c0908_foam rc2010_c0909_foam rc2010_c0910_foam rc2010_c0911_foam rc2010_c0912_foam rc2010_c0913_foam
+队色面.060,05 · 道具,detail stone_39,,0,
+队色底面.060,05 · 道具,detail stone_39,,0,
+抓孔口.240,05 · 道具,detail stone_39,,0,
+抓孔口.241,05 · 道具,detail stone_39,,0,
+抓孔口.242,05 · 道具,detail stone_39,,0,
+抓孔口.243,05 · 道具,detail stone_39,,0,
+队伍石块.061,05 · 道具,dynamic stone_40,foam,22,rc2010_c0914_foam rc2010_c0915_foam rc2010_c0916_foam rc2010_c0917_foam rc2010_c0918_foam rc2010_c0919_foam rc2010_c0920_foam rc2010_c0921_foam rc2010_c0922_foam rc2010_c0923_foam rc2010_c0924_foam rc2010_c0925_foam rc2010_c0926_foam rc2010_c0927_foam rc2010_c0928_foam rc2010_c0929_foam rc2010_c0930_foam rc2010_c0931_foam rc2010_c0932_foam rc2010_c0933_foam rc2010_c0934_foam rc2010_c0935_foam
+队色面.061,05 · 道具,detail stone_40,,0,
+队色底面.061,05 · 道具,detail stone_40,,0,
+抓孔口.244,05 · 道具,detail stone_40,,0,
+抓孔口.245,05 · 道具,detail stone_40,,0,
+抓孔口.246,05 · 道具,detail stone_40,,0,
+抓孔口.247,05 · 道具,detail stone_40,,0,
+队伍石块.062,05 · 道具,dynamic stone_41,foam,22,rc2010_c0936_foam rc2010_c0937_foam rc2010_c0938_foam rc2010_c0939_foam rc2010_c0940_foam rc2010_c0941_foam rc2010_c0942_foam rc2010_c0943_foam rc2010_c0944_foam rc2010_c0945_foam rc2010_c0946_foam rc2010_c0947_foam rc2010_c0948_foam rc2010_c0949_foam rc2010_c0950_foam rc2010_c0951_foam rc2010_c0952_foam rc2010_c0953_foam rc2010_c0954_foam rc2010_c0955_foam rc2010_c0956_foam rc2010_c0957_foam
+队色面.062,05 · 道具,detail stone_41,,0,
+队色底面.062,05 · 道具,detail stone_41,,0,
+抓孔口.248,05 · 道具,detail stone_41,,0,
+抓孔口.249,05 · 道具,detail stone_41,,0,
+抓孔口.250,05 · 道具,detail stone_41,,0,
+抓孔口.251,05 · 道具,detail stone_41,,0,
+队伍石块.063,05 · 道具,dynamic stone_42,foam,22,rc2010_c0958_foam rc2010_c0959_foam rc2010_c0960_foam rc2010_c0961_foam rc2010_c0962_foam rc2010_c0963_foam rc2010_c0964_foam rc2010_c0965_foam rc2010_c0966_foam rc2010_c0967_foam rc2010_c0968_foam rc2010_c0969_foam rc2010_c0970_foam rc2010_c0971_foam rc2010_c0972_foam rc2010_c0973_foam rc2010_c0974_foam rc2010_c0975_foam rc2010_c0976_foam rc2010_c0977_foam rc2010_c0978_foam rc2010_c0979_foam
+队色面.063,05 · 道具,detail stone_42,,0,
+队色底面.063,05 · 道具,detail stone_42,,0,
+抓孔口.252,05 · 道具,detail stone_42,,0,
+抓孔口.253,05 · 道具,detail stone_42,,0,
+抓孔口.254,05 · 道具,detail stone_42,,0,
+抓孔口.255,05 · 道具,detail stone_42,,0,
+队伍石块.064,05 · 道具,dynamic stone_43,foam,22,rc2010_c0980_foam rc2010_c0981_foam rc2010_c0982_foam rc2010_c0983_foam rc2010_c0984_foam rc2010_c0985_foam rc2010_c0986_foam rc2010_c0987_foam rc2010_c0988_foam rc2010_c0989_foam rc2010_c0990_foam rc2010_c0991_foam rc2010_c0992_foam rc2010_c0993_foam rc2010_c0994_foam rc2010_c0995_foam rc2010_c0996_foam rc2010_c0997_foam rc2010_c0998_foam rc2010_c0999_foam rc2010_c1000_foam rc2010_c1001_foam
+队色面.064,05 · 道具,detail stone_43,,0,
+队色底面.064,05 · 道具,detail stone_43,,0,
+抓孔口.256,05 · 道具,detail stone_43,,0,
+抓孔口.257,05 · 道具,detail stone_43,,0,
+抓孔口.258,05 · 道具,detail stone_43,,0,
+抓孔口.259,05 · 道具,detail stone_43,,0,
+队伍石块.065,05 · 道具,dynamic stone_44,foam,22,rc2010_c1002_foam rc2010_c1003_foam rc2010_c1004_foam rc2010_c1005_foam rc2010_c1006_foam rc2010_c1007_foam rc2010_c1008_foam rc2010_c1009_foam rc2010_c1010_foam rc2010_c1011_foam rc2010_c1012_foam rc2010_c1013_foam rc2010_c1014_foam rc2010_c1015_foam rc2010_c1016_foam rc2010_c1017_foam rc2010_c1018_foam rc2010_c1019_foam rc2010_c1020_foam rc2010_c1021_foam rc2010_c1022_foam rc2010_c1023_foam
+队色面.065,05 · 道具,detail stone_44,,0,
+队色底面.065,05 · 道具,detail stone_44,,0,
+抓孔口.260,05 · 道具,detail stone_44,,0,
+抓孔口.261,05 · 道具,detail stone_44,,0,
+抓孔口.262,05 · 道具,detail stone_44,,0,
+抓孔口.263,05 · 道具,detail stone_44,,0,
+金顶底面.011,05 · 道具,dynamic gold_45,foam,29,rc2010_c1024_foam rc2010_c1025_foam rc2010_c1026_foam rc2010_c1027_foam rc2010_c1028_foam rc2010_c1029_foam rc2010_c1030_foam rc2010_c1031_foam rc2010_c1032_foam rc2010_c1033_foam rc2010_c1034_foam rc2010_c1035_foam rc2010_c1036_foam rc2010_c1037_foam rc2010_c1038_foam rc2010_c1039_foam rc2010_c1040_foam rc2010_c1041_foam rc2010_c1042_foam rc2010_c1043_foam rc2010_c1044_foam rc2010_c1045_foam rc2010_c1046_foam rc2010_c1047_foam rc2010_c1048_foam rc2010_c1049_foam rc2010_c1050_foam rc2010_c1051_foam rc2010_c1052_foam
+金色塔尖.011,05 · 道具,detail gold_45,,0,
+队伍石块.066,05 · 道具,dynamic stone_46,foam,22,rc2010_c1053_foam rc2010_c1054_foam rc2010_c1055_foam rc2010_c1056_foam rc2010_c1057_foam rc2010_c1058_foam rc2010_c1059_foam rc2010_c1060_foam rc2010_c1061_foam rc2010_c1062_foam rc2010_c1063_foam rc2010_c1064_foam rc2010_c1065_foam rc2010_c1066_foam rc2010_c1067_foam rc2010_c1068_foam rc2010_c1069_foam rc2010_c1070_foam rc2010_c1071_foam rc2010_c1072_foam rc2010_c1073_foam rc2010_c1074_foam
+队色面.066,05 · 道具,detail stone_46,,0,
+队色底面.066,05 · 道具,detail stone_46,,0,
+抓孔口.264,05 · 道具,detail stone_46,,0,
+抓孔口.265,05 · 道具,detail stone_46,,0,
+抓孔口.266,05 · 道具,detail stone_46,,0,
+抓孔口.267,05 · 道具,detail stone_46,,0,
+队伍石块.067,05 · 道具,dynamic stone_47,foam,22,rc2010_c1075_foam rc2010_c1076_foam rc2010_c1077_foam rc2010_c1078_foam rc2010_c1079_foam rc2010_c1080_foam rc2010_c1081_foam rc2010_c1082_foam rc2010_c1083_foam rc2010_c1084_foam rc2010_c1085_foam rc2010_c1086_foam rc2010_c1087_foam rc2010_c1088_foam rc2010_c1089_foam rc2010_c1090_foam rc2010_c1091_foam rc2010_c1092_foam rc2010_c1093_foam rc2010_c1094_foam rc2010_c1095_foam rc2010_c1096_foam
+队色面.067,05 · 道具,detail stone_47,,0,
+队色底面.067,05 · 道具,detail stone_47,,0,
+抓孔口.268,05 · 道具,detail stone_47,,0,
+抓孔口.269,05 · 道具,detail stone_47,,0,
+抓孔口.270,05 · 道具,detail stone_47,,0,
+抓孔口.271,05 · 道具,detail stone_47,,0,
+金顶底面.012,05 · 道具,dynamic gold_48,foam,29,rc2010_c1097_foam rc2010_c1098_foam rc2010_c1099_foam rc2010_c1100_foam rc2010_c1101_foam rc2010_c1102_foam rc2010_c1103_foam rc2010_c1104_foam rc2010_c1105_foam rc2010_c1106_foam rc2010_c1107_foam rc2010_c1108_foam rc2010_c1109_foam rc2010_c1110_foam rc2010_c1111_foam rc2010_c1112_foam rc2010_c1113_foam rc2010_c1114_foam rc2010_c1115_foam rc2010_c1116_foam rc2010_c1117_foam rc2010_c1118_foam rc2010_c1119_foam rc2010_c1120_foam rc2010_c1121_foam rc2010_c1122_foam rc2010_c1123_foam rc2010_c1124_foam rc2010_c1125_foam
+金色塔尖.012,05 · 道具,detail gold_48,,0,
+队伍石块.068,05 · 道具,dynamic stone_49,foam,22,rc2010_c1126_foam rc2010_c1127_foam rc2010_c1128_foam rc2010_c1129_foam rc2010_c1130_foam rc2010_c1131_foam rc2010_c1132_foam rc2010_c1133_foam rc2010_c1134_foam rc2010_c1135_foam rc2010_c1136_foam rc2010_c1137_foam rc2010_c1138_foam rc2010_c1139_foam rc2010_c1140_foam rc2010_c1141_foam rc2010_c1142_foam rc2010_c1143_foam rc2010_c1144_foam rc2010_c1145_foam rc2010_c1146_foam rc2010_c1147_foam
+队色面.068,05 · 道具,detail stone_49,,0,
+队色底面.068,05 · 道具,detail stone_49,,0,
+抓孔口.272,05 · 道具,detail stone_49,,0,
+抓孔口.273,05 · 道具,detail stone_49,,0,
+抓孔口.274,05 · 道具,detail stone_49,,0,
+抓孔口.275,05 · 道具,detail stone_49,,0,
+金顶底面.013,05 · 道具,dynamic gold_50,foam,29,rc2010_c1148_foam rc2010_c1149_foam rc2010_c1150_foam rc2010_c1151_foam rc2010_c1152_foam rc2010_c1153_foam rc2010_c1154_foam rc2010_c1155_foam rc2010_c1156_foam rc2010_c1157_foam rc2010_c1158_foam rc2010_c1159_foam rc2010_c1160_foam rc2010_c1161_foam rc2010_c1162_foam rc2010_c1163_foam rc2010_c1164_foam rc2010_c1165_foam rc2010_c1166_foam rc2010_c1167_foam rc2010_c1168_foam rc2010_c1169_foam rc2010_c1170_foam rc2010_c1171_foam rc2010_c1172_foam rc2010_c1173_foam rc2010_c1174_foam rc2010_c1175_foam rc2010_c1176_foam
+金色塔尖.013,05 · 道具,detail gold_50,,0,
+队伍石块.069,05 · 道具,dynamic stone_51,foam,22,rc2010_c1177_foam rc2010_c1178_foam rc2010_c1179_foam rc2010_c1180_foam rc2010_c1181_foam rc2010_c1182_foam rc2010_c1183_foam rc2010_c1184_foam rc2010_c1185_foam rc2010_c1186_foam rc2010_c1187_foam rc2010_c1188_foam rc2010_c1189_foam rc2010_c1190_foam rc2010_c1191_foam rc2010_c1192_foam rc2010_c1193_foam rc2010_c1194_foam rc2010_c1195_foam rc2010_c1196_foam rc2010_c1197_foam rc2010_c1198_foam
+队色面.069,05 · 道具,detail stone_51,,0,
+队色底面.069,05 · 道具,detail stone_51,,0,
+抓孔口.276,05 · 道具,detail stone_51,,0,
+抓孔口.277,05 · 道具,detail stone_51,,0,
+抓孔口.278,05 · 道具,detail stone_51,,0,
+抓孔口.279,05 · 道具,detail stone_51,,0,
+金顶底面.014,05 · 道具,dynamic gold_52,foam,29,rc2010_c1199_foam rc2010_c1200_foam rc2010_c1201_foam rc2010_c1202_foam rc2010_c1203_foam rc2010_c1204_foam rc2010_c1205_foam rc2010_c1206_foam rc2010_c1207_foam rc2010_c1208_foam rc2010_c1209_foam rc2010_c1210_foam rc2010_c1211_foam rc2010_c1212_foam rc2010_c1213_foam rc2010_c1214_foam rc2010_c1215_foam rc2010_c1216_foam rc2010_c1217_foam rc2010_c1218_foam rc2010_c1219_foam rc2010_c1220_foam rc2010_c1221_foam rc2010_c1222_foam rc2010_c1223_foam rc2010_c1224_foam rc2010_c1225_foam rc2010_c1226_foam rc2010_c1227_foam
+金色塔尖.014,05 · 道具,detail gold_52,,0,

@@ -8,7 +8,7 @@
 
 运输机器人与建造机器人交接大地积木，逐层建塔并安放宝珠。国际赛 V1.1 第 9.1.2 条规定不提前结束，最终以计时归零时的得分判胜。
 
-**[中国赛 V4](rules/zh/2027-China-Rulebook-V4.pdf)**　·　**[English rules](rules/en/2027-ABU-Rulebook.pdf)**　·　[附录 V1.1](drawings/abu/2027-ABU-Field-and-Objects-V1.1.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2027/model/ROBOCON-2027.blend)
+**[中国赛 V4](rules/zh/2027-China-Rulebook-V4.pdf)**　·　**[English rules](rules/en/2027-ABU-Rulebook.pdf)**　·　[附录 V1.1](drawings/abu/2027-ABU-Field-and-Objects-V1.1.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2027/model/ROBOCON-2027.blend)　·　[MuJoCo MJCF](../../mjcf/2027/)
 
 [![2027 年女娲补天比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

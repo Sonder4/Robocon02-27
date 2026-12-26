@@ -8,7 +8,7 @@
 
 双方轮流攻守，一方将积木塔击倒后按顺序重建，另一方用球干扰。此处按中国赛《同创辉煌》复建。
 
-**[同创辉煌](rules/zh/2022-China-Rulebook-Tongchuang-Huihuang.pdf)**　·　**[English rules](rules/en/2022-ABU-Rulebook-Feb07.pdf)**　·　[国内图册](drawings/cn/2022-China-Field.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2022/model/ROBOCON-2022.blend)
+**[同创辉煌](rules/zh/2022-China-Rulebook-Tongchuang-Huihuang.pdf)**　·　**[English rules](rules/en/2022-ABU-Rulebook-Feb07.pdf)**　·　[国内图册](drawings/cn/2022-China-Field.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2022/model/ROBOCON-2022.blend)　·　[MuJoCo MJCF](../../mjcf/2022/)
 
 [![2022 年同创辉煌比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

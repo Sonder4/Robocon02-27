@@ -8,7 +8,7 @@
 
 一台机器人驱动同伴通过坡丘、河流与弯道，随后完成风机叶片的安装。
 
-**[中国赛](rules/zh/2016-China-Rulebook.pdf)**　·　**[English rules](rules/en/2016-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2016-ABU-Field-pp30-39.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2016/model/ROBOCON-2016.blend)
+**[中国赛](rules/zh/2016-China-Rulebook.pdf)**　·　**[English rules](rules/en/2016-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2016-ABU-Field-pp30-39.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2016/model/ROBOCON-2016.blend)　·　[MuJoCo MJCF](../../mjcf/2016/)
 
 [![2016 年清洁能源比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

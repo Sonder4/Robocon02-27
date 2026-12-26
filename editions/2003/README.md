@@ -8,7 +8,7 @@
 
 向不同高度的九组三面篮投射藤球。篮组悬挂在交叉桁架上，俯视图隐藏了它们，便于读出地面标线。
 
-**[中国赛](rules/zh/2003-China-CCTV.pdf)**　·　**[English rules](rules/en/2003-ABU-Rulebook.pdf)**　·　[尺寸图](drawings/abu/2003-ABU-Field-Layout.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2003/model/ROBOCON-2003.blend)
+**[中国赛](rules/zh/2003-China-CCTV.pdf)**　·　**[English rules](rules/en/2003-ABU-Rulebook.pdf)**　·　[尺寸图](drawings/abu/2003-ABU-Field-Layout.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2003/model/ROBOCON-2003.blend)　·　[MuJoCo MJCF](../../mjcf/2003/)
 
 [![2003 年太空征服者比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

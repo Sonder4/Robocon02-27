@@ -1,0 +1,126 @@
+﻿source,collection,mode,profile,count,collision_geoms
+PVC 地板,01 · PVC,deck,painted_wood,1,rc2002_c0032_painted_wood
+No entry,01 · PVC,surface/detail,,0,
+X -5,02 · Guidelines,graphic/detail,,0,
+Y -5,02 · Guidelines,graphic/detail,,0,
+X -4,02 · Guidelines,graphic/detail,,0,
+Y -4,02 · Guidelines,graphic/detail,,0,
+X -3,02 · Guidelines,graphic/detail,,0,
+Y -3,02 · Guidelines,graphic/detail,,0,
+X -2,02 · Guidelines,graphic/detail,,0,
+Y -2,02 · Guidelines,graphic/detail,,0,
+X -1,02 · Guidelines,graphic/detail,,0,
+Y -1,02 · Guidelines,graphic/detail,,0,
+X +0,02 · Guidelines,graphic/detail,,0,
+Y +0,02 · Guidelines,graphic/detail,,0,
+X +1,02 · Guidelines,graphic/detail,,0,
+Y +1,02 · Guidelines,graphic/detail,,0,
+X +2,02 · Guidelines,graphic/detail,,0,
+Y +2,02 · Guidelines,graphic/detail,,0,
+X +3,02 · Guidelines,graphic/detail,,0,
+Y +3,02 · Guidelines,graphic/detail,,0,
+X +4,02 · Guidelines,graphic/detail,,0,
+Y +4,02 · Guidelines,graphic/detail,,0,
+X +5,02 · Guidelines,graphic/detail,,0,
+Y +5,02 · Guidelines,graphic/detail,,0,
+Running EW,03 · Fences,convex approx,painted_wood,1,rc2002_c0033_painted_wood
+Running NS,03 · Fences,convex approx,painted_wood,1,rc2002_c0034_painted_wood
+Running EW.001,03 · Fences,convex approx,painted_wood,1,rc2002_c0035_painted_wood
+Running NS.001,03 · Fences,convex approx,painted_wood,1,rc2002_c0036_painted_wood
+Fuji EW,03 · Fences,convex approx,painted_wood,1,rc2002_c0037_painted_wood
+Fuji NS,03 · Fences,convex approx,painted_wood,1,rc2002_c0038_painted_wood
+Fuji EW.001,03 · Fences,convex approx,painted_wood,1,rc2002_c0039_painted_wood
+Fuji NS.001,03 · Fences,convex approx,painted_wood,1,rc2002_c0040_painted_wood
+"山顶 (+0,+0)",04 · Tubes,annulus,acrylic,32,rc2002_c0041_acrylic rc2002_c0042_acrylic rc2002_c0043_acrylic rc2002_c0044_acrylic rc2002_c0045_acrylic rc2002_c0046_acrylic rc2002_c0047_acrylic rc2002_c0048_acrylic rc2002_c0049_acrylic rc2002_c0050_acrylic rc2002_c0051_acrylic rc2002_c0052_acrylic rc2002_c0053_acrylic rc2002_c0054_acrylic rc2002_c0055_acrylic rc2002_c0056_acrylic rc2002_c0057_acrylic rc2002_c0058_acrylic rc2002_c0059_acrylic rc2002_c0060_acrylic rc2002_c0061_acrylic rc2002_c0062_acrylic rc2002_c0063_acrylic rc2002_c0064_acrylic rc2002_c0065_acrylic rc2002_c0066_acrylic rc2002_c0067_acrylic rc2002_c0068_acrylic rc2002_c0069_acrylic rc2002_c0070_acrylic rc2002_c0071_acrylic rc2002_c0072_acrylic
+"山腰 (-2,+2)",04 · Tubes,annulus,acrylic,32,rc2002_c0073_acrylic rc2002_c0074_acrylic rc2002_c0075_acrylic rc2002_c0076_acrylic rc2002_c0077_acrylic rc2002_c0078_acrylic rc2002_c0079_acrylic rc2002_c0080_acrylic rc2002_c0081_acrylic rc2002_c0082_acrylic rc2002_c0083_acrylic rc2002_c0084_acrylic rc2002_c0085_acrylic rc2002_c0086_acrylic rc2002_c0087_acrylic rc2002_c0088_acrylic rc2002_c0089_acrylic rc2002_c0090_acrylic rc2002_c0091_acrylic rc2002_c0092_acrylic rc2002_c0093_acrylic rc2002_c0094_acrylic rc2002_c0095_acrylic rc2002_c0096_acrylic rc2002_c0097_acrylic rc2002_c0098_acrylic rc2002_c0099_acrylic rc2002_c0100_acrylic rc2002_c0101_acrylic rc2002_c0102_acrylic rc2002_c0103_acrylic rc2002_c0104_acrylic
+"山腰 (+0,+2)",04 · Tubes,annulus,acrylic,32,rc2002_c0105_acrylic rc2002_c0106_acrylic rc2002_c0107_acrylic rc2002_c0108_acrylic rc2002_c0109_acrylic rc2002_c0110_acrylic rc2002_c0111_acrylic rc2002_c0112_acrylic rc2002_c0113_acrylic rc2002_c0114_acrylic rc2002_c0115_acrylic rc2002_c0116_acrylic rc2002_c0117_acrylic rc2002_c0118_acrylic rc2002_c0119_acrylic rc2002_c0120_acrylic rc2002_c0121_acrylic rc2002_c0122_acrylic rc2002_c0123_acrylic rc2002_c0124_acrylic rc2002_c0125_acrylic rc2002_c0126_acrylic rc2002_c0127_acrylic rc2002_c0128_acrylic rc2002_c0129_acrylic rc2002_c0130_acrylic rc2002_c0131_acrylic rc2002_c0132_acrylic rc2002_c0133_acrylic rc2002_c0134_acrylic rc2002_c0135_acrylic rc2002_c0136_acrylic
+"山腰 (+2,+2)",04 · Tubes,annulus,acrylic,32,rc2002_c0137_acrylic rc2002_c0138_acrylic rc2002_c0139_acrylic rc2002_c0140_acrylic rc2002_c0141_acrylic rc2002_c0142_acrylic rc2002_c0143_acrylic rc2002_c0144_acrylic rc2002_c0145_acrylic rc2002_c0146_acrylic rc2002_c0147_acrylic rc2002_c0148_acrylic rc2002_c0149_acrylic rc2002_c0150_acrylic rc2002_c0151_acrylic rc2002_c0152_acrylic rc2002_c0153_acrylic rc2002_c0154_acrylic rc2002_c0155_acrylic rc2002_c0156_acrylic rc2002_c0157_acrylic rc2002_c0158_acrylic rc2002_c0159_acrylic rc2002_c0160_acrylic rc2002_c0161_acrylic rc2002_c0162_acrylic rc2002_c0163_acrylic rc2002_c0164_acrylic rc2002_c0165_acrylic rc2002_c0166_acrylic rc2002_c0167_acrylic rc2002_c0168_acrylic
+"山腰 (-2,+0)",04 · Tubes,annulus,acrylic,32,rc2002_c0169_acrylic rc2002_c0170_acrylic rc2002_c0171_acrylic rc2002_c0172_acrylic rc2002_c0173_acrylic rc2002_c0174_acrylic rc2002_c0175_acrylic rc2002_c0176_acrylic rc2002_c0177_acrylic rc2002_c0178_acrylic rc2002_c0179_acrylic rc2002_c0180_acrylic rc2002_c0181_acrylic rc2002_c0182_acrylic rc2002_c0183_acrylic rc2002_c0184_acrylic rc2002_c0185_acrylic rc2002_c0186_acrylic rc2002_c0187_acrylic rc2002_c0188_acrylic rc2002_c0189_acrylic rc2002_c0190_acrylic rc2002_c0191_acrylic rc2002_c0192_acrylic rc2002_c0193_acrylic rc2002_c0194_acrylic rc2002_c0195_acrylic rc2002_c0196_acrylic rc2002_c0197_acrylic rc2002_c0198_acrylic rc2002_c0199_acrylic rc2002_c0200_acrylic
+"山腰 (+2,+0)",04 · Tubes,annulus,acrylic,32,rc2002_c0201_acrylic rc2002_c0202_acrylic rc2002_c0203_acrylic rc2002_c0204_acrylic rc2002_c0205_acrylic rc2002_c0206_acrylic rc2002_c0207_acrylic rc2002_c0208_acrylic rc2002_c0209_acrylic rc2002_c0210_acrylic rc2002_c0211_acrylic rc2002_c0212_acrylic rc2002_c0213_acrylic rc2002_c0214_acrylic rc2002_c0215_acrylic rc2002_c0216_acrylic rc2002_c0217_acrylic rc2002_c0218_acrylic rc2002_c0219_acrylic rc2002_c0220_acrylic rc2002_c0221_acrylic rc2002_c0222_acrylic rc2002_c0223_acrylic rc2002_c0224_acrylic rc2002_c0225_acrylic rc2002_c0226_acrylic rc2002_c0227_acrylic rc2002_c0228_acrylic rc2002_c0229_acrylic rc2002_c0230_acrylic rc2002_c0231_acrylic rc2002_c0232_acrylic
+"山腰 (-2,-2)",04 · Tubes,annulus,acrylic,32,rc2002_c0233_acrylic rc2002_c0234_acrylic rc2002_c0235_acrylic rc2002_c0236_acrylic rc2002_c0237_acrylic rc2002_c0238_acrylic rc2002_c0239_acrylic rc2002_c0240_acrylic rc2002_c0241_acrylic rc2002_c0242_acrylic rc2002_c0243_acrylic rc2002_c0244_acrylic rc2002_c0245_acrylic rc2002_c0246_acrylic rc2002_c0247_acrylic rc2002_c0248_acrylic rc2002_c0249_acrylic rc2002_c0250_acrylic rc2002_c0251_acrylic rc2002_c0252_acrylic rc2002_c0253_acrylic rc2002_c0254_acrylic rc2002_c0255_acrylic rc2002_c0256_acrylic rc2002_c0257_acrylic rc2002_c0258_acrylic rc2002_c0259_acrylic rc2002_c0260_acrylic rc2002_c0261_acrylic rc2002_c0262_acrylic rc2002_c0263_acrylic rc2002_c0264_acrylic
+"山腰 (+0,-2)",04 · Tubes,annulus,acrylic,32,rc2002_c0265_acrylic rc2002_c0266_acrylic rc2002_c0267_acrylic rc2002_c0268_acrylic rc2002_c0269_acrylic rc2002_c0270_acrylic rc2002_c0271_acrylic rc2002_c0272_acrylic rc2002_c0273_acrylic rc2002_c0274_acrylic rc2002_c0275_acrylic rc2002_c0276_acrylic rc2002_c0277_acrylic rc2002_c0278_acrylic rc2002_c0279_acrylic rc2002_c0280_acrylic rc2002_c0281_acrylic rc2002_c0282_acrylic rc2002_c0283_acrylic rc2002_c0284_acrylic rc2002_c0285_acrylic rc2002_c0286_acrylic rc2002_c0287_acrylic rc2002_c0288_acrylic rc2002_c0289_acrylic rc2002_c0290_acrylic rc2002_c0291_acrylic rc2002_c0292_acrylic rc2002_c0293_acrylic rc2002_c0294_acrylic rc2002_c0295_acrylic rc2002_c0296_acrylic
+"山腰 (+2,-2)",04 · Tubes,annulus,acrylic,32,rc2002_c0297_acrylic rc2002_c0298_acrylic rc2002_c0299_acrylic rc2002_c0300_acrylic rc2002_c0301_acrylic rc2002_c0302_acrylic rc2002_c0303_acrylic rc2002_c0304_acrylic rc2002_c0305_acrylic rc2002_c0306_acrylic rc2002_c0307_acrylic rc2002_c0308_acrylic rc2002_c0309_acrylic rc2002_c0310_acrylic rc2002_c0311_acrylic rc2002_c0312_acrylic rc2002_c0313_acrylic rc2002_c0314_acrylic rc2002_c0315_acrylic rc2002_c0316_acrylic rc2002_c0317_acrylic rc2002_c0318_acrylic rc2002_c0319_acrylic rc2002_c0320_acrylic rc2002_c0321_acrylic rc2002_c0322_acrylic rc2002_c0323_acrylic rc2002_c0324_acrylic rc2002_c0325_acrylic rc2002_c0326_acrylic rc2002_c0327_acrylic rc2002_c0328_acrylic
+"山麓 (-4,+4)",04 · Tubes,annulus,acrylic,32,rc2002_c0329_acrylic rc2002_c0330_acrylic rc2002_c0331_acrylic rc2002_c0332_acrylic rc2002_c0333_acrylic rc2002_c0334_acrylic rc2002_c0335_acrylic rc2002_c0336_acrylic rc2002_c0337_acrylic rc2002_c0338_acrylic rc2002_c0339_acrylic rc2002_c0340_acrylic rc2002_c0341_acrylic rc2002_c0342_acrylic rc2002_c0343_acrylic rc2002_c0344_acrylic rc2002_c0345_acrylic rc2002_c0346_acrylic rc2002_c0347_acrylic rc2002_c0348_acrylic rc2002_c0349_acrylic rc2002_c0350_acrylic rc2002_c0351_acrylic rc2002_c0352_acrylic rc2002_c0353_acrylic rc2002_c0354_acrylic rc2002_c0355_acrylic rc2002_c0356_acrylic rc2002_c0357_acrylic rc2002_c0358_acrylic rc2002_c0359_acrylic rc2002_c0360_acrylic
+"山麓 (+0,+4)",04 · Tubes,annulus,acrylic,32,rc2002_c0361_acrylic rc2002_c0362_acrylic rc2002_c0363_acrylic rc2002_c0364_acrylic rc2002_c0365_acrylic rc2002_c0366_acrylic rc2002_c0367_acrylic rc2002_c0368_acrylic rc2002_c0369_acrylic rc2002_c0370_acrylic rc2002_c0371_acrylic rc2002_c0372_acrylic rc2002_c0373_acrylic rc2002_c0374_acrylic rc2002_c0375_acrylic rc2002_c0376_acrylic rc2002_c0377_acrylic rc2002_c0378_acrylic rc2002_c0379_acrylic rc2002_c0380_acrylic rc2002_c0381_acrylic rc2002_c0382_acrylic rc2002_c0383_acrylic rc2002_c0384_acrylic rc2002_c0385_acrylic rc2002_c0386_acrylic rc2002_c0387_acrylic rc2002_c0388_acrylic rc2002_c0389_acrylic rc2002_c0390_acrylic rc2002_c0391_acrylic rc2002_c0392_acrylic
+"山麓 (+4,+4)",04 · Tubes,annulus,acrylic,32,rc2002_c0393_acrylic rc2002_c0394_acrylic rc2002_c0395_acrylic rc2002_c0396_acrylic rc2002_c0397_acrylic rc2002_c0398_acrylic rc2002_c0399_acrylic rc2002_c0400_acrylic rc2002_c0401_acrylic rc2002_c0402_acrylic rc2002_c0403_acrylic rc2002_c0404_acrylic rc2002_c0405_acrylic rc2002_c0406_acrylic rc2002_c0407_acrylic rc2002_c0408_acrylic rc2002_c0409_acrylic rc2002_c0410_acrylic rc2002_c0411_acrylic rc2002_c0412_acrylic rc2002_c0413_acrylic rc2002_c0414_acrylic rc2002_c0415_acrylic rc2002_c0416_acrylic rc2002_c0417_acrylic rc2002_c0418_acrylic rc2002_c0419_acrylic rc2002_c0420_acrylic rc2002_c0421_acrylic rc2002_c0422_acrylic rc2002_c0423_acrylic rc2002_c0424_acrylic
+"山麓 (-4,+0)",04 · Tubes,annulus,acrylic,32,rc2002_c0425_acrylic rc2002_c0426_acrylic rc2002_c0427_acrylic rc2002_c0428_acrylic rc2002_c0429_acrylic rc2002_c0430_acrylic rc2002_c0431_acrylic rc2002_c0432_acrylic rc2002_c0433_acrylic rc2002_c0434_acrylic rc2002_c0435_acrylic rc2002_c0436_acrylic rc2002_c0437_acrylic rc2002_c0438_acrylic rc2002_c0439_acrylic rc2002_c0440_acrylic rc2002_c0441_acrylic rc2002_c0442_acrylic rc2002_c0443_acrylic rc2002_c0444_acrylic rc2002_c0445_acrylic rc2002_c0446_acrylic rc2002_c0447_acrylic rc2002_c0448_acrylic rc2002_c0449_acrylic rc2002_c0450_acrylic rc2002_c0451_acrylic rc2002_c0452_acrylic rc2002_c0453_acrylic rc2002_c0454_acrylic rc2002_c0455_acrylic rc2002_c0456_acrylic
+"山麓 (+4,+0)",04 · Tubes,annulus,acrylic,32,rc2002_c0457_acrylic rc2002_c0458_acrylic rc2002_c0459_acrylic rc2002_c0460_acrylic rc2002_c0461_acrylic rc2002_c0462_acrylic rc2002_c0463_acrylic rc2002_c0464_acrylic rc2002_c0465_acrylic rc2002_c0466_acrylic rc2002_c0467_acrylic rc2002_c0468_acrylic rc2002_c0469_acrylic rc2002_c0470_acrylic rc2002_c0471_acrylic rc2002_c0472_acrylic rc2002_c0473_acrylic rc2002_c0474_acrylic rc2002_c0475_acrylic rc2002_c0476_acrylic rc2002_c0477_acrylic rc2002_c0478_acrylic rc2002_c0479_acrylic rc2002_c0480_acrylic rc2002_c0481_acrylic rc2002_c0482_acrylic rc2002_c0483_acrylic rc2002_c0484_acrylic rc2002_c0485_acrylic rc2002_c0486_acrylic rc2002_c0487_acrylic rc2002_c0488_acrylic
+"山麓 (-4,-4)",04 · Tubes,annulus,acrylic,32,rc2002_c0489_acrylic rc2002_c0490_acrylic rc2002_c0491_acrylic rc2002_c0492_acrylic rc2002_c0493_acrylic rc2002_c0494_acrylic rc2002_c0495_acrylic rc2002_c0496_acrylic rc2002_c0497_acrylic rc2002_c0498_acrylic rc2002_c0499_acrylic rc2002_c0500_acrylic rc2002_c0501_acrylic rc2002_c0502_acrylic rc2002_c0503_acrylic rc2002_c0504_acrylic rc2002_c0505_acrylic rc2002_c0506_acrylic rc2002_c0507_acrylic rc2002_c0508_acrylic rc2002_c0509_acrylic rc2002_c0510_acrylic rc2002_c0511_acrylic rc2002_c0512_acrylic rc2002_c0513_acrylic rc2002_c0514_acrylic rc2002_c0515_acrylic rc2002_c0516_acrylic rc2002_c0517_acrylic rc2002_c0518_acrylic rc2002_c0519_acrylic rc2002_c0520_acrylic
+"山麓 (+0,-4)",04 · Tubes,annulus,acrylic,32,rc2002_c0521_acrylic rc2002_c0522_acrylic rc2002_c0523_acrylic rc2002_c0524_acrylic rc2002_c0525_acrylic rc2002_c0526_acrylic rc2002_c0527_acrylic rc2002_c0528_acrylic rc2002_c0529_acrylic rc2002_c0530_acrylic rc2002_c0531_acrylic rc2002_c0532_acrylic rc2002_c0533_acrylic rc2002_c0534_acrylic rc2002_c0535_acrylic rc2002_c0536_acrylic rc2002_c0537_acrylic rc2002_c0538_acrylic rc2002_c0539_acrylic rc2002_c0540_acrylic rc2002_c0541_acrylic rc2002_c0542_acrylic rc2002_c0543_acrylic rc2002_c0544_acrylic rc2002_c0545_acrylic rc2002_c0546_acrylic rc2002_c0547_acrylic rc2002_c0548_acrylic rc2002_c0549_acrylic rc2002_c0550_acrylic rc2002_c0551_acrylic rc2002_c0552_acrylic
+"山麓 (+4,-4)",04 · Tubes,annulus,acrylic,32,rc2002_c0553_acrylic rc2002_c0554_acrylic rc2002_c0555_acrylic rc2002_c0556_acrylic rc2002_c0557_acrylic rc2002_c0558_acrylic rc2002_c0559_acrylic rc2002_c0560_acrylic rc2002_c0561_acrylic rc2002_c0562_acrylic rc2002_c0563_acrylic rc2002_c0564_acrylic rc2002_c0565_acrylic rc2002_c0566_acrylic rc2002_c0567_acrylic rc2002_c0568_acrylic rc2002_c0569_acrylic rc2002_c0570_acrylic rc2002_c0571_acrylic rc2002_c0572_acrylic rc2002_c0573_acrylic rc2002_c0574_acrylic rc2002_c0575_acrylic rc2002_c0576_acrylic rc2002_c0577_acrylic rc2002_c0578_acrylic rc2002_c0579_acrylic rc2002_c0580_acrylic rc2002_c0581_acrylic rc2002_c0582_acrylic rc2002_c0583_acrylic rc2002_c0584_acrylic
+Red A,05 · Red,surface/detail,,0,
+Red B,05 · Red,surface/detail,,0,
+Red B line,05 · Red,surface/detail,,0,
+Red rack EW,05 · Red,convex approx,acrylic,1,rc2002_c0585_acrylic
+Red rack NS,05 · Red,convex approx,acrylic,1,rc2002_c0586_acrylic
+Red rack EW.001,05 · Red,convex approx,acrylic,1,rc2002_c0587_acrylic
+Red rack NS.001,05 · Red,convex approx,acrylic,1,rc2002_c0588_acrylic
+Divider X,05 · Red,convex approx,acrylic,1,rc2002_c0589_acrylic
+Divider Y,05 · Red,convex approx,acrylic,1,rc2002_c0590_acrylic
+Divider Y.001,05 · Red,convex approx,acrylic,1,rc2002_c0591_acrylic
+Divider Y.002,05 · Red,convex approx,acrylic,1,rc2002_c0592_acrylic
+Divider Y.003,05 · Red,convex approx,acrylic,1,rc2002_c0593_acrylic
+Divider X.001,05 · Red,convex approx,acrylic,1,rc2002_c0594_acrylic
+Divider Y.004,05 · Red,convex approx,acrylic,1,rc2002_c0595_acrylic
+Divider Y.005,05 · Red,convex approx,acrylic,1,rc2002_c0596_acrylic
+Divider Y.006,05 · Red,convex approx,acrylic,1,rc2002_c0597_acrylic
+Divider Y.007,05 · Red,convex approx,acrylic,1,rc2002_c0598_acrylic
+Divider X.002,05 · Red,convex approx,acrylic,1,rc2002_c0599_acrylic
+Divider Y.008,05 · Red,convex approx,acrylic,1,rc2002_c0600_acrylic
+Divider Y.009,05 · Red,convex approx,acrylic,1,rc2002_c0601_acrylic
+Divider Y.010,05 · Red,convex approx,acrylic,1,rc2002_c0602_acrylic
+Divider Y.011,05 · Red,convex approx,acrylic,1,rc2002_c0603_acrylic
+Red 01,05 · Red,dynamic rc2002_beach_01,vinyl,1,rc2002_c0000_vinyl
+Red 02,05 · Red,dynamic rc2002_beach_02,vinyl,1,rc2002_c0001_vinyl
+Red 03,05 · Red,dynamic rc2002_beach_03,vinyl,1,rc2002_c0002_vinyl
+Red 04,05 · Red,dynamic rc2002_beach_04,vinyl,1,rc2002_c0003_vinyl
+Red 05,05 · Red,dynamic rc2002_beach_05,vinyl,1,rc2002_c0004_vinyl
+Red 06,05 · Red,dynamic rc2002_beach_06,vinyl,1,rc2002_c0005_vinyl
+Red 07,05 · Red,dynamic rc2002_beach_07,vinyl,1,rc2002_c0006_vinyl
+Red 08,05 · Red,dynamic rc2002_beach_08,vinyl,1,rc2002_c0007_vinyl
+Red 09,05 · Red,dynamic rc2002_beach_09,vinyl,1,rc2002_c0008_vinyl
+Red 10,05 · Red,dynamic rc2002_beach_10,vinyl,1,rc2002_c0009_vinyl
+Red 11,05 · Red,dynamic rc2002_beach_11,vinyl,1,rc2002_c0010_vinyl
+Red 12,05 · Red,dynamic rc2002_beach_12,vinyl,1,rc2002_c0011_vinyl
+Red 13,05 · Red,dynamic rc2002_beach_13,vinyl,1,rc2002_c0012_vinyl
+Red 14,05 · Red,dynamic rc2002_beach_14,vinyl,1,rc2002_c0013_vinyl
+Red 15,05 · Red,dynamic rc2002_beach_15,vinyl,1,rc2002_c0014_vinyl
+Red 16,05 · Red,dynamic rc2002_beach_16,vinyl,1,rc2002_c0015_vinyl
+Blue A,06 · Blue,surface/detail,,0,
+Blue B,06 · Blue,surface/detail,,0,
+Blue B line,06 · Blue,surface/detail,,0,
+Blue rack EW,06 · Blue,convex approx,acrylic,1,rc2002_c0604_acrylic
+Blue rack NS,06 · Blue,convex approx,acrylic,1,rc2002_c0605_acrylic
+Blue rack EW.001,06 · Blue,convex approx,acrylic,1,rc2002_c0606_acrylic
+Blue rack NS.001,06 · Blue,convex approx,acrylic,1,rc2002_c0607_acrylic
+Divider X.003,06 · Blue,convex approx,acrylic,1,rc2002_c0608_acrylic
+Divider Y.012,06 · Blue,convex approx,acrylic,1,rc2002_c0609_acrylic
+Divider Y.013,06 · Blue,convex approx,acrylic,1,rc2002_c0610_acrylic
+Divider Y.014,06 · Blue,convex approx,acrylic,1,rc2002_c0611_acrylic
+Divider Y.015,06 · Blue,convex approx,acrylic,1,rc2002_c0612_acrylic
+Divider X.004,06 · Blue,convex approx,acrylic,1,rc2002_c0613_acrylic
+Divider Y.016,06 · Blue,convex approx,acrylic,1,rc2002_c0614_acrylic
+Divider Y.017,06 · Blue,convex approx,acrylic,1,rc2002_c0615_acrylic
+Divider Y.018,06 · Blue,convex approx,acrylic,1,rc2002_c0616_acrylic
+Divider Y.019,06 · Blue,convex approx,acrylic,1,rc2002_c0617_acrylic
+Divider X.005,06 · Blue,convex approx,acrylic,1,rc2002_c0618_acrylic
+Divider Y.020,06 · Blue,convex approx,acrylic,1,rc2002_c0619_acrylic
+Divider Y.021,06 · Blue,convex approx,acrylic,1,rc2002_c0620_acrylic
+Divider Y.022,06 · Blue,convex approx,acrylic,1,rc2002_c0621_acrylic
+Divider Y.023,06 · Blue,convex approx,acrylic,1,rc2002_c0622_acrylic
+Blue 01,06 · Blue,dynamic rc2002_beach_17,vinyl,1,rc2002_c0016_vinyl
+Blue 02,06 · Blue,dynamic rc2002_beach_18,vinyl,1,rc2002_c0017_vinyl
+Blue 03,06 · Blue,dynamic rc2002_beach_19,vinyl,1,rc2002_c0018_vinyl
+Blue 04,06 · Blue,dynamic rc2002_beach_20,vinyl,1,rc2002_c0019_vinyl
+Blue 05,06 · Blue,dynamic rc2002_beach_21,vinyl,1,rc2002_c0020_vinyl
+Blue 06,06 · Blue,dynamic rc2002_beach_22,vinyl,1,rc2002_c0021_vinyl
+Blue 07,06 · Blue,dynamic rc2002_beach_23,vinyl,1,rc2002_c0022_vinyl
+Blue 08,06 · Blue,dynamic rc2002_beach_24,vinyl,1,rc2002_c0023_vinyl
+Blue 09,06 · Blue,dynamic rc2002_beach_25,vinyl,1,rc2002_c0024_vinyl
+Blue 10,06 · Blue,dynamic rc2002_beach_26,vinyl,1,rc2002_c0025_vinyl
+Blue 11,06 · Blue,dynamic rc2002_beach_27,vinyl,1,rc2002_c0026_vinyl
+Blue 12,06 · Blue,dynamic rc2002_beach_28,vinyl,1,rc2002_c0027_vinyl
+Blue 13,06 · Blue,dynamic rc2002_beach_29,vinyl,1,rc2002_c0028_vinyl
+Blue 14,06 · Blue,dynamic rc2002_beach_30,vinyl,1,rc2002_c0029_vinyl
+Blue 15,06 · Blue,dynamic rc2002_beach_31,vinyl,1,rc2002_c0030_vinyl
+Blue 16,06 · Blue,dynamic rc2002_beach_32,vinyl,1,rc2002_c0031_vinyl

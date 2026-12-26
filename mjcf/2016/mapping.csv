@@ -1,0 +1,136 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2016_c0054_painted_wood
+遥控区,01 · 场地,surface/detail,,0,
+禁入区,01 · 场地,surface/detail,,0,
+混动起点,01 · 场地,surface/detail,,0,
+起点十字线,01 · 场地,graphic/detail,,0,
+起点十字线.001,01 · 场地,graphic/detail,,0,
+混动起点.001,01 · 场地,surface/detail,,0,
+起点十字线.002,01 · 场地,graphic/detail,,0,
+起点十字线.003,01 · 场地,graphic/detail,,0,
+风机站,01 · 场地,surface/detail,,0,
+风机站引导线,01 · 场地,graphic/detail,,0,
+遥控区.001,01 · 场地,surface/detail,,0,
+禁入区.001,01 · 场地,surface/detail,,0,
+混动起点.002,01 · 场地,surface/detail,,0,
+起点十字线.004,01 · 场地,graphic/detail,,0,
+起点十字线.005,01 · 场地,graphic/detail,,0,
+混动起点.003,01 · 场地,surface/detail,,0,
+起点十字线.006,01 · 场地,graphic/detail,,0,
+起点十字线.007,01 · 场地,graphic/detail,,0,
+风机站.001,01 · 场地,surface/detail,,0,
+风机站引导线.001,01 · 场地,graphic/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2016_c0055_painted_wood rc2016_c0056_painted_wood rc2016_c0057_painted_wood rc2016_c0058_painted_wood
+中线栏,03 · 围栏,convex approx,painted_wood,1,rc2016_c0059_painted_wood
+混动区外线,02 · 标线,graphic/detail,,0,
+混动区外线.001,02 · 标线,graphic/detail,,0,
+环保起点,04 · 上坡赛道,extrusion,painted_wood,1,rc2016_c0060_painted_wood
+导向线,04 · 上坡赛道,graphic/detail,,0,
+地面起点线,04 · 上坡赛道,surface/detail,,0,
+地面起点线.001,04 · 上坡赛道,surface/detail,,0,
+地面起点线.002,04 · 上坡赛道,surface/detail,,0,
+上坡,04 · 上坡赛道,convex approx,painted_wood,1,rc2016_c0061_painted_wood
+导向线.001,04 · 上坡赛道,graphic/detail,,0,
+平台,04 · 上坡赛道,extrusion,painted_wood,1,rc2016_c0062_painted_wood
+导向线.002,04 · 上坡赛道,graphic/detail,,0,
+上坡.001,04 · 上坡赛道,convex approx,painted_wood,1,rc2016_c0063_painted_wood
+导向线.003,04 · 上坡赛道,graphic/detail,,0,
+平台.001,04 · 上坡赛道,extrusion,painted_wood,1,rc2016_c0064_painted_wood
+导向线.004,04 · 上坡赛道,graphic/detail,,0,
+上坡.002,04 · 上坡赛道,convex approx,painted_wood,1,rc2016_c0065_painted_wood
+导向线.005,04 · 上坡赛道,graphic/detail,,0,
+地面边线,04 · 上坡赛道,graphic/detail,,0,
+地面横纹,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.001,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.002,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.003,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.004,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.005,04 · 上坡赛道,graphic/detail,,0,
+地面边线.001,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.006,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.007,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.008,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.009,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.010,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.011,04 · 上坡赛道,graphic/detail,,0,
+平台三,04 · 上坡赛道,extrusion,painted_wood,2,rc2016_c0066_painted_wood rc2016_c0067_painted_wood
+平台转向线,04 · 上坡赛道,surface/detail,,0,
+地面转向线,04 · 上坡赛道,surface/detail,,0,
+环保起点.001,04 · 上坡赛道,extrusion,painted_wood,1,rc2016_c0068_painted_wood
+导向线.006,04 · 上坡赛道,graphic/detail,,0,
+地面起点线.003,04 · 上坡赛道,surface/detail,,0,
+地面起点线.004,04 · 上坡赛道,surface/detail,,0,
+地面起点线.005,04 · 上坡赛道,surface/detail,,0,
+上坡.003,04 · 上坡赛道,convex approx,painted_wood,1,rc2016_c0069_painted_wood
+导向线.007,04 · 上坡赛道,graphic/detail,,0,
+平台.002,04 · 上坡赛道,extrusion,painted_wood,1,rc2016_c0070_painted_wood
+导向线.008,04 · 上坡赛道,graphic/detail,,0,
+上坡.004,04 · 上坡赛道,convex approx,painted_wood,1,rc2016_c0071_painted_wood
+导向线.009,04 · 上坡赛道,graphic/detail,,0,
+平台.003,04 · 上坡赛道,extrusion,painted_wood,1,rc2016_c0072_painted_wood
+导向线.010,04 · 上坡赛道,graphic/detail,,0,
+上坡.005,04 · 上坡赛道,convex approx,painted_wood,1,rc2016_c0073_painted_wood
+导向线.011,04 · 上坡赛道,graphic/detail,,0,
+地面边线.002,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.012,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.013,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.014,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.015,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.016,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.017,04 · 上坡赛道,graphic/detail,,0,
+地面边线.003,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.018,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.019,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.020,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.021,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.022,04 · 上坡赛道,graphic/detail,,0,
+地面横纹.023,04 · 上坡赛道,graphic/detail,,0,
+平台三.001,04 · 上坡赛道,extrusion,painted_wood,2,rc2016_c0074_painted_wood rc2016_c0075_painted_wood
+平台转向线.001,04 · 上坡赛道,surface/detail,,0,
+地面转向线.001,04 · 上坡赛道,surface/detail,,0,
+河中岛,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0076_painted_wood
+河中岛.001,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0077_painted_wood
+河中岛.002,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0078_painted_wood
+河中岛.003,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0079_painted_wood
+折线河道,06 · 河道与下坡,road sections,painted_wood,5,rc2016_c0080_painted_wood rc2016_c0081_painted_wood rc2016_c0082_painted_wood rc2016_c0083_painted_wood rc2016_c0084_painted_wood
+河道白线,06 · 河道与下坡,graphic/detail,,0,
+高地,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0085_painted_wood
+高地白线,06 · 河道与下坡,graphic/detail,,0,
+S形下坡,06 · 河道与下坡,road sections,painted_wood,97,rc2016_c0086_painted_wood rc2016_c0087_painted_wood rc2016_c0088_painted_wood rc2016_c0089_painted_wood rc2016_c0090_painted_wood rc2016_c0091_painted_wood rc2016_c0092_painted_wood rc2016_c0093_painted_wood rc2016_c0094_painted_wood rc2016_c0095_painted_wood rc2016_c0096_painted_wood rc2016_c0097_painted_wood rc2016_c0098_painted_wood rc2016_c0099_painted_wood rc2016_c0100_painted_wood rc2016_c0101_painted_wood rc2016_c0102_painted_wood rc2016_c0103_painted_wood rc2016_c0104_painted_wood rc2016_c0105_painted_wood rc2016_c0106_painted_wood rc2016_c0107_painted_wood rc2016_c0108_painted_wood rc2016_c0109_painted_wood rc2016_c0110_painted_wood rc2016_c0111_painted_wood rc2016_c0112_painted_wood rc2016_c0113_painted_wood rc2016_c0114_painted_wood rc2016_c0115_painted_wood rc2016_c0116_painted_wood rc2016_c0117_painted_wood rc2016_c0118_painted_wood rc2016_c0119_painted_wood rc2016_c0120_painted_wood rc2016_c0121_painted_wood rc2016_c0122_painted_wood rc2016_c0123_painted_wood rc2016_c0124_painted_wood rc2016_c0125_painted_wood rc2016_c0126_painted_wood rc2016_c0127_painted_wood rc2016_c0128_painted_wood rc2016_c0129_painted_wood rc2016_c0130_painted_wood rc2016_c0131_painted_wood rc2016_c0132_painted_wood rc2016_c0133_painted_wood rc2016_c0134_painted_wood rc2016_c0135_painted_wood rc2016_c0136_painted_wood rc2016_c0137_painted_wood rc2016_c0138_painted_wood rc2016_c0139_painted_wood rc2016_c0140_painted_wood rc2016_c0141_painted_wood rc2016_c0142_painted_wood rc2016_c0143_painted_wood rc2016_c0144_painted_wood rc2016_c0145_painted_wood rc2016_c0146_painted_wood rc2016_c0147_painted_wood rc2016_c0148_painted_wood rc2016_c0149_painted_wood rc2016_c0150_painted_wood rc2016_c0151_painted_wood rc2016_c0152_painted_wood rc2016_c0153_painted_wood rc2016_c0154_painted_wood rc2016_c0155_painted_wood rc2016_c0156_painted_wood rc2016_c0157_painted_wood rc2016_c0158_painted_wood rc2016_c0159_painted_wood rc2016_c0160_painted_wood rc2016_c0161_painted_wood rc2016_c0162_painted_wood rc2016_c0163_painted_wood rc2016_c0164_painted_wood rc2016_c0165_painted_wood rc2016_c0166_painted_wood rc2016_c0167_painted_wood rc2016_c0168_painted_wood rc2016_c0169_painted_wood rc2016_c0170_painted_wood rc2016_c0171_painted_wood rc2016_c0172_painted_wood rc2016_c0173_painted_wood rc2016_c0174_painted_wood rc2016_c0175_painted_wood rc2016_c0176_painted_wood rc2016_c0177_painted_wood rc2016_c0178_painted_wood rc2016_c0179_painted_wood rc2016_c0180_painted_wood rc2016_c0181_painted_wood rc2016_c0182_painted_wood
+下坡白线,06 · 河道与下坡,graphic/detail,,0,
+防护垫,06 · 河道与下坡,extrusion,foam,51,rc2016_c0183_foam rc2016_c0184_foam rc2016_c0185_foam rc2016_c0186_foam rc2016_c0187_foam rc2016_c0188_foam rc2016_c0189_foam rc2016_c0190_foam rc2016_c0191_foam rc2016_c0192_foam rc2016_c0193_foam rc2016_c0194_foam rc2016_c0195_foam rc2016_c0196_foam rc2016_c0197_foam rc2016_c0198_foam rc2016_c0199_foam rc2016_c0200_foam rc2016_c0201_foam rc2016_c0202_foam rc2016_c0203_foam rc2016_c0204_foam rc2016_c0205_foam rc2016_c0206_foam rc2016_c0207_foam rc2016_c0208_foam rc2016_c0209_foam rc2016_c0210_foam rc2016_c0211_foam rc2016_c0212_foam rc2016_c0213_foam rc2016_c0214_foam rc2016_c0215_foam rc2016_c0216_foam rc2016_c0217_foam rc2016_c0218_foam rc2016_c0219_foam rc2016_c0220_foam rc2016_c0221_foam rc2016_c0222_foam rc2016_c0223_foam rc2016_c0224_foam rc2016_c0225_foam rc2016_c0226_foam rc2016_c0227_foam rc2016_c0228_foam rc2016_c0229_foam rc2016_c0230_foam rc2016_c0231_foam rc2016_c0232_foam rc2016_c0233_foam
+河中岛.004,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0234_painted_wood
+河中岛.005,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0235_painted_wood
+河中岛.006,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0236_painted_wood
+河中岛.007,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0237_painted_wood
+折线河道.001,06 · 河道与下坡,road sections,painted_wood,5,rc2016_c0238_painted_wood rc2016_c0239_painted_wood rc2016_c0240_painted_wood rc2016_c0241_painted_wood rc2016_c0242_painted_wood
+河道白线.001,06 · 河道与下坡,graphic/detail,,0,
+高地.001,06 · 河道与下坡,convex approx,painted_wood,1,rc2016_c0243_painted_wood
+高地白线.001,06 · 河道与下坡,graphic/detail,,0,
+S形下坡.001,06 · 河道与下坡,road sections,painted_wood,97,rc2016_c0244_painted_wood rc2016_c0245_painted_wood rc2016_c0246_painted_wood rc2016_c0247_painted_wood rc2016_c0248_painted_wood rc2016_c0249_painted_wood rc2016_c0250_painted_wood rc2016_c0251_painted_wood rc2016_c0252_painted_wood rc2016_c0253_painted_wood rc2016_c0254_painted_wood rc2016_c0255_painted_wood rc2016_c0256_painted_wood rc2016_c0257_painted_wood rc2016_c0258_painted_wood rc2016_c0259_painted_wood rc2016_c0260_painted_wood rc2016_c0261_painted_wood rc2016_c0262_painted_wood rc2016_c0263_painted_wood rc2016_c0264_painted_wood rc2016_c0265_painted_wood rc2016_c0266_painted_wood rc2016_c0267_painted_wood rc2016_c0268_painted_wood rc2016_c0269_painted_wood rc2016_c0270_painted_wood rc2016_c0271_painted_wood rc2016_c0272_painted_wood rc2016_c0273_painted_wood rc2016_c0274_painted_wood rc2016_c0275_painted_wood rc2016_c0276_painted_wood rc2016_c0277_painted_wood rc2016_c0278_painted_wood rc2016_c0279_painted_wood rc2016_c0280_painted_wood rc2016_c0281_painted_wood rc2016_c0282_painted_wood rc2016_c0283_painted_wood rc2016_c0284_painted_wood rc2016_c0285_painted_wood rc2016_c0286_painted_wood rc2016_c0287_painted_wood rc2016_c0288_painted_wood rc2016_c0289_painted_wood rc2016_c0290_painted_wood rc2016_c0291_painted_wood rc2016_c0292_painted_wood rc2016_c0293_painted_wood rc2016_c0294_painted_wood rc2016_c0295_painted_wood rc2016_c0296_painted_wood rc2016_c0297_painted_wood rc2016_c0298_painted_wood rc2016_c0299_painted_wood rc2016_c0300_painted_wood rc2016_c0301_painted_wood rc2016_c0302_painted_wood rc2016_c0303_painted_wood rc2016_c0304_painted_wood rc2016_c0305_painted_wood rc2016_c0306_painted_wood rc2016_c0307_painted_wood rc2016_c0308_painted_wood rc2016_c0309_painted_wood rc2016_c0310_painted_wood rc2016_c0311_painted_wood rc2016_c0312_painted_wood rc2016_c0313_painted_wood rc2016_c0314_painted_wood rc2016_c0315_painted_wood rc2016_c0316_painted_wood rc2016_c0317_painted_wood rc2016_c0318_painted_wood rc2016_c0319_painted_wood rc2016_c0320_painted_wood rc2016_c0321_painted_wood rc2016_c0322_painted_wood rc2016_c0323_painted_wood rc2016_c0324_painted_wood rc2016_c0325_painted_wood rc2016_c0326_painted_wood rc2016_c0327_painted_wood rc2016_c0328_painted_wood rc2016_c0329_painted_wood rc2016_c0330_painted_wood rc2016_c0331_painted_wood rc2016_c0332_painted_wood rc2016_c0333_painted_wood rc2016_c0334_painted_wood rc2016_c0335_painted_wood rc2016_c0336_painted_wood rc2016_c0337_painted_wood rc2016_c0338_painted_wood rc2016_c0339_painted_wood rc2016_c0340_painted_wood
+下坡白线.001,06 · 河道与下坡,graphic/detail,,0,
+防护垫.001,06 · 河道与下坡,extrusion,foam,50,rc2016_c0341_foam rc2016_c0342_foam rc2016_c0343_foam rc2016_c0344_foam rc2016_c0345_foam rc2016_c0346_foam rc2016_c0347_foam rc2016_c0348_foam rc2016_c0349_foam rc2016_c0350_foam rc2016_c0351_foam rc2016_c0352_foam rc2016_c0353_foam rc2016_c0354_foam rc2016_c0355_foam rc2016_c0356_foam rc2016_c0357_foam rc2016_c0358_foam rc2016_c0359_foam rc2016_c0360_foam rc2016_c0361_foam rc2016_c0362_foam rc2016_c0363_foam rc2016_c0364_foam rc2016_c0365_foam rc2016_c0366_foam rc2016_c0367_foam rc2016_c0368_foam rc2016_c0369_foam rc2016_c0370_foam rc2016_c0371_foam rc2016_c0372_foam rc2016_c0373_foam rc2016_c0374_foam rc2016_c0375_foam rc2016_c0376_foam rc2016_c0377_foam rc2016_c0378_foam rc2016_c0379_foam rc2016_c0380_foam rc2016_c0381_foam rc2016_c0382_foam rc2016_c0383_foam rc2016_c0384_foam rc2016_c0385_foam rc2016_c0386_foam rc2016_c0387_foam rc2016_c0388_foam rc2016_c0389_foam rc2016_c0390_foam
+风机底板,07 · 发电机,round post,painted_wood,1,rc2016_c0391_painted_wood
+钢套,07 · 发电机,round post,steel,1,rc2016_c0392_steel
+风机柱,07 · 发电机,round post,plastic,1,rc2016_c0393_plastic
+高度白带,07 · 发电机,graphic/detail,,0,
+高度白带.001,07 · 发电机,graphic/detail,,0,
+发电机,07 · 发电机,convex approx,painted_wood,1,rc2016_c0394_painted_wood
+转轴,07 · 发电机,round post,steel,1,rc2016_c0395_steel
+轮毂座,07 · 发电机,round post,painted_wood,1,rc2016_c0396_painted_wood
+风机底板.001,07 · 发电机,round post,painted_wood,1,rc2016_c0397_painted_wood
+钢套.001,07 · 发电机,round post,steel,1,rc2016_c0398_steel
+风机柱.001,07 · 发电机,round post,plastic,1,rc2016_c0399_plastic
+高度白带.002,07 · 发电机,graphic/detail,,0,
+高度白带.003,07 · 发电机,graphic/detail,,0,
+发电机.001,07 · 发电机,convex approx,painted_wood,1,rc2016_c0400_painted_wood
+转轴.001,07 · 发电机,round post,steel,1,rc2016_c0401_steel
+轮毂座.001,07 · 发电机,round post,painted_wood,1,rc2016_c0402_painted_wood
+桨毂,05 · 道具,dynamic rotor_01,plastic,24,rc2016_c0000_plastic rc2016_c0001_plastic rc2016_c0002_plastic rc2016_c0003_plastic rc2016_c0004_plastic rc2016_c0005_plastic rc2016_c0006_plastic rc2016_c0007_plastic rc2016_c0008_plastic rc2016_c0009_plastic rc2016_c0010_plastic rc2016_c0011_plastic rc2016_c0012_plastic rc2016_c0013_plastic rc2016_c0014_plastic rc2016_c0015_plastic rc2016_c0016_plastic rc2016_c0017_plastic rc2016_c0018_plastic rc2016_c0019_plastic rc2016_c0020_plastic rc2016_c0021_plastic rc2016_c0022_plastic rc2016_c0023_plastic
+风机叶片,05 · 道具,detail rotor_01,plastic,1,rc2016_c0024_plastic
+风机叶片.001,05 · 道具,detail rotor_01,plastic,1,rc2016_c0025_plastic
+风机叶片.002,05 · 道具,detail rotor_01,plastic,1,rc2016_c0026_plastic
+桨毂.001,05 · 道具,dynamic rotor_02,plastic,24,rc2016_c0027_plastic rc2016_c0028_plastic rc2016_c0029_plastic rc2016_c0030_plastic rc2016_c0031_plastic rc2016_c0032_plastic rc2016_c0033_plastic rc2016_c0034_plastic rc2016_c0035_plastic rc2016_c0036_plastic rc2016_c0037_plastic rc2016_c0038_plastic rc2016_c0039_plastic rc2016_c0040_plastic rc2016_c0041_plastic rc2016_c0042_plastic rc2016_c0043_plastic rc2016_c0044_plastic rc2016_c0045_plastic rc2016_c0046_plastic rc2016_c0047_plastic rc2016_c0048_plastic rc2016_c0049_plastic rc2016_c0050_plastic
+风机叶片.003,05 · 道具,detail rotor_02,plastic,1,rc2016_c0051_plastic
+风机叶片.004,05 · 道具,detail rotor_02,plastic,1,rc2016_c0052_plastic
+风机叶片.005,05 · 道具,detail rotor_02,plastic,1,rc2016_c0053_plastic

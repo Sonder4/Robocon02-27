@@ -8,7 +8,7 @@
 
 两台机器人拾取并投掷箭矢，争夺不同口径和高度的五只壶。这里按双队现场规则还原。
 
-**[现场修订版](rules/zh/2021-China-InPerson-20210203.pdf)**　·　**[English rules](rules/en/2021-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2021-ABU-Field-Drawings.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2021/model/ROBOCON-2021.blend)
+**[现场修订版](rules/zh/2021-China-InPerson-20210203.pdf)**　·　**[English rules](rules/en/2021-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2021-ABU-Field-Drawings.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2021/model/ROBOCON-2021.blend)　·　[MuJoCo MJCF](../../mjcf/2021/)
 
 [![2021 年投壶行觞比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

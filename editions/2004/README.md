@@ -8,7 +8,7 @@
 
 两条桥各留有三处缺口。参赛队在银河两侧收集礼物、补齐桥面，并由自动机器人把金色礼物送往织女台。
 
-**[中国赛](rules/zh/2004-China-CCTV.pdf)**　·　**[English rules](rules/en/2004-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2004-ABU-Field-Layout.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2004/model/ROBOCON-2004.blend)
+**[中国赛](rules/zh/2004-China-CCTV.pdf)**　·　**[English rules](rules/en/2004-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2004-ABU-Field-Layout.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2004/model/ROBOCON-2004.blend)　·　[MuJoCo MJCF](../../mjcf/2004/)
 
 [![2004 年鹊桥相会比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

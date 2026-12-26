@@ -8,7 +8,7 @@
 
 手动与自动机器人争抢高处的黄油块和奶酪球。直接从碗里取出三块黄油并同时举在空中，可达成 GOVINDA。
 
-**[中国赛](rules/zh/2008-China-CCTV.pdf)**　·　**[English rules](rules/en/2008-ABU-Rulebook.pdf)**　·　[图 02](drawings/abu/2008-FIG-02-PLAN-WITH-TITLES-AND-DIMENSIONS.jpg)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2008/model/ROBOCON-2008.blend)
+**[中国赛](rules/zh/2008-China-CCTV.pdf)**　·　**[English rules](rules/en/2008-ABU-Rulebook.pdf)**　·　[图 02](drawings/abu/2008-FIG-02-PLAN-WITH-TITLES-AND-DIMENSIONS.jpg)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2008/model/ROBOCON-2008.blend)　·　[MuJoCo MJCF](../../mjcf/2008/)
 
 [![2008 年竞技牛郎比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

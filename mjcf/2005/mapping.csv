@@ -1,0 +1,343 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2005_c0136_painted_wood
+自动区,01 · 场地,surface/detail,,0,
+篝火区,01 · 场地,surface/detail,,0,
+篝火区.001,01 · 场地,surface/detail,,0,
+篝火区.002,01 · 场地,surface/detail,,0,
+篝火区.003,01 · 场地,surface/detail,,0,
+手动起点,01 · 场地,surface/detail,,0,
+自动起点,01 · 场地,surface/detail,,0,
+手动起点.001,01 · 场地,surface/detail,,0,
+自动起点.001,01 · 场地,surface/detail,,0,
+八角烽火台,01 · 场地,extrusion,painted_wood,1,rc2005_c0137_painted_wood
+1比5斜坡,01 · 场地,convex approx,painted_wood,1,rc2005_c0138_painted_wood
+坡面白线,01 · 场地,graphic/detail,,0,
+坡面白线.001,01 · 场地,graphic/detail,,0,
+坡面白线.002,01 · 场地,graphic/detail,,0,
+1比5斜坡.001,01 · 场地,convex approx,painted_wood,1,rc2005_c0139_painted_wood
+坡面白线.003,01 · 场地,graphic/detail,,0,
+坡面白线.004,01 · 场地,graphic/detail,,0,
+坡面白线.005,01 · 场地,graphic/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2005_c0140_painted_wood rc2005_c0141_painted_wood rc2005_c0142_painted_wood rc2005_c0143_painted_wood
+自动围栏,03 · 围栏,convex approx,painted_wood,1,rc2005_c0144_painted_wood
+篝火区弧形围栏,03 · 围栏,extrusion,painted_wood,24,rc2005_c0145_painted_wood rc2005_c0146_painted_wood rc2005_c0147_painted_wood rc2005_c0148_painted_wood rc2005_c0149_painted_wood rc2005_c0150_painted_wood rc2005_c0151_painted_wood rc2005_c0152_painted_wood rc2005_c0153_painted_wood rc2005_c0154_painted_wood rc2005_c0155_painted_wood rc2005_c0156_painted_wood rc2005_c0157_painted_wood rc2005_c0158_painted_wood rc2005_c0159_painted_wood rc2005_c0160_painted_wood rc2005_c0161_painted_wood rc2005_c0162_painted_wood rc2005_c0163_painted_wood rc2005_c0164_painted_wood rc2005_c0165_painted_wood rc2005_c0166_painted_wood rc2005_c0167_painted_wood rc2005_c0168_painted_wood
+自动围栏.001,03 · 围栏,convex approx,painted_wood,1,rc2005_c0169_painted_wood
+篝火区弧形围栏.001,03 · 围栏,extrusion,painted_wood,24,rc2005_c0170_painted_wood rc2005_c0171_painted_wood rc2005_c0172_painted_wood rc2005_c0173_painted_wood rc2005_c0174_painted_wood rc2005_c0175_painted_wood rc2005_c0176_painted_wood rc2005_c0177_painted_wood rc2005_c0178_painted_wood rc2005_c0179_painted_wood rc2005_c0180_painted_wood rc2005_c0181_painted_wood rc2005_c0182_painted_wood rc2005_c0183_painted_wood rc2005_c0184_painted_wood rc2005_c0185_painted_wood rc2005_c0186_painted_wood rc2005_c0187_painted_wood rc2005_c0188_painted_wood rc2005_c0189_painted_wood rc2005_c0190_painted_wood rc2005_c0191_painted_wood rc2005_c0192_painted_wood rc2005_c0193_painted_wood
+自动围栏.002,03 · 围栏,convex approx,painted_wood,1,rc2005_c0194_painted_wood
+篝火区弧形围栏.002,03 · 围栏,extrusion,painted_wood,24,rc2005_c0195_painted_wood rc2005_c0196_painted_wood rc2005_c0197_painted_wood rc2005_c0198_painted_wood rc2005_c0199_painted_wood rc2005_c0200_painted_wood rc2005_c0201_painted_wood rc2005_c0202_painted_wood rc2005_c0203_painted_wood rc2005_c0204_painted_wood rc2005_c0205_painted_wood rc2005_c0206_painted_wood rc2005_c0207_painted_wood rc2005_c0208_painted_wood rc2005_c0209_painted_wood rc2005_c0210_painted_wood rc2005_c0211_painted_wood rc2005_c0212_painted_wood rc2005_c0213_painted_wood rc2005_c0214_painted_wood rc2005_c0215_painted_wood rc2005_c0216_painted_wood rc2005_c0217_painted_wood rc2005_c0218_painted_wood
+自动围栏.003,03 · 围栏,convex approx,painted_wood,1,rc2005_c0219_painted_wood
+篝火区弧形围栏.003,03 · 围栏,extrusion,painted_wood,24,rc2005_c0220_painted_wood rc2005_c0221_painted_wood rc2005_c0222_painted_wood rc2005_c0223_painted_wood rc2005_c0224_painted_wood rc2005_c0225_painted_wood rc2005_c0226_painted_wood rc2005_c0227_painted_wood rc2005_c0228_painted_wood rc2005_c0229_painted_wood rc2005_c0230_painted_wood rc2005_c0231_painted_wood rc2005_c0232_painted_wood rc2005_c0233_painted_wood rc2005_c0234_painted_wood rc2005_c0235_painted_wood rc2005_c0236_painted_wood rc2005_c0237_painted_wood rc2005_c0238_painted_wood rc2005_c0239_painted_wood rc2005_c0240_painted_wood rc2005_c0241_painted_wood rc2005_c0242_painted_wood rc2005_c0243_painted_wood
+燃料盘,04 · 设施,tray,painted_wood,33,rc2005_c0244_painted_wood rc2005_c0245_painted_wood rc2005_c0246_painted_wood rc2005_c0247_painted_wood rc2005_c0248_painted_wood rc2005_c0249_painted_wood rc2005_c0250_painted_wood rc2005_c0251_painted_wood rc2005_c0252_painted_wood rc2005_c0253_painted_wood rc2005_c0254_painted_wood rc2005_c0255_painted_wood rc2005_c0256_painted_wood rc2005_c0257_painted_wood rc2005_c0258_painted_wood rc2005_c0259_painted_wood rc2005_c0260_painted_wood rc2005_c0261_painted_wood rc2005_c0262_painted_wood rc2005_c0263_painted_wood rc2005_c0264_painted_wood rc2005_c0265_painted_wood rc2005_c0266_painted_wood rc2005_c0267_painted_wood rc2005_c0268_painted_wood rc2005_c0269_painted_wood rc2005_c0270_painted_wood rc2005_c0271_painted_wood rc2005_c0272_painted_wood rc2005_c0273_painted_wood rc2005_c0274_painted_wood rc2005_c0275_painted_wood rc2005_c0276_painted_wood
+盘底,04 · 设施,surface/detail,,0,
+燃料盘斜坡,04 · 设施,convex approx,painted_wood,1,rc2005_c0277_painted_wood
+燃料盘.001,04 · 设施,tray,painted_wood,33,rc2005_c0278_painted_wood rc2005_c0279_painted_wood rc2005_c0280_painted_wood rc2005_c0281_painted_wood rc2005_c0282_painted_wood rc2005_c0283_painted_wood rc2005_c0284_painted_wood rc2005_c0285_painted_wood rc2005_c0286_painted_wood rc2005_c0287_painted_wood rc2005_c0288_painted_wood rc2005_c0289_painted_wood rc2005_c0290_painted_wood rc2005_c0291_painted_wood rc2005_c0292_painted_wood rc2005_c0293_painted_wood rc2005_c0294_painted_wood rc2005_c0295_painted_wood rc2005_c0296_painted_wood rc2005_c0297_painted_wood rc2005_c0298_painted_wood rc2005_c0299_painted_wood rc2005_c0300_painted_wood rc2005_c0301_painted_wood rc2005_c0302_painted_wood rc2005_c0303_painted_wood rc2005_c0304_painted_wood rc2005_c0305_painted_wood rc2005_c0306_painted_wood rc2005_c0307_painted_wood rc2005_c0308_painted_wood rc2005_c0309_painted_wood rc2005_c0310_painted_wood
+盘底.001,04 · 设施,surface/detail,,0,
+燃料盘斜坡.001,04 · 设施,convex approx,painted_wood,1,rc2005_c0311_painted_wood
+燃料盘.002,04 · 设施,tray,painted_wood,33,rc2005_c0312_painted_wood rc2005_c0313_painted_wood rc2005_c0314_painted_wood rc2005_c0315_painted_wood rc2005_c0316_painted_wood rc2005_c0317_painted_wood rc2005_c0318_painted_wood rc2005_c0319_painted_wood rc2005_c0320_painted_wood rc2005_c0321_painted_wood rc2005_c0322_painted_wood rc2005_c0323_painted_wood rc2005_c0324_painted_wood rc2005_c0325_painted_wood rc2005_c0326_painted_wood rc2005_c0327_painted_wood rc2005_c0328_painted_wood rc2005_c0329_painted_wood rc2005_c0330_painted_wood rc2005_c0331_painted_wood rc2005_c0332_painted_wood rc2005_c0333_painted_wood rc2005_c0334_painted_wood rc2005_c0335_painted_wood rc2005_c0336_painted_wood rc2005_c0337_painted_wood rc2005_c0338_painted_wood rc2005_c0339_painted_wood rc2005_c0340_painted_wood rc2005_c0341_painted_wood rc2005_c0342_painted_wood rc2005_c0343_painted_wood rc2005_c0344_painted_wood
+盘底.002,04 · 设施,surface/detail,,0,
+燃料盘斜坡.002,04 · 设施,convex approx,painted_wood,1,rc2005_c0345_painted_wood
+燃料盘.003,04 · 设施,tray,painted_wood,33,rc2005_c0346_painted_wood rc2005_c0347_painted_wood rc2005_c0348_painted_wood rc2005_c0349_painted_wood rc2005_c0350_painted_wood rc2005_c0351_painted_wood rc2005_c0352_painted_wood rc2005_c0353_painted_wood rc2005_c0354_painted_wood rc2005_c0355_painted_wood rc2005_c0356_painted_wood rc2005_c0357_painted_wood rc2005_c0358_painted_wood rc2005_c0359_painted_wood rc2005_c0360_painted_wood rc2005_c0361_painted_wood rc2005_c0362_painted_wood rc2005_c0363_painted_wood rc2005_c0364_painted_wood rc2005_c0365_painted_wood rc2005_c0366_painted_wood rc2005_c0367_painted_wood rc2005_c0368_painted_wood rc2005_c0369_painted_wood rc2005_c0370_painted_wood rc2005_c0371_painted_wood rc2005_c0372_painted_wood rc2005_c0373_painted_wood rc2005_c0374_painted_wood rc2005_c0375_painted_wood rc2005_c0376_painted_wood rc2005_c0377_painted_wood rc2005_c0378_painted_wood
+盘底.003,04 · 设施,surface/detail,,0,
+燃料盘斜坡.003,04 · 设施,convex approx,painted_wood,1,rc2005_c0379_painted_wood
+炬底座,04 · 设施,round post,painted_wood,1,rc2005_c0380_painted_wood
+立杆,04 · 设施,round post,aluminum,1,rc2005_c0381_aluminum
+柱套,04 · 设施,round post,painted_wood,1,rc2005_c0382_painted_wood
+肋板,04 · 设施,convex approx,painted_wood,1,rc2005_c0383_painted_wood
+肋板.001,04 · 设施,convex approx,painted_wood,1,rc2005_c0384_painted_wood
+肋板.002,04 · 设施,convex approx,painted_wood,1,rc2005_c0385_painted_wood
+肋板.003,04 · 设施,convex approx,painted_wood,1,rc2005_c0386_painted_wood
+透明火炬桶,04 · 设施,open tapered torch,plastic,65,rc2005_c0387_plastic rc2005_c0388_plastic rc2005_c0389_plastic rc2005_c0390_plastic rc2005_c0391_plastic rc2005_c0392_plastic rc2005_c0393_plastic rc2005_c0394_plastic rc2005_c0395_plastic rc2005_c0396_plastic rc2005_c0397_plastic rc2005_c0398_plastic rc2005_c0399_plastic rc2005_c0400_plastic rc2005_c0401_plastic rc2005_c0402_plastic rc2005_c0403_plastic rc2005_c0404_plastic rc2005_c0405_plastic rc2005_c0406_plastic rc2005_c0407_plastic rc2005_c0408_plastic rc2005_c0409_plastic rc2005_c0410_plastic rc2005_c0411_plastic rc2005_c0412_plastic rc2005_c0413_plastic rc2005_c0414_plastic rc2005_c0415_plastic rc2005_c0416_plastic rc2005_c0417_plastic rc2005_c0418_plastic rc2005_c0419_plastic rc2005_c0420_plastic rc2005_c0421_plastic rc2005_c0422_plastic rc2005_c0423_plastic rc2005_c0424_plastic rc2005_c0425_plastic rc2005_c0426_plastic rc2005_c0427_plastic rc2005_c0428_plastic rc2005_c0429_plastic rc2005_c0430_plastic rc2005_c0431_plastic rc2005_c0432_plastic rc2005_c0433_plastic rc2005_c0434_plastic rc2005_c0435_plastic rc2005_c0436_plastic rc2005_c0437_plastic rc2005_c0438_plastic rc2005_c0439_plastic rc2005_c0440_plastic rc2005_c0441_plastic rc2005_c0442_plastic rc2005_c0443_plastic rc2005_c0444_plastic rc2005_c0445_plastic rc2005_c0446_plastic rc2005_c0447_plastic rc2005_c0448_plastic rc2005_c0449_plastic rc2005_c0450_plastic rc2005_c0451_plastic
+桶沿,04 · 设施,oriented hoop,plastic,32,rc2005_c0452_plastic rc2005_c0453_plastic rc2005_c0454_plastic rc2005_c0455_plastic rc2005_c0456_plastic rc2005_c0457_plastic rc2005_c0458_plastic rc2005_c0459_plastic rc2005_c0460_plastic rc2005_c0461_plastic rc2005_c0462_plastic rc2005_c0463_plastic rc2005_c0464_plastic rc2005_c0465_plastic rc2005_c0466_plastic rc2005_c0467_plastic rc2005_c0468_plastic rc2005_c0469_plastic rc2005_c0470_plastic rc2005_c0471_plastic rc2005_c0472_plastic rc2005_c0473_plastic rc2005_c0474_plastic rc2005_c0475_plastic rc2005_c0476_plastic rc2005_c0477_plastic rc2005_c0478_plastic rc2005_c0479_plastic rc2005_c0480_plastic rc2005_c0481_plastic rc2005_c0482_plastic rc2005_c0483_plastic
+分色桶底,04 · 设施,extrusion,painted_wood,1,rc2005_c0484_painted_wood
+火焰隔板,04 · 设施,convex approx,painted_wood,1,rc2005_c0485_painted_wood
+分色桶底.001,04 · 设施,extrusion,painted_wood,1,rc2005_c0486_painted_wood
+火焰隔板.001,04 · 设施,convex approx,painted_wood,1,rc2005_c0487_painted_wood
+炬底座.001,04 · 设施,round post,painted_wood,1,rc2005_c0488_painted_wood
+立杆.001,04 · 设施,round post,aluminum,1,rc2005_c0489_aluminum
+柱套.001,04 · 设施,round post,painted_wood,1,rc2005_c0490_painted_wood
+肋板.004,04 · 设施,convex approx,painted_wood,1,rc2005_c0491_painted_wood
+肋板.005,04 · 设施,convex approx,painted_wood,1,rc2005_c0492_painted_wood
+肋板.006,04 · 设施,convex approx,painted_wood,1,rc2005_c0493_painted_wood
+肋板.007,04 · 设施,convex approx,painted_wood,1,rc2005_c0494_painted_wood
+透明火炬桶.001,04 · 设施,open tapered torch,plastic,65,rc2005_c0495_plastic rc2005_c0496_plastic rc2005_c0497_plastic rc2005_c0498_plastic rc2005_c0499_plastic rc2005_c0500_plastic rc2005_c0501_plastic rc2005_c0502_plastic rc2005_c0503_plastic rc2005_c0504_plastic rc2005_c0505_plastic rc2005_c0506_plastic rc2005_c0507_plastic rc2005_c0508_plastic rc2005_c0509_plastic rc2005_c0510_plastic rc2005_c0511_plastic rc2005_c0512_plastic rc2005_c0513_plastic rc2005_c0514_plastic rc2005_c0515_plastic rc2005_c0516_plastic rc2005_c0517_plastic rc2005_c0518_plastic rc2005_c0519_plastic rc2005_c0520_plastic rc2005_c0521_plastic rc2005_c0522_plastic rc2005_c0523_plastic rc2005_c0524_plastic rc2005_c0525_plastic rc2005_c0526_plastic rc2005_c0527_plastic rc2005_c0528_plastic rc2005_c0529_plastic rc2005_c0530_plastic rc2005_c0531_plastic rc2005_c0532_plastic rc2005_c0533_plastic rc2005_c0534_plastic rc2005_c0535_plastic rc2005_c0536_plastic rc2005_c0537_plastic rc2005_c0538_plastic rc2005_c0539_plastic rc2005_c0540_plastic rc2005_c0541_plastic rc2005_c0542_plastic rc2005_c0543_plastic rc2005_c0544_plastic rc2005_c0545_plastic rc2005_c0546_plastic rc2005_c0547_plastic rc2005_c0548_plastic rc2005_c0549_plastic rc2005_c0550_plastic rc2005_c0551_plastic rc2005_c0552_plastic rc2005_c0553_plastic rc2005_c0554_plastic rc2005_c0555_plastic rc2005_c0556_plastic rc2005_c0557_plastic rc2005_c0558_plastic rc2005_c0559_plastic
+桶沿.001,04 · 设施,oriented hoop,plastic,32,rc2005_c0560_plastic rc2005_c0561_plastic rc2005_c0562_plastic rc2005_c0563_plastic rc2005_c0564_plastic rc2005_c0565_plastic rc2005_c0566_plastic rc2005_c0567_plastic rc2005_c0568_plastic rc2005_c0569_plastic rc2005_c0570_plastic rc2005_c0571_plastic rc2005_c0572_plastic rc2005_c0573_plastic rc2005_c0574_plastic rc2005_c0575_plastic rc2005_c0576_plastic rc2005_c0577_plastic rc2005_c0578_plastic rc2005_c0579_plastic rc2005_c0580_plastic rc2005_c0581_plastic rc2005_c0582_plastic rc2005_c0583_plastic rc2005_c0584_plastic rc2005_c0585_plastic rc2005_c0586_plastic rc2005_c0587_plastic rc2005_c0588_plastic rc2005_c0589_plastic rc2005_c0590_plastic rc2005_c0591_plastic
+分色桶底.002,04 · 设施,extrusion,painted_wood,1,rc2005_c0592_painted_wood
+火焰隔板.002,04 · 设施,convex approx,painted_wood,1,rc2005_c0593_painted_wood
+分色桶底.003,04 · 设施,extrusion,painted_wood,1,rc2005_c0594_painted_wood
+火焰隔板.003,04 · 设施,convex approx,painted_wood,1,rc2005_c0595_painted_wood
+炬底座.002,04 · 设施,round post,painted_wood,1,rc2005_c0596_painted_wood
+立杆.002,04 · 设施,round post,aluminum,1,rc2005_c0597_aluminum
+柱套.002,04 · 设施,round post,painted_wood,1,rc2005_c0598_painted_wood
+肋板.008,04 · 设施,convex approx,painted_wood,1,rc2005_c0599_painted_wood
+肋板.009,04 · 设施,convex approx,painted_wood,1,rc2005_c0600_painted_wood
+肋板.010,04 · 设施,convex approx,painted_wood,1,rc2005_c0601_painted_wood
+肋板.011,04 · 设施,convex approx,painted_wood,1,rc2005_c0602_painted_wood
+透明火炬桶.002,04 · 设施,open tapered torch,plastic,65,rc2005_c0603_plastic rc2005_c0604_plastic rc2005_c0605_plastic rc2005_c0606_plastic rc2005_c0607_plastic rc2005_c0608_plastic rc2005_c0609_plastic rc2005_c0610_plastic rc2005_c0611_plastic rc2005_c0612_plastic rc2005_c0613_plastic rc2005_c0614_plastic rc2005_c0615_plastic rc2005_c0616_plastic rc2005_c0617_plastic rc2005_c0618_plastic rc2005_c0619_plastic rc2005_c0620_plastic rc2005_c0621_plastic rc2005_c0622_plastic rc2005_c0623_plastic rc2005_c0624_plastic rc2005_c0625_plastic rc2005_c0626_plastic rc2005_c0627_plastic rc2005_c0628_plastic rc2005_c0629_plastic rc2005_c0630_plastic rc2005_c0631_plastic rc2005_c0632_plastic rc2005_c0633_plastic rc2005_c0634_plastic rc2005_c0635_plastic rc2005_c0636_plastic rc2005_c0637_plastic rc2005_c0638_plastic rc2005_c0639_plastic rc2005_c0640_plastic rc2005_c0641_plastic rc2005_c0642_plastic rc2005_c0643_plastic rc2005_c0644_plastic rc2005_c0645_plastic rc2005_c0646_plastic rc2005_c0647_plastic rc2005_c0648_plastic rc2005_c0649_plastic rc2005_c0650_plastic rc2005_c0651_plastic rc2005_c0652_plastic rc2005_c0653_plastic rc2005_c0654_plastic rc2005_c0655_plastic rc2005_c0656_plastic rc2005_c0657_plastic rc2005_c0658_plastic rc2005_c0659_plastic rc2005_c0660_plastic rc2005_c0661_plastic rc2005_c0662_plastic rc2005_c0663_plastic rc2005_c0664_plastic rc2005_c0665_plastic rc2005_c0666_plastic rc2005_c0667_plastic
+桶沿.002,04 · 设施,oriented hoop,plastic,32,rc2005_c0668_plastic rc2005_c0669_plastic rc2005_c0670_plastic rc2005_c0671_plastic rc2005_c0672_plastic rc2005_c0673_plastic rc2005_c0674_plastic rc2005_c0675_plastic rc2005_c0676_plastic rc2005_c0677_plastic rc2005_c0678_plastic rc2005_c0679_plastic rc2005_c0680_plastic rc2005_c0681_plastic rc2005_c0682_plastic rc2005_c0683_plastic rc2005_c0684_plastic rc2005_c0685_plastic rc2005_c0686_plastic rc2005_c0687_plastic rc2005_c0688_plastic rc2005_c0689_plastic rc2005_c0690_plastic rc2005_c0691_plastic rc2005_c0692_plastic rc2005_c0693_plastic rc2005_c0694_plastic rc2005_c0695_plastic rc2005_c0696_plastic rc2005_c0697_plastic rc2005_c0698_plastic rc2005_c0699_plastic
+分色桶底.004,04 · 设施,extrusion,painted_wood,1,rc2005_c0700_painted_wood
+火焰隔板.004,04 · 设施,convex approx,painted_wood,1,rc2005_c0701_painted_wood
+分色桶底.005,04 · 设施,extrusion,painted_wood,1,rc2005_c0702_painted_wood
+火焰隔板.005,04 · 设施,convex approx,painted_wood,1,rc2005_c0703_painted_wood
+炬底座.003,04 · 设施,round post,painted_wood,1,rc2005_c0704_painted_wood
+立杆.003,04 · 设施,round post,aluminum,1,rc2005_c0705_aluminum
+柱套.003,04 · 设施,round post,painted_wood,1,rc2005_c0706_painted_wood
+肋板.012,04 · 设施,convex approx,painted_wood,1,rc2005_c0707_painted_wood
+肋板.013,04 · 设施,convex approx,painted_wood,1,rc2005_c0708_painted_wood
+肋板.014,04 · 设施,convex approx,painted_wood,1,rc2005_c0709_painted_wood
+肋板.015,04 · 设施,convex approx,painted_wood,1,rc2005_c0710_painted_wood
+透明火炬桶.003,04 · 设施,open tapered torch,plastic,65,rc2005_c0711_plastic rc2005_c0712_plastic rc2005_c0713_plastic rc2005_c0714_plastic rc2005_c0715_plastic rc2005_c0716_plastic rc2005_c0717_plastic rc2005_c0718_plastic rc2005_c0719_plastic rc2005_c0720_plastic rc2005_c0721_plastic rc2005_c0722_plastic rc2005_c0723_plastic rc2005_c0724_plastic rc2005_c0725_plastic rc2005_c0726_plastic rc2005_c0727_plastic rc2005_c0728_plastic rc2005_c0729_plastic rc2005_c0730_plastic rc2005_c0731_plastic rc2005_c0732_plastic rc2005_c0733_plastic rc2005_c0734_plastic rc2005_c0735_plastic rc2005_c0736_plastic rc2005_c0737_plastic rc2005_c0738_plastic rc2005_c0739_plastic rc2005_c0740_plastic rc2005_c0741_plastic rc2005_c0742_plastic rc2005_c0743_plastic rc2005_c0744_plastic rc2005_c0745_plastic rc2005_c0746_plastic rc2005_c0747_plastic rc2005_c0748_plastic rc2005_c0749_plastic rc2005_c0750_plastic rc2005_c0751_plastic rc2005_c0752_plastic rc2005_c0753_plastic rc2005_c0754_plastic rc2005_c0755_plastic rc2005_c0756_plastic rc2005_c0757_plastic rc2005_c0758_plastic rc2005_c0759_plastic rc2005_c0760_plastic rc2005_c0761_plastic rc2005_c0762_plastic rc2005_c0763_plastic rc2005_c0764_plastic rc2005_c0765_plastic rc2005_c0766_plastic rc2005_c0767_plastic rc2005_c0768_plastic rc2005_c0769_plastic rc2005_c0770_plastic rc2005_c0771_plastic rc2005_c0772_plastic rc2005_c0773_plastic rc2005_c0774_plastic rc2005_c0775_plastic
+桶沿.003,04 · 设施,oriented hoop,plastic,32,rc2005_c0776_plastic rc2005_c0777_plastic rc2005_c0778_plastic rc2005_c0779_plastic rc2005_c0780_plastic rc2005_c0781_plastic rc2005_c0782_plastic rc2005_c0783_plastic rc2005_c0784_plastic rc2005_c0785_plastic rc2005_c0786_plastic rc2005_c0787_plastic rc2005_c0788_plastic rc2005_c0789_plastic rc2005_c0790_plastic rc2005_c0791_plastic rc2005_c0792_plastic rc2005_c0793_plastic rc2005_c0794_plastic rc2005_c0795_plastic rc2005_c0796_plastic rc2005_c0797_plastic rc2005_c0798_plastic rc2005_c0799_plastic rc2005_c0800_plastic rc2005_c0801_plastic rc2005_c0802_plastic rc2005_c0803_plastic rc2005_c0804_plastic rc2005_c0805_plastic rc2005_c0806_plastic rc2005_c0807_plastic
+分色桶底.006,04 · 设施,extrusion,painted_wood,1,rc2005_c0808_painted_wood
+火焰隔板.006,04 · 设施,convex approx,painted_wood,1,rc2005_c0809_painted_wood
+分色桶底.007,04 · 设施,extrusion,painted_wood,1,rc2005_c0810_painted_wood
+火焰隔板.007,04 · 设施,convex approx,painted_wood,1,rc2005_c0811_painted_wood
+炬底座.004,04 · 设施,round post,painted_wood,1,rc2005_c0812_painted_wood
+立杆.004,04 · 设施,round post,aluminum,1,rc2005_c0813_aluminum
+柱套.004,04 · 设施,round post,painted_wood,1,rc2005_c0814_painted_wood
+肋板.016,04 · 设施,convex approx,painted_wood,1,rc2005_c0815_painted_wood
+肋板.017,04 · 设施,convex approx,painted_wood,1,rc2005_c0816_painted_wood
+肋板.018,04 · 设施,convex approx,painted_wood,1,rc2005_c0817_painted_wood
+肋板.019,04 · 设施,convex approx,painted_wood,1,rc2005_c0818_painted_wood
+透明火炬桶.004,04 · 设施,hinge rc2005_torch,plastic,65,rc2005_c0000_plastic rc2005_c0001_plastic rc2005_c0002_plastic rc2005_c0003_plastic rc2005_c0004_plastic rc2005_c0005_plastic rc2005_c0006_plastic rc2005_c0007_plastic rc2005_c0008_plastic rc2005_c0009_plastic rc2005_c0010_plastic rc2005_c0011_plastic rc2005_c0012_plastic rc2005_c0013_plastic rc2005_c0014_plastic rc2005_c0015_plastic rc2005_c0016_plastic rc2005_c0017_plastic rc2005_c0018_plastic rc2005_c0019_plastic rc2005_c0020_plastic rc2005_c0021_plastic rc2005_c0022_plastic rc2005_c0023_plastic rc2005_c0024_plastic rc2005_c0025_plastic rc2005_c0026_plastic rc2005_c0027_plastic rc2005_c0028_plastic rc2005_c0029_plastic rc2005_c0030_plastic rc2005_c0031_plastic rc2005_c0032_plastic rc2005_c0033_plastic rc2005_c0034_plastic rc2005_c0035_plastic rc2005_c0036_plastic rc2005_c0037_plastic rc2005_c0038_plastic rc2005_c0039_plastic rc2005_c0040_plastic rc2005_c0041_plastic rc2005_c0042_plastic rc2005_c0043_plastic rc2005_c0044_plastic rc2005_c0045_plastic rc2005_c0046_plastic rc2005_c0047_plastic rc2005_c0048_plastic rc2005_c0049_plastic rc2005_c0050_plastic rc2005_c0051_plastic rc2005_c0052_plastic rc2005_c0053_plastic rc2005_c0054_plastic rc2005_c0055_plastic rc2005_c0056_plastic rc2005_c0057_plastic rc2005_c0058_plastic rc2005_c0059_plastic rc2005_c0060_plastic rc2005_c0061_plastic rc2005_c0062_plastic rc2005_c0063_plastic rc2005_c0064_plastic
+桶沿.004,04 · 设施,detail rc2005_torch,plastic,32,rc2005_c0065_plastic rc2005_c0066_plastic rc2005_c0067_plastic rc2005_c0068_plastic rc2005_c0069_plastic rc2005_c0070_plastic rc2005_c0071_plastic rc2005_c0072_plastic rc2005_c0073_plastic rc2005_c0074_plastic rc2005_c0075_plastic rc2005_c0076_plastic rc2005_c0077_plastic rc2005_c0078_plastic rc2005_c0079_plastic rc2005_c0080_plastic rc2005_c0081_plastic rc2005_c0082_plastic rc2005_c0083_plastic rc2005_c0084_plastic rc2005_c0085_plastic rc2005_c0086_plastic rc2005_c0087_plastic rc2005_c0088_plastic rc2005_c0089_plastic rc2005_c0090_plastic rc2005_c0091_plastic rc2005_c0092_plastic rc2005_c0093_plastic rc2005_c0094_plastic rc2005_c0095_plastic rc2005_c0096_plastic
+分色桶底.008,04 · 设施,detail rc2005_torch,plastic,1,rc2005_c0097_plastic
+主炬标记盘,04 · 设施,detail rc2005_torch,plastic,1,rc2005_c0098_plastic
+火焰隔板.008,04 · 设施,detail rc2005_torch,plastic,1,rc2005_c0099_plastic
+分色桶底.009,04 · 设施,detail rc2005_torch,plastic,1,rc2005_c0100_plastic
+主炬标记盘.001,04 · 设施,detail rc2005_torch,,0,
+火焰隔板.009,04 · 设施,detail rc2005_torch,plastic,1,rc2005_c0101_plastic
+分色桶底.010,04 · 设施,detail rc2005_torch,plastic,1,rc2005_c0102_plastic
+主炬标记盘.002,04 · 设施,detail rc2005_torch,,0,
+火焰隔板.010,04 · 设施,detail rc2005_torch,plastic,1,rc2005_c0103_plastic
+燃料球,05 · 道具,dynamic rc2005_fuel_01,rubber,1,rc2005_c0104_rubber
+球缝,05 · 道具,detail rc2005_fuel_01,,0,
+球缝.001,05 · 道具,detail rc2005_fuel_01,,0,
+球缝.002,05 · 道具,detail rc2005_fuel_01,,0,
+燃料球.001,05 · 道具,dynamic rc2005_fuel_02,rubber,1,rc2005_c0105_rubber
+球缝.003,05 · 道具,detail rc2005_fuel_02,,0,
+球缝.004,05 · 道具,detail rc2005_fuel_02,,0,
+球缝.005,05 · 道具,detail rc2005_fuel_02,,0,
+燃料球.002,05 · 道具,dynamic rc2005_fuel_03,rubber,1,rc2005_c0106_rubber
+球缝.006,05 · 道具,detail rc2005_fuel_03,,0,
+球缝.007,05 · 道具,detail rc2005_fuel_03,,0,
+球缝.008,05 · 道具,detail rc2005_fuel_03,,0,
+燃料球.003,05 · 道具,dynamic rc2005_fuel_04,rubber,1,rc2005_c0107_rubber
+球缝.009,05 · 道具,detail rc2005_fuel_04,,0,
+球缝.010,05 · 道具,detail rc2005_fuel_04,,0,
+球缝.011,05 · 道具,detail rc2005_fuel_04,,0,
+燃料球.004,05 · 道具,dynamic rc2005_fuel_05,rubber,1,rc2005_c0108_rubber
+球缝.012,05 · 道具,detail rc2005_fuel_05,,0,
+球缝.013,05 · 道具,detail rc2005_fuel_05,,0,
+球缝.014,05 · 道具,detail rc2005_fuel_05,,0,
+燃料球.005,05 · 道具,dynamic rc2005_fuel_06,rubber,1,rc2005_c0109_rubber
+球缝.015,05 · 道具,detail rc2005_fuel_06,,0,
+球缝.016,05 · 道具,detail rc2005_fuel_06,,0,
+球缝.017,05 · 道具,detail rc2005_fuel_06,,0,
+燃料球.006,05 · 道具,dynamic rc2005_fuel_07,rubber,1,rc2005_c0110_rubber
+球缝.018,05 · 道具,detail rc2005_fuel_07,,0,
+球缝.019,05 · 道具,detail rc2005_fuel_07,,0,
+球缝.020,05 · 道具,detail rc2005_fuel_07,,0,
+燃料球.007,05 · 道具,dynamic rc2005_fuel_08,rubber,1,rc2005_c0111_rubber
+球缝.021,05 · 道具,detail rc2005_fuel_08,,0,
+球缝.022,05 · 道具,detail rc2005_fuel_08,,0,
+球缝.023,05 · 道具,detail rc2005_fuel_08,,0,
+燃料球.008,05 · 道具,dynamic rc2005_fuel_09,rubber,1,rc2005_c0112_rubber
+球缝.024,05 · 道具,detail rc2005_fuel_09,,0,
+球缝.025,05 · 道具,detail rc2005_fuel_09,,0,
+球缝.026,05 · 道具,detail rc2005_fuel_09,,0,
+燃料球.009,05 · 道具,dynamic rc2005_fuel_10,rubber,1,rc2005_c0113_rubber
+球缝.027,05 · 道具,detail rc2005_fuel_10,,0,
+球缝.028,05 · 道具,detail rc2005_fuel_10,,0,
+球缝.029,05 · 道具,detail rc2005_fuel_10,,0,
+燃料球.010,05 · 道具,dynamic rc2005_fuel_11,rubber,1,rc2005_c0114_rubber
+球缝.030,05 · 道具,detail rc2005_fuel_11,,0,
+球缝.031,05 · 道具,detail rc2005_fuel_11,,0,
+球缝.032,05 · 道具,detail rc2005_fuel_11,,0,
+燃料球.011,05 · 道具,dynamic rc2005_fuel_12,rubber,1,rc2005_c0115_rubber
+球缝.033,05 · 道具,detail rc2005_fuel_12,,0,
+球缝.034,05 · 道具,detail rc2005_fuel_12,,0,
+球缝.035,05 · 道具,detail rc2005_fuel_12,,0,
+燃料球.012,05 · 道具,dynamic rc2005_fuel_13,rubber,1,rc2005_c0116_rubber
+球缝.036,05 · 道具,detail rc2005_fuel_13,,0,
+球缝.037,05 · 道具,detail rc2005_fuel_13,,0,
+球缝.038,05 · 道具,detail rc2005_fuel_13,,0,
+燃料球.013,05 · 道具,dynamic rc2005_fuel_14,rubber,1,rc2005_c0117_rubber
+球缝.039,05 · 道具,detail rc2005_fuel_14,,0,
+球缝.040,05 · 道具,detail rc2005_fuel_14,,0,
+球缝.041,05 · 道具,detail rc2005_fuel_14,,0,
+燃料球.014,05 · 道具,dynamic rc2005_fuel_15,rubber,1,rc2005_c0118_rubber
+球缝.042,05 · 道具,detail rc2005_fuel_15,,0,
+球缝.043,05 · 道具,detail rc2005_fuel_15,,0,
+球缝.044,05 · 道具,detail rc2005_fuel_15,,0,
+燃料球.015,05 · 道具,dynamic rc2005_fuel_16,rubber,1,rc2005_c0119_rubber
+球缝.045,05 · 道具,detail rc2005_fuel_16,,0,
+球缝.046,05 · 道具,detail rc2005_fuel_16,,0,
+球缝.047,05 · 道具,detail rc2005_fuel_16,,0,
+燃料球.016,05 · 道具,dynamic rc2005_fuel_17,rubber,1,rc2005_c0120_rubber
+球缝.048,05 · 道具,detail rc2005_fuel_17,,0,
+球缝.049,05 · 道具,detail rc2005_fuel_17,,0,
+球缝.050,05 · 道具,detail rc2005_fuel_17,,0,
+燃料球.017,05 · 道具,dynamic rc2005_fuel_18,rubber,1,rc2005_c0121_rubber
+球缝.051,05 · 道具,detail rc2005_fuel_18,,0,
+球缝.052,05 · 道具,detail rc2005_fuel_18,,0,
+球缝.053,05 · 道具,detail rc2005_fuel_18,,0,
+燃料球.018,05 · 道具,dynamic rc2005_fuel_19,rubber,1,rc2005_c0122_rubber
+球缝.054,05 · 道具,detail rc2005_fuel_19,,0,
+球缝.055,05 · 道具,detail rc2005_fuel_19,,0,
+球缝.056,05 · 道具,detail rc2005_fuel_19,,0,
+燃料球.019,05 · 道具,dynamic rc2005_fuel_20,rubber,1,rc2005_c0123_rubber
+球缝.057,05 · 道具,detail rc2005_fuel_20,,0,
+球缝.058,05 · 道具,detail rc2005_fuel_20,,0,
+球缝.059,05 · 道具,detail rc2005_fuel_20,,0,
+燃料球.020,05 · 道具,dynamic rc2005_fuel_21,rubber,1,rc2005_c0124_rubber
+球缝.060,05 · 道具,detail rc2005_fuel_21,,0,
+球缝.061,05 · 道具,detail rc2005_fuel_21,,0,
+球缝.062,05 · 道具,detail rc2005_fuel_21,,0,
+燃料球.021,05 · 道具,dynamic rc2005_fuel_22,rubber,1,rc2005_c0125_rubber
+球缝.063,05 · 道具,detail rc2005_fuel_22,,0,
+球缝.064,05 · 道具,detail rc2005_fuel_22,,0,
+球缝.065,05 · 道具,detail rc2005_fuel_22,,0,
+燃料球.022,05 · 道具,dynamic rc2005_fuel_23,rubber,1,rc2005_c0126_rubber
+球缝.066,05 · 道具,detail rc2005_fuel_23,,0,
+球缝.067,05 · 道具,detail rc2005_fuel_23,,0,
+球缝.068,05 · 道具,detail rc2005_fuel_23,,0,
+燃料球.023,05 · 道具,dynamic rc2005_fuel_24,rubber,1,rc2005_c0127_rubber
+球缝.069,05 · 道具,detail rc2005_fuel_24,,0,
+球缝.070,05 · 道具,detail rc2005_fuel_24,,0,
+球缝.071,05 · 道具,detail rc2005_fuel_24,,0,
+燃料球.024,05 · 道具,dynamic rc2005_fuel_25,rubber,1,rc2005_c0128_rubber
+球缝.072,05 · 道具,detail rc2005_fuel_25,,0,
+球缝.073,05 · 道具,detail rc2005_fuel_25,,0,
+球缝.074,05 · 道具,detail rc2005_fuel_25,,0,
+燃料球.025,05 · 道具,dynamic rc2005_fuel_26,rubber,1,rc2005_c0129_rubber
+球缝.075,05 · 道具,detail rc2005_fuel_26,,0,
+球缝.076,05 · 道具,detail rc2005_fuel_26,,0,
+球缝.077,05 · 道具,detail rc2005_fuel_26,,0,
+燃料球.026,05 · 道具,dynamic rc2005_fuel_27,rubber,1,rc2005_c0130_rubber
+球缝.078,05 · 道具,detail rc2005_fuel_27,,0,
+球缝.079,05 · 道具,detail rc2005_fuel_27,,0,
+球缝.080,05 · 道具,detail rc2005_fuel_27,,0,
+燃料球.027,05 · 道具,dynamic rc2005_fuel_28,rubber,1,rc2005_c0131_rubber
+球缝.081,05 · 道具,detail rc2005_fuel_28,,0,
+球缝.082,05 · 道具,detail rc2005_fuel_28,,0,
+球缝.083,05 · 道具,detail rc2005_fuel_28,,0,
+燃料球.028,05 · 道具,dynamic rc2005_fuel_29,rubber,1,rc2005_c0132_rubber
+球缝.084,05 · 道具,detail rc2005_fuel_29,,0,
+球缝.085,05 · 道具,detail rc2005_fuel_29,,0,
+球缝.086,05 · 道具,detail rc2005_fuel_29,,0,
+燃料球.029,05 · 道具,dynamic rc2005_fuel_30,rubber,1,rc2005_c0133_rubber
+球缝.087,05 · 道具,detail rc2005_fuel_30,,0,
+球缝.088,05 · 道具,detail rc2005_fuel_30,,0,
+球缝.089,05 · 道具,detail rc2005_fuel_30,,0,
+燃料球.030,05 · 道具,dynamic rc2005_fuel_31,rubber,1,rc2005_c0134_rubber
+球缝.090,05 · 道具,detail rc2005_fuel_31,,0,
+球缝.091,05 · 道具,detail rc2005_fuel_31,,0,
+球缝.092,05 · 道具,detail rc2005_fuel_31,,0,
+燃料球.031,05 · 道具,dynamic rc2005_fuel_32,rubber,1,rc2005_c0135_rubber
+球缝.093,05 · 道具,detail rc2005_fuel_32,,0,
+球缝.094,05 · 道具,detail rc2005_fuel_32,,0,
+球缝.095,05 · 道具,detail rc2005_fuel_32,,0,
+自动横线,02 · 标线,graphic/detail,,0,
+自动纵线,02 · 标线,graphic/detail,,0,
+自动横线.001,02 · 标线,graphic/detail,,0,
+自动纵线.001,02 · 标线,graphic/detail,,0,
+自动横线.002,02 · 标线,graphic/detail,,0,
+自动纵线.002,02 · 标线,graphic/detail,,0,
+自动横线.003,02 · 标线,graphic/detail,,0,
+自动纵线.003,02 · 标线,graphic/detail,,0,
+自动横线.004,02 · 标线,graphic/detail,,0,
+自动纵线.004,02 · 标线,graphic/detail,,0,
+自动横线.005,02 · 标线,graphic/detail,,0,
+自动纵线.005,02 · 标线,graphic/detail,,0,
+自动横线.006,02 · 标线,graphic/detail,,0,
+自动横线.007,02 · 标线,graphic/detail,,0,
+自动纵线.006,02 · 标线,graphic/detail,,0,
+自动纵线.007,02 · 标线,graphic/detail,,0,
+自动横线.008,02 · 标线,graphic/detail,,0,
+自动横线.009,02 · 标线,graphic/detail,,0,
+自动纵线.008,02 · 标线,graphic/detail,,0,
+自动纵线.009,02 · 标线,graphic/detail,,0,
+自动横线.010,02 · 标线,graphic/detail,,0,
+自动纵线.010,02 · 标线,graphic/detail,,0,
+自动横线.011,02 · 标线,graphic/detail,,0,
+自动纵线.011,02 · 标线,graphic/detail,,0,
+自动横线.012,02 · 标线,graphic/detail,,0,
+台面横线,02 · 标线,graphic/detail,,0,
+自动纵线.012,02 · 标线,graphic/detail,,0,
+台面纵线,02 · 标线,graphic/detail,,0,
+自动横线.013,02 · 标线,graphic/detail,,0,
+台面横线.001,02 · 标线,graphic/detail,,0,
+自动纵线.013,02 · 标线,graphic/detail,,0,
+台面纵线.001,02 · 标线,graphic/detail,,0,
+自动横线.014,02 · 标线,graphic/detail,,0,
+台面横线.002,02 · 标线,graphic/detail,,0,
+自动纵线.014,02 · 标线,graphic/detail,,0,
+台面纵线.002,02 · 标线,graphic/detail,,0,
+自动横线.015,02 · 标线,graphic/detail,,0,
+台面横线.003,02 · 标线,graphic/detail,,0,
+自动纵线.015,02 · 标线,graphic/detail,,0,
+台面纵线.003,02 · 标线,graphic/detail,,0,
+自动横线.016,02 · 标线,graphic/detail,,0,
+台面横线.004,02 · 标线,graphic/detail,,0,
+自动纵线.016,02 · 标线,graphic/detail,,0,
+台面纵线.004,02 · 标线,graphic/detail,,0,
+自动横线.017,02 · 标线,graphic/detail,,0,
+台面横线.005,02 · 标线,graphic/detail,,0,
+自动纵线.017,02 · 标线,graphic/detail,,0,
+台面纵线.005,02 · 标线,graphic/detail,,0,
+自动横线.018,02 · 标线,graphic/detail,,0,
+台面横线.006,02 · 标线,graphic/detail,,0,
+自动纵线.018,02 · 标线,graphic/detail,,0,
+台面纵线.006,02 · 标线,graphic/detail,,0,
+自动横线.019,02 · 标线,graphic/detail,,0,
+台面横线.007,02 · 标线,graphic/detail,,0,
+自动纵线.019,02 · 标线,graphic/detail,,0,
+台面纵线.007,02 · 标线,graphic/detail,,0,
+自动横线.020,02 · 标线,graphic/detail,,0,
+台面横线.008,02 · 标线,graphic/detail,,0,
+自动纵线.020,02 · 标线,graphic/detail,,0,
+台面纵线.008,02 · 标线,graphic/detail,,0,
+自动横线.021,02 · 标线,graphic/detail,,0,
+台面横线.009,02 · 标线,graphic/detail,,0,
+自动纵线.021,02 · 标线,graphic/detail,,0,
+台面纵线.009,02 · 标线,graphic/detail,,0,
+自动横线.022,02 · 标线,graphic/detail,,0,
+台面横线.010,02 · 标线,graphic/detail,,0,
+自动纵线.022,02 · 标线,graphic/detail,,0,
+台面纵线.010,02 · 标线,graphic/detail,,0,
+自动横线.023,02 · 标线,graphic/detail,,0,
+台面横线.011,02 · 标线,graphic/detail,,0,
+自动纵线.023,02 · 标线,graphic/detail,,0,
+台面纵线.011,02 · 标线,graphic/detail,,0,
+自动横线.024,02 · 标线,graphic/detail,,0,
+台面横线.012,02 · 标线,graphic/detail,,0,
+自动纵线.024,02 · 标线,graphic/detail,,0,
+台面纵线.012,02 · 标线,graphic/detail,,0,
+自动横线.025,02 · 标线,graphic/detail,,0,
+台面横线.013,02 · 标线,graphic/detail,,0,
+自动纵线.025,02 · 标线,graphic/detail,,0,
+台面纵线.013,02 · 标线,graphic/detail,,0,
+自动横线.026,02 · 标线,graphic/detail,,0,
+自动纵线.026,02 · 标线,graphic/detail,,0,
+自动横线.027,02 · 标线,graphic/detail,,0,
+自动纵线.027,02 · 标线,graphic/detail,,0,
+自动横线.028,02 · 标线,graphic/detail,,0,
+自动横线.029,02 · 标线,graphic/detail,,0,
+自动纵线.028,02 · 标线,graphic/detail,,0,
+自动纵线.029,02 · 标线,graphic/detail,,0,
+自动横线.030,02 · 标线,graphic/detail,,0,
+自动横线.031,02 · 标线,graphic/detail,,0,
+自动纵线.030,02 · 标线,graphic/detail,,0,
+自动纵线.031,02 · 标线,graphic/detail,,0,
+自动横线.032,02 · 标线,graphic/detail,,0,
+自动纵线.032,02 · 标线,graphic/detail,,0,
+自动横线.033,02 · 标线,graphic/detail,,0,
+自动纵线.033,02 · 标线,graphic/detail,,0,
+自动横线.034,02 · 标线,graphic/detail,,0,
+自动纵线.034,02 · 标线,graphic/detail,,0,
+自动横线.035,02 · 标线,graphic/detail,,0,
+自动纵线.035,02 · 标线,graphic/detail,,0,
+自动横线.036,02 · 标线,graphic/detail,,0,
+自动纵线.036,02 · 标线,graphic/detail,,0,
+自动横线.037,02 · 标线,graphic/detail,,0,
+自动纵线.037,02 · 标线,graphic/detail,,0,

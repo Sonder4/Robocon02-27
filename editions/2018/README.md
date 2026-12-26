@@ -8,7 +8,7 @@
 
 一台机器人传球，另一台将绣球抛过高环。金色绣球穿过金环后还须落入金杯。
 
-**[中国赛](rules/zh/2018-China-Rulebook.pdf)**　·　**[English rules](rules/en/2018-VTV-Rulebook-Oct.pdf)**　·　[场地图](drawings/abu/2018-VTV-Figure-1.2.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2018/model/ROBOCON-2018.blend)
+**[中国赛](rules/zh/2018-China-Rulebook.pdf)**　·　**[English rules](rules/en/2018-VTV-Rulebook-Oct.pdf)**　·　[场地图](drawings/abu/2018-VTV-Figure-1.2.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2018/model/ROBOCON-2018.blend)　·　[MuJoCo MJCF](../../mjcf/2018/)
 
 [![2018 年飞龙绣球比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

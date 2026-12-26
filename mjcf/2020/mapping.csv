@@ -1,0 +1,235 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2020_c0377_painted_wood
+接球区,01 · 场地,surface/detail,,0,
+踢球一区,01 · 场地,surface/detail,,0,
+踢球二区,01 · 场地,surface/detail,,0,
+踢球三区,01 · 场地,surface/detail,,0,
+传球起点,01 · 场地,surface/detail,,0,
+达阵起点,01 · 场地,surface/detail,,0,
+接球区.001,01 · 场地,surface/detail,,0,
+踢球一区.001,01 · 场地,surface/detail,,0,
+踢球二区.001,01 · 场地,surface/detail,,0,
+踢球三区.001,01 · 场地,surface/detail,,0,
+传球起点.001,01 · 场地,surface/detail,,0,
+达阵起点.001,01 · 场地,surface/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2020_c0378_painted_wood rc2020_c0379_painted_wood rc2020_c0380_painted_wood rc2020_c0381_painted_wood
+起点横线,02 · 标线,graphic/detail,,0,
+起点纵线,02 · 标线,graphic/detail,,0,
+起点横线.001,02 · 标线,graphic/detail,,0,
+起点纵线.001,02 · 标线,graphic/detail,,0,
+边路引导线,02 · 标线,graphic/detail,,0,
+传球区沿线,02 · 标线,graphic/detail,,0,
+传球区横线,02 · 标线,graphic/detail,,0,
+踢球区折线,02 · 标线,graphic/detail,,0,
+区间线,02 · 标线,graphic/detail,,0,
+区间线.001,02 · 标线,graphic/detail,,0,
+区间线.002,02 · 标线,graphic/detail,,0,
+区间线.003,02 · 标线,graphic/detail,,0,
+区间线.004,02 · 标线,graphic/detail,,0,
+区间线.005,02 · 标线,graphic/detail,,0,
+短定位线,02 · 标线,graphic/detail,,0,
+短定位线.001,02 · 标线,graphic/detail,,0,
+短定位线.002,02 · 标线,graphic/detail,,0,
+短定位线.003,02 · 标线,graphic/detail,,0,
+短定位线.004,02 · 标线,graphic/detail,,0,
+起点横线.002,02 · 标线,graphic/detail,,0,
+起点纵线.002,02 · 标线,graphic/detail,,0,
+起点横线.003,02 · 标线,graphic/detail,,0,
+起点纵线.003,02 · 标线,graphic/detail,,0,
+边路引导线.001,02 · 标线,graphic/detail,,0,
+传球区沿线.001,02 · 标线,graphic/detail,,0,
+传球区横线.001,02 · 标线,graphic/detail,,0,
+踢球区折线.001,02 · 标线,graphic/detail,,0,
+区间线.006,02 · 标线,graphic/detail,,0,
+区间线.007,02 · 标线,graphic/detail,,0,
+区间线.008,02 · 标线,graphic/detail,,0,
+区间线.009,02 · 标线,graphic/detail,,0,
+区间线.010,02 · 标线,graphic/detail,,0,
+区间线.011,02 · 标线,graphic/detail,,0,
+短定位线.005,02 · 标线,graphic/detail,,0,
+短定位线.006,02 · 标线,graphic/detail,,0,
+短定位线.007,02 · 标线,graphic/detail,,0,
+短定位线.008,02 · 标线,graphic/detail,,0,
+短定位线.009,02 · 标线,graphic/detail,,0,
+障碍底板,04 · 设施,round post,steel,1,rc2020_c0382_steel
+防守障碍,04 · 设施,round post,steel,1,rc2020_c0383_steel
+柱肋,04 · 设施,convex approx,steel,1,rc2020_c0384_steel
+柱肋.001,04 · 设施,convex approx,steel,1,rc2020_c0385_steel
+柱肋.002,04 · 设施,convex approx,steel,1,rc2020_c0386_steel
+障碍底板.001,04 · 设施,round post,steel,1,rc2020_c0387_steel
+防守障碍.001,04 · 设施,round post,steel,1,rc2020_c0388_steel
+柱肋.003,04 · 设施,convex approx,steel,1,rc2020_c0389_steel
+柱肋.004,04 · 设施,convex approx,steel,1,rc2020_c0390_steel
+柱肋.005,04 · 设施,convex approx,steel,1,rc2020_c0391_steel
+障碍底板.002,04 · 设施,round post,steel,1,rc2020_c0392_steel
+防守障碍.002,04 · 设施,round post,steel,1,rc2020_c0393_steel
+柱肋.006,04 · 设施,convex approx,steel,1,rc2020_c0394_steel
+柱肋.007,04 · 设施,convex approx,steel,1,rc2020_c0395_steel
+柱肋.008,04 · 设施,convex approx,steel,1,rc2020_c0396_steel
+障碍底板.003,04 · 设施,round post,steel,1,rc2020_c0397_steel
+防守障碍.003,04 · 设施,round post,steel,1,rc2020_c0398_steel
+柱肋.009,04 · 设施,convex approx,steel,1,rc2020_c0399_steel
+柱肋.010,04 · 设施,convex approx,steel,1,rc2020_c0400_steel
+柱肋.011,04 · 设施,convex approx,steel,1,rc2020_c0401_steel
+障碍底板.004,04 · 设施,round post,steel,1,rc2020_c0402_steel
+防守障碍.004,04 · 设施,round post,steel,1,rc2020_c0403_steel
+柱肋.012,04 · 设施,convex approx,steel,1,rc2020_c0404_steel
+柱肋.013,04 · 设施,convex approx,steel,1,rc2020_c0405_steel
+柱肋.014,04 · 设施,convex approx,steel,1,rc2020_c0406_steel
+障碍底板.005,04 · 设施,round post,steel,1,rc2020_c0407_steel
+防守障碍.005,04 · 设施,round post,steel,1,rc2020_c0408_steel
+柱肋.015,04 · 设施,convex approx,steel,1,rc2020_c0409_steel
+柱肋.016,04 · 设施,convex approx,steel,1,rc2020_c0410_steel
+柱肋.017,04 · 设施,convex approx,steel,1,rc2020_c0411_steel
+障碍底板.006,04 · 设施,round post,steel,1,rc2020_c0412_steel
+防守障碍.006,04 · 设施,round post,steel,1,rc2020_c0413_steel
+柱肋.018,04 · 设施,convex approx,steel,1,rc2020_c0414_steel
+柱肋.019,04 · 设施,convex approx,steel,1,rc2020_c0415_steel
+柱肋.020,04 · 设施,convex approx,steel,1,rc2020_c0416_steel
+障碍底板.007,04 · 设施,round post,steel,1,rc2020_c0417_steel
+防守障碍.007,04 · 设施,round post,steel,1,rc2020_c0418_steel
+柱肋.021,04 · 设施,convex approx,steel,1,rc2020_c0419_steel
+柱肋.022,04 · 设施,convex approx,steel,1,rc2020_c0420_steel
+柱肋.023,04 · 设施,convex approx,steel,1,rc2020_c0421_steel
+障碍底板.008,04 · 设施,round post,steel,1,rc2020_c0422_steel
+防守障碍.008,04 · 设施,round post,steel,1,rc2020_c0423_steel
+柱肋.024,04 · 设施,convex approx,steel,1,rc2020_c0424_steel
+柱肋.025,04 · 设施,convex approx,steel,1,rc2020_c0425_steel
+柱肋.026,04 · 设施,convex approx,steel,1,rc2020_c0426_steel
+障碍底板.009,04 · 设施,round post,steel,1,rc2020_c0427_steel
+防守障碍.009,04 · 设施,round post,steel,1,rc2020_c0428_steel
+柱肋.027,04 · 设施,convex approx,steel,1,rc2020_c0429_steel
+柱肋.028,04 · 设施,convex approx,steel,1,rc2020_c0430_steel
+柱肋.029,04 · 设施,convex approx,steel,1,rc2020_c0431_steel
+边界台,04 · 设施,extrusion,painted_wood,1,rc2020_c0432_painted_wood
+边界线,04 · 设施,graphic/detail,,0,
+达阵位,04 · 设施,surface/detail,,0,
+分隔杆,04 · 设施,convex approx,steel,1,rc2020_c0433_steel
+边界台.001,04 · 设施,extrusion,painted_wood,1,rc2020_c0434_painted_wood
+边界线.001,04 · 设施,graphic/detail,,0,
+达阵位.001,04 · 设施,surface/detail,,0,
+分隔杆.001,04 · 设施,convex approx,steel,1,rc2020_c0435_steel
+边界台.002,04 · 设施,extrusion,painted_wood,1,rc2020_c0436_painted_wood
+边界线.002,04 · 设施,graphic/detail,,0,
+达阵位.002,04 · 设施,surface/detail,,0,
+分隔杆.002,04 · 设施,convex approx,steel,1,rc2020_c0437_steel
+边界台.003,04 · 设施,extrusion,painted_wood,1,rc2020_c0438_painted_wood
+边界线.003,04 · 设施,graphic/detail,,0,
+达阵位.003,04 · 设施,surface/detail,,0,
+分隔杆.003,04 · 设施,convex approx,steel,1,rc2020_c0439_steel
+边界台.004,04 · 设施,extrusion,painted_wood,1,rc2020_c0440_painted_wood
+边界线.004,04 · 设施,graphic/detail,,0,
+达阵位.004,04 · 设施,surface/detail,,0,
+分隔杆.004,04 · 设施,convex approx,steel,1,rc2020_c0441_steel
+边界台.005,04 · 设施,extrusion,painted_wood,1,rc2020_c0442_painted_wood
+边界线.005,04 · 设施,graphic/detail,,0,
+球门平台,04 · 设施,convex approx,painted_wood,1,rc2020_c0443_painted_wood
+门柱底板,04 · 设施,round post,steel,1,rc2020_c0444_steel
+转换门柱,04 · 设施,round post,steel,1,rc2020_c0445_steel
+斜撑底板,04 · 设施,round post,steel,1,rc2020_c0446_steel
+斜撑,04 · 设施,round post,steel,1,rc2020_c0447_steel
+门柱底板.001,04 · 设施,round post,steel,1,rc2020_c0448_steel
+转换门柱.001,04 · 设施,round post,steel,1,rc2020_c0449_steel
+斜撑底板.001,04 · 设施,round post,steel,1,rc2020_c0450_steel
+斜撑.001,04 · 设施,round post,steel,1,rc2020_c0451_steel
+横杆,04 · 设施,round post,steel,1,rc2020_c0452_steel
+达阵球架,04 · 设施,support rc2020_field,painted_wood,114,rc2020_c0000_painted_wood rc2020_c0001_painted_wood rc2020_c0002_painted_wood rc2020_c0003_painted_wood rc2020_c0004_painted_wood rc2020_c0005_painted_wood rc2020_c0006_painted_wood rc2020_c0007_painted_wood rc2020_c0008_painted_wood rc2020_c0009_painted_wood rc2020_c0010_painted_wood rc2020_c0011_painted_wood rc2020_c0012_painted_wood rc2020_c0013_painted_wood rc2020_c0014_painted_wood rc2020_c0015_painted_wood rc2020_c0016_painted_wood rc2020_c0017_painted_wood rc2020_c0018_painted_wood rc2020_c0019_painted_wood rc2020_c0020_painted_wood rc2020_c0021_painted_wood rc2020_c0022_painted_wood rc2020_c0023_painted_wood rc2020_c0024_painted_wood rc2020_c0025_painted_wood rc2020_c0026_painted_wood rc2020_c0027_painted_wood rc2020_c0028_painted_wood rc2020_c0029_painted_wood rc2020_c0030_painted_wood rc2020_c0031_painted_wood rc2020_c0032_painted_wood rc2020_c0033_painted_wood rc2020_c0034_painted_wood rc2020_c0035_painted_wood rc2020_c0036_painted_wood rc2020_c0037_painted_wood rc2020_c0038_painted_wood rc2020_c0039_painted_wood rc2020_c0040_painted_wood rc2020_c0041_painted_wood rc2020_c0042_painted_wood rc2020_c0043_painted_wood rc2020_c0044_painted_wood rc2020_c0045_painted_wood rc2020_c0046_painted_wood rc2020_c0047_painted_wood rc2020_c0048_painted_wood rc2020_c0049_painted_wood rc2020_c0050_painted_wood rc2020_c0051_painted_wood rc2020_c0052_painted_wood rc2020_c0053_painted_wood rc2020_c0054_painted_wood rc2020_c0055_painted_wood rc2020_c0056_painted_wood rc2020_c0057_painted_wood rc2020_c0058_painted_wood rc2020_c0059_painted_wood rc2020_c0060_painted_wood rc2020_c0061_painted_wood rc2020_c0062_painted_wood rc2020_c0063_painted_wood rc2020_c0064_painted_wood rc2020_c0065_painted_wood rc2020_c0066_painted_wood rc2020_c0067_painted_wood rc2020_c0068_painted_wood rc2020_c0069_painted_wood rc2020_c0070_painted_wood rc2020_c0071_painted_wood rc2020_c0072_painted_wood rc2020_c0073_painted_wood rc2020_c0074_painted_wood rc2020_c0075_painted_wood rc2020_c0076_painted_wood rc2020_c0077_painted_wood rc2020_c0078_painted_wood rc2020_c0079_painted_wood rc2020_c0080_painted_wood rc2020_c0081_painted_wood rc2020_c0082_painted_wood rc2020_c0083_painted_wood rc2020_c0084_painted_wood rc2020_c0085_painted_wood rc2020_c0086_painted_wood rc2020_c0087_painted_wood rc2020_c0088_painted_wood rc2020_c0089_painted_wood rc2020_c0090_painted_wood rc2020_c0091_painted_wood rc2020_c0092_painted_wood rc2020_c0093_painted_wood rc2020_c0094_painted_wood rc2020_c0095_painted_wood rc2020_c0096_painted_wood rc2020_c0097_painted_wood rc2020_c0098_painted_wood rc2020_c0099_painted_wood rc2020_c0100_painted_wood rc2020_c0101_painted_wood rc2020_c0102_painted_wood rc2020_c0103_painted_wood rc2020_c0104_painted_wood rc2020_c0105_painted_wood rc2020_c0106_painted_wood rc2020_c0107_painted_wood rc2020_c0108_painted_wood rc2020_c0109_painted_wood rc2020_c0110_painted_wood rc2020_c0111_painted_wood rc2020_c0112_painted_wood rc2020_c0113_painted_wood
+球架分界,04 · 设施,surface/detail,,0,
+踢球架,04 · 设施,support rc2020_field,painted_wood,84,rc2020_c0114_painted_wood rc2020_c0115_painted_wood rc2020_c0116_painted_wood rc2020_c0117_painted_wood rc2020_c0118_painted_wood rc2020_c0119_painted_wood rc2020_c0120_painted_wood rc2020_c0121_painted_wood rc2020_c0122_painted_wood rc2020_c0123_painted_wood rc2020_c0124_painted_wood rc2020_c0125_painted_wood rc2020_c0126_painted_wood rc2020_c0127_painted_wood rc2020_c0128_painted_wood rc2020_c0129_painted_wood rc2020_c0130_painted_wood rc2020_c0131_painted_wood rc2020_c0132_painted_wood rc2020_c0133_painted_wood rc2020_c0134_painted_wood rc2020_c0135_painted_wood rc2020_c0136_painted_wood rc2020_c0137_painted_wood rc2020_c0138_painted_wood rc2020_c0139_painted_wood rc2020_c0140_painted_wood rc2020_c0141_painted_wood rc2020_c0142_painted_wood rc2020_c0143_painted_wood rc2020_c0144_painted_wood rc2020_c0145_painted_wood rc2020_c0146_painted_wood rc2020_c0147_painted_wood rc2020_c0148_painted_wood rc2020_c0149_painted_wood rc2020_c0150_painted_wood rc2020_c0151_painted_wood rc2020_c0152_painted_wood rc2020_c0153_painted_wood rc2020_c0154_painted_wood rc2020_c0155_painted_wood rc2020_c0156_painted_wood rc2020_c0157_painted_wood rc2020_c0158_painted_wood rc2020_c0159_painted_wood rc2020_c0160_painted_wood rc2020_c0161_painted_wood rc2020_c0162_painted_wood rc2020_c0163_painted_wood rc2020_c0164_painted_wood rc2020_c0165_painted_wood rc2020_c0166_painted_wood rc2020_c0167_painted_wood rc2020_c0168_painted_wood rc2020_c0169_painted_wood rc2020_c0170_painted_wood rc2020_c0171_painted_wood rc2020_c0172_painted_wood rc2020_c0173_painted_wood rc2020_c0174_painted_wood rc2020_c0175_painted_wood rc2020_c0176_painted_wood rc2020_c0177_painted_wood rc2020_c0178_painted_wood rc2020_c0179_painted_wood rc2020_c0180_painted_wood rc2020_c0181_painted_wood rc2020_c0182_painted_wood rc2020_c0183_painted_wood rc2020_c0184_painted_wood rc2020_c0185_painted_wood rc2020_c0186_painted_wood rc2020_c0187_painted_wood rc2020_c0188_painted_wood rc2020_c0189_painted_wood rc2020_c0190_painted_wood rc2020_c0191_painted_wood rc2020_c0192_painted_wood rc2020_c0193_painted_wood rc2020_c0194_painted_wood rc2020_c0195_painted_wood rc2020_c0196_painted_wood rc2020_c0197_painted_wood
+橄榄球,05 · 道具,dynamic rugby_01,rubber,1,rc2020_c0198_rubber
+球皮接缝,05 · 道具,detail rugby_01,,0,
+球皮接缝.001,05 · 道具,detail rugby_01,,0,
+球皮接缝.002,05 · 道具,detail rugby_01,,0,
+球皮接缝.003,05 · 道具,detail rugby_01,,0,
+橄榄球.001,05 · 道具,dynamic rugby_02,rubber,1,rc2020_c0199_rubber
+球皮接缝.004,05 · 道具,detail rugby_02,,0,
+球皮接缝.005,05 · 道具,detail rugby_02,,0,
+球皮接缝.006,05 · 道具,detail rugby_02,,0,
+球皮接缝.007,05 · 道具,detail rugby_02,,0,
+橄榄球.002,05 · 道具,dynamic rugby_03,rubber,1,rc2020_c0200_rubber
+球皮接缝.008,05 · 道具,detail rugby_03,,0,
+球皮接缝.009,05 · 道具,detail rugby_03,,0,
+球皮接缝.010,05 · 道具,detail rugby_03,,0,
+球皮接缝.011,05 · 道具,detail rugby_03,,0,
+橄榄球.003,05 · 道具,dynamic rugby_04,rubber,1,rc2020_c0201_rubber
+球皮接缝.012,05 · 道具,detail rugby_04,,0,
+球皮接缝.013,05 · 道具,detail rugby_04,,0,
+球皮接缝.014,05 · 道具,detail rugby_04,,0,
+球皮接缝.015,05 · 道具,detail rugby_04,,0,
+橄榄球.004,05 · 道具,dynamic rugby_05,rubber,1,rc2020_c0202_rubber
+球皮接缝.016,05 · 道具,detail rugby_05,,0,
+球皮接缝.017,05 · 道具,detail rugby_05,,0,
+球皮接缝.018,05 · 道具,detail rugby_05,,0,
+球皮接缝.019,05 · 道具,detail rugby_05,,0,
+橄榄球.005,05 · 道具,dynamic rugby_06,rubber,1,rc2020_c0203_rubber
+球皮接缝.020,05 · 道具,detail rugby_06,,0,
+球皮接缝.021,05 · 道具,detail rugby_06,,0,
+球皮接缝.022,05 · 道具,detail rugby_06,,0,
+球皮接缝.023,05 · 道具,detail rugby_06,,0,
+橄榄球.006,05 · 道具,dynamic rugby_07,rubber,1,rc2020_c0204_rubber
+球皮接缝.024,05 · 道具,detail rugby_07,,0,
+球皮接缝.025,05 · 道具,detail rugby_07,,0,
+球皮接缝.026,05 · 道具,detail rugby_07,,0,
+球皮接缝.027,05 · 道具,detail rugby_07,,0,
+橄榄球.007,05 · 道具,dynamic rugby_08,rubber,1,rc2020_c0205_rubber
+球皮接缝.028,05 · 道具,detail rugby_08,,0,
+球皮接缝.029,05 · 道具,detail rugby_08,,0,
+球皮接缝.030,05 · 道具,detail rugby_08,,0,
+球皮接缝.031,05 · 道具,detail rugby_08,,0,
+橄榄球.008,05 · 道具,dynamic rugby_09,rubber,1,rc2020_c0206_rubber
+球皮接缝.032,05 · 道具,detail rugby_09,,0,
+球皮接缝.033,05 · 道具,detail rugby_09,,0,
+球皮接缝.034,05 · 道具,detail rugby_09,,0,
+球皮接缝.035,05 · 道具,detail rugby_09,,0,
+橄榄球.009,05 · 道具,dynamic rugby_10,rubber,1,rc2020_c0207_rubber
+球皮接缝.036,05 · 道具,detail rugby_10,,0,
+球皮接缝.037,05 · 道具,detail rugby_10,,0,
+球皮接缝.038,05 · 道具,detail rugby_10,,0,
+球皮接缝.039,05 · 道具,detail rugby_10,,0,
+橄榄球.010,05 · 道具,dynamic rugby_11,rubber,1,rc2020_c0208_rubber
+球皮接缝.040,05 · 道具,detail rugby_11,,0,
+球皮接缝.041,05 · 道具,detail rugby_11,,0,
+球皮接缝.042,05 · 道具,detail rugby_11,,0,
+球皮接缝.043,05 · 道具,detail rugby_11,,0,
+橄榄球.011,05 · 道具,dynamic rugby_12,rubber,1,rc2020_c0209_rubber
+球皮接缝.044,05 · 道具,detail rugby_12,,0,
+球皮接缝.045,05 · 道具,detail rugby_12,,0,
+球皮接缝.046,05 · 道具,detail rugby_12,,0,
+球皮接缝.047,05 · 道具,detail rugby_12,,0,
+橄榄球.012,05 · 道具,dynamic rugby_13,rubber,1,rc2020_c0210_rubber
+球皮接缝.048,05 · 道具,detail rugby_13,,0,
+球皮接缝.049,05 · 道具,detail rugby_13,,0,
+球皮接缝.050,05 · 道具,detail rugby_13,,0,
+球皮接缝.051,05 · 道具,detail rugby_13,,0,
+橄榄球.013,05 · 道具,dynamic rugby_14,rubber,1,rc2020_c0211_rubber
+球皮接缝.052,05 · 道具,detail rugby_14,,0,
+球皮接缝.053,05 · 道具,detail rugby_14,,0,
+球皮接缝.054,05 · 道具,detail rugby_14,,0,
+球皮接缝.055,05 · 道具,detail rugby_14,,0,
+橄榄球.014,05 · 道具,dynamic rugby_15,rubber,1,rc2020_c0212_rubber
+球皮接缝.056,05 · 道具,detail rugby_15,,0,
+球皮接缝.057,05 · 道具,detail rugby_15,,0,
+球皮接缝.058,05 · 道具,detail rugby_15,,0,
+球皮接缝.059,05 · 道具,detail rugby_15,,0,
+橄榄球.015,05 · 道具,dynamic rugby_16,rubber,1,rc2020_c0213_rubber
+球皮接缝.060,05 · 道具,detail rugby_16,,0,
+球皮接缝.061,05 · 道具,detail rugby_16,,0,
+球皮接缝.062,05 · 道具,detail rugby_16,,0,
+球皮接缝.063,05 · 道具,detail rugby_16,,0,
+橄榄球.016,05 · 道具,dynamic rugby_17,rubber,1,rc2020_c0214_rubber
+球皮接缝.064,05 · 道具,detail rugby_17,,0,
+球皮接缝.065,05 · 道具,detail rugby_17,,0,
+球皮接缝.066,05 · 道具,detail rugby_17,,0,
+球皮接缝.067,05 · 道具,detail rugby_17,,0,
+tee_shelf_-1,added,support rc2020_field,painted_wood,1,rc2020_c0215_painted_wood
+tee_01,added,dynamic tee_01,rubber,16,rc2020_c0216_rubber rc2020_c0217_rubber rc2020_c0218_rubber rc2020_c0219_rubber rc2020_c0220_rubber rc2020_c0221_rubber rc2020_c0222_rubber rc2020_c0223_rubber rc2020_c0224_rubber rc2020_c0225_rubber rc2020_c0226_rubber rc2020_c0227_rubber rc2020_c0228_rubber rc2020_c0229_rubber rc2020_c0230_rubber rc2020_c0231_rubber
+tee_02,added,dynamic tee_02,rubber,16,rc2020_c0232_rubber rc2020_c0233_rubber rc2020_c0234_rubber rc2020_c0235_rubber rc2020_c0236_rubber rc2020_c0237_rubber rc2020_c0238_rubber rc2020_c0239_rubber rc2020_c0240_rubber rc2020_c0241_rubber rc2020_c0242_rubber rc2020_c0243_rubber rc2020_c0244_rubber rc2020_c0245_rubber rc2020_c0246_rubber rc2020_c0247_rubber
+tee_03,added,dynamic tee_03,rubber,16,rc2020_c0248_rubber rc2020_c0249_rubber rc2020_c0250_rubber rc2020_c0251_rubber rc2020_c0252_rubber rc2020_c0253_rubber rc2020_c0254_rubber rc2020_c0255_rubber rc2020_c0256_rubber rc2020_c0257_rubber rc2020_c0258_rubber rc2020_c0259_rubber rc2020_c0260_rubber rc2020_c0261_rubber rc2020_c0262_rubber rc2020_c0263_rubber
+tee_04,added,dynamic tee_04,rubber,16,rc2020_c0264_rubber rc2020_c0265_rubber rc2020_c0266_rubber rc2020_c0267_rubber rc2020_c0268_rubber rc2020_c0269_rubber rc2020_c0270_rubber rc2020_c0271_rubber rc2020_c0272_rubber rc2020_c0273_rubber rc2020_c0274_rubber rc2020_c0275_rubber rc2020_c0276_rubber rc2020_c0277_rubber rc2020_c0278_rubber rc2020_c0279_rubber
+tee_05,added,dynamic tee_05,rubber,16,rc2020_c0280_rubber rc2020_c0281_rubber rc2020_c0282_rubber rc2020_c0283_rubber rc2020_c0284_rubber rc2020_c0285_rubber rc2020_c0286_rubber rc2020_c0287_rubber rc2020_c0288_rubber rc2020_c0289_rubber rc2020_c0290_rubber rc2020_c0291_rubber rc2020_c0292_rubber rc2020_c0293_rubber rc2020_c0294_rubber rc2020_c0295_rubber
+tee_shelf_1,added,support rc2020_field,painted_wood,1,rc2020_c0296_painted_wood
+tee_06,added,dynamic tee_06,rubber,16,rc2020_c0297_rubber rc2020_c0298_rubber rc2020_c0299_rubber rc2020_c0300_rubber rc2020_c0301_rubber rc2020_c0302_rubber rc2020_c0303_rubber rc2020_c0304_rubber rc2020_c0305_rubber rc2020_c0306_rubber rc2020_c0307_rubber rc2020_c0308_rubber rc2020_c0309_rubber rc2020_c0310_rubber rc2020_c0311_rubber rc2020_c0312_rubber
+tee_07,added,dynamic tee_07,rubber,16,rc2020_c0313_rubber rc2020_c0314_rubber rc2020_c0315_rubber rc2020_c0316_rubber rc2020_c0317_rubber rc2020_c0318_rubber rc2020_c0319_rubber rc2020_c0320_rubber rc2020_c0321_rubber rc2020_c0322_rubber rc2020_c0323_rubber rc2020_c0324_rubber rc2020_c0325_rubber rc2020_c0326_rubber rc2020_c0327_rubber rc2020_c0328_rubber
+tee_08,added,dynamic tee_08,rubber,16,rc2020_c0329_rubber rc2020_c0330_rubber rc2020_c0331_rubber rc2020_c0332_rubber rc2020_c0333_rubber rc2020_c0334_rubber rc2020_c0335_rubber rc2020_c0336_rubber rc2020_c0337_rubber rc2020_c0338_rubber rc2020_c0339_rubber rc2020_c0340_rubber rc2020_c0341_rubber rc2020_c0342_rubber rc2020_c0343_rubber rc2020_c0344_rubber
+tee_09,added,dynamic tee_09,rubber,16,rc2020_c0345_rubber rc2020_c0346_rubber rc2020_c0347_rubber rc2020_c0348_rubber rc2020_c0349_rubber rc2020_c0350_rubber rc2020_c0351_rubber rc2020_c0352_rubber rc2020_c0353_rubber rc2020_c0354_rubber rc2020_c0355_rubber rc2020_c0356_rubber rc2020_c0357_rubber rc2020_c0358_rubber rc2020_c0359_rubber rc2020_c0360_rubber
+tee_10,added,dynamic tee_10,rubber,16,rc2020_c0361_rubber rc2020_c0362_rubber rc2020_c0363_rubber rc2020_c0364_rubber rc2020_c0365_rubber rc2020_c0366_rubber rc2020_c0367_rubber rc2020_c0368_rubber rc2020_c0369_rubber rc2020_c0370_rubber rc2020_c0371_rubber rc2020_c0372_rubber rc2020_c0373_rubber rc2020_c0374_rubber rc2020_c0375_rubber rc2020_c0376_rubber

@@ -8,7 +8,7 @@
 
 在平台上依次组合灯座、花瓣和烛芯，把荷灯送到河面上，再放置象征火焰的部件。
 
-**[中国赛](rules/zh/2011-China-CCTV.pdf)**　·　**[English rules](rules/en/2011-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2011-Figure02-Field2.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2011/model/ROBOCON-2011.blend)
+**[中国赛](rules/zh/2011-China-CCTV.pdf)**　·　**[English rules](rules/en/2011-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2011-Figure02-Field2.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2011/model/ROBOCON-2011.blend)　·　[MuJoCo MJCF](../../mjcf/2011/)
 
 [![2011 年荷灯祈福比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

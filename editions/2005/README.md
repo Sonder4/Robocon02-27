@@ -8,7 +8,7 @@
 
 自动机器人爬上中央烽火台，把燃料球投入主火炬。达成提前获胜条件还要兼顾对角的两个外围火炬及四个篝火盘。
 
-**[国际规则中译](rules/zh/2005-ABU-zh-reference.pdf)**　·　**[English rules](rules/en/2005-ABU-Rulebook.pdf)**　·　[平面图](drawings/abu/2005-100758-Floor-Plan-Layout.jpg)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2005/model/ROBOCON-2005.blend)
+**[国际规则中译](rules/zh/2005-ABU-zh-reference.pdf)**　·　**[English rules](rules/en/2005-ABU-Rulebook.pdf)**　·　[平面图](drawings/abu/2005-100758-Floor-Plan-Layout.jpg)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2005/model/ROBOCON-2005.blend)　·　[MuJoCo MJCF](../../mjcf/2005/)
 
 [![2005 年登长城，燃圣火比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

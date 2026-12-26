@@ -1,0 +1,93 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2015_c0132_painted_wood
+双打场,01 · 场地,surface/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2015_c0133_painted_wood rc2015_c0134_painted_wood rc2015_c0135_painted_wood rc2015_c0136_painted_wood
+白色底线与边线,02 · 标线,graphic/detail,,0,
+单打边线,02 · 标线,graphic/detail,,0,
+双打发球后线,02 · 标线,graphic/detail,,0,
+短发球线,02 · 标线,graphic/detail,,0,
+中线,02 · 标线,graphic/detail,,0,
+发球落点区,02 · 标线,graphic/detail,,0,
+场中线,02 · 标线,graphic/detail,,0,
+单打边线.001,02 · 标线,graphic/detail,,0,
+双打发球后线.001,02 · 标线,graphic/detail,,0,
+短发球线.001,02 · 标线,graphic/detail,,0,
+中线.001,02 · 标线,graphic/detail,,0,
+发球落点区.001,02 · 标线,graphic/detail,,0,
+场中线.001,02 · 标线,graphic/detail,,0,
+网柱,04 · 设施,round post,steel,1,rc2015_c0137_steel
+柱帽,04 · 设施,round post,painted_wood,1,rc2015_c0138_painted_wood
+拉索底架,04 · 设施,convex approx,painted_wood,1,rc2015_c0139_painted_wood
+拉索,04 · 设施,round post,painted_wood,1,rc2015_c0140_painted_wood
+压重轮,04 · 设施,round post,painted_wood,1,rc2015_c0141_painted_wood
+轮轴,04 · 设施,round post,steel,1,rc2015_c0142_steel
+网柱.001,04 · 设施,round post,steel,1,rc2015_c0143_steel
+柱帽.001,04 · 设施,round post,painted_wood,1,rc2015_c0144_painted_wood
+拉索底架.001,04 · 设施,convex approx,painted_wood,1,rc2015_c0145_painted_wood
+拉索.001,04 · 设施,round post,painted_wood,1,rc2015_c0146_painted_wood
+压重轮.001,04 · 设施,round post,painted_wood,1,rc2015_c0147_painted_wood
+轮轴.001,04 · 设施,round post,steel,1,rc2015_c0148_steel
+编织球网,05 · 球网,net sheet,carpet,1,rc2015_c0149_carpet
+网口包边,05 · 球网,graphic/detail,,0,
+网口包边.001,05 · 球网,graphic/detail,,0,
+网口包边.002,05 · 球网,graphic/detail,,0,
+网口包边.003,05 · 球网,graphic/detail,,0,
+网口包边.004,05 · 球网,graphic/detail,,0,
+网口包边.005,05 · 球网,graphic/detail,,0,
+网口包边.006,05 · 球网,graphic/detail,,0,
+网口包边.007,05 · 球网,graphic/detail,,0,
+网口包边.008,05 · 球网,graphic/detail,,0,
+网口包边.009,05 · 球网,graphic/detail,,0,
+网口包边.010,05 · 球网,graphic/detail,,0,
+网口包边.011,05 · 球网,graphic/detail,,0,
+网口包边.012,05 · 球网,graphic/detail,,0,
+网口包边.013,05 · 球网,graphic/detail,,0,
+网口包边.014,05 · 球网,graphic/detail,,0,
+网口包边.015,05 · 球网,graphic/detail,,0,
+网口包边.016,05 · 球网,graphic/detail,,0,
+网口包边.017,05 · 球网,graphic/detail,,0,
+网口包边.018,05 · 球网,graphic/detail,,0,
+网口包边.019,05 · 球网,graphic/detail,,0,
+网口包边.020,05 · 球网,graphic/detail,,0,
+网口包边.021,05 · 球网,graphic/detail,,0,
+网口包边.022,05 · 球网,graphic/detail,,0,
+网口包边.023,05 · 球网,graphic/detail,,0,
+网口包边.024,05 · 球网,graphic/detail,,0,
+网口包边.025,05 · 球网,graphic/detail,,0,
+网口包边.026,05 · 球网,graphic/detail,,0,
+网口包边.027,05 · 球网,graphic/detail,,0,
+网口包边.028,05 · 球网,graphic/detail,,0,
+网口包边.029,05 · 球网,graphic/detail,,0,
+网口包边.030,05 · 球网,graphic/detail,,0,
+网口包边.031,05 · 球网,graphic/detail,,0,
+网口包边.032,05 · 球网,graphic/detail,,0,
+网口包边.033,05 · 球网,graphic/detail,,0,
+网口包边.034,05 · 球网,graphic/detail,,0,
+网口包边.035,05 · 球网,graphic/detail,,0,
+网口包边.036,05 · 球网,graphic/detail,,0,
+网口包边.037,05 · 球网,graphic/detail,,0,
+网口包边.038,05 · 球网,graphic/detail,,0,
+网口包边.039,05 · 球网,graphic/detail,,0,
+网口包边.040,05 · 球网,graphic/detail,,0,
+网口包边.041,05 · 球网,graphic/detail,,0,
+网口包边.042,05 · 球网,graphic/detail,,0,
+网口包边.043,05 · 球网,graphic/detail,,0,
+网口包边.044,05 · 球网,graphic/detail,,0,
+网口包边.045,05 · 球网,graphic/detail,,0,
+网口包边.046,05 · 球网,graphic/detail,,0,
+网口包边.047,05 · 球网,graphic/detail,,0,
+网口包边.048,05 · 球网,graphic/detail,,0,
+网口包边.049,05 · 球网,graphic/detail,,0,
+网底绳,05 · 球网,graphic/detail,,0,
+羽毛球_-1_0,added,dynamic shuttle_01,rubber,11,rc2015_c0000_rubber rc2015_c0001_rubber rc2015_c0002_rubber rc2015_c0003_rubber rc2015_c0004_rubber rc2015_c0005_rubber rc2015_c0006_rubber rc2015_c0007_rubber rc2015_c0008_rubber rc2015_c0009_rubber rc2015_c0010_rubber
+羽毛球_-1_1,added,dynamic shuttle_02,rubber,11,rc2015_c0011_rubber rc2015_c0012_rubber rc2015_c0013_rubber rc2015_c0014_rubber rc2015_c0015_rubber rc2015_c0016_rubber rc2015_c0017_rubber rc2015_c0018_rubber rc2015_c0019_rubber rc2015_c0020_rubber rc2015_c0021_rubber
+羽毛球_-1_2,added,dynamic shuttle_03,rubber,11,rc2015_c0022_rubber rc2015_c0023_rubber rc2015_c0024_rubber rc2015_c0025_rubber rc2015_c0026_rubber rc2015_c0027_rubber rc2015_c0028_rubber rc2015_c0029_rubber rc2015_c0030_rubber rc2015_c0031_rubber rc2015_c0032_rubber
+羽毛球_-1_3,added,dynamic shuttle_04,rubber,11,rc2015_c0033_rubber rc2015_c0034_rubber rc2015_c0035_rubber rc2015_c0036_rubber rc2015_c0037_rubber rc2015_c0038_rubber rc2015_c0039_rubber rc2015_c0040_rubber rc2015_c0041_rubber rc2015_c0042_rubber rc2015_c0043_rubber
+羽毛球_-1_4,added,dynamic shuttle_05,rubber,11,rc2015_c0044_rubber rc2015_c0045_rubber rc2015_c0046_rubber rc2015_c0047_rubber rc2015_c0048_rubber rc2015_c0049_rubber rc2015_c0050_rubber rc2015_c0051_rubber rc2015_c0052_rubber rc2015_c0053_rubber rc2015_c0054_rubber
+羽毛球_-1_5,added,dynamic shuttle_06,rubber,11,rc2015_c0055_rubber rc2015_c0056_rubber rc2015_c0057_rubber rc2015_c0058_rubber rc2015_c0059_rubber rc2015_c0060_rubber rc2015_c0061_rubber rc2015_c0062_rubber rc2015_c0063_rubber rc2015_c0064_rubber rc2015_c0065_rubber
+羽毛球_1_0,added,dynamic shuttle_07,rubber,11,rc2015_c0066_rubber rc2015_c0067_rubber rc2015_c0068_rubber rc2015_c0069_rubber rc2015_c0070_rubber rc2015_c0071_rubber rc2015_c0072_rubber rc2015_c0073_rubber rc2015_c0074_rubber rc2015_c0075_rubber rc2015_c0076_rubber
+羽毛球_1_1,added,dynamic shuttle_08,rubber,11,rc2015_c0077_rubber rc2015_c0078_rubber rc2015_c0079_rubber rc2015_c0080_rubber rc2015_c0081_rubber rc2015_c0082_rubber rc2015_c0083_rubber rc2015_c0084_rubber rc2015_c0085_rubber rc2015_c0086_rubber rc2015_c0087_rubber
+羽毛球_1_2,added,dynamic shuttle_09,rubber,11,rc2015_c0088_rubber rc2015_c0089_rubber rc2015_c0090_rubber rc2015_c0091_rubber rc2015_c0092_rubber rc2015_c0093_rubber rc2015_c0094_rubber rc2015_c0095_rubber rc2015_c0096_rubber rc2015_c0097_rubber rc2015_c0098_rubber
+羽毛球_1_3,added,dynamic shuttle_10,rubber,11,rc2015_c0099_rubber rc2015_c0100_rubber rc2015_c0101_rubber rc2015_c0102_rubber rc2015_c0103_rubber rc2015_c0104_rubber rc2015_c0105_rubber rc2015_c0106_rubber rc2015_c0107_rubber rc2015_c0108_rubber rc2015_c0109_rubber
+羽毛球_1_4,added,dynamic shuttle_11,rubber,11,rc2015_c0110_rubber rc2015_c0111_rubber rc2015_c0112_rubber rc2015_c0113_rubber rc2015_c0114_rubber rc2015_c0115_rubber rc2015_c0116_rubber rc2015_c0117_rubber rc2015_c0118_rubber rc2015_c0119_rubber rc2015_c0120_rubber
+羽毛球_1_5,added,dynamic shuttle_12,rubber,11,rc2015_c0121_rubber rc2015_c0122_rubber rc2015_c0123_rubber rc2015_c0124_rubber rc2015_c0125_rubber rc2015_c0126_rubber rc2015_c0127_rubber rc2015_c0128_rubber rc2015_c0129_rubber rc2015_c0130_rubber rc2015_c0131_rubber

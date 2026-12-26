@@ -8,7 +8,7 @@
 
 传球与达阵机器人相互配合，在障碍柱间传递橄榄球，完成达阵和踢球射门。此处复建双队现场方案。
 
-**[中国赛](rules/zh/2020-China-Rulebook.pdf)**　·　**[English rules](rules/en/2020-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2020-ABU-Field-pp18-26.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2020/model/ROBOCON-2020.blend)
+**[中国赛](rules/zh/2020-China-Rulebook.pdf)**　·　**[English rules](rules/en/2020-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2020-ABU-Field-pp18-26.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2020/model/ROBOCON-2020.blend)　·　[MuJoCo MJCF](../../mjcf/2020/)
 
 [![2020 年绿茵争锋比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

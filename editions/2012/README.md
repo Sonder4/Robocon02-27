@@ -8,7 +8,7 @@
 
 比赛路线穿过隧道与桥梁，通向岛上的三层包山。收集机器人要把各层的指定包送进篮子。
 
-**[中国赛](rules/zh/2012-China-CCTV-20110904.pdf)**　·　**[English rules](rules/en/2012-ABU-Game-Rule.pdf)**　·　[扫描附录](drawings/abu/2012-ABU-Appendices-Scans.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2012/model/ROBOCON-2012.blend)
+**[中国赛](rules/zh/2012-China-CCTV-20110904.pdf)**　·　**[English rules](rules/en/2012-ABU-Game-Rule.pdf)**　·　[扫描附录](drawings/abu/2012-ABU-Appendices-Scans.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2012/model/ROBOCON-2012.blend)　·　[MuJoCo MJCF](../../mjcf/2012/)
 
 [![2012 年平安大吉比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

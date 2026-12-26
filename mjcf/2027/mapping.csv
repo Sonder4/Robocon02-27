@@ -1,0 +1,101 @@
+﻿source,collection,mode,profile,count,collision_geoms
+1区储存区-蓝,01 · 场地,surface/detail,,0,
+1区启动区-蓝,01 · 场地,surface/detail,,0,
+红1区,01 · 场地,deck,painted_wood,1,rc2027_c0000_painted_wood
+蓝1区,01 · 场地,deck,painted_wood,1,rc2027_c0001_painted_wood
+1区启动区-红,01 · 场地,surface/detail,,0,
+1区储存区-红,01 · 场地,surface/detail,,0,
+1区-地面共享区,01 · 场地,surface/detail,,0,
+1区-地面附加共享区,01 · 场地,surface/detail,,0,
+蓝2区,01 · 场地,surface/detail,,0,
+2区重试区-红,01 · 场地,surface/detail,,0,
+2区重试区-蓝,01 · 场地,surface/detail,,0,
+二层基座,01 · 场地,L1,painted_wood,1,rc2027_c0002_painted_wood
+红2区,01 · 场地,surface/detail,,0,
+3区,01 · 场地,convex approx,painted_wood,1,rc2027_c0003_painted_wood
+1区-灵石基座,04 · 设施,socket,plastic+painted_wood,33,rc2027_c0004_plastic rc2027_c0005_painted_wood rc2027_c0006_painted_wood rc2027_c0007_painted_wood rc2027_c0008_painted_wood rc2027_c0009_painted_wood rc2027_c0010_painted_wood rc2027_c0011_painted_wood rc2027_c0012_painted_wood rc2027_c0013_painted_wood rc2027_c0014_painted_wood rc2027_c0015_painted_wood rc2027_c0016_painted_wood rc2027_c0017_painted_wood rc2027_c0018_painted_wood rc2027_c0019_painted_wood rc2027_c0020_painted_wood rc2027_c0021_painted_wood rc2027_c0022_painted_wood rc2027_c0023_painted_wood rc2027_c0024_painted_wood rc2027_c0025_painted_wood rc2027_c0026_painted_wood rc2027_c0027_painted_wood rc2027_c0028_painted_wood rc2027_c0029_painted_wood rc2027_c0030_painted_wood rc2027_c0031_painted_wood rc2027_c0032_painted_wood rc2027_c0033_painted_wood rc2027_c0034_painted_wood rc2027_c0035_painted_wood rc2027_c0036_painted_wood
+3区-中央基座,04 · 设施,socket,plastic+painted_wood,33,rc2027_c0037_plastic rc2027_c0038_painted_wood rc2027_c0039_painted_wood rc2027_c0040_painted_wood rc2027_c0041_painted_wood rc2027_c0042_painted_wood rc2027_c0043_painted_wood rc2027_c0044_painted_wood rc2027_c0045_painted_wood rc2027_c0046_painted_wood rc2027_c0047_painted_wood rc2027_c0048_painted_wood rc2027_c0049_painted_wood rc2027_c0050_painted_wood rc2027_c0051_painted_wood rc2027_c0052_painted_wood rc2027_c0053_painted_wood rc2027_c0054_painted_wood rc2027_c0055_painted_wood rc2027_c0056_painted_wood rc2027_c0057_painted_wood rc2027_c0058_painted_wood rc2027_c0059_painted_wood rc2027_c0060_painted_wood rc2027_c0061_painted_wood rc2027_c0062_painted_wood rc2027_c0063_painted_wood rc2027_c0064_painted_wood rc2027_c0065_painted_wood rc2027_c0066_painted_wood rc2027_c0067_painted_wood rc2027_c0068_painted_wood rc2027_c0069_painted_wood
+台阶-红-阶梯,04 · 过渡带,steps/deck/wedge,painted_wood,3,rc2027_c0070_painted_wood rc2027_c0071_painted_wood rc2027_c0072_painted_wood
+台阶-红-传递区,04 · 过渡带,steps/deck/wedge,painted_wood,1,rc2027_c0073_painted_wood
+台阶-红-坡道,04 · 过渡带,steps/deck/wedge,painted_wood,1,rc2027_c0074_painted_wood
+台阶-蓝-阶梯,04 · 过渡带,steps/deck/wedge,painted_wood,3,rc2027_c0075_painted_wood rc2027_c0076_painted_wood rc2027_c0077_painted_wood
+台阶-蓝-传递区,04 · 过渡带,steps/deck/wedge,painted_wood,1,rc2027_c0078_painted_wood
+台阶-蓝-坡道,04 · 过渡带,steps/deck/wedge,painted_wood,1,rc2027_c0079_painted_wood
+建造点-1,02 · 标线,graphic/detail,,0,
+建造点-2,02 · 标线,graphic/detail,,0,
+建造点-3,02 · 标线,graphic/detail,,0,
+建造点-4,02 · 标线,graphic/detail,,0,
+建造点-5,02 · 标线,graphic/detail,,0,
+建造点-6,02 · 标线,graphic/detail,,0,
+建造点-7,02 · 标线,graphic/detail,,0,
+建造点-8,02 · 标线,graphic/detail,,0,
+建造点-9,02 · 标线,graphic/detail,,0,
+建造点-10,02 · 标线,graphic/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2027_c0080_painted_wood rc2027_c0081_painted_wood rc2027_c0082_painted_wood rc2027_c0083_painted_wood
+地面中隔,03 · 围栏,convex approx,painted_wood,1,rc2027_c0084_painted_wood
+地面中隔.001,03 · 围栏,convex approx,painted_wood,1,rc2027_c0085_painted_wood
+地面中隔.002,03 · 围栏,convex approx,painted_wood,1,rc2027_c0086_painted_wood
+地面中隔.003,03 · 围栏,convex approx,painted_wood,1,rc2027_c0087_painted_wood
+L1 共享区,03 · 围栏,surface/detail,,0,
+L1 中隔,03 · 围栏,convex approx,painted_wood,1,rc2027_c0088_painted_wood
+L1 横栏,03 · 围栏,convex approx,painted_wood,1,rc2027_c0089_painted_wood
+L1 侧栏,03 · 围栏,convex approx,painted_wood,1,rc2027_c0090_painted_wood
+L1 侧栏.001,03 · 围栏,convex approx,painted_wood,1,rc2027_c0091_painted_wood
+L1 共享区.001,03 · 围栏,surface/detail,,0,
+L1 中隔.001,03 · 围栏,convex approx,painted_wood,1,rc2027_c0092_painted_wood
+L1 横栏.001,03 · 围栏,convex approx,painted_wood,1,rc2027_c0093_painted_wood
+L1 侧栏.002,03 · 围栏,convex approx,painted_wood,1,rc2027_c0094_painted_wood
+L1 侧栏.003,03 · 围栏,convex approx,painted_wood,1,rc2027_c0095_painted_wood
+大地积木,06 · 大地积木,dynamic earthblock_red_01,box27,1,earthblock_red_01_col
+大地积木.001,06 · 大地积木,dynamic earthblock_red_02,box27,1,earthblock_red_02_col
+大地积木.002,06 · 大地积木,dynamic earthblock_red_03,box27,1,earthblock_red_03_col
+大地积木.003,06 · 大地积木,dynamic earthblock_red_04,box27,1,earthblock_red_04_col
+大地积木.004,06 · 大地积木,dynamic earthblock_red_05,box27,1,earthblock_red_05_col
+大地积木.005,06 · 大地积木,dynamic earthblock_red_06,box27,1,earthblock_red_06_col
+大地积木.006,06 · 大地积木,dynamic earthblock_red_07,box27,1,earthblock_red_07_col
+大地积木.007,06 · 大地积木,dynamic earthblock_red_08,box27,1,earthblock_red_08_col
+大地积木.008,06 · 大地积木,dynamic earthblock_red_09,box27,1,earthblock_red_09_col
+大地积木.009,06 · 大地积木,dynamic earthblock_red_10,box27,1,earthblock_red_10_col
+大地积木.010,06 · 大地积木,dynamic earthblock_red_11,box27,1,earthblock_red_11_col
+大地积木.011,06 · 大地积木,dynamic earthblock_red_12,box27,1,earthblock_red_12_col
+大地积木.012,06 · 大地积木,dynamic earthblock_red_13,box27,1,earthblock_red_13_col
+大地积木.013,06 · 大地积木,dynamic earthblock_red_14,box27,1,earthblock_red_14_col
+大地积木.014,06 · 大地积木,dynamic earthblock_red_15,box27,1,earthblock_red_15_col
+大地积木.015,06 · 大地积木,dynamic earthblock_red_16,box27,1,earthblock_red_16_col
+大地积木.016,06 · 大地积木,dynamic earthblock_red_17,box27,1,earthblock_red_17_col
+大地积木.017,06 · 大地积木,dynamic earthblock_red_18,box27,1,earthblock_red_18_col
+大地积木.018,06 · 大地积木,dynamic earthblock_red_19,box27,1,earthblock_red_19_col
+大地积木.019,06 · 大地积木,dynamic earthblock_red_20,box27,1,earthblock_red_20_col
+大地积木.020,06 · 大地积木,dynamic earthblock_blue_01,box27,1,earthblock_blue_01_col
+大地积木.021,06 · 大地积木,dynamic earthblock_blue_02,box27,1,earthblock_blue_02_col
+大地积木.022,06 · 大地积木,dynamic earthblock_blue_03,box27,1,earthblock_blue_03_col
+大地积木.023,06 · 大地积木,dynamic earthblock_blue_04,box27,1,earthblock_blue_04_col
+大地积木.024,06 · 大地积木,dynamic earthblock_blue_05,box27,1,earthblock_blue_05_col
+大地积木.025,06 · 大地积木,dynamic earthblock_blue_06,box27,1,earthblock_blue_06_col
+大地积木.026,06 · 大地积木,dynamic earthblock_blue_07,box27,1,earthblock_blue_07_col
+大地积木.027,06 · 大地积木,dynamic earthblock_blue_08,box27,1,earthblock_blue_08_col
+大地积木.028,06 · 大地积木,dynamic earthblock_blue_09,box27,1,earthblock_blue_09_col
+大地积木.029,06 · 大地积木,dynamic earthblock_blue_10,box27,1,earthblock_blue_10_col
+大地积木.030,06 · 大地积木,dynamic earthblock_blue_11,box27,1,earthblock_blue_11_col
+大地积木.031,06 · 大地积木,dynamic earthblock_blue_12,box27,1,earthblock_blue_12_col
+大地积木.032,06 · 大地积木,dynamic earthblock_blue_13,box27,1,earthblock_blue_13_col
+大地积木.033,06 · 大地积木,dynamic earthblock_blue_14,box27,1,earthblock_blue_14_col
+大地积木.034,06 · 大地积木,dynamic earthblock_blue_15,box27,1,earthblock_blue_15_col
+大地积木.035,06 · 大地积木,dynamic earthblock_blue_16,box27,1,earthblock_blue_16_col
+大地积木.036,06 · 大地积木,dynamic earthblock_blue_17,box27,1,earthblock_blue_17_col
+大地积木.037,06 · 大地积木,dynamic earthblock_blue_18,box27,1,earthblock_blue_18_col
+大地积木.038,06 · 大地积木,dynamic earthblock_blue_19,box27,1,earthblock_blue_19_col
+大地积木.039,06 · 大地积木,dynamic earthblock_blue_20,box27,1,earthblock_blue_20_col
+天空积木 01,07 · 天空积木,dynamic skyblock_01,box27,1,skyblock_01_col
+天空积木 02,07 · 天空积木,dynamic skyblock_02,box27,1,skyblock_02_col
+天空积木 03,07 · 天空积木,dynamic skyblock_03,box27,1,skyblock_03_col
+天空积木 04,07 · 天空积木,dynamic skyblock_04,box27,1,skyblock_04_col
+天空积木 05,07 · 天空积木,dynamic skyblock_05,box27,1,skyblock_05_col
+天空积木 06,07 · 天空积木,dynamic skyblock_06,box27,1,skyblock_06_col
+天空积木 07,07 · 天空积木,dynamic skyblock_07,box27,1,skyblock_07_col
+天空积木 08,07 · 天空积木,dynamic skyblock_08,box27,1,skyblock_08_col
+天空积木 09,07 · 天空积木,dynamic skyblock_09,box27,1,skyblock_09_col
+天空积木 10,07 · 天空积木,dynamic skyblock_10,box27,1,skyblock_10_col
+天空积木 11,07 · 天空积木,dynamic skyblock_11,box27,1,skyblock_11_col
+天空积木 12,07 · 天空积木,dynamic skyblock_12,box27,1,skyblock_12_col
+宝珠,05 · 道具,dynamic mustika,ball27,1,mustika_col

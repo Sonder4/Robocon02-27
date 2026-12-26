@@ -1,0 +1,1427 @@
+<mujoco model="ROBOCON 2017">
+  <compiler angle="radian" inertiafromgeom="auto" autolimits="true" />
+  <option timestep="0.001" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" impratio="5" iterations="60" tolerance="1e-9" density="1.2" viscosity="0.000018">
+    <flag multiccd="enable" />
+  </option>
+  <visual>
+    <global azimuth="110" elevation="-52" offwidth="1600" offheight="1200" />
+    <map znear="0.002" zfar="8" />
+    <headlight ambient="0.52 0.52 0.52" diffuse="0.45 0.45 0.45" specular="0.05 0.05 0.05" />
+    <rgba fog="0.13 0.16 0.2 1" />
+    <quality shadowsize="2048" />
+  </visual>
+  <default>
+    <default class="rc_vinyl">
+      <geom group="3" priority="1" condim="4" friction="0.82 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_painted_wood">
+      <geom group="3" priority="1" condim="4" friction="0.68 0.0025 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plywood">
+      <geom group="3" priority="1" condim="4" friction="0.74 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_concrete">
+      <geom group="3" priority="1" condim="4" friction="0.9 0.0035 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_steel">
+      <geom group="3" priority="1" condim="4" friction="0.46 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_aluminum">
+      <geom group="3" priority="1" condim="4" friction="0.5 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plastic">
+      <geom group="3" priority="1" condim="4" friction="0.52 0.002 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_acrylic">
+      <geom group="3" priority="1" condim="4" friction="0.48 0.0015 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_rubber">
+      <geom group="3" priority="1" condim="4" friction="1.05 0.005 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_carpet">
+      <geom group="3" priority="1" condim="4" friction="0.85 0.004 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_foam">
+      <geom group="3" priority="1" condim="4" friction="0.83 0.005 0" solref="0.014 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_cardboard">
+      <geom group="3" priority="1" condim="4" friction="0.57 0.003 0" solref="0.008 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="rc2017_h0125" vertex="-0.025 -6 -0.060001 -0.025 -6 0.059999 -0.025 6 -0.059999 -0.025 6 0.060001 0.025 -6 -0.060001 0.025 -6 0.059999 0.025 6 -0.059999 0.025 6 0.060001" inertia="convex" />
+    <mesh name="rc2017_h0138" vertex="-0.103 -0.0075 -0.1180085 -0.103 -0.0075 0.0153355 -0.103 0.0075 -0.1180085 -0.103 0.0075 0.0153355 -0.102521 -0.0075 0.0250885 -0.102521 0.0075 0.0250885 -0.101038 -0.0075 0.0350895 -0.101038 0.0075 0.0350895 -0.098581 -0.0075 0.0448955 -0.098581 0.0075 0.0448955 -0.095175 -0.0075 0.0544145 -0.095175 0.0075 0.0544145 -0.090853 -0.0075 0.0635535 -0.090853 0.0075 0.0635535 -0.085656 -0.0075 0.0722245 -0.085656 0.0075 0.0722245 -0.079633 -0.0075 0.0803445 -0.079633 0.0075 0.0803445 -0.072844 -0.0075 0.0878355 -0.072844 0.0075 0.0878355 -0.065353 -0.0075 0.0946245 -0.065353 0.0075 0.0946245 -0.057233 -0.0075 0.1006465 -0.057233 0.0075 0.1006465 -0.048562 -0.0075 0.1058445 -0.048562 0.0075 0.1058445 -0.039423 -0.0075 0.1101665 -0.039423 0.0075 0.1101665 -0.029904 -0.0075 0.1135725 -0.029904 0.0075 0.1135725 -0.020098 -0.0075 0.1160285 -0.020098 0.0075 0.1160285 -0.010098 -0.0075 0.1175125 -0.010098 0.0075 0.1175125 0 -0.0075 0.1180085 0 0.0075 0.1180085 0.010097 -0.0075 0.1175125 0.010097 0.0075 0.1175125 0.020098 -0.0075 0.1160285 0.020098 0.0075 0.1160285 0.029904 -0.0075 0.1135725 0.029904 0.0075 0.1135725 0.039423 -0.0075 0.1101665 0.039423 0.0075 0.1101665 0.048562 -0.0075 0.1058445 0.048562 0.0075 0.1058445 0.057233 -0.0075 0.1006465 0.057233 0.0075 0.1006465 0.065353 -0.0075 0.0946245 0.065353 0.0075 0.0946245 0.072844 -0.0075 0.0878355 0.072844 0.0075 0.0878355 0.079633 -0.0075 0.0803445 0.079633 0.0075 0.0803445 0.085655 -0.0075 0.0722245 0.085655 0.0075 0.0722245 0.090853 -0.0075 0.0635535 0.090853 0.0075 0.0635535 0.095175 -0.0075 0.0544145 0.095175 0.0075 0.0544145 0.098581 -0.0075 0.0448955 0.098581 0.0075 0.0448955 0.101037 -0.0075 0.0350895 0.101037 0.0075 0.0350895 0.102521 -0.0075 0.0250885 0.102521 0.0075 0.0250885 0.103 -0.0075 -0.1180085 0.103 -0.0075 0.0153355 0.103 0.0075 -0.1180085 0.103 0.0075 0.0153355" inertia="convex" />
+    <mesh name="rc2017_h0140" vertex="-0.103 -0.0075 -0.1180085 -0.103 -0.0075 0.0153355 -0.103 0.0075 -0.1180085 -0.103 0.0075 0.0153355 -0.102521 -0.0075 0.0250885 -0.102521 0.0075 0.0250885 -0.101038 -0.0075 0.0350895 -0.101038 0.0075 0.0350895 -0.098581 -0.0075 0.0448955 -0.098581 0.0075 0.0448955 -0.095175 -0.0075 0.0544145 -0.095175 0.0075 0.0544145 -0.090853 -0.0075 0.0635535 -0.090853 0.0075 0.0635535 -0.085656 -0.0075 0.0722245 -0.085656 0.0075 0.0722245 -0.079633 -0.0075 0.0803445 -0.079633 0.0075 0.0803445 -0.072844 -0.0075 0.0878355 -0.072844 0.0075 0.0878355 -0.065353 -0.0075 0.0946245 -0.065353 0.0075 0.0946245 -0.057233 -0.0075 0.1006465 -0.057233 0.0075 0.1006465 -0.048562 -0.0075 0.1058445 -0.048562 0.0075 0.1058445 -0.039423 -0.0075 0.1101665 -0.039423 0.0075 0.1101665 -0.029904 -0.0075 0.1135725 -0.029904 0.0075 0.1135725 -0.020098 -0.0075 0.1160285 -0.020098 0.0075 0.1160285 -0.010098 -0.0075 0.1175125 -0.010098 0.0075 0.1175125 0 -0.0075 0.1180085 0 0.0075 0.1180085 0.010097 -0.0075 0.1175125 0.010097 0.0075 0.1175125 0.020098 -0.0075 0.1160285 0.020098 0.0075 0.1160285 0.029904 -0.0075 0.1135725 0.029904 0.0075 0.1135725 0.039423 -0.0075 0.1101665 0.039423 0.0075 0.1101665 0.048562 -0.0075 0.1058445 0.048562 0.0075 0.1058445 0.057233 -0.0075 0.1006465 0.057233 0.0075 0.1006465 0.065353 -0.0075 0.0946245 0.065353 0.0075 0.0946245 0.072844 -0.0075 0.0878355 0.072844 0.0075 0.0878355 0.079633 -0.0075 0.0803445 0.079633 0.0075 0.0803445 0.085655 -0.0075 0.0722245 0.085655 0.0075 0.0722245 0.090853 -0.0075 0.0635535 0.090853 0.0075 0.0635535 0.095175 -0.0075 0.0544145 0.095175 0.0075 0.0544145 0.098581 -0.0075 0.0448955 0.098581 0.0075 0.0448955 0.101037 -0.0075 0.0350895 0.101037 0.0075 0.0350895 0.102521 -0.0075 0.0250885 0.102521 0.0075 0.0250885 0.103 -0.0075 -0.1180085 0.103 -0.0075 0.0153355 0.103 0.0075 -0.1180085 0.103 0.0075 0.0153355" inertia="convex" />
+    <mesh name="rc2017_h0143" vertex="-0.103 -0.0075 -0.1180085 -0.103 -0.0075 0.0153355 -0.103 0.0075 -0.1180085 -0.103 0.0075 0.0153355 -0.102521 -0.0075 0.0250885 -0.102521 0.0075 0.0250885 -0.101038 -0.0075 0.0350895 -0.101038 0.0075 0.0350895 -0.098581 -0.0075 0.0448955 -0.098581 0.0075 0.0448955 -0.095175 -0.0075 0.0544145 -0.095175 0.0075 0.0544145 -0.090853 -0.0075 0.0635535 -0.090853 0.0075 0.0635535 -0.085656 -0.0075 0.0722245 -0.085656 0.0075 0.0722245 -0.079633 -0.0075 0.0803445 -0.079633 0.0075 0.0803445 -0.072844 -0.0075 0.0878355 -0.072844 0.0075 0.0878355 -0.065353 -0.0075 0.0946245 -0.065353 0.0075 0.0946245 -0.057233 -0.0075 0.1006465 -0.057233 0.0075 0.1006465 -0.048562 -0.0075 0.1058445 -0.048562 0.0075 0.1058445 -0.039423 -0.0075 0.1101665 -0.039423 0.0075 0.1101665 -0.029904 -0.0075 0.1135725 -0.029904 0.0075 0.1135725 -0.020098 -0.0075 0.1160285 -0.020098 0.0075 0.1160285 -0.010098 -0.0075 0.1175125 -0.010098 0.0075 0.1175125 0 -0.0075 0.1180085 0 0.0075 0.1180085 0.010097 -0.0075 0.1175125 0.010097 0.0075 0.1175125 0.020098 -0.0075 0.1160285 0.020098 0.0075 0.1160285 0.029904 -0.0075 0.1135725 0.029904 0.0075 0.1135725 0.039423 -0.0075 0.1101665 0.039423 0.0075 0.1101665 0.048562 -0.0075 0.1058445 0.048562 0.0075 0.1058445 0.057233 -0.0075 0.1006465 0.057233 0.0075 0.1006465 0.065353 -0.0075 0.0946245 0.065353 0.0075 0.0946245 0.072844 -0.0075 0.0878355 0.072844 0.0075 0.0878355 0.079633 -0.0075 0.0803445 0.079633 0.0075 0.0803445 0.085655 -0.0075 0.0722245 0.085655 0.0075 0.0722245 0.090853 -0.0075 0.0635535 0.090853 0.0075 0.0635535 0.095175 -0.0075 0.0544145 0.095175 0.0075 0.0544145 0.098581 -0.0075 0.0448955 0.098581 0.0075 0.0448955 0.101037 -0.0075 0.0350895 0.101037 0.0075 0.0350895 0.102521 -0.0075 0.0250885 0.102521 0.0075 0.0250885 0.103 -0.0075 -0.1180085 0.103 -0.0075 0.0153355 0.103 0.0075 -0.1180085 0.103 0.0075 0.0153355" inertia="convex" />
+    <mesh name="rc2017_h0145" vertex="-0.103 -0.0075 -0.1180085 -0.103 -0.0075 0.0153355 -0.103 0.0075 -0.1180085 -0.103 0.0075 0.0153355 -0.102521 -0.0075 0.0250885 -0.102521 0.0075 0.0250885 -0.101038 -0.0075 0.0350895 -0.101038 0.0075 0.0350895 -0.098581 -0.0075 0.0448955 -0.098581 0.0075 0.0448955 -0.095175 -0.0075 0.0544145 -0.095175 0.0075 0.0544145 -0.090853 -0.0075 0.0635535 -0.090853 0.0075 0.0635535 -0.085656 -0.0075 0.0722245 -0.085656 0.0075 0.0722245 -0.079633 -0.0075 0.0803445 -0.079633 0.0075 0.0803445 -0.072844 -0.0075 0.0878355 -0.072844 0.0075 0.0878355 -0.065353 -0.0075 0.0946245 -0.065353 0.0075 0.0946245 -0.057233 -0.0075 0.1006465 -0.057233 0.0075 0.1006465 -0.048562 -0.0075 0.1058445 -0.048562 0.0075 0.1058445 -0.039423 -0.0075 0.1101665 -0.039423 0.0075 0.1101665 -0.029904 -0.0075 0.1135725 -0.029904 0.0075 0.1135725 -0.020098 -0.0075 0.1160285 -0.020098 0.0075 0.1160285 -0.010098 -0.0075 0.1175125 -0.010098 0.0075 0.1175125 0 -0.0075 0.1180085 0 0.0075 0.1180085 0.010097 -0.0075 0.1175125 0.010097 0.0075 0.1175125 0.020098 -0.0075 0.1160285 0.020098 0.0075 0.1160285 0.029904 -0.0075 0.1135725 0.029904 0.0075 0.1135725 0.039423 -0.0075 0.1101665 0.039423 0.0075 0.1101665 0.048562 -0.0075 0.1058445 0.048562 0.0075 0.1058445 0.057233 -0.0075 0.1006465 0.057233 0.0075 0.1006465 0.065353 -0.0075 0.0946245 0.065353 0.0075 0.0946245 0.072844 -0.0075 0.0878355 0.072844 0.0075 0.0878355 0.079633 -0.0075 0.0803445 0.079633 0.0075 0.0803445 0.085655 -0.0075 0.0722245 0.085655 0.0075 0.0722245 0.090853 -0.0075 0.0635535 0.090853 0.0075 0.0635535 0.095175 -0.0075 0.0544145 0.095175 0.0075 0.0544145 0.098581 -0.0075 0.0448955 0.098581 0.0075 0.0448955 0.101037 -0.0075 0.0350895 0.101037 0.0075 0.0350895 0.102521 -0.0075 0.0250885 0.102521 0.0075 0.0250885 0.103 -0.0075 -0.1180085 0.103 -0.0075 0.0153355 0.103 0.0075 -0.1180085 0.103 0.0075 0.0153355" inertia="convex" />
+    <mesh name="rc2017_h0148" vertex="-0.103 -0.0075 -0.1180085 -0.103 -0.0075 0.0153355 -0.103 0.0075 -0.1180085 -0.103 0.0075 0.0153355 -0.102521 -0.0075 0.0250885 -0.102521 0.0075 0.0250885 -0.101037 -0.0075 0.0350895 -0.101037 0.0075 0.0350895 -0.098581 -0.0075 0.0448955 -0.098581 0.0075 0.0448955 -0.095175 -0.0075 0.0544145 -0.095175 0.0075 0.0544145 -0.090853 -0.0075 0.0635535 -0.090853 0.0075 0.0635535 -0.085655 -0.0075 0.0722245 -0.085655 0.0075 0.0722245 -0.079633 -0.0075 0.0803445 -0.079633 0.0075 0.0803445 -0.072844 -0.0075 0.0878355 -0.072844 0.0075 0.0878355 -0.065353 -0.0075 0.0946245 -0.065353 0.0075 0.0946245 -0.057233 -0.0075 0.1006465 -0.057233 0.0075 0.1006465 -0.048562 -0.0075 0.1058445 -0.048562 0.0075 0.1058445 -0.039423 -0.0075 0.1101665 -0.039423 0.0075 0.1101665 -0.029904 -0.0075 0.1135725 -0.029904 0.0075 0.1135725 -0.020098 -0.0075 0.1160285 -0.020098 0.0075 0.1160285 -0.010097 -0.0075 0.1175125 -0.010097 0.0075 0.1175125 0 -0.0075 0.1180085 0 0.0075 0.1180085 0.010098 -0.0075 0.1175125 0.010098 0.0075 0.1175125 0.020098 -0.0075 0.1160285 0.020098 0.0075 0.1160285 0.029904 -0.0075 0.1135725 0.029904 0.0075 0.1135725 0.039423 -0.0075 0.1101665 0.039423 0.0075 0.1101665 0.048562 -0.0075 0.1058445 0.048562 0.0075 0.1058445 0.057233 -0.0075 0.1006465 0.057233 0.0075 0.1006465 0.065353 -0.0075 0.0946245 0.065353 0.0075 0.0946245 0.072844 -0.0075 0.0878355 0.072844 0.0075 0.0878355 0.079633 -0.0075 0.0803445 0.079633 0.0075 0.0803445 0.085656 -0.0075 0.0722245 0.085656 0.0075 0.0722245 0.090853 -0.0075 0.0635535 0.090853 0.0075 0.0635535 0.095175 -0.0075 0.0544145 0.095175 0.0075 0.0544145 0.098581 -0.0075 0.0448955 0.098581 0.0075 0.0448955 0.101038 -0.0075 0.0350895 0.101038 0.0075 0.0350895 0.102521 -0.0075 0.0250885 0.102521 0.0075 0.0250885 0.103 -0.0075 -0.1180085 0.103 -0.0075 0.0153355 0.103 0.0075 -0.1180085 0.103 0.0075 0.0153355" inertia="convex" />
+    <mesh name="rc2017_h0150" vertex="-0.103 -0.0075 -0.1180085 -0.103 -0.0075 0.0153355 -0.103 0.0075 -0.1180085 -0.103 0.0075 0.0153355 -0.102521 -0.0075 0.0250885 -0.102521 0.0075 0.0250885 -0.101037 -0.0075 0.0350895 -0.101037 0.0075 0.0350895 -0.098581 -0.0075 0.0448955 -0.098581 0.0075 0.0448955 -0.095175 -0.0075 0.0544145 -0.095175 0.0075 0.0544145 -0.090853 -0.0075 0.0635535 -0.090853 0.0075 0.0635535 -0.085655 -0.0075 0.0722245 -0.085655 0.0075 0.0722245 -0.079633 -0.0075 0.0803445 -0.079633 0.0075 0.0803445 -0.072844 -0.0075 0.0878355 -0.072844 0.0075 0.0878355 -0.065353 -0.0075 0.0946245 -0.065353 0.0075 0.0946245 -0.057233 -0.0075 0.1006465 -0.057233 0.0075 0.1006465 -0.048562 -0.0075 0.1058445 -0.048562 0.0075 0.1058445 -0.039423 -0.0075 0.1101665 -0.039423 0.0075 0.1101665 -0.029904 -0.0075 0.1135725 -0.029904 0.0075 0.1135725 -0.020098 -0.0075 0.1160285 -0.020098 0.0075 0.1160285 -0.010097 -0.0075 0.1175125 -0.010097 0.0075 0.1175125 0 -0.0075 0.1180085 0 0.0075 0.1180085 0.010098 -0.0075 0.1175125 0.010098 0.0075 0.1175125 0.020098 -0.0075 0.1160285 0.020098 0.0075 0.1160285 0.029904 -0.0075 0.1135725 0.029904 0.0075 0.1135725 0.039423 -0.0075 0.1101665 0.039423 0.0075 0.1101665 0.048562 -0.0075 0.1058445 0.048562 0.0075 0.1058445 0.057233 -0.0075 0.1006465 0.057233 0.0075 0.1006465 0.065353 -0.0075 0.0946245 0.065353 0.0075 0.0946245 0.072844 -0.0075 0.0878355 0.072844 0.0075 0.0878355 0.079633 -0.0075 0.0803445 0.079633 0.0075 0.0803445 0.085656 -0.0075 0.0722245 0.085656 0.0075 0.0722245 0.090853 -0.0075 0.0635535 0.090853 0.0075 0.0635535 0.095175 -0.0075 0.0544145 0.095175 0.0075 0.0544145 0.098581 -0.0075 0.0448955 0.098581 0.0075 0.0448955 0.101038 -0.0075 0.0350895 0.101038 0.0075 0.0350895 0.102521 -0.0075 0.0250885 0.102521 0.0075 0.0250885 0.103 -0.0075 -0.1180085 0.103 -0.0075 0.0153355 0.103 0.0075 -0.1180085 0.103 0.0075 0.0153355" inertia="convex" />
+    <mesh name="rc2017_h0153" vertex="-0.103 -0.0075 -0.1180085 -0.103 -0.0075 0.0153355 -0.103 0.0075 -0.1180085 -0.103 0.0075 0.0153355 -0.102521 -0.0075 0.0250885 -0.102521 0.0075 0.0250885 -0.101037 -0.0075 0.0350895 -0.101037 0.0075 0.0350895 -0.098581 -0.0075 0.0448955 -0.098581 0.0075 0.0448955 -0.095175 -0.0075 0.0544145 -0.095175 0.0075 0.0544145 -0.090853 -0.0075 0.0635535 -0.090853 0.0075 0.0635535 -0.085655 -0.0075 0.0722245 -0.085655 0.0075 0.0722245 -0.079633 -0.0075 0.0803445 -0.079633 0.0075 0.0803445 -0.072844 -0.0075 0.0878355 -0.072844 0.0075 0.0878355 -0.065353 -0.0075 0.0946245 -0.065353 0.0075 0.0946245 -0.057233 -0.0075 0.1006465 -0.057233 0.0075 0.1006465 -0.048562 -0.0075 0.1058445 -0.048562 0.0075 0.1058445 -0.039423 -0.0075 0.1101665 -0.039423 0.0075 0.1101665 -0.029904 -0.0075 0.1135725 -0.029904 0.0075 0.1135725 -0.020098 -0.0075 0.1160285 -0.020098 0.0075 0.1160285 -0.010097 -0.0075 0.1175125 -0.010097 0.0075 0.1175125 0 -0.0075 0.1180085 0 0.0075 0.1180085 0.010098 -0.0075 0.1175125 0.010098 0.0075 0.1175125 0.020098 -0.0075 0.1160285 0.020098 0.0075 0.1160285 0.029904 -0.0075 0.1135725 0.029904 0.0075 0.1135725 0.039423 -0.0075 0.1101665 0.039423 0.0075 0.1101665 0.048562 -0.0075 0.1058445 0.048562 0.0075 0.1058445 0.057233 -0.0075 0.1006465 0.057233 0.0075 0.1006465 0.065353 -0.0075 0.0946245 0.065353 0.0075 0.0946245 0.072844 -0.0075 0.0878355 0.072844 0.0075 0.0878355 0.079633 -0.0075 0.0803445 0.079633 0.0075 0.0803445 0.085656 -0.0075 0.0722245 0.085656 0.0075 0.0722245 0.090853 -0.0075 0.0635535 0.090853 0.0075 0.0635535 0.095175 -0.0075 0.0544145 0.095175 0.0075 0.0544145 0.098581 -0.0075 0.0448955 0.098581 0.0075 0.0448955 0.101038 -0.0075 0.0350895 0.101038 0.0075 0.0350895 0.102521 -0.0075 0.0250885 0.102521 0.0075 0.0250885 0.103 -0.0075 -0.1180085 0.103 -0.0075 0.0153355 0.103 0.0075 -0.1180085 0.103 0.0075 0.0153355" inertia="convex" />
+    <mesh name="rc2017_h0155" vertex="-0.103 -0.0075 -0.1180085 -0.103 -0.0075 0.0153355 -0.103 0.0075 -0.1180085 -0.103 0.0075 0.0153355 -0.102521 -0.0075 0.0250885 -0.102521 0.0075 0.0250885 -0.101037 -0.0075 0.0350895 -0.101037 0.0075 0.0350895 -0.098581 -0.0075 0.0448955 -0.098581 0.0075 0.0448955 -0.095175 -0.0075 0.0544145 -0.095175 0.0075 0.0544145 -0.090853 -0.0075 0.0635535 -0.090853 0.0075 0.0635535 -0.085655 -0.0075 0.0722245 -0.085655 0.0075 0.0722245 -0.079633 -0.0075 0.0803445 -0.079633 0.0075 0.0803445 -0.072844 -0.0075 0.0878355 -0.072844 0.0075 0.0878355 -0.065353 -0.0075 0.0946245 -0.065353 0.0075 0.0946245 -0.057233 -0.0075 0.1006465 -0.057233 0.0075 0.1006465 -0.048562 -0.0075 0.1058445 -0.048562 0.0075 0.1058445 -0.039423 -0.0075 0.1101665 -0.039423 0.0075 0.1101665 -0.029904 -0.0075 0.1135725 -0.029904 0.0075 0.1135725 -0.020098 -0.0075 0.1160285 -0.020098 0.0075 0.1160285 -0.010097 -0.0075 0.1175125 -0.010097 0.0075 0.1175125 0 -0.0075 0.1180085 0 0.0075 0.1180085 0.010098 -0.0075 0.1175125 0.010098 0.0075 0.1175125 0.020098 -0.0075 0.1160285 0.020098 0.0075 0.1160285 0.029904 -0.0075 0.1135725 0.029904 0.0075 0.1135725 0.039423 -0.0075 0.1101665 0.039423 0.0075 0.1101665 0.048562 -0.0075 0.1058445 0.048562 0.0075 0.1058445 0.057233 -0.0075 0.1006465 0.057233 0.0075 0.1006465 0.065353 -0.0075 0.0946245 0.065353 0.0075 0.0946245 0.072844 -0.0075 0.0878355 0.072844 0.0075 0.0878355 0.079633 -0.0075 0.0803445 0.079633 0.0075 0.0803445 0.085656 -0.0075 0.0722245 0.085656 0.0075 0.0722245 0.090853 -0.0075 0.0635535 0.090853 0.0075 0.0635535 0.095175 -0.0075 0.0544145 0.095175 0.0075 0.0544145 0.098581 -0.0075 0.0448955 0.098581 0.0075 0.0448955 0.101038 -0.0075 0.0350895 0.101038 0.0075 0.0350895 0.102521 -0.0075 0.0250885 0.102521 0.0075 0.0250885 0.103 -0.0075 -0.1180085 0.103 -0.0075 0.0153355 0.103 0.0075 -0.1180085 0.103 0.0075 0.0153355" inertia="convex" />
+    <mesh name="rc2017_v000" file="meshes/rc2017_v000.obj" inertia="shell" />
+    <mesh name="rc2017_v001" file="meshes/rc2017_v001.obj" inertia="shell" />
+    <mesh name="rc2017_v002" file="meshes/rc2017_v002.obj" inertia="shell" />
+    <mesh name="rc2017_v003" file="meshes/rc2017_v003.obj" inertia="shell" />
+    <mesh name="rc2017_v004" file="meshes/rc2017_v004.obj" inertia="shell" />
+    <mesh name="rc2017_v005" file="meshes/rc2017_v005.obj" inertia="shell" />
+    <mesh name="rc2017_v006" file="meshes/rc2017_v006.obj" inertia="shell" />
+    <mesh name="rc2017_v007" file="meshes/rc2017_v007.obj" inertia="shell" />
+    <mesh name="rc2017_v008" file="meshes/rc2017_v008.obj" inertia="shell" />
+    <mesh name="rc2017_v009" file="meshes/rc2017_v009.obj" inertia="shell" />
+    <mesh name="rc2017_v010" file="meshes/rc2017_v010.obj" inertia="shell" />
+    <mesh name="rc2017_v011" file="meshes/rc2017_v011.obj" inertia="shell" />
+    <mesh name="rc2017_v012" file="meshes/rc2017_v012.obj" inertia="shell" />
+    <mesh name="rc2017_v013" file="meshes/rc2017_v013.obj" inertia="shell" />
+    <mesh name="rc2017_v014" file="meshes/rc2017_v014.obj" inertia="shell" />
+    <mesh name="rc2017_v015" file="meshes/rc2017_v015.obj" inertia="shell" />
+    <mesh name="rc2017_v016" file="meshes/rc2017_v016.obj" inertia="shell" />
+    <mesh name="rc2017_v017" file="meshes/rc2017_v017.obj" inertia="shell" />
+    <mesh name="rc2017_v018" file="meshes/rc2017_v018.obj" inertia="shell" />
+    <mesh name="rc2017_v019" file="meshes/rc2017_v019.obj" inertia="shell" />
+    <mesh name="rc2017_v020" file="meshes/rc2017_v020.obj" inertia="shell" />
+    <mesh name="rc2017_v021" file="meshes/rc2017_v021.obj" inertia="shell" />
+    <mesh name="rc2017_v022" file="meshes/rc2017_v022.obj" inertia="shell" />
+    <mesh name="rc2017_v023" file="meshes/rc2017_v023.obj" inertia="shell" />
+    <mesh name="rc2017_v024" file="meshes/rc2017_v024.obj" inertia="shell" />
+    <mesh name="rc2017_v025" file="meshes/rc2017_v025.obj" inertia="shell" />
+    <mesh name="rc2017_v026" file="meshes/rc2017_v026.obj" inertia="shell" />
+    <mesh name="rc2017_v027" file="meshes/rc2017_v027.obj" inertia="shell" />
+    <mesh name="rc2017_v028" file="meshes/rc2017_v028.obj" inertia="shell" />
+    <mesh name="rc2017_v029" file="meshes/rc2017_v029.obj" inertia="shell" />
+    <mesh name="rc2017_v030" file="meshes/rc2017_v030.obj" inertia="shell" />
+    <mesh name="rc2017_v031" file="meshes/rc2017_v031.obj" inertia="shell" />
+    <mesh name="rc2017_v032" file="meshes/rc2017_v032.obj" inertia="shell" />
+    <mesh name="rc2017_v033" file="meshes/rc2017_v033.obj" inertia="shell" />
+    <mesh name="rc2017_v034" file="meshes/rc2017_v034.obj" inertia="shell" />
+    <mesh name="rc2017_v035" file="meshes/rc2017_v035.obj" inertia="shell" />
+    <mesh name="rc2017_v036" file="meshes/rc2017_v036.obj" inertia="shell" />
+    <mesh name="rc2017_v037" file="meshes/rc2017_v037.obj" inertia="shell" />
+    <mesh name="rc2017_v038" file="meshes/rc2017_v038.obj" inertia="shell" />
+    <mesh name="rc2017_v039" file="meshes/rc2017_v039.obj" inertia="shell" />
+    <mesh name="rc2017_v040" file="meshes/rc2017_v040.obj" inertia="shell" />
+    <mesh name="rc2017_v041" file="meshes/rc2017_v041.obj" inertia="shell" />
+    <mesh name="rc2017_v042" file="meshes/rc2017_v042.obj" inertia="shell" />
+    <mesh name="rc2017_v043" file="meshes/rc2017_v043.obj" inertia="shell" />
+    <mesh name="rc2017_v044" file="meshes/rc2017_v044.obj" inertia="shell" />
+    <mesh name="rc2017_v045" file="meshes/rc2017_v045.obj" inertia="shell" />
+    <mesh name="rc2017_v046" file="meshes/rc2017_v046.obj" inertia="shell" />
+    <mesh name="rc2017_v047" file="meshes/rc2017_v047.obj" inertia="shell" />
+    <mesh name="rc2017_v048" file="meshes/rc2017_v048.obj" inertia="shell" />
+    <mesh name="rc2017_v049" file="meshes/rc2017_v049.obj" inertia="shell" />
+    <mesh name="rc2017_v050" file="meshes/rc2017_v050.obj" inertia="shell" />
+    <mesh name="rc2017_v051" file="meshes/rc2017_v051.obj" inertia="shell" />
+    <mesh name="rc2017_v052" file="meshes/rc2017_v052.obj" inertia="shell" />
+    <mesh name="rc2017_v053" file="meshes/rc2017_v053.obj" inertia="shell" />
+    <mesh name="rc2017_v054" file="meshes/rc2017_v054.obj" inertia="shell" />
+    <mesh name="rc2017_v055" file="meshes/rc2017_v055.obj" inertia="shell" />
+    <mesh name="rc2017_v056" file="meshes/rc2017_v056.obj" inertia="shell" />
+    <mesh name="rc2017_v057" file="meshes/rc2017_v057.obj" inertia="shell" />
+    <mesh name="rc2017_v058" file="meshes/rc2017_v058.obj" inertia="shell" />
+    <mesh name="rc2017_v059" file="meshes/rc2017_v059.obj" inertia="shell" />
+    <mesh name="rc2017_v060" file="meshes/rc2017_v060.obj" inertia="shell" />
+    <mesh name="rc2017_v061" file="meshes/rc2017_v061.obj" inertia="shell" />
+    <mesh name="rc2017_v062" file="meshes/rc2017_v062.obj" inertia="shell" />
+    <mesh name="rc2017_v063" file="meshes/rc2017_v063.obj" inertia="shell" />
+    <mesh name="rc2017_v064" file="meshes/rc2017_v064.obj" inertia="shell" />
+    <mesh name="rc2017_v065" file="meshes/rc2017_v065.obj" inertia="shell" />
+    <mesh name="rc2017_v066" file="meshes/rc2017_v066.obj" inertia="shell" />
+    <mesh name="rc2017_v067" file="meshes/rc2017_v067.obj" inertia="shell" />
+    <mesh name="rc2017_v068" file="meshes/rc2017_v068.obj" inertia="shell" />
+    <mesh name="rc2017_v069" file="meshes/rc2017_v069.obj" inertia="shell" />
+    <mesh name="rc2017_v070" file="meshes/rc2017_v070.obj" inertia="shell" />
+    <mesh name="rc2017_v071" file="meshes/rc2017_v071.obj" inertia="shell" />
+    <mesh name="rc2017_v072" file="meshes/rc2017_v072.obj" inertia="shell" />
+    <mesh name="rc2017_v073" file="meshes/rc2017_v073.obj" inertia="shell" />
+    <mesh name="rc2017_v074" file="meshes/rc2017_v074.obj" inertia="shell" />
+    <mesh name="rc2017_v075" file="meshes/rc2017_v075.obj" inertia="shell" />
+    <mesh name="rc2017_v076" file="meshes/rc2017_v076.obj" inertia="shell" />
+    <mesh name="rc2017_v077" file="meshes/rc2017_v077.obj" inertia="shell" />
+    <mesh name="rc2017_v078" file="meshes/rc2017_v078.obj" inertia="shell" />
+    <mesh name="rc2017_v079" file="meshes/rc2017_v079.obj" inertia="shell" />
+    <mesh name="rc2017_v080" file="meshes/rc2017_v080.obj" inertia="shell" />
+    <mesh name="rc2017_v081" file="meshes/rc2017_v081.obj" inertia="shell" />
+    <mesh name="rc2017_v082" file="meshes/rc2017_v082.obj" inertia="shell" />
+    <mesh name="rc2017_v083" file="meshes/rc2017_v083.obj" inertia="shell" />
+    <mesh name="rc2017_v084" file="meshes/rc2017_v084.obj" inertia="shell" />
+    <mesh name="rc2017_v085" file="meshes/rc2017_v085.obj" inertia="shell" />
+    <mesh name="rc2017_v086" file="meshes/rc2017_v086.obj" inertia="shell" />
+    <mesh name="rc2017_v087" file="meshes/rc2017_v087.obj" inertia="shell" />
+    <mesh name="rc2017_v088" file="meshes/rc2017_v088.obj" inertia="shell" />
+    <mesh name="rc2017_v089" file="meshes/rc2017_v089.obj" inertia="shell" />
+    <mesh name="rc2017_v090" file="meshes/rc2017_v090.obj" inertia="shell" />
+    <mesh name="rc2017_v091" file="meshes/rc2017_v091.obj" inertia="shell" />
+    <mesh name="rc2017_v092" file="meshes/rc2017_v092.obj" inertia="shell" />
+    <mesh name="rc2017_v093" file="meshes/rc2017_v093.obj" inertia="shell" />
+    <mesh name="rc2017_v094" file="meshes/rc2017_v094.obj" inertia="shell" />
+    <mesh name="rc2017_v095" file="meshes/rc2017_v095.obj" inertia="shell" />
+    <mesh name="rc2017_v096" file="meshes/rc2017_v096.obj" inertia="shell" />
+    <mesh name="rc2017_v097" file="meshes/rc2017_v097.obj" inertia="shell" />
+    <mesh name="rc2017_v098" file="meshes/rc2017_v098.obj" inertia="shell" />
+    <mesh name="rc2017_v099" file="meshes/rc2017_v099.obj" inertia="shell" />
+    <mesh name="rc2017_v100" file="meshes/rc2017_v100.obj" inertia="shell" />
+    <mesh name="rc2017_v101" file="meshes/rc2017_v101.obj" inertia="shell" />
+    <mesh name="rc2017_v102" file="meshes/rc2017_v102.obj" inertia="shell" />
+    <mesh name="rc2017_v103" file="meshes/rc2017_v103.obj" inertia="shell" />
+    <mesh name="rc2017_v104" file="meshes/rc2017_v104.obj" inertia="shell" />
+    <mesh name="rc2017_v105" file="meshes/rc2017_v105.obj" inertia="shell" />
+    <mesh name="rc2017_v106" file="meshes/rc2017_v106.obj" inertia="shell" />
+    <mesh name="rc2017_v107" file="meshes/rc2017_v107.obj" inertia="shell" />
+    <mesh name="rc2017_v108" file="meshes/rc2017_v108.obj" inertia="shell" />
+    <mesh name="rc2017_v109" file="meshes/rc2017_v109.obj" inertia="shell" />
+    <mesh name="rc2017_v110" file="meshes/rc2017_v110.obj" inertia="shell" />
+    <mesh name="rc2017_v111" file="meshes/rc2017_v111.obj" inertia="shell" />
+    <mesh name="rc2017_v112" file="meshes/rc2017_v112.obj" inertia="shell" />
+    <mesh name="rc2017_v113" file="meshes/rc2017_v113.obj" inertia="shell" />
+    <mesh name="rc2017_v114" file="meshes/rc2017_v114.obj" inertia="shell" />
+    <mesh name="rc2017_v115" file="meshes/rc2017_v115.obj" inertia="shell" />
+    <mesh name="rc2017_v116" file="meshes/rc2017_v116.obj" inertia="shell" />
+    <mesh name="rc2017_v117" file="meshes/rc2017_v117.obj" inertia="shell" />
+    <mesh name="rc2017_v118" file="meshes/rc2017_v118.obj" inertia="shell" />
+    <mesh name="rc2017_v119" file="meshes/rc2017_v119.obj" inertia="shell" />
+    <mesh name="rc2017_v120" file="meshes/rc2017_v120.obj" inertia="shell" />
+    <mesh name="rc2017_v121" file="meshes/rc2017_v121.obj" inertia="shell" />
+    <mesh name="rc2017_v122" file="meshes/rc2017_v122.obj" inertia="shell" />
+    <mesh name="rc2017_v123" file="meshes/rc2017_v123.obj" inertia="shell" />
+    <mesh name="rc2017_v124" file="meshes/rc2017_v124.obj" inertia="shell" />
+    <mesh name="rc2017_v125" file="meshes/rc2017_v125.obj" inertia="shell" />
+    <mesh name="rc2017_v126" file="meshes/rc2017_v126.obj" inertia="shell" />
+    <mesh name="rc2017_v127" file="meshes/rc2017_v127.obj" inertia="shell" />
+    <mesh name="rc2017_v128" file="meshes/rc2017_v128.obj" inertia="shell" />
+    <mesh name="rc2017_v129" file="meshes/rc2017_v129.obj" inertia="shell" />
+    <mesh name="rc2017_v130" file="meshes/rc2017_v130.obj" inertia="shell" />
+    <mesh name="rc2017_v131" file="meshes/rc2017_v131.obj" inertia="shell" />
+    <mesh name="rc2017_v132" file="meshes/rc2017_v132.obj" inertia="shell" />
+    <mesh name="rc2017_v133" file="meshes/rc2017_v133.obj" inertia="shell" />
+    <mesh name="rc2017_v134" file="meshes/rc2017_v134.obj" inertia="shell" />
+    <mesh name="rc2017_v135" file="meshes/rc2017_v135.obj" inertia="shell" />
+    <mesh name="rc2017_v136" file="meshes/rc2017_v136.obj" inertia="shell" />
+    <mesh name="rc2017_v137" file="meshes/rc2017_v137.obj" inertia="shell" />
+    <mesh name="rc2017_v138" file="meshes/rc2017_v138.obj" inertia="shell" />
+    <mesh name="rc2017_v139" file="meshes/rc2017_v139.obj" inertia="shell" />
+    <mesh name="rc2017_v140" file="meshes/rc2017_v140.obj" inertia="shell" />
+    <mesh name="rc2017_v141" file="meshes/rc2017_v141.obj" inertia="shell" />
+    <mesh name="rc2017_v142" file="meshes/rc2017_v142.obj" inertia="shell" />
+    <mesh name="rc2017_v143" file="meshes/rc2017_v143.obj" inertia="shell" />
+    <mesh name="rc2017_v144" file="meshes/rc2017_v144.obj" inertia="shell" />
+    <mesh name="rc2017_v145" file="meshes/rc2017_v145.obj" inertia="shell" />
+    <mesh name="rc2017_v146" file="meshes/rc2017_v146.obj" inertia="shell" />
+    <mesh name="rc2017_v147" file="meshes/rc2017_v147.obj" inertia="shell" />
+    <mesh name="rc2017_v148" file="meshes/rc2017_v148.obj" inertia="shell" />
+    <mesh name="rc2017_v149" file="meshes/rc2017_v149.obj" inertia="shell" />
+    <mesh name="rc2017_v150" file="meshes/rc2017_v150.obj" inertia="shell" />
+    <mesh name="rc2017_v151" file="meshes/rc2017_v151.obj" inertia="shell" />
+    <mesh name="rc2017_v152" file="meshes/rc2017_v152.obj" inertia="shell" />
+    <mesh name="rc2017_v153" file="meshes/rc2017_v153.obj" inertia="shell" />
+    <mesh name="rc2017_v154" file="meshes/rc2017_v154.obj" inertia="shell" />
+    <mesh name="rc2017_v155" file="meshes/rc2017_v155.obj" inertia="shell" />
+    <mesh name="rc2017_v156" file="meshes/rc2017_v156.obj" inertia="shell" />
+    <mesh name="rc2017_v157" file="meshes/rc2017_v157.obj" inertia="shell" />
+    <mesh name="rc2017_v158" file="meshes/rc2017_v158.obj" inertia="shell" />
+    <mesh name="rc2017_v159" file="meshes/rc2017_v159.obj" inertia="shell" />
+    <mesh name="rc2017_v160" file="meshes/rc2017_v160.obj" inertia="shell" />
+    <mesh name="rc2017_v161" file="meshes/rc2017_v161.obj" inertia="shell" />
+    <mesh name="rc2017_v162" file="meshes/rc2017_v162.obj" inertia="shell" />
+    <mesh name="rc2017_v163" file="meshes/rc2017_v163.obj" inertia="shell" />
+    <mesh name="rc2017_v164" file="meshes/rc2017_v164.obj" inertia="shell" />
+    <mesh name="rc2017_v165" file="meshes/rc2017_v165.obj" inertia="shell" />
+    <mesh name="rc2017_v166" file="meshes/rc2017_v166.obj" inertia="shell" />
+    <mesh name="rc2017_v167" file="meshes/rc2017_v167.obj" inertia="shell" />
+    <mesh name="rc2017_v168" file="meshes/rc2017_v168.obj" inertia="shell" />
+    <mesh name="rc2017_v169" file="meshes/rc2017_v169.obj" inertia="shell" />
+    <mesh name="rc2017_v170" file="meshes/rc2017_v170.obj" inertia="shell" />
+    <mesh name="rc2017_v171" file="meshes/rc2017_v171.obj" inertia="shell" />
+    <mesh name="rc2017_v172" file="meshes/rc2017_v172.obj" inertia="shell" />
+    <mesh name="rc2017_v173" file="meshes/rc2017_v173.obj" inertia="shell" />
+    <mesh name="rc2017_v174" file="meshes/rc2017_v174.obj" inertia="shell" />
+    <mesh name="rc2017_v175" file="meshes/rc2017_v175.obj" inertia="shell" />
+    <mesh name="rc2017_v176" file="meshes/rc2017_v176.obj" inertia="shell" />
+    <mesh name="rc2017_v177" file="meshes/rc2017_v177.obj" inertia="shell" />
+    <mesh name="rc2017_v178" file="meshes/rc2017_v178.obj" inertia="shell" />
+    <mesh name="rc2017_v179" file="meshes/rc2017_v179.obj" inertia="shell" />
+    <mesh name="rc2017_v180" file="meshes/rc2017_v180.obj" inertia="shell" />
+    <mesh name="rc2017_v181" file="meshes/rc2017_v181.obj" inertia="shell" />
+    <mesh name="rc2017_v182" file="meshes/rc2017_v182.obj" inertia="shell" />
+    <mesh name="rc2017_v183" file="meshes/rc2017_v183.obj" inertia="shell" />
+    <mesh name="rc2017_v184" file="meshes/rc2017_v184.obj" inertia="shell" />
+    <mesh name="rc2017_v185" file="meshes/rc2017_v185.obj" inertia="shell" />
+    <mesh name="rc2017_v186" file="meshes/rc2017_v186.obj" inertia="shell" />
+    <mesh name="rc2017_v187" file="meshes/rc2017_v187.obj" inertia="shell" />
+    <mesh name="rc2017_v188" file="meshes/rc2017_v188.obj" inertia="shell" />
+    <mesh name="rc2017_v189" file="meshes/rc2017_v189.obj" inertia="shell" />
+    <mesh name="rc2017_v190" file="meshes/rc2017_v190.obj" inertia="shell" />
+    <mesh name="rc2017_v191" file="meshes/rc2017_v191.obj" inertia="shell" />
+    <mesh name="rc2017_v192" file="meshes/rc2017_v192.obj" inertia="shell" />
+    <mesh name="rc2017_v193" file="meshes/rc2017_v193.obj" inertia="shell" />
+    <mesh name="rc2017_v194" file="meshes/rc2017_v194.obj" inertia="shell" />
+    <mesh name="rc2017_v195" file="meshes/rc2017_v195.obj" inertia="shell" />
+    <mesh name="rc2017_v196" file="meshes/rc2017_v196.obj" inertia="shell" />
+    <mesh name="rc2017_v197" file="meshes/rc2017_v197.obj" inertia="shell" />
+    <mesh name="rc2017_v198" file="meshes/rc2017_v198.obj" inertia="shell" />
+    <mesh name="rc2017_v199" file="meshes/rc2017_v199.obj" inertia="shell" />
+    <mesh name="rc2017_v200" file="meshes/rc2017_v200.obj" inertia="shell" />
+    <mesh name="rc2017_v201" file="meshes/rc2017_v201.obj" inertia="shell" />
+    <mesh name="rc2017_v202" file="meshes/rc2017_v202.obj" inertia="shell" />
+    <mesh name="rc2017_v203" file="meshes/rc2017_v203.obj" inertia="shell" />
+    <mesh name="rc2017_v204" file="meshes/rc2017_v204.obj" inertia="shell" />
+    <mesh name="rc2017_v205" file="meshes/rc2017_v205.obj" inertia="shell" />
+    <mesh name="rc2017_v206" file="meshes/rc2017_v206.obj" inertia="shell" />
+    <mesh name="rc2017_v207" file="meshes/rc2017_v207.obj" inertia="shell" />
+    <mesh name="rc2017_v208" file="meshes/rc2017_v208.obj" inertia="shell" />
+    <mesh name="rc2017_v209" file="meshes/rc2017_v209.obj" inertia="shell" />
+    <mesh name="rc2017_v210" file="meshes/rc2017_v210.obj" inertia="shell" />
+    <mesh name="rc2017_v211" file="meshes/rc2017_v211.obj" inertia="shell" />
+    <mesh name="rc2017_v212" file="meshes/rc2017_v212.obj" inertia="shell" />
+    <mesh name="rc2017_v213" file="meshes/rc2017_v213.obj" inertia="shell" />
+    <mesh name="rc2017_v214" file="meshes/rc2017_v214.obj" inertia="shell" />
+  </asset>
+  <worldbody>
+    <camera name="rc_plan" pos="0 0 23.3651265" fovy="42" />
+    <camera name="rc_view" pos="6.57685043 -14.1921509 17.7904588" xyaxes="0.82 0.38 0 -0.3724 0.8036 0.8168" fovy="47" />
+    <light pos="0 0 18.1366088" dir="0.3 0.4 -1" diffuse="0.3 0.3 0.3" specular="0.04 0.04 0.04" castshadow="false" />
+    <body name="rc2017_field">
+      <geom name="rc2017_c0107_painted_wood" type="box" class="rc_painted_wood" pos="0 0 -0.05" size="4.975 6 0.05" />
+      <geom name="rc2017_c0108_painted_wood" type="box" class="rc_painted_wood" pos="-6.025 0 -0.05" size="1 6 0.05" />
+      <geom name="rc2017_c0109_painted_wood" type="box" class="rc_painted_wood" pos="-6.025 -6.75 -0.05" size="1 0.75 0.05" />
+      <geom name="rc2017_c0110_painted_wood" type="box" class="rc_painted_wood" pos="-6.025 6.75 -0.05" size="1 0.75 0.05" />
+      <geom name="rc2017_c0111_painted_wood" type="box" class="rc_painted_wood" pos="-4.525 6.525 -0.05" size="0.5 0.475 0.05" />
+      <geom name="rc2017_c0112_painted_wood" type="box" class="rc_painted_wood" pos="6.025 0 -0.05" size="1 6 0.05" />
+      <geom name="rc2017_c0113_painted_wood" type="box" class="rc_painted_wood" pos="6.025 -6.75 -0.05" size="1 0.75 0.05" />
+      <geom name="rc2017_c0114_painted_wood" type="box" class="rc_painted_wood" pos="6.025 6.75 -0.05" size="1 0.75 0.05" />
+      <geom name="rc2017_c0115_painted_wood" type="box" class="rc_painted_wood" pos="4.525 6.525 -0.05" size="0.5 0.475 0.05" />
+      <geom name="rc2017_c0116_painted_wood" type="box" class="rc_painted_wood" pos="0 -6.025 0" size="4.975 0.025 0.1" />
+      <geom name="rc2017_c0117_painted_wood" type="box" class="rc_painted_wood" pos="0 6.025 0" size="4.975 0.025 0.1" />
+      <geom name="rc2017_c0118_painted_wood" type="box" class="rc_painted_wood" pos="0 -5.067 0.05" size="0.025 0.933 0.05" />
+      <geom name="rc2017_c0119_painted_wood" type="box" class="rc_painted_wood" pos="0 -3 0.05" size="0.025 0.866 0.05" />
+      <geom name="rc2017_c0120_painted_wood" type="box" class="rc_painted_wood" pos="0 -1 0.05" size="0.025 0.866 0.05" />
+      <geom name="rc2017_c0121_painted_wood" type="box" class="rc_painted_wood" pos="0 1 0.05" size="0.025 0.866 0.05" />
+      <geom name="rc2017_c0122_painted_wood" type="box" class="rc_painted_wood" pos="0 3 0.05" size="0.025 0.866 0.05" />
+      <geom name="rc2017_c0123_painted_wood" type="box" class="rc_painted_wood" pos="0 5.067 0.05" size="0.025 0.933 0.05" />
+      <geom name="rc2017_c0124_painted_wood" type="box" class="rc_painted_wood" pos="-7.05 0 0.025" size="0.025 7.5 0.125001" />
+      <geom name="rc2017_c0125_painted_wood" type="mesh" class="rc_painted_wood" pos="-5 0 -0.04" mesh="rc2017_h0125" />
+      <geom name="rc2017_c0126_painted_wood" type="box" class="rc_painted_wood" pos="-6.025 -7.5 0.025" size="1 0.025 0.125" />
+      <geom name="rc2017_c0127_painted_wood" type="box" class="rc_painted_wood" pos="-5 -6.75 0.025" size="0.025 0.75 0.125" />
+      <geom name="rc2017_c0128_painted_wood" type="box" class="rc_painted_wood" pos="-6.025 7.5 0.025" size="1 0.025 0.125" />
+      <geom name="rc2017_c0129_painted_wood" type="box" class="rc_painted_wood" pos="-5 6.75 0.025" size="0.025 0.75 0.125" />
+      <geom name="rc2017_c0130_painted_wood" type="box" class="rc_painted_wood" pos="7.05 0 0.025" size="0.025 7.5 0.125" />
+      <geom name="rc2017_c0131_painted_wood" type="box" class="rc_painted_wood" pos="5 0 -0.04" size="0.025 6 0.06" />
+      <geom name="rc2017_c0132_painted_wood" type="box" class="rc_painted_wood" pos="6.025 -7.5 0.025" size="1 0.025 0.125" />
+      <geom name="rc2017_c0133_painted_wood" type="box" class="rc_painted_wood" pos="5 -6.75 0.025" size="0.025 0.75 0.125" />
+      <geom name="rc2017_c0134_painted_wood" type="box" class="rc_painted_wood" pos="6.025 7.5 0.025" size="1 0.025 0.125" />
+      <geom name="rc2017_c0135_painted_wood" type="box" class="rc_painted_wood" pos="5 6.75 0.025" size="0.025 0.75 0.125" />
+      <geom name="rc2017_c0136_painted_wood" type="box" class="rc_painted_wood" pos="-4.275 6.525 0.006" size="0.103 0.3965 0.006" />
+      <geom name="rc2017_c0137_painted_wood" type="box" class="rc_painted_wood" pos="-4.184 6.525 0.0295" size="0.012 0.3815 0.0175" />
+      <geom name="rc2017_c0138_painted_wood" type="mesh" class="rc_painted_wood" pos="-4.275 6.135 0.1300085" mesh="rc2017_h0138" />
+      <geom name="rc2017_c0139_painted_wood" type="box" class="rc_painted_wood" pos="-4.366 6.525 0.0295" size="0.012 0.3815 0.0175" />
+      <geom name="rc2017_c0140_painted_wood" type="mesh" class="rc_painted_wood" pos="-4.275 6.915 0.1300085" mesh="rc2017_h0140" />
+      <geom name="rc2017_c0141_painted_wood" type="box" class="rc_painted_wood" pos="-4.775 6.525 0.006" size="0.103 0.3965 0.006" />
+      <geom name="rc2017_c0142_painted_wood" type="box" class="rc_painted_wood" pos="-4.684 6.525 0.0295" size="0.012 0.3815 0.0175" />
+      <geom name="rc2017_c0143_painted_wood" type="mesh" class="rc_painted_wood" pos="-4.775 6.135 0.1300085" mesh="rc2017_h0143" />
+      <geom name="rc2017_c0144_painted_wood" type="box" class="rc_painted_wood" pos="-4.866 6.525 0.0295" size="0.012 0.3815 0.0175" />
+      <geom name="rc2017_c0145_painted_wood" type="mesh" class="rc_painted_wood" pos="-4.775 6.915 0.1300085" mesh="rc2017_h0145" />
+      <geom name="rc2017_c0146_painted_wood" type="box" class="rc_painted_wood" pos="4.275 6.525 0.006" size="0.103 0.3965 0.006" />
+      <geom name="rc2017_c0147_painted_wood" type="box" class="rc_painted_wood" pos="4.184 6.525 0.0295" size="0.012 0.3815 0.0175" />
+      <geom name="rc2017_c0148_painted_wood" type="mesh" class="rc_painted_wood" pos="4.275 6.135 0.1300085" mesh="rc2017_h0148" />
+      <geom name="rc2017_c0149_painted_wood" type="box" class="rc_painted_wood" pos="4.366 6.525 0.0295" size="0.012 0.3815 0.0175" />
+      <geom name="rc2017_c0150_painted_wood" type="mesh" class="rc_painted_wood" pos="4.275 6.915 0.1300085" mesh="rc2017_h0150" />
+      <geom name="rc2017_c0151_painted_wood" type="box" class="rc_painted_wood" pos="4.775 6.525 0.006" size="0.103 0.3965 0.006" />
+      <geom name="rc2017_c0152_painted_wood" type="box" class="rc_painted_wood" pos="4.684 6.525 0.0295" size="0.012 0.3815 0.0175" />
+      <geom name="rc2017_c0153_painted_wood" type="mesh" class="rc_painted_wood" pos="4.775 6.135 0.1300085" mesh="rc2017_h0153" />
+      <geom name="rc2017_c0154_painted_wood" type="box" class="rc_painted_wood" pos="4.866 6.525 0.0295" size="0.012 0.3815 0.0175" />
+      <geom name="rc2017_c0155_painted_wood" type="mesh" class="rc_painted_wood" pos="4.775 6.915 0.1300085" mesh="rc2017_h0155" />
+      <geom name="rc2017_c0156_painted_wood" type="cylinder" class="rc_painted_wood" pos="-3 0 0.015" size="0.125000649 0.015" zaxis="0 0 1" />
+      <geom name="rc2017_c0157_plastic" type="box" class="rc_plastic" pos="-2.87075015 0 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="1 0 0 0" />
+      <geom name="rc2017_c0158_plastic" type="box" class="rc_plastic" pos="-2.88058871 0.0494617773 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0159_plastic" type="box" class="rc_plastic" pos="-2.90860655 0.0913934473 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0160_plastic" type="box" class="rc_plastic" pos="-2.95053822 0.119411294 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0161_plastic" type="box" class="rc_plastic" pos="-3 0.129249853 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0162_plastic" type="box" class="rc_plastic" pos="-3.04946178 0.119411294 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0163_plastic" type="box" class="rc_plastic" pos="-3.09139345 0.0913934473 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0164_plastic" type="box" class="rc_plastic" pos="-3.11941129 0.0494617773 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0165_plastic" type="box" class="rc_plastic" pos="-3.12924985 1.58285418e-17 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0166_plastic" type="box" class="rc_plastic" pos="-3.11941129 -0.0494617773 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0167_plastic" type="box" class="rc_plastic" pos="-3.09139345 -0.0913934473 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0168_plastic" type="box" class="rc_plastic" pos="-3.04946178 -0.119411294 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0169_plastic" type="box" class="rc_plastic" pos="-3 -0.129249853 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0170_plastic" type="box" class="rc_plastic" pos="-2.95053822 -0.119411294 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0171_plastic" type="box" class="rc_plastic" pos="-2.90860655 -0.0913934473 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0172_plastic" type="box" class="rc_plastic" pos="-2.88058871 -0.0494617773 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0173_painted_wood" type="box" class="rc_painted_wood" pos="-2.77500001 0 0.9925" size="0.150000687 0.036934343 0.0075" quat="1 0 0 0" />
+      <geom name="rc2017_c0174_painted_wood" type="box" class="rc_painted_wood" pos="-2.77932332 0.0438953205 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2017_c0175_painted_wood" type="box" class="rc_painted_wood" pos="-2.79212711 0.0861037685 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0176_painted_wood" type="box" class="rc_painted_wood" pos="-2.81291935 0.125003297 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2017_c0177_painted_wood" type="box" class="rc_painted_wood" pos="-2.84090098 0.159099019 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0178_painted_wood" type="box" class="rc_painted_wood" pos="-2.8749967 0.187080655 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2017_c0179_painted_wood" type="box" class="rc_painted_wood" pos="-2.91389623 0.207872886 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0180_painted_wood" type="box" class="rc_painted_wood" pos="-2.95610468 0.220676678 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2017_c0181_painted_wood" type="box" class="rc_painted_wood" pos="-3 0.22499999 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0182_painted_wood" type="box" class="rc_painted_wood" pos="-3.04389532 0.220676678 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0183_painted_wood" type="box" class="rc_painted_wood" pos="-3.08610377 0.207872886 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0184_painted_wood" type="box" class="rc_painted_wood" pos="-3.1250033 0.187080655 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0185_painted_wood" type="box" class="rc_painted_wood" pos="-3.15909902 0.159099019 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0186_painted_wood" type="box" class="rc_painted_wood" pos="-3.18708065 0.125003297 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0187_painted_wood" type="box" class="rc_painted_wood" pos="-3.20787289 0.0861037685 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0188_painted_wood" type="box" class="rc_painted_wood" pos="-3.22067668 0.0438953205 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0189_painted_wood" type="box" class="rc_painted_wood" pos="-3.22499999 2.75545518e-17 0.9925" size="0.150000687 0.036934343 0.0075" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0190_painted_wood" type="box" class="rc_painted_wood" pos="-3.22067668 -0.0438953205 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0191_painted_wood" type="box" class="rc_painted_wood" pos="-3.20787289 -0.0861037685 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0192_painted_wood" type="box" class="rc_painted_wood" pos="-3.18708065 -0.125003297 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0193_painted_wood" type="box" class="rc_painted_wood" pos="-3.15909902 -0.159099019 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0194_painted_wood" type="box" class="rc_painted_wood" pos="-3.1250033 -0.187080655 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0195_painted_wood" type="box" class="rc_painted_wood" pos="-3.08610377 -0.207872886 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0196_painted_wood" type="box" class="rc_painted_wood" pos="-3.04389532 -0.220676678 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0197_painted_wood" type="box" class="rc_painted_wood" pos="-3 -0.22499999 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0198_painted_wood" type="box" class="rc_painted_wood" pos="-2.95610468 -0.220676678 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2017_c0199_painted_wood" type="box" class="rc_painted_wood" pos="-2.91389623 -0.207872886 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0200_painted_wood" type="box" class="rc_painted_wood" pos="-2.8749967 -0.187080655 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2017_c0201_painted_wood" type="box" class="rc_painted_wood" pos="-2.84090098 -0.159099019 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0202_painted_wood" type="box" class="rc_painted_wood" pos="-2.81291935 -0.125003297 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2017_c0203_painted_wood" type="box" class="rc_painted_wood" pos="-2.79212711 -0.0861037685 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0204_painted_wood" type="box" class="rc_painted_wood" pos="-2.77932332 -0.0438953205 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2017_c0205_painted_wood" type="cylinder" class="rc_painted_wood" pos="3 0 0.015" size="0.125000649 0.015" zaxis="0 0 1" />
+      <geom name="rc2017_c0206_plastic" type="box" class="rc_plastic" pos="3.12924985 0 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="1 0 0 0" />
+      <geom name="rc2017_c0207_plastic" type="box" class="rc_plastic" pos="3.11941129 0.0494617773 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0208_plastic" type="box" class="rc_plastic" pos="3.09139345 0.0913934473 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0209_plastic" type="box" class="rc_plastic" pos="3.04946178 0.119411294 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0210_plastic" type="box" class="rc_plastic" pos="3 0.129249853 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0211_plastic" type="box" class="rc_plastic" pos="2.95053822 0.119411294 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0212_plastic" type="box" class="rc_plastic" pos="2.90860655 0.0913934473 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0213_plastic" type="box" class="rc_plastic" pos="2.88058871 0.0494617773 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0214_plastic" type="box" class="rc_plastic" pos="2.87075015 1.58285418e-17 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0215_plastic" type="box" class="rc_plastic" pos="2.88058871 -0.0494617773 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0216_plastic" type="box" class="rc_plastic" pos="2.90860655 -0.0913934473 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0217_plastic" type="box" class="rc_plastic" pos="2.95053822 -0.119411294 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0218_plastic" type="box" class="rc_plastic" pos="3 -0.129249853 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0219_plastic" type="box" class="rc_plastic" pos="3.04946178 -0.119411294 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0220_plastic" type="box" class="rc_plastic" pos="3.09139345 -0.0913934473 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0221_plastic" type="box" class="rc_plastic" pos="3.11941129 -0.0494617773 0.4925" size="0.00425059113 0.0265548893 0.4925" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0222_painted_wood" type="box" class="rc_painted_wood" pos="3.22499999 0 0.9925" size="0.150000687 0.036934343 0.0075" quat="1 0 0 0" />
+      <geom name="rc2017_c0223_painted_wood" type="box" class="rc_painted_wood" pos="3.22067668 0.0438953205 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2017_c0224_painted_wood" type="box" class="rc_painted_wood" pos="3.20787289 0.0861037685 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0225_painted_wood" type="box" class="rc_painted_wood" pos="3.18708065 0.125003297 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2017_c0226_painted_wood" type="box" class="rc_painted_wood" pos="3.15909902 0.159099019 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0227_painted_wood" type="box" class="rc_painted_wood" pos="3.1250033 0.187080655 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2017_c0228_painted_wood" type="box" class="rc_painted_wood" pos="3.08610377 0.207872886 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0229_painted_wood" type="box" class="rc_painted_wood" pos="3.04389532 0.220676678 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2017_c0230_painted_wood" type="box" class="rc_painted_wood" pos="3 0.22499999 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0231_painted_wood" type="box" class="rc_painted_wood" pos="2.95610468 0.220676678 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0232_painted_wood" type="box" class="rc_painted_wood" pos="2.91389623 0.207872886 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0233_painted_wood" type="box" class="rc_painted_wood" pos="2.8749967 0.187080655 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0234_painted_wood" type="box" class="rc_painted_wood" pos="2.84090098 0.159099019 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0235_painted_wood" type="box" class="rc_painted_wood" pos="2.81291935 0.125003297 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0236_painted_wood" type="box" class="rc_painted_wood" pos="2.79212711 0.0861037685 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0237_painted_wood" type="box" class="rc_painted_wood" pos="2.77932332 0.0438953205 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0238_painted_wood" type="box" class="rc_painted_wood" pos="2.77500001 2.75545518e-17 0.9925" size="0.150000687 0.036934343 0.0075" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0239_painted_wood" type="box" class="rc_painted_wood" pos="2.77932332 -0.0438953205 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0240_painted_wood" type="box" class="rc_painted_wood" pos="2.79212711 -0.0861037685 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0241_painted_wood" type="box" class="rc_painted_wood" pos="2.81291935 -0.125003297 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0242_painted_wood" type="box" class="rc_painted_wood" pos="2.84090098 -0.159099019 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0243_painted_wood" type="box" class="rc_painted_wood" pos="2.8749967 -0.187080655 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0244_painted_wood" type="box" class="rc_painted_wood" pos="2.91389623 -0.207872886 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0245_painted_wood" type="box" class="rc_painted_wood" pos="2.95610468 -0.220676678 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0246_painted_wood" type="box" class="rc_painted_wood" pos="3 -0.22499999 0.9925" size="0.150000687 0.036934343 0.0075" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0247_painted_wood" type="box" class="rc_painted_wood" pos="3.04389532 -0.220676678 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2017_c0248_painted_wood" type="box" class="rc_painted_wood" pos="3.08610377 -0.207872886 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0249_painted_wood" type="box" class="rc_painted_wood" pos="3.1250033 -0.187080655 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2017_c0250_painted_wood" type="box" class="rc_painted_wood" pos="3.15909902 -0.159099019 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0251_painted_wood" type="box" class="rc_painted_wood" pos="3.18708065 -0.125003297 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2017_c0252_painted_wood" type="box" class="rc_painted_wood" pos="3.20787289 -0.0861037685 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0253_painted_wood" type="box" class="rc_painted_wood" pos="3.22067668 -0.0438953205 0.9925" size="0.150000687 0.036934343 0.0075" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2017_c0254_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 -4 0.015" size="0.125000559 0.015" zaxis="0 0 1" />
+      <geom name="rc2017_c0255_plastic" type="box" class="rc_plastic" pos="0.129249976 -4 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="1 0 0 0" />
+      <geom name="rc2017_c0256_plastic" type="box" class="rc_plastic" pos="0.119411408 -3.95053818 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0257_plastic" type="box" class="rc_plastic" pos="0.0913935346 -3.90860647 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0258_plastic" type="box" class="rc_plastic" pos="0.0494618245 -3.88058859 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0259_plastic" type="box" class="rc_plastic" pos="7.91427848e-18 -3.87075002 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0260_plastic" type="box" class="rc_plastic" pos="-0.0494618245 -3.88058859 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0261_plastic" type="box" class="rc_plastic" pos="-0.0913935346 -3.90860647 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0262_plastic" type="box" class="rc_plastic" pos="-0.119411408 -3.95053818 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0263_plastic" type="box" class="rc_plastic" pos="-0.129249976 -4 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0264_plastic" type="box" class="rc_plastic" pos="-0.119411408 -4.04946182 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0265_plastic" type="box" class="rc_plastic" pos="-0.0913935346 -4.09139353 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0266_plastic" type="box" class="rc_plastic" pos="-0.0494618245 -4.11941141 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0267_plastic" type="box" class="rc_plastic" pos="-2.37428354e-17 -4.12924998 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0268_plastic" type="box" class="rc_plastic" pos="0.0494618245 -4.11941141 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0269_plastic" type="box" class="rc_plastic" pos="0.0913935346 -4.09139353 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0270_plastic" type="box" class="rc_plastic" pos="0.119411408 -4.04946182 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0271_painted_wood" type="box" class="rc_painted_wood" pos="0.224999939 -4 0.4925" size="0.150000472 0.0369343167 0.0075" quat="1 0 0 0" />
+      <geom name="rc2017_c0272_painted_wood" type="box" class="rc_painted_wood" pos="0.220676628 -3.95610469 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2017_c0273_painted_wood" type="box" class="rc_painted_wood" pos="0.207872838 -3.91389625 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0274_painted_wood" type="box" class="rc_painted_wood" pos="0.187080612 -3.87499673 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2017_c0275_painted_wood" type="box" class="rc_painted_wood" pos="0.159098982 -3.84090102 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0276_painted_wood" type="box" class="rc_painted_wood" pos="0.125003268 -3.81291939 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2017_c0277_painted_wood" type="box" class="rc_painted_wood" pos="0.0861037488 -3.79212716 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0278_painted_wood" type="box" class="rc_painted_wood" pos="0.0438953105 -3.77932337 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2017_c0279_painted_wood" type="box" class="rc_painted_wood" pos="1.37772727e-17 -3.77500006 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0280_painted_wood" type="box" class="rc_painted_wood" pos="-0.0438953105 -3.77932337 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0281_painted_wood" type="box" class="rc_painted_wood" pos="-0.0861037488 -3.79212716 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0282_painted_wood" type="box" class="rc_painted_wood" pos="-0.125003268 -3.81291939 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0283_painted_wood" type="box" class="rc_painted_wood" pos="-0.159098982 -3.84090102 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0284_painted_wood" type="box" class="rc_painted_wood" pos="-0.187080612 -3.87499673 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0285_painted_wood" type="box" class="rc_painted_wood" pos="-0.207872838 -3.91389625 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0286_painted_wood" type="box" class="rc_painted_wood" pos="-0.220676628 -3.95610469 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0287_painted_wood" type="box" class="rc_painted_wood" pos="-0.224999939 -4 0.4925" size="0.150000472 0.0369343167 0.0075" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0288_painted_wood" type="box" class="rc_painted_wood" pos="-0.220676628 -4.04389531 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0289_painted_wood" type="box" class="rc_painted_wood" pos="-0.207872838 -4.08610375 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0290_painted_wood" type="box" class="rc_painted_wood" pos="-0.187080612 -4.12500327 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0291_painted_wood" type="box" class="rc_painted_wood" pos="-0.159098982 -4.15909898 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0292_painted_wood" type="box" class="rc_painted_wood" pos="-0.125003268 -4.18708061 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0293_painted_wood" type="box" class="rc_painted_wood" pos="-0.0861037488 -4.20787284 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0294_painted_wood" type="box" class="rc_painted_wood" pos="-0.0438953105 -4.22067663 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0295_painted_wood" type="box" class="rc_painted_wood" pos="-4.13318182e-17 -4.22499994 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0296_painted_wood" type="box" class="rc_painted_wood" pos="0.0438953105 -4.22067663 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2017_c0297_painted_wood" type="box" class="rc_painted_wood" pos="0.0861037488 -4.20787284 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0298_painted_wood" type="box" class="rc_painted_wood" pos="0.125003268 -4.18708061 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2017_c0299_painted_wood" type="box" class="rc_painted_wood" pos="0.159098982 -4.15909898 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0300_painted_wood" type="box" class="rc_painted_wood" pos="0.187080612 -4.12500327 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2017_c0301_painted_wood" type="box" class="rc_painted_wood" pos="0.207872838 -4.08610375 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0302_painted_wood" type="box" class="rc_painted_wood" pos="0.220676628 -4.04389531 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2017_c0303_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 -2 0.015" size="0.125000559 0.015" zaxis="0 0 1" />
+      <geom name="rc2017_c0304_plastic" type="box" class="rc_plastic" pos="0.129249976 -2 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="1 0 0 0" />
+      <geom name="rc2017_c0305_plastic" type="box" class="rc_plastic" pos="0.119411408 -1.95053818 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0306_plastic" type="box" class="rc_plastic" pos="0.0913935346 -1.90860647 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0307_plastic" type="box" class="rc_plastic" pos="0.0494618245 -1.88058859 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0308_plastic" type="box" class="rc_plastic" pos="7.91427848e-18 -1.87075002 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0309_plastic" type="box" class="rc_plastic" pos="-0.0494618245 -1.88058859 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0310_plastic" type="box" class="rc_plastic" pos="-0.0913935346 -1.90860647 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0311_plastic" type="box" class="rc_plastic" pos="-0.119411408 -1.95053818 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0312_plastic" type="box" class="rc_plastic" pos="-0.129249976 -2 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0313_plastic" type="box" class="rc_plastic" pos="-0.119411408 -2.04946182 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0314_plastic" type="box" class="rc_plastic" pos="-0.0913935346 -2.09139353 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0315_plastic" type="box" class="rc_plastic" pos="-0.0494618245 -2.11941141 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0316_plastic" type="box" class="rc_plastic" pos="-2.37428354e-17 -2.12924998 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0317_plastic" type="box" class="rc_plastic" pos="0.0494618245 -2.11941141 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0318_plastic" type="box" class="rc_plastic" pos="0.0913935346 -2.09139353 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0319_plastic" type="box" class="rc_plastic" pos="0.119411408 -2.04946182 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0320_painted_wood" type="box" class="rc_painted_wood" pos="0.224999939 -2 0.9925" size="0.150000472 0.0369343167 0.0075" quat="1 0 0 0" />
+      <geom name="rc2017_c0321_painted_wood" type="box" class="rc_painted_wood" pos="0.220676628 -1.95610469 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2017_c0322_painted_wood" type="box" class="rc_painted_wood" pos="0.207872838 -1.91389625 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0323_painted_wood" type="box" class="rc_painted_wood" pos="0.187080612 -1.87499673 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2017_c0324_painted_wood" type="box" class="rc_painted_wood" pos="0.159098982 -1.84090102 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0325_painted_wood" type="box" class="rc_painted_wood" pos="0.125003268 -1.81291939 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2017_c0326_painted_wood" type="box" class="rc_painted_wood" pos="0.0861037488 -1.79212716 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0327_painted_wood" type="box" class="rc_painted_wood" pos="0.0438953105 -1.77932337 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2017_c0328_painted_wood" type="box" class="rc_painted_wood" pos="1.37772727e-17 -1.77500006 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0329_painted_wood" type="box" class="rc_painted_wood" pos="-0.0438953105 -1.77932337 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0330_painted_wood" type="box" class="rc_painted_wood" pos="-0.0861037488 -1.79212716 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0331_painted_wood" type="box" class="rc_painted_wood" pos="-0.125003268 -1.81291939 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0332_painted_wood" type="box" class="rc_painted_wood" pos="-0.159098982 -1.84090102 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0333_painted_wood" type="box" class="rc_painted_wood" pos="-0.187080612 -1.87499673 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0334_painted_wood" type="box" class="rc_painted_wood" pos="-0.207872838 -1.91389625 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0335_painted_wood" type="box" class="rc_painted_wood" pos="-0.220676628 -1.95610469 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0336_painted_wood" type="box" class="rc_painted_wood" pos="-0.224999939 -2 0.9925" size="0.150000472 0.0369343167 0.0075" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0337_painted_wood" type="box" class="rc_painted_wood" pos="-0.220676628 -2.04389531 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0338_painted_wood" type="box" class="rc_painted_wood" pos="-0.207872838 -2.08610375 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0339_painted_wood" type="box" class="rc_painted_wood" pos="-0.187080612 -2.12500327 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0340_painted_wood" type="box" class="rc_painted_wood" pos="-0.159098982 -2.15909898 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0341_painted_wood" type="box" class="rc_painted_wood" pos="-0.125003268 -2.18708061 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0342_painted_wood" type="box" class="rc_painted_wood" pos="-0.0861037488 -2.20787284 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0343_painted_wood" type="box" class="rc_painted_wood" pos="-0.0438953105 -2.22067663 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0344_painted_wood" type="box" class="rc_painted_wood" pos="-4.13318182e-17 -2.22499994 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0345_painted_wood" type="box" class="rc_painted_wood" pos="0.0438953105 -2.22067663 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2017_c0346_painted_wood" type="box" class="rc_painted_wood" pos="0.0861037488 -2.20787284 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0347_painted_wood" type="box" class="rc_painted_wood" pos="0.125003268 -2.18708061 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2017_c0348_painted_wood" type="box" class="rc_painted_wood" pos="0.159098982 -2.15909898 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0349_painted_wood" type="box" class="rc_painted_wood" pos="0.187080612 -2.12500327 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2017_c0350_painted_wood" type="box" class="rc_painted_wood" pos="0.207872838 -2.08610375 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0351_painted_wood" type="box" class="rc_painted_wood" pos="0.220676628 -2.04389531 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2017_c0352_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 0 0.015" size="0.125000559 0.015" zaxis="0 0 1" />
+      <geom name="rc2017_c0353_plastic" type="box" class="rc_plastic" pos="0.129249976 0 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="1 0 0 0" />
+      <geom name="rc2017_c0354_plastic" type="box" class="rc_plastic" pos="0.119411408 0.0494618245 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0355_plastic" type="box" class="rc_plastic" pos="0.0913935346 0.0913935346 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0356_plastic" type="box" class="rc_plastic" pos="0.0494618245 0.119411408 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0357_plastic" type="box" class="rc_plastic" pos="7.91427848e-18 0.129249976 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0358_plastic" type="box" class="rc_plastic" pos="-0.0494618245 0.119411408 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0359_plastic" type="box" class="rc_plastic" pos="-0.0913935346 0.0913935346 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0360_plastic" type="box" class="rc_plastic" pos="-0.119411408 0.0494618245 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0361_plastic" type="box" class="rc_plastic" pos="-0.129249976 1.5828557e-17 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0362_plastic" type="box" class="rc_plastic" pos="-0.119411408 -0.0494618245 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0363_plastic" type="box" class="rc_plastic" pos="-0.0913935346 -0.0913935346 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0364_plastic" type="box" class="rc_plastic" pos="-0.0494618245 -0.119411408 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0365_plastic" type="box" class="rc_plastic" pos="-2.37428354e-17 -0.129249976 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0366_plastic" type="box" class="rc_plastic" pos="0.0494618245 -0.119411408 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0367_plastic" type="box" class="rc_plastic" pos="0.0913935346 -0.0913935346 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0368_plastic" type="box" class="rc_plastic" pos="0.119411408 -0.0494618245 0.7425" size="0.00425046776 0.0265548893 0.7425" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0369_painted_wood" type="box" class="rc_painted_wood" pos="0.287499951 0 1.4925" size="0.212500484 0.0492457446 0.0075" quat="1 0 0 0" />
+      <geom name="rc2017_c0370_painted_wood" type="box" class="rc_painted_wood" pos="0.28197572 0.0560884581 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2017_c0371_painted_wood" type="box" class="rc_painted_wood" pos="0.265615321 0.110021468 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0372_painted_wood" type="box" class="rc_painted_wood" pos="0.239047473 0.159726415 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2017_c0373_painted_wood" type="box" class="rc_painted_wood" pos="0.203293165 0.203293165 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0374_painted_wood" type="box" class="rc_painted_wood" pos="0.159726415 0.239047473 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2017_c0375_painted_wood" type="box" class="rc_painted_wood" pos="0.110021468 0.265615321 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0376_painted_wood" type="box" class="rc_painted_wood" pos="0.0560884581 0.28197572 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2017_c0377_painted_wood" type="box" class="rc_painted_wood" pos="1.76042948e-17 0.287499951 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0378_painted_wood" type="box" class="rc_painted_wood" pos="-0.0560884581 0.28197572 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0379_painted_wood" type="box" class="rc_painted_wood" pos="-0.110021468 0.265615321 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0380_painted_wood" type="box" class="rc_painted_wood" pos="-0.159726415 0.239047473 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0381_painted_wood" type="box" class="rc_painted_wood" pos="-0.203293165 0.203293165 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0382_painted_wood" type="box" class="rc_painted_wood" pos="-0.239047473 0.159726415 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0383_painted_wood" type="box" class="rc_painted_wood" pos="-0.265615321 0.110021468 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0384_painted_wood" type="box" class="rc_painted_wood" pos="-0.28197572 0.0560884581 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0385_painted_wood" type="box" class="rc_painted_wood" pos="-0.287499951 3.52085895e-17 1.4925" size="0.212500484 0.0492457446 0.0075" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0386_painted_wood" type="box" class="rc_painted_wood" pos="-0.28197572 -0.0560884581 1.4925" size="0.212500484 0.0492457446 0.0075" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0387_painted_wood" type="box" class="rc_painted_wood" pos="-0.265615321 -0.110021468 1.4925" size="0.212500484 0.0492457446 0.0075" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0388_painted_wood" type="box" class="rc_painted_wood" pos="-0.239047473 -0.159726415 1.4925" size="0.212500484 0.0492457446 0.0075" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0389_painted_wood" type="box" class="rc_painted_wood" pos="-0.203293165 -0.203293165 1.4925" size="0.212500484 0.0492457446 0.0075" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0390_painted_wood" type="box" class="rc_painted_wood" pos="-0.159726415 -0.239047473 1.4925" size="0.212500484 0.0492457446 0.0075" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0391_painted_wood" type="box" class="rc_painted_wood" pos="-0.110021468 -0.265615321 1.4925" size="0.212500484 0.0492457446 0.0075" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0392_painted_wood" type="box" class="rc_painted_wood" pos="-0.0560884581 -0.28197572 1.4925" size="0.212500484 0.0492457446 0.0075" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0393_painted_wood" type="box" class="rc_painted_wood" pos="-5.28128843e-17 -0.287499951 1.4925" size="0.212500484 0.0492457446 0.0075" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0394_painted_wood" type="box" class="rc_painted_wood" pos="0.0560884581 -0.28197572 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2017_c0395_painted_wood" type="box" class="rc_painted_wood" pos="0.110021468 -0.265615321 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0396_painted_wood" type="box" class="rc_painted_wood" pos="0.159726415 -0.239047473 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2017_c0397_painted_wood" type="box" class="rc_painted_wood" pos="0.203293165 -0.203293165 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0398_painted_wood" type="box" class="rc_painted_wood" pos="0.239047473 -0.159726415 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2017_c0399_painted_wood" type="box" class="rc_painted_wood" pos="0.265615321 -0.110021468 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0400_painted_wood" type="box" class="rc_painted_wood" pos="0.28197572 -0.0560884581 1.4925" size="0.212500484 0.0492457446 0.0075" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2017_c0401_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 2 0.015" size="0.125000559 0.015" zaxis="0 0 1" />
+      <geom name="rc2017_c0402_plastic" type="box" class="rc_plastic" pos="0.129249976 2 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="1 0 0 0" />
+      <geom name="rc2017_c0403_plastic" type="box" class="rc_plastic" pos="0.119411408 2.04946182 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0404_plastic" type="box" class="rc_plastic" pos="0.0913935346 2.09139353 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0405_plastic" type="box" class="rc_plastic" pos="0.0494618245 2.11941141 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0406_plastic" type="box" class="rc_plastic" pos="7.91427848e-18 2.12924998 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0407_plastic" type="box" class="rc_plastic" pos="-0.0494618245 2.11941141 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0408_plastic" type="box" class="rc_plastic" pos="-0.0913935346 2.09139353 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0409_plastic" type="box" class="rc_plastic" pos="-0.119411408 2.04946182 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0410_plastic" type="box" class="rc_plastic" pos="-0.129249976 2 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0411_plastic" type="box" class="rc_plastic" pos="-0.119411408 1.95053818 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0412_plastic" type="box" class="rc_plastic" pos="-0.0913935346 1.90860647 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0413_plastic" type="box" class="rc_plastic" pos="-0.0494618245 1.88058859 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0414_plastic" type="box" class="rc_plastic" pos="-2.37428354e-17 1.87075002 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0415_plastic" type="box" class="rc_plastic" pos="0.0494618245 1.88058859 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0416_plastic" type="box" class="rc_plastic" pos="0.0913935346 1.90860647 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0417_plastic" type="box" class="rc_plastic" pos="0.119411408 1.95053818 0.4925" size="0.00425046776 0.0265548893 0.4925" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0418_painted_wood" type="box" class="rc_painted_wood" pos="0.224999939 2 0.9925" size="0.150000472 0.0369343167 0.0075" quat="1 0 0 0" />
+      <geom name="rc2017_c0419_painted_wood" type="box" class="rc_painted_wood" pos="0.220676628 2.04389531 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2017_c0420_painted_wood" type="box" class="rc_painted_wood" pos="0.207872838 2.08610375 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0421_painted_wood" type="box" class="rc_painted_wood" pos="0.187080612 2.12500327 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2017_c0422_painted_wood" type="box" class="rc_painted_wood" pos="0.159098982 2.15909898 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0423_painted_wood" type="box" class="rc_painted_wood" pos="0.125003268 2.18708061 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2017_c0424_painted_wood" type="box" class="rc_painted_wood" pos="0.0861037488 2.20787284 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0425_painted_wood" type="box" class="rc_painted_wood" pos="0.0438953105 2.22067663 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2017_c0426_painted_wood" type="box" class="rc_painted_wood" pos="1.37772727e-17 2.22499994 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0427_painted_wood" type="box" class="rc_painted_wood" pos="-0.0438953105 2.22067663 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0428_painted_wood" type="box" class="rc_painted_wood" pos="-0.0861037488 2.20787284 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0429_painted_wood" type="box" class="rc_painted_wood" pos="-0.125003268 2.18708061 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0430_painted_wood" type="box" class="rc_painted_wood" pos="-0.159098982 2.15909898 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0431_painted_wood" type="box" class="rc_painted_wood" pos="-0.187080612 2.12500327 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0432_painted_wood" type="box" class="rc_painted_wood" pos="-0.207872838 2.08610375 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0433_painted_wood" type="box" class="rc_painted_wood" pos="-0.220676628 2.04389531 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0434_painted_wood" type="box" class="rc_painted_wood" pos="-0.224999939 2 0.9925" size="0.150000472 0.0369343167 0.0075" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0435_painted_wood" type="box" class="rc_painted_wood" pos="-0.220676628 1.95610469 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0436_painted_wood" type="box" class="rc_painted_wood" pos="-0.207872838 1.91389625 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0437_painted_wood" type="box" class="rc_painted_wood" pos="-0.187080612 1.87499673 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0438_painted_wood" type="box" class="rc_painted_wood" pos="-0.159098982 1.84090102 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0439_painted_wood" type="box" class="rc_painted_wood" pos="-0.125003268 1.81291939 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0440_painted_wood" type="box" class="rc_painted_wood" pos="-0.0861037488 1.79212716 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0441_painted_wood" type="box" class="rc_painted_wood" pos="-0.0438953105 1.77932337 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0442_painted_wood" type="box" class="rc_painted_wood" pos="-4.13318182e-17 1.77500006 0.9925" size="0.150000472 0.0369343167 0.0075" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0443_painted_wood" type="box" class="rc_painted_wood" pos="0.0438953105 1.77932337 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2017_c0444_painted_wood" type="box" class="rc_painted_wood" pos="0.0861037488 1.79212716 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0445_painted_wood" type="box" class="rc_painted_wood" pos="0.125003268 1.81291939 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2017_c0446_painted_wood" type="box" class="rc_painted_wood" pos="0.159098982 1.84090102 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0447_painted_wood" type="box" class="rc_painted_wood" pos="0.187080612 1.87499673 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2017_c0448_painted_wood" type="box" class="rc_painted_wood" pos="0.207872838 1.91389625 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0449_painted_wood" type="box" class="rc_painted_wood" pos="0.220676628 1.95610469 0.9925" size="0.150000472 0.0369343167 0.0075" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2017_c0450_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 4 0.015" size="0.125000559 0.015" zaxis="0 0 1" />
+      <geom name="rc2017_c0451_plastic" type="box" class="rc_plastic" pos="0.129249976 4 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="1 0 0 0" />
+      <geom name="rc2017_c0452_plastic" type="box" class="rc_plastic" pos="0.119411408 4.04946182 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0453_plastic" type="box" class="rc_plastic" pos="0.0913935346 4.09139353 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0454_plastic" type="box" class="rc_plastic" pos="0.0494618245 4.11941141 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0455_plastic" type="box" class="rc_plastic" pos="7.91427848e-18 4.12924998 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0456_plastic" type="box" class="rc_plastic" pos="-0.0494618245 4.11941141 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0457_plastic" type="box" class="rc_plastic" pos="-0.0913935346 4.09139353 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0458_plastic" type="box" class="rc_plastic" pos="-0.119411408 4.04946182 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0459_plastic" type="box" class="rc_plastic" pos="-0.129249976 4 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0460_plastic" type="box" class="rc_plastic" pos="-0.119411408 3.95053818 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0461_plastic" type="box" class="rc_plastic" pos="-0.0913935346 3.90860647 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0462_plastic" type="box" class="rc_plastic" pos="-0.0494618245 3.88058859 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0463_plastic" type="box" class="rc_plastic" pos="-2.37428354e-17 3.87075002 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0464_plastic" type="box" class="rc_plastic" pos="0.0494618245 3.88058859 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0465_plastic" type="box" class="rc_plastic" pos="0.0913935346 3.90860647 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0466_plastic" type="box" class="rc_plastic" pos="0.119411408 3.95053818 0.2425" size="0.00425046776 0.0265548893 0.2425" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0467_painted_wood" type="box" class="rc_painted_wood" pos="0.224999939 4 0.4925" size="0.150000472 0.0369343167 0.0075" quat="1 0 0 0" />
+      <geom name="rc2017_c0468_painted_wood" type="box" class="rc_painted_wood" pos="0.220676628 4.04389531 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2017_c0469_painted_wood" type="box" class="rc_painted_wood" pos="0.207872838 4.08610375 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2017_c0470_painted_wood" type="box" class="rc_painted_wood" pos="0.187080612 4.12500327 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2017_c0471_painted_wood" type="box" class="rc_painted_wood" pos="0.159098982 4.15909898 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2017_c0472_painted_wood" type="box" class="rc_painted_wood" pos="0.125003268 4.18708061 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2017_c0473_painted_wood" type="box" class="rc_painted_wood" pos="0.0861037488 4.20787284 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2017_c0474_painted_wood" type="box" class="rc_painted_wood" pos="0.0438953105 4.22067663 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2017_c0475_painted_wood" type="box" class="rc_painted_wood" pos="1.37772727e-17 4.22499994 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0476_painted_wood" type="box" class="rc_painted_wood" pos="-0.0438953105 4.22067663 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0477_painted_wood" type="box" class="rc_painted_wood" pos="-0.0861037488 4.20787284 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0478_painted_wood" type="box" class="rc_painted_wood" pos="-0.125003268 4.18708061 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0479_painted_wood" type="box" class="rc_painted_wood" pos="-0.159098982 4.15909898 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0480_painted_wood" type="box" class="rc_painted_wood" pos="-0.187080612 4.12500327 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0481_painted_wood" type="box" class="rc_painted_wood" pos="-0.207872838 4.08610375 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0482_painted_wood" type="box" class="rc_painted_wood" pos="-0.220676628 4.04389531 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0483_painted_wood" type="box" class="rc_painted_wood" pos="-0.224999939 4 0.4925" size="0.150000472 0.0369343167 0.0075" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2017_c0484_painted_wood" type="box" class="rc_painted_wood" pos="-0.220676628 3.95610469 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2017_c0485_painted_wood" type="box" class="rc_painted_wood" pos="-0.207872838 3.91389625 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2017_c0486_painted_wood" type="box" class="rc_painted_wood" pos="-0.187080612 3.87499673 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2017_c0487_painted_wood" type="box" class="rc_painted_wood" pos="-0.159098982 3.84090102 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2017_c0488_painted_wood" type="box" class="rc_painted_wood" pos="-0.125003268 3.81291939 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2017_c0489_painted_wood" type="box" class="rc_painted_wood" pos="-0.0861037488 3.79212716 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2017_c0490_painted_wood" type="box" class="rc_painted_wood" pos="-0.0438953105 3.77932337 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2017_c0491_painted_wood" type="box" class="rc_painted_wood" pos="-4.13318182e-17 3.77500006 0.4925" size="0.150000472 0.0369343167 0.0075" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2017_c0492_painted_wood" type="box" class="rc_painted_wood" pos="0.0438953105 3.77932337 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2017_c0493_painted_wood" type="box" class="rc_painted_wood" pos="0.0861037488 3.79212716 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2017_c0494_painted_wood" type="box" class="rc_painted_wood" pos="0.125003268 3.81291939 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2017_c0495_painted_wood" type="box" class="rc_painted_wood" pos="0.159098982 3.84090102 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2017_c0496_painted_wood" type="box" class="rc_painted_wood" pos="0.187080612 3.87499673 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2017_c0497_painted_wood" type="box" class="rc_painted_wood" pos="0.207872838 3.91389625 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2017_c0498_painted_wood" type="box" class="rc_painted_wood" pos="0.220676628 3.95610469 0.4925" size="0.150000472 0.0369343167 0.0075" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2017_v207" type="mesh" mesh="rc2017_v207" group="2" mass="0" contype="0" conaffinity="0" rgba="0.88235 0.72157 0.49804 1" />
+      <geom name="rc2017_v208" type="mesh" mesh="rc2017_v208" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79216 0.60392 0.55686 1" />
+      <geom name="rc2017_v209" type="mesh" mesh="rc2017_v209" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+      <geom name="rc2017_v210" type="mesh" mesh="rc2017_v210" group="2" mass="0" contype="0" conaffinity="0" rgba="0.72549 0.85098 0.92157 1" />
+      <geom name="rc2017_v211" type="mesh" mesh="rc2017_v211" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+      <geom name="rc2017_v212" type="mesh" mesh="rc2017_v212" group="2" mass="0" contype="0" conaffinity="0" rgba="0.64706 0.67843 0.70196 1" />
+      <geom name="rc2017_v213" type="mesh" mesh="rc2017_v213" group="2" mass="0" contype="0" conaffinity="0" rgba="1 1 1 1" />
+      <geom name="rc2017_v214" type="mesh" mesh="rc2017_v214" group="2" mass="0" contype="0" conaffinity="0" rgba="0.85098 0.63922 0.40392 1" />
+    </body>
+    <body name="disc_001" pos="-4.275 6.165 0.137357183">
+      <freejoint name="disc_001_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0000_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v000" type="mesh" mesh="rc2017_v000" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v001" type="mesh" mesh="rc2017_v001" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_002" pos="-4.275 6.195 0.137357183">
+      <freejoint name="disc_002_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0001_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v002" type="mesh" mesh="rc2017_v002" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v003" type="mesh" mesh="rc2017_v003" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_003" pos="-4.275 6.225 0.137357183">
+      <freejoint name="disc_003_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0002_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v004" type="mesh" mesh="rc2017_v004" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v005" type="mesh" mesh="rc2017_v005" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_004" pos="-4.275 6.255 0.137357183">
+      <freejoint name="disc_004_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0003_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v006" type="mesh" mesh="rc2017_v006" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v007" type="mesh" mesh="rc2017_v007" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_005" pos="-4.275 6.285 0.137357183">
+      <freejoint name="disc_005_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0004_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v008" type="mesh" mesh="rc2017_v008" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v009" type="mesh" mesh="rc2017_v009" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_006" pos="-4.275 6.315001 0.137357183">
+      <freejoint name="disc_006_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0005_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v010" type="mesh" mesh="rc2017_v010" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v011" type="mesh" mesh="rc2017_v011" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_007" pos="-4.275 6.345 0.137357183">
+      <freejoint name="disc_007_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0006_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v012" type="mesh" mesh="rc2017_v012" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v013" type="mesh" mesh="rc2017_v013" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_008" pos="-4.275 6.375 0.137357183">
+      <freejoint name="disc_008_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0007_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v014" type="mesh" mesh="rc2017_v014" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v015" type="mesh" mesh="rc2017_v015" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_009" pos="-4.275 6.405 0.137357183">
+      <freejoint name="disc_009_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0008_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v016" type="mesh" mesh="rc2017_v016" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v017" type="mesh" mesh="rc2017_v017" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_010" pos="-4.275 6.435 0.137357183">
+      <freejoint name="disc_010_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0009_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v018" type="mesh" mesh="rc2017_v018" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v019" type="mesh" mesh="rc2017_v019" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_011" pos="-4.275 6.465 0.137357183">
+      <freejoint name="disc_011_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0010_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v020" type="mesh" mesh="rc2017_v020" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v021" type="mesh" mesh="rc2017_v021" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_012" pos="-4.275 6.495 0.137357183">
+      <freejoint name="disc_012_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0011_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v022" type="mesh" mesh="rc2017_v022" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v023" type="mesh" mesh="rc2017_v023" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_013" pos="-4.275 6.525 0.137357183">
+      <freejoint name="disc_013_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0012_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v024" type="mesh" mesh="rc2017_v024" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v025" type="mesh" mesh="rc2017_v025" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_014" pos="-4.275 6.555 0.137357183">
+      <freejoint name="disc_014_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0013_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v026" type="mesh" mesh="rc2017_v026" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v027" type="mesh" mesh="rc2017_v027" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_015" pos="-4.275 6.585001 0.137357183">
+      <freejoint name="disc_015_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0014_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v028" type="mesh" mesh="rc2017_v028" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v029" type="mesh" mesh="rc2017_v029" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_016" pos="-4.275 6.615 0.137357183">
+      <freejoint name="disc_016_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0015_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v030" type="mesh" mesh="rc2017_v030" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v031" type="mesh" mesh="rc2017_v031" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_017" pos="-4.275 6.645 0.137357183">
+      <freejoint name="disc_017_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0016_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v032" type="mesh" mesh="rc2017_v032" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v033" type="mesh" mesh="rc2017_v033" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_018" pos="-4.275 6.675 0.137357183">
+      <freejoint name="disc_018_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0017_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v034" type="mesh" mesh="rc2017_v034" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v035" type="mesh" mesh="rc2017_v035" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_019" pos="-4.275 6.705 0.137357183">
+      <freejoint name="disc_019_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0018_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v036" type="mesh" mesh="rc2017_v036" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v037" type="mesh" mesh="rc2017_v037" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_020" pos="-4.275 6.735 0.137357183">
+      <freejoint name="disc_020_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0019_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v038" type="mesh" mesh="rc2017_v038" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v039" type="mesh" mesh="rc2017_v039" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_021" pos="-4.275 6.765 0.137357183">
+      <freejoint name="disc_021_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0020_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v040" type="mesh" mesh="rc2017_v040" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v041" type="mesh" mesh="rc2017_v041" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_022" pos="-4.275 6.795001 0.137357183">
+      <freejoint name="disc_022_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0021_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v042" type="mesh" mesh="rc2017_v042" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v043" type="mesh" mesh="rc2017_v043" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_023" pos="-4.275 6.825 0.137357183">
+      <freejoint name="disc_023_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0022_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v044" type="mesh" mesh="rc2017_v044" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v045" type="mesh" mesh="rc2017_v045" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_024" pos="-4.275 6.855 0.137357183">
+      <freejoint name="disc_024_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0023_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v046" type="mesh" mesh="rc2017_v046" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v047" type="mesh" mesh="rc2017_v047" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_025" pos="-4.275 6.885 0.137357183">
+      <freejoint name="disc_025_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0024_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v048" type="mesh" mesh="rc2017_v048" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v049" type="mesh" mesh="rc2017_v049" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_026" pos="-4.775 6.165 0.137357183">
+      <freejoint name="disc_026_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0025_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v050" type="mesh" mesh="rc2017_v050" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v051" type="mesh" mesh="rc2017_v051" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_027" pos="-4.775 6.195 0.137357183">
+      <freejoint name="disc_027_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0026_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v052" type="mesh" mesh="rc2017_v052" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v053" type="mesh" mesh="rc2017_v053" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_028" pos="-4.775 6.225 0.137357183">
+      <freejoint name="disc_028_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0027_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v054" type="mesh" mesh="rc2017_v054" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v055" type="mesh" mesh="rc2017_v055" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_029" pos="-4.775 6.255 0.137357183">
+      <freejoint name="disc_029_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0028_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v056" type="mesh" mesh="rc2017_v056" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v057" type="mesh" mesh="rc2017_v057" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_030" pos="-4.775 6.285 0.137357183">
+      <freejoint name="disc_030_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0029_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v058" type="mesh" mesh="rc2017_v058" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v059" type="mesh" mesh="rc2017_v059" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_031" pos="-4.775 6.315001 0.137357183">
+      <freejoint name="disc_031_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0030_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v060" type="mesh" mesh="rc2017_v060" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v061" type="mesh" mesh="rc2017_v061" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_032" pos="-4.775 6.345 0.137357183">
+      <freejoint name="disc_032_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0031_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v062" type="mesh" mesh="rc2017_v062" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v063" type="mesh" mesh="rc2017_v063" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_033" pos="-4.775 6.375 0.137357183">
+      <freejoint name="disc_033_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0032_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v064" type="mesh" mesh="rc2017_v064" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v065" type="mesh" mesh="rc2017_v065" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_034" pos="-4.775 6.405 0.137357183">
+      <freejoint name="disc_034_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0033_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v066" type="mesh" mesh="rc2017_v066" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v067" type="mesh" mesh="rc2017_v067" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_035" pos="-4.775 6.435 0.137357183">
+      <freejoint name="disc_035_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0034_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v068" type="mesh" mesh="rc2017_v068" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v069" type="mesh" mesh="rc2017_v069" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_036" pos="-4.775 6.465 0.137357183">
+      <freejoint name="disc_036_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0035_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v070" type="mesh" mesh="rc2017_v070" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v071" type="mesh" mesh="rc2017_v071" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_037" pos="-4.775 6.495 0.137357183">
+      <freejoint name="disc_037_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0036_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v072" type="mesh" mesh="rc2017_v072" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v073" type="mesh" mesh="rc2017_v073" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_038" pos="-4.775 6.525 0.137357183">
+      <freejoint name="disc_038_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0037_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v074" type="mesh" mesh="rc2017_v074" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v075" type="mesh" mesh="rc2017_v075" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_039" pos="-4.775 6.555 0.137357183">
+      <freejoint name="disc_039_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0038_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v076" type="mesh" mesh="rc2017_v076" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v077" type="mesh" mesh="rc2017_v077" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_040" pos="-4.775 6.585001 0.137357183">
+      <freejoint name="disc_040_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0039_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v078" type="mesh" mesh="rc2017_v078" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v079" type="mesh" mesh="rc2017_v079" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_041" pos="-4.775 6.615 0.137357183">
+      <freejoint name="disc_041_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0040_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v080" type="mesh" mesh="rc2017_v080" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v081" type="mesh" mesh="rc2017_v081" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_042" pos="-4.775 6.645 0.137357183">
+      <freejoint name="disc_042_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0041_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v082" type="mesh" mesh="rc2017_v082" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v083" type="mesh" mesh="rc2017_v083" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_043" pos="-4.775 6.675 0.137357183">
+      <freejoint name="disc_043_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0042_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v084" type="mesh" mesh="rc2017_v084" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v085" type="mesh" mesh="rc2017_v085" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_044" pos="-4.775 6.705 0.137357183">
+      <freejoint name="disc_044_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0043_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v086" type="mesh" mesh="rc2017_v086" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v087" type="mesh" mesh="rc2017_v087" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_045" pos="-4.775 6.735 0.137357183">
+      <freejoint name="disc_045_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0044_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v088" type="mesh" mesh="rc2017_v088" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v089" type="mesh" mesh="rc2017_v089" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_046" pos="-4.775 6.765 0.137357183">
+      <freejoint name="disc_046_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0045_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v090" type="mesh" mesh="rc2017_v090" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v091" type="mesh" mesh="rc2017_v091" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_047" pos="-4.775 6.795001 0.137357183">
+      <freejoint name="disc_047_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0046_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v092" type="mesh" mesh="rc2017_v092" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v093" type="mesh" mesh="rc2017_v093" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_048" pos="-4.775 6.825 0.137357183">
+      <freejoint name="disc_048_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0047_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v094" type="mesh" mesh="rc2017_v094" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v095" type="mesh" mesh="rc2017_v095" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_049" pos="-4.775 6.855 0.137357183">
+      <freejoint name="disc_049_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0048_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v096" type="mesh" mesh="rc2017_v096" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v097" type="mesh" mesh="rc2017_v097" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_050" pos="-4.775 6.885 0.137357183">
+      <freejoint name="disc_050_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0049_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v098" type="mesh" mesh="rc2017_v098" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2017_v099" type="mesh" mesh="rc2017_v099" group="2" mass="0" contype="0" conaffinity="0" rgba="0.46275 0.13725 0.18431 1" />
+    </body>
+    <body name="disc_051" pos="4.275 6.165 0.137357183">
+      <freejoint name="disc_051_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0050_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v100" type="mesh" mesh="rc2017_v100" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v101" type="mesh" mesh="rc2017_v101" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_052" pos="4.275 6.195 0.137357183">
+      <freejoint name="disc_052_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0051_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v102" type="mesh" mesh="rc2017_v102" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v103" type="mesh" mesh="rc2017_v103" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_053" pos="4.275 6.225 0.137357183">
+      <freejoint name="disc_053_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0052_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v104" type="mesh" mesh="rc2017_v104" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v105" type="mesh" mesh="rc2017_v105" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_054" pos="4.275 6.255 0.137357183">
+      <freejoint name="disc_054_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0053_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v106" type="mesh" mesh="rc2017_v106" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v107" type="mesh" mesh="rc2017_v107" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_055" pos="4.275 6.285 0.137357183">
+      <freejoint name="disc_055_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0054_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v108" type="mesh" mesh="rc2017_v108" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v109" type="mesh" mesh="rc2017_v109" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_056" pos="4.275 6.315001 0.137357183">
+      <freejoint name="disc_056_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0055_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v110" type="mesh" mesh="rc2017_v110" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v111" type="mesh" mesh="rc2017_v111" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_057" pos="4.275 6.345 0.137357183">
+      <freejoint name="disc_057_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0056_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v112" type="mesh" mesh="rc2017_v112" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v113" type="mesh" mesh="rc2017_v113" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_058" pos="4.275 6.375 0.137357183">
+      <freejoint name="disc_058_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0057_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v114" type="mesh" mesh="rc2017_v114" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v115" type="mesh" mesh="rc2017_v115" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_059" pos="4.275 6.405 0.137357183">
+      <freejoint name="disc_059_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0058_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v116" type="mesh" mesh="rc2017_v116" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v117" type="mesh" mesh="rc2017_v117" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_060" pos="4.275 6.435 0.137357183">
+      <freejoint name="disc_060_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0059_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v118" type="mesh" mesh="rc2017_v118" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v119" type="mesh" mesh="rc2017_v119" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_061" pos="4.275 6.465 0.137357183">
+      <freejoint name="disc_061_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0060_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v120" type="mesh" mesh="rc2017_v120" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v121" type="mesh" mesh="rc2017_v121" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_062" pos="4.275 6.495 0.137357183">
+      <freejoint name="disc_062_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0061_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v122" type="mesh" mesh="rc2017_v122" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v123" type="mesh" mesh="rc2017_v123" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_063" pos="4.275 6.525 0.137357183">
+      <freejoint name="disc_063_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0062_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v124" type="mesh" mesh="rc2017_v124" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v125" type="mesh" mesh="rc2017_v125" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_064" pos="4.275 6.555 0.137357183">
+      <freejoint name="disc_064_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0063_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v126" type="mesh" mesh="rc2017_v126" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v127" type="mesh" mesh="rc2017_v127" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_065" pos="4.275 6.585001 0.137357183">
+      <freejoint name="disc_065_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0064_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v128" type="mesh" mesh="rc2017_v128" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v129" type="mesh" mesh="rc2017_v129" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_066" pos="4.275 6.615 0.137357183">
+      <freejoint name="disc_066_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0065_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v130" type="mesh" mesh="rc2017_v130" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v131" type="mesh" mesh="rc2017_v131" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_067" pos="4.275 6.645 0.137357183">
+      <freejoint name="disc_067_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0066_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v132" type="mesh" mesh="rc2017_v132" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v133" type="mesh" mesh="rc2017_v133" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_068" pos="4.275 6.675 0.137357183">
+      <freejoint name="disc_068_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0067_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v134" type="mesh" mesh="rc2017_v134" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v135" type="mesh" mesh="rc2017_v135" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_069" pos="4.275 6.705 0.137357183">
+      <freejoint name="disc_069_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0068_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v136" type="mesh" mesh="rc2017_v136" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v137" type="mesh" mesh="rc2017_v137" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_070" pos="4.275 6.735 0.137357183">
+      <freejoint name="disc_070_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0069_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v138" type="mesh" mesh="rc2017_v138" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v139" type="mesh" mesh="rc2017_v139" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_071" pos="4.275 6.765 0.137357183">
+      <freejoint name="disc_071_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0070_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v140" type="mesh" mesh="rc2017_v140" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v141" type="mesh" mesh="rc2017_v141" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_072" pos="4.275 6.795001 0.137357183">
+      <freejoint name="disc_072_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0071_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v142" type="mesh" mesh="rc2017_v142" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v143" type="mesh" mesh="rc2017_v143" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_073" pos="4.275 6.825 0.137357183">
+      <freejoint name="disc_073_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0072_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v144" type="mesh" mesh="rc2017_v144" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v145" type="mesh" mesh="rc2017_v145" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_074" pos="4.275 6.855 0.137357183">
+      <freejoint name="disc_074_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0073_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v146" type="mesh" mesh="rc2017_v146" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v147" type="mesh" mesh="rc2017_v147" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_075" pos="4.275 6.885 0.137357183">
+      <freejoint name="disc_075_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0074_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v148" type="mesh" mesh="rc2017_v148" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v149" type="mesh" mesh="rc2017_v149" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_076" pos="4.775 6.165 0.137357183">
+      <freejoint name="disc_076_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0075_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v150" type="mesh" mesh="rc2017_v150" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v151" type="mesh" mesh="rc2017_v151" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_077" pos="4.775 6.195 0.137357183">
+      <freejoint name="disc_077_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0076_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v152" type="mesh" mesh="rc2017_v152" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v153" type="mesh" mesh="rc2017_v153" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_078" pos="4.775 6.225 0.137357183">
+      <freejoint name="disc_078_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0077_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v154" type="mesh" mesh="rc2017_v154" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v155" type="mesh" mesh="rc2017_v155" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_079" pos="4.775 6.255 0.137357183">
+      <freejoint name="disc_079_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0078_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v156" type="mesh" mesh="rc2017_v156" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v157" type="mesh" mesh="rc2017_v157" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_080" pos="4.775 6.285 0.137357183">
+      <freejoint name="disc_080_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0079_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v158" type="mesh" mesh="rc2017_v158" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v159" type="mesh" mesh="rc2017_v159" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_081" pos="4.775 6.315001 0.137357183">
+      <freejoint name="disc_081_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0080_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v160" type="mesh" mesh="rc2017_v160" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v161" type="mesh" mesh="rc2017_v161" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_082" pos="4.775 6.345 0.137357183">
+      <freejoint name="disc_082_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0081_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v162" type="mesh" mesh="rc2017_v162" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v163" type="mesh" mesh="rc2017_v163" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_083" pos="4.775 6.375 0.137357183">
+      <freejoint name="disc_083_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0082_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v164" type="mesh" mesh="rc2017_v164" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v165" type="mesh" mesh="rc2017_v165" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_084" pos="4.775 6.405 0.137357183">
+      <freejoint name="disc_084_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0083_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v166" type="mesh" mesh="rc2017_v166" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v167" type="mesh" mesh="rc2017_v167" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_085" pos="4.775 6.435 0.137357183">
+      <freejoint name="disc_085_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0084_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v168" type="mesh" mesh="rc2017_v168" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v169" type="mesh" mesh="rc2017_v169" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_086" pos="4.775 6.465 0.137357183">
+      <freejoint name="disc_086_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0085_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v170" type="mesh" mesh="rc2017_v170" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v171" type="mesh" mesh="rc2017_v171" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_087" pos="4.775 6.495 0.137357183">
+      <freejoint name="disc_087_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0086_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v172" type="mesh" mesh="rc2017_v172" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v173" type="mesh" mesh="rc2017_v173" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_088" pos="4.775 6.525 0.137357183">
+      <freejoint name="disc_088_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0087_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v174" type="mesh" mesh="rc2017_v174" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v175" type="mesh" mesh="rc2017_v175" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_089" pos="4.775 6.555 0.137357183">
+      <freejoint name="disc_089_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0088_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v176" type="mesh" mesh="rc2017_v176" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v177" type="mesh" mesh="rc2017_v177" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_090" pos="4.775 6.585001 0.137357183">
+      <freejoint name="disc_090_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0089_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v178" type="mesh" mesh="rc2017_v178" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v179" type="mesh" mesh="rc2017_v179" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_091" pos="4.775 6.615 0.137357183">
+      <freejoint name="disc_091_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0090_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v180" type="mesh" mesh="rc2017_v180" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v181" type="mesh" mesh="rc2017_v181" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_092" pos="4.775 6.645 0.137357183">
+      <freejoint name="disc_092_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0091_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v182" type="mesh" mesh="rc2017_v182" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v183" type="mesh" mesh="rc2017_v183" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_093" pos="4.775 6.675 0.137357183">
+      <freejoint name="disc_093_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0092_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v184" type="mesh" mesh="rc2017_v184" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v185" type="mesh" mesh="rc2017_v185" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_094" pos="4.775 6.705 0.137357183">
+      <freejoint name="disc_094_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0093_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v186" type="mesh" mesh="rc2017_v186" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v187" type="mesh" mesh="rc2017_v187" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_095" pos="4.775 6.735 0.137357183">
+      <freejoint name="disc_095_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0094_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v188" type="mesh" mesh="rc2017_v188" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v189" type="mesh" mesh="rc2017_v189" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_096" pos="4.775 6.765 0.137357183">
+      <freejoint name="disc_096_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0095_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v190" type="mesh" mesh="rc2017_v190" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v191" type="mesh" mesh="rc2017_v191" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_097" pos="4.775 6.795001 0.137357183">
+      <freejoint name="disc_097_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0096_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v192" type="mesh" mesh="rc2017_v192" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v193" type="mesh" mesh="rc2017_v193" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_098" pos="4.775 6.825 0.137357183">
+      <freejoint name="disc_098_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0097_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v194" type="mesh" mesh="rc2017_v194" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v195" type="mesh" mesh="rc2017_v195" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_099" pos="4.775 6.855 0.137357183">
+      <freejoint name="disc_099_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0098_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v196" type="mesh" mesh="rc2017_v196" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v197" type="mesh" mesh="rc2017_v197" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="disc_100" pos="4.775 6.885 0.137357183">
+      <freejoint name="disc_100_joint" />
+      <inertial mass="0.038" pos="0 0 0" diaginertia="0.0001451095 0.000287019 0.0001451095" />
+      <geom name="rc2017_c0099_foam" type="cylinder" class="rc_foam" size="0.12 0.01485" zaxis="0 1 0" solref="0.006 1" condim="6" friction="0.68 0.003 0.0015" fluidshape="ellipsoid" fluidcoef="0.44 0.12 0.8 1.1 0.7" priority="2" />
+      <geom name="rc2017_v198" type="mesh" mesh="rc2017_v198" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2017_v199" type="mesh" mesh="rc2017_v199" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.2 0.28627 1" />
+    </body>
+    <body name="beach_01" pos="-3 0 1.118216">
+      <freejoint name="beach_01_joint" />
+      <inertial mass="0.045" pos="0 0 0" fullinertia="0.000588 0.000588 0.000588 0 0 0" />
+      <geom name="rc2017_c0100_vinyl" type="sphere" class="rc_vinyl" size="0.14" condim="6" friction="0.65 0.002 0.0018" solref="-36000 -9" solimp="0.4 0.78 0.014 0.45 2" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <geom name="rc2017_v200" type="mesh" mesh="rc2017_v200" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="beach_02" pos="3 0 1.118216">
+      <freejoint name="beach_02_joint" />
+      <inertial mass="0.045" pos="0 0 0" fullinertia="0.000588 0.000588 0.000588 0 0 0" />
+      <geom name="rc2017_c0101_vinyl" type="sphere" class="rc_vinyl" size="0.14" condim="6" friction="0.65 0.002 0.0018" solref="-36000 -9" solimp="0.4 0.78 0.014 0.45 2" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <geom name="rc2017_v201" type="mesh" mesh="rc2017_v201" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="beach_03" pos="0 -4 0.618216">
+      <freejoint name="beach_03_joint" />
+      <inertial mass="0.045" pos="0 0 0" fullinertia="0.000588 0.000588 0.000588 0 0 0" />
+      <geom name="rc2017_c0102_vinyl" type="sphere" class="rc_vinyl" size="0.14" condim="6" friction="0.65 0.002 0.0018" solref="-36000 -9" solimp="0.4 0.78 0.014 0.45 2" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <geom name="rc2017_v202" type="mesh" mesh="rc2017_v202" group="2" mass="0" contype="0" conaffinity="0" rgba="0.51373 0.14902 0.59608 1" />
+    </body>
+    <body name="beach_04" pos="0 -2 1.118216">
+      <freejoint name="beach_04_joint" />
+      <inertial mass="0.045" pos="0 0 0" fullinertia="0.000588 0.000588 0.000588 0 0 0" />
+      <geom name="rc2017_c0103_vinyl" type="sphere" class="rc_vinyl" size="0.14" condim="6" friction="0.65 0.002 0.0018" solref="-36000 -9" solimp="0.4 0.78 0.014 0.45 2" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <geom name="rc2017_v203" type="mesh" mesh="rc2017_v203" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+    </body>
+    <body name="beach_05" pos="0 0 1.618216">
+      <freejoint name="beach_05_joint" />
+      <inertial mass="0.045" pos="0 0 0" fullinertia="0.000588 0.000588 0.000588 0 0 0" />
+      <geom name="rc2017_c0104_vinyl" type="sphere" class="rc_vinyl" size="0.14" condim="6" friction="0.65 0.002 0.0018" solref="-36000 -9" solimp="0.4 0.78 0.014 0.45 2" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <geom name="rc2017_v204" type="mesh" mesh="rc2017_v204" group="2" mass="0" contype="0" conaffinity="0" rgba="0.03137 0.59216 0.27843 1" />
+    </body>
+    <body name="beach_06" pos="0 2 1.118216">
+      <freejoint name="beach_06_joint" />
+      <inertial mass="0.045" pos="0 0 0" fullinertia="0.000588 0.000588 0.000588 0 0 0" />
+      <geom name="rc2017_c0105_vinyl" type="sphere" class="rc_vinyl" size="0.14" condim="6" friction="0.65 0.002 0.0018" solref="-36000 -9" solimp="0.4 0.78 0.014 0.45 2" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <geom name="rc2017_v205" type="mesh" mesh="rc2017_v205" group="2" mass="0" contype="0" conaffinity="0" rgba="0.63922 0.71373 0.76863 1" />
+    </body>
+    <body name="beach_07" pos="0 4 0.618216">
+      <freejoint name="beach_07_joint" />
+      <inertial mass="0.045" pos="0 0 0" fullinertia="0.000588 0.000588 0.000588 0 0 0" />
+      <geom name="rc2017_c0106_vinyl" type="sphere" class="rc_vinyl" size="0.14" condim="6" friction="0.65 0.002 0.0018" solref="-36000 -9" solimp="0.4 0.78 0.014 0.45 2" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <geom name="rc2017_v206" type="mesh" mesh="rc2017_v206" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.38039 0.68235 1" />
+    </body>
+  </worldbody>
+  <statistic center="0 0 0.829107692" extent="17.3075011" />
+</mujoco>

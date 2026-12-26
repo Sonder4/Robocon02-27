@@ -1,0 +1,870 @@
+<mujoco model="ROBOCON 2013">
+  <compiler angle="radian" inertiafromgeom="auto" autolimits="true" />
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" impratio="5" iterations="60" tolerance="1e-9">
+    <flag multiccd="enable" />
+  </option>
+  <visual>
+    <global azimuth="110" elevation="-52" offwidth="1600" offheight="1200" />
+    <map znear="0.002" zfar="8" />
+    <headlight ambient="0.52 0.52 0.52" diffuse="0.45 0.45 0.45" specular="0.05 0.05 0.05" />
+    <rgba fog="0.13 0.16 0.2 1" />
+    <quality shadowsize="2048" />
+  </visual>
+  <default>
+    <default class="rc_vinyl">
+      <geom group="3" priority="1" condim="4" friction="0.82 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_painted_wood">
+      <geom group="3" priority="1" condim="4" friction="0.68 0.0025 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plywood">
+      <geom group="3" priority="1" condim="4" friction="0.74 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_concrete">
+      <geom group="3" priority="1" condim="4" friction="0.9 0.0035 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_steel">
+      <geom group="3" priority="1" condim="4" friction="0.46 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_aluminum">
+      <geom group="3" priority="1" condim="4" friction="0.5 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plastic">
+      <geom group="3" priority="1" condim="4" friction="0.52 0.002 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_acrylic">
+      <geom group="3" priority="1" condim="4" friction="0.48 0.0015 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_rubber">
+      <geom group="3" priority="1" condim="4" friction="1.05 0.005 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_carpet">
+      <geom group="3" priority="1" condim="4" friction="0.85 0.004 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_foam">
+      <geom group="3" priority="1" condim="4" friction="0.83 0.005 0" solref="0.014 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_cardboard">
+      <geom group="3" priority="1" condim="4" friction="0.57 0.003 0" solref="0.008 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="rc2013_h0048" vertex="-7.700001 -0.015 0.0125 -7.700001 0.015 0.0125 -7.7 -1.5075 -0.0125 -7.7 -1.5075 0.0125 -7.7 1.5075 -0.0125 -7.7 1.5075 0.0125 -1.5075 -7.7 -0.0125 -1.5075 -7.7 0.0125 -1.5075 7.7 -0.0125 -1.5075 7.7 0.0125 1.5075 -7.7 -0.0125 1.5075 -7.7 0.0125 1.5075 7.7 -0.0125 1.5075 7.7 0.0125 7.7 -1.5075 -0.0125 7.7 -1.5075 0.0125 7.7 1.5075 -0.0125 7.7 1.5075 0.0125 7.700001 -0.015 0.0125 7.700001 0.015 0.0125" inertia="convex" />
+    <mesh name="rc2013_h0049" vertex="-0.025 -1.51786 -0.05 -0.025 -1.51786 0.05 -0.025 1.51786 -0.05 -0.025 1.51786 0.05 0.025 -1.49714 -0.05 0.025 -1.49714 0.05 0.025 1.49714 -0.05 0.025 1.49714 0.05" inertia="convex" />
+    <mesh name="rc2013_h0050" vertex="-3.11393 3.09321 -0.05 -3.11393 3.09321 0.05 -3.06393 3.11393 -0.05 -3.06393 3.11393 0.05 3.09321 -3.11393 -0.05 3.09321 -3.11393 0.05 3.11393 -3.06393 -0.05 3.11393 -3.06393 0.05" inertia="convex" />
+    <mesh name="rc2013_h0051" vertex="-3.11393 -3.09321 -0.05 -3.11393 -3.09321 0.05 -3.06393 -3.11393 -0.05 -3.06393 -3.11393 0.05 3.09321 3.11393 -0.05 3.09321 3.11393 0.05 3.11393 3.06393 -0.05 3.11393 3.06393 0.05" inertia="convex" />
+    <mesh name="rc2013_h0052" vertex="-1.51786 -0.025 -0.05 -1.51786 -0.025 0.05 -1.49714 0.025 -0.05 -1.49714 0.025 0.05 1.49714 0.025 -0.05 1.49714 0.025 0.05 1.51786 -0.025 -0.05 1.51786 -0.025 0.05" inertia="convex" />
+    <mesh name="rc2013_h0053" vertex="-1.51786 0.025 -0.05 -1.51786 0.025 0.05 -1.49714 -0.025 -0.05 -1.49714 -0.025 0.05 1.49714 -0.025 -0.05 1.49714 -0.025 0.05 1.51786 0.025 -0.05 1.51786 0.025 0.05" inertia="convex" />
+    <mesh name="rc2013_h0054" vertex="-3.11393 -3.06393 -0.05 -3.11393 -3.06393 0.05 -3.09321 -3.11393 -0.05 -3.09321 -3.11393 0.05 3.06393 3.11393 -0.05 3.06393 3.11393 0.05 3.11393 3.09321 -0.05 3.11393 3.09321 0.05" inertia="convex" />
+    <mesh name="rc2013_h0055" vertex="-3.11393 3.06393 -0.05 -3.11393 3.06393 0.05 -3.09321 3.11393 -0.05 -3.09321 3.11393 0.05 3.06393 -3.11393 -0.05 3.06393 -3.11393 0.05 3.11393 -3.09321 -0.05 3.11393 -3.09321 0.05" inertia="convex" />
+    <mesh name="rc2013_h0056" vertex="-0.025 -1.49714 -0.05 -0.025 -1.49714 0.05 -0.025 1.49714 -0.05 -0.025 1.49714 0.05 0.025 -1.51786 -0.05 0.025 -1.51786 0.05 0.025 1.51786 -0.05 0.025 1.51786 0.05" inertia="convex" />
+    <mesh name="rc2013_h0526" vertex="-0.0375 -0.0015 -0.0375 -0.0375 -0.0015 0.0375 -0.0375 0.0015 -0.0375 -0.0375 0.0015 0.0375 0.0375 -0.0015 -0.0375 0.0375 0.0015 -0.0375" inertia="convex" />
+    <mesh name="rc2013_h0527" vertex="-0.0375 -0.0015 -0.0375 -0.0375 -0.0015 0.0375 -0.0375 0.0015 -0.0375 -0.0375 0.0015 0.0375 0.0375 -0.0015 0.0375 0.0375 0.0015 0.0375" inertia="convex" />
+    <mesh name="rc2013_h0528" vertex="-0.0015 -0.0375 -0.0375 -0.0015 -0.0375 0.0375 -0.0015 0.0375 -0.0375 0.0015 -0.0375 -0.0375 0.0015 -0.0375 0.0375 0.0015 0.0375 -0.0375" inertia="convex" />
+    <mesh name="rc2013_h0529" vertex="-0.0015 -0.0375 -0.0375 -0.0015 -0.0375 0.0375 -0.0015 0.0375 0.0375 0.0015 -0.0375 -0.0375 0.0015 -0.0375 0.0375 0.0015 0.0375 0.0375" inertia="convex" />
+    <mesh name="rc2013_h0530" vertex="-0.0375 -0.0015 -0.0375 -0.0375 0.0015 -0.0375 0.0375 -0.0015 -0.0375 0.0375 -0.0015 0.0375 0.0375 0.0015 -0.0375 0.0375 0.0015 0.0375" inertia="convex" />
+    <mesh name="rc2013_h0531" vertex="-0.0375 -0.0015 0.0375 -0.0375 0.0015 0.0375 0.0375 -0.0015 -0.0375 0.0375 -0.0015 0.0375 0.0375 0.0015 -0.0375 0.0375 0.0015 0.0375" inertia="convex" />
+    <mesh name="rc2013_h0532" vertex="-0.0015 -0.0375 -0.0375 -0.0015 0.0375 -0.0375 -0.0015 0.0375 0.0375 0.0015 -0.0375 -0.0375 0.0015 0.0375 -0.0375 0.0015 0.0375 0.0375" inertia="convex" />
+    <mesh name="rc2013_h0533" vertex="-0.0015 -0.0375 0.0375 -0.0015 0.0375 -0.0375 -0.0015 0.0375 0.0375 0.0015 -0.0375 0.0375 0.0015 0.0375 -0.0375 0.0015 0.0375 0.0375" inertia="convex" />
+    <mesh name="rc2013_v000" file="meshes/rc2013_v000.obj" inertia="shell" />
+    <mesh name="rc2013_v001" file="meshes/rc2013_v001.obj" inertia="shell" />
+    <mesh name="rc2013_v002" file="meshes/rc2013_v002.obj" inertia="shell" />
+    <mesh name="rc2013_v003" file="meshes/rc2013_v003.obj" inertia="shell" />
+    <mesh name="rc2013_v004" file="meshes/rc2013_v004.obj" inertia="shell" />
+    <mesh name="rc2013_v005" file="meshes/rc2013_v005.obj" inertia="shell" />
+    <mesh name="rc2013_v006" file="meshes/rc2013_v006.obj" inertia="shell" />
+    <mesh name="rc2013_v007" file="meshes/rc2013_v007.obj" inertia="shell" />
+    <mesh name="rc2013_v008" file="meshes/rc2013_v008.obj" inertia="shell" />
+    <mesh name="rc2013_v009" file="meshes/rc2013_v009.obj" inertia="shell" />
+    <mesh name="rc2013_v010" file="meshes/rc2013_v010.obj" inertia="shell" />
+    <mesh name="rc2013_v011" file="meshes/rc2013_v011.obj" inertia="shell" />
+    <mesh name="rc2013_v012" file="meshes/rc2013_v012.obj" inertia="shell" />
+    <mesh name="rc2013_v013" file="meshes/rc2013_v013.obj" inertia="shell" />
+    <mesh name="rc2013_v014" file="meshes/rc2013_v014.obj" inertia="shell" />
+    <mesh name="rc2013_v015" file="meshes/rc2013_v015.obj" inertia="shell" />
+    <mesh name="rc2013_v016" file="meshes/rc2013_v016.obj" inertia="shell" />
+    <mesh name="rc2013_v017" file="meshes/rc2013_v017.obj" inertia="shell" />
+    <mesh name="rc2013_v018" file="meshes/rc2013_v018.obj" inertia="shell" />
+    <mesh name="rc2013_v019" file="meshes/rc2013_v019.obj" inertia="shell" />
+    <mesh name="rc2013_v020" file="meshes/rc2013_v020.obj" inertia="shell" />
+    <mesh name="rc2013_v021" file="meshes/rc2013_v021.obj" inertia="shell" />
+    <mesh name="rc2013_v022" file="meshes/rc2013_v022.obj" inertia="shell" />
+    <mesh name="rc2013_v023" file="meshes/rc2013_v023.obj" inertia="shell" />
+    <mesh name="rc2013_v024" file="meshes/rc2013_v024.obj" inertia="shell" />
+    <mesh name="rc2013_v025" file="meshes/rc2013_v025.obj" inertia="shell" />
+    <mesh name="rc2013_v026" file="meshes/rc2013_v026.obj" inertia="shell" />
+    <mesh name="rc2013_v027" file="meshes/rc2013_v027.obj" inertia="shell" />
+    <mesh name="rc2013_v028" file="meshes/rc2013_v028.obj" inertia="shell" />
+    <mesh name="rc2013_v029" file="meshes/rc2013_v029.obj" inertia="shell" />
+    <mesh name="rc2013_v030" file="meshes/rc2013_v030.obj" inertia="shell" />
+    <mesh name="rc2013_v031" file="meshes/rc2013_v031.obj" inertia="shell" />
+    <mesh name="rc2013_v032" file="meshes/rc2013_v032.obj" inertia="shell" />
+    <mesh name="rc2013_v033" file="meshes/rc2013_v033.obj" inertia="shell" />
+    <mesh name="rc2013_v034" file="meshes/rc2013_v034.obj" inertia="shell" />
+    <mesh name="rc2013_v035" file="meshes/rc2013_v035.obj" inertia="shell" />
+    <mesh name="rc2013_v036" file="meshes/rc2013_v036.obj" inertia="shell" />
+    <mesh name="rc2013_v037" file="meshes/rc2013_v037.obj" inertia="shell" />
+    <mesh name="rc2013_v038" file="meshes/rc2013_v038.obj" inertia="shell" />
+    <mesh name="rc2013_v039" file="meshes/rc2013_v039.obj" inertia="shell" />
+    <mesh name="rc2013_v040" file="meshes/rc2013_v040.obj" inertia="shell" />
+    <mesh name="rc2013_v041" file="meshes/rc2013_v041.obj" inertia="shell" />
+    <mesh name="rc2013_v042" file="meshes/rc2013_v042.obj" inertia="shell" />
+    <mesh name="rc2013_v043" file="meshes/rc2013_v043.obj" inertia="shell" />
+    <mesh name="rc2013_v044" file="meshes/rc2013_v044.obj" inertia="shell" />
+    <mesh name="rc2013_v045" file="meshes/rc2013_v045.obj" inertia="shell" />
+    <mesh name="rc2013_v046" file="meshes/rc2013_v046.obj" inertia="shell" />
+    <mesh name="rc2013_v047" file="meshes/rc2013_v047.obj" inertia="shell" />
+    <mesh name="rc2013_v048" file="meshes/rc2013_v048.obj" inertia="shell" />
+    <mesh name="rc2013_v049" file="meshes/rc2013_v049.obj" inertia="shell" />
+    <mesh name="rc2013_v050" file="meshes/rc2013_v050.obj" inertia="shell" />
+    <mesh name="rc2013_v051" file="meshes/rc2013_v051.obj" inertia="shell" />
+    <mesh name="rc2013_v052" file="meshes/rc2013_v052.obj" inertia="shell" />
+    <mesh name="rc2013_v053" file="meshes/rc2013_v053.obj" inertia="shell" />
+    <mesh name="rc2013_v054" file="meshes/rc2013_v054.obj" inertia="shell" />
+    <mesh name="rc2013_v055" file="meshes/rc2013_v055.obj" inertia="shell" />
+    <mesh name="rc2013_v056" file="meshes/rc2013_v056.obj" inertia="shell" />
+  </asset>
+  <worldbody>
+    <camera name="rc_plan" pos="0 0 23.9861247" fovy="42" />
+    <camera name="rc_view" pos="6.75164992 -14.5693498 18.1496498" xyaxes="0.82 0.38 0 -0.3724 0.8036 0.8168" fovy="47" />
+    <light pos="0 0 18.5049998" dir="0.3 0.4 -1" diffuse="0.3 0.3 0.3" specular="0.04 0.04 0.04" castshadow="false" />
+    <body name="rc2013_field">
+      <geom name="rc2013_c0048_painted_wood" type="mesh" class="rc_painted_wood" pos="0 0 -0.0125" mesh="rc2013_h0048" />
+      <geom name="rc2013_c0049_steel" type="mesh" class="rc_steel" pos="-7.7 0 0.05" mesh="rc2013_h0049" />
+      <geom name="rc2013_c0050_steel" type="mesh" class="rc_steel" pos="-4.61107 -4.61107 0.05" mesh="rc2013_h0050" />
+      <geom name="rc2013_c0051_steel" type="mesh" class="rc_steel" pos="-4.61107 4.61107 0.05" mesh="rc2013_h0051" />
+      <geom name="rc2013_c0052_steel" type="mesh" class="rc_steel" pos="0 -7.7 0.05" mesh="rc2013_h0052" />
+      <geom name="rc2013_c0053_steel" type="mesh" class="rc_steel" pos="0 7.7 0.05" mesh="rc2013_h0053" />
+      <geom name="rc2013_c0054_steel" type="mesh" class="rc_steel" pos="4.61107 -4.61107 0.05" mesh="rc2013_h0054" />
+      <geom name="rc2013_c0055_steel" type="mesh" class="rc_steel" pos="4.61107 4.61107 0.05" mesh="rc2013_h0055" />
+      <geom name="rc2013_c0056_steel" type="mesh" class="rc_steel" pos="7.7 0 0.05" mesh="rc2013_h0056" />
+      <geom name="rc2013_c0057_steel" type="box" class="rc_steel" pos="0 -0.45 0.03" size="0.015 7.25 0.03" />
+      <geom name="rc2013_c0058_steel" type="box" class="rc_steel" pos="0 7.400001 0.03" size="0.015 0.3 0.03" />
+      <geom name="rc2013_c0059_steel" type="box" class="rc_steel" pos="-0.312500138 2.435 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0060_steel" type="box" class="rc_steel" pos="-0.316102895 2.47157941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0061_steel" type="box" class="rc_steel" pos="-0.326772715 2.50675309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0062_steel" type="box" class="rc_steel" pos="-0.344099562 2.53916934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0063_steel" type="box" class="rc_steel" pos="-0.367417576 2.56758242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0064_steel" type="box" class="rc_steel" pos="-0.395830658 2.59090044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0065_steel" type="box" class="rc_steel" pos="-0.428246909 2.60822729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0066_steel" type="box" class="rc_steel" pos="-0.463420592 2.6188971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0067_steel" type="box" class="rc_steel" pos="-0.5 2.62249986 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0068_steel" type="box" class="rc_steel" pos="-0.536579408 2.6188971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0069_steel" type="box" class="rc_steel" pos="-0.571753091 2.60822729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0070_steel" type="box" class="rc_steel" pos="-0.604169342 2.59090044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0071_steel" type="box" class="rc_steel" pos="-0.632582424 2.56758242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0072_steel" type="box" class="rc_steel" pos="-0.655900438 2.53916934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0073_steel" type="box" class="rc_steel" pos="-0.673227285 2.50675309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0074_steel" type="box" class="rc_steel" pos="-0.683897105 2.47157941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0075_steel" type="box" class="rc_steel" pos="-0.687499862 2.435 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0076_steel" type="box" class="rc_steel" pos="-0.683897105 2.39842059 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0077_steel" type="box" class="rc_steel" pos="-0.673227285 2.36324691 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0078_steel" type="box" class="rc_steel" pos="-0.655900438 2.33083066 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0079_steel" type="box" class="rc_steel" pos="-0.632582424 2.30241758 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0080_steel" type="box" class="rc_steel" pos="-0.604169342 2.27909956 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0081_steel" type="box" class="rc_steel" pos="-0.571753091 2.26177271 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0082_steel" type="box" class="rc_steel" pos="-0.536579408 2.2511029 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0083_steel" type="box" class="rc_steel" pos="-0.5 2.24750014 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0084_steel" type="box" class="rc_steel" pos="-0.463420592 2.2511029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0085_steel" type="box" class="rc_steel" pos="-0.428246909 2.26177271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0086_steel" type="box" class="rc_steel" pos="-0.395830658 2.27909956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0087_steel" type="box" class="rc_steel" pos="-0.367417576 2.30241758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0088_steel" type="box" class="rc_steel" pos="-0.344099562 2.33083066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0089_steel" type="box" class="rc_steel" pos="-0.326772715 2.36324691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0090_steel" type="box" class="rc_steel" pos="-0.316102895 2.39842059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0091_steel" type="box" class="rc_steel" pos="-0.462500138 0.815 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0092_steel" type="box" class="rc_steel" pos="-0.466102895 0.851579408 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0093_steel" type="box" class="rc_steel" pos="-0.476772715 0.886753091 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0094_steel" type="box" class="rc_steel" pos="-0.494099562 0.919169342 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0095_steel" type="box" class="rc_steel" pos="-0.517417576 0.947582424 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0096_steel" type="box" class="rc_steel" pos="-0.545830658 0.970900438 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0097_steel" type="box" class="rc_steel" pos="-0.578246909 0.988227285 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0098_steel" type="box" class="rc_steel" pos="-0.613420592 0.998897105 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0099_steel" type="box" class="rc_steel" pos="-0.65 1.00249986 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0100_steel" type="box" class="rc_steel" pos="-0.686579408 0.998897105 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0101_steel" type="box" class="rc_steel" pos="-0.721753091 0.988227285 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0102_steel" type="box" class="rc_steel" pos="-0.754169342 0.970900438 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0103_steel" type="box" class="rc_steel" pos="-0.782582424 0.947582424 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0104_steel" type="box" class="rc_steel" pos="-0.805900438 0.919169342 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0105_steel" type="box" class="rc_steel" pos="-0.823227285 0.886753091 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0106_steel" type="box" class="rc_steel" pos="-0.833897105 0.851579408 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0107_steel" type="box" class="rc_steel" pos="-0.837499862 0.815 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0108_steel" type="box" class="rc_steel" pos="-0.833897105 0.778420592 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0109_steel" type="box" class="rc_steel" pos="-0.823227285 0.743246909 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0110_steel" type="box" class="rc_steel" pos="-0.805900438 0.710830658 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0111_steel" type="box" class="rc_steel" pos="-0.782582424 0.682417576 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0112_steel" type="box" class="rc_steel" pos="-0.754169342 0.659099562 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0113_steel" type="box" class="rc_steel" pos="-0.721753091 0.641772715 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0114_steel" type="box" class="rc_steel" pos="-0.686579408 0.631102895 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0115_steel" type="box" class="rc_steel" pos="-0.65 0.627500138 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0116_steel" type="box" class="rc_steel" pos="-0.613420592 0.631102895 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0117_steel" type="box" class="rc_steel" pos="-0.578246909 0.641772715 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0118_steel" type="box" class="rc_steel" pos="-0.545830658 0.659099562 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0119_steel" type="box" class="rc_steel" pos="-0.517417576 0.682417576 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0120_steel" type="box" class="rc_steel" pos="-0.494099562 0.710830658 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0121_steel" type="box" class="rc_steel" pos="-0.476772715 0.743246909 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0122_steel" type="box" class="rc_steel" pos="-0.466102895 0.778420592 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0123_steel" type="box" class="rc_steel" pos="-1.76250014 0.88 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0124_steel" type="box" class="rc_steel" pos="-1.7661029 0.916579408 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0125_steel" type="box" class="rc_steel" pos="-1.77677271 0.951753091 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0126_steel" type="box" class="rc_steel" pos="-1.79409956 0.984169342 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0127_steel" type="box" class="rc_steel" pos="-1.81741758 1.01258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0128_steel" type="box" class="rc_steel" pos="-1.84583066 1.03590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0129_steel" type="box" class="rc_steel" pos="-1.87824691 1.05322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0130_steel" type="box" class="rc_steel" pos="-1.91342059 1.0638971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0131_steel" type="box" class="rc_steel" pos="-1.95 1.06749986 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0132_steel" type="box" class="rc_steel" pos="-1.98657941 1.0638971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0133_steel" type="box" class="rc_steel" pos="-2.02175309 1.05322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0134_steel" type="box" class="rc_steel" pos="-2.05416934 1.03590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0135_steel" type="box" class="rc_steel" pos="-2.08258242 1.01258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0136_steel" type="box" class="rc_steel" pos="-2.10590044 0.984169342 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0137_steel" type="box" class="rc_steel" pos="-2.12322729 0.951753091 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0138_steel" type="box" class="rc_steel" pos="-2.1338971 0.916579408 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0139_steel" type="box" class="rc_steel" pos="-2.13749986 0.88 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0140_steel" type="box" class="rc_steel" pos="-2.1338971 0.843420592 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0141_steel" type="box" class="rc_steel" pos="-2.12322729 0.808246909 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0142_steel" type="box" class="rc_steel" pos="-2.10590044 0.775830658 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0143_steel" type="box" class="rc_steel" pos="-2.08258242 0.747417576 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0144_steel" type="box" class="rc_steel" pos="-2.05416934 0.724099562 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0145_steel" type="box" class="rc_steel" pos="-2.02175309 0.706772715 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0146_steel" type="box" class="rc_steel" pos="-1.98657941 0.696102895 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0147_steel" type="box" class="rc_steel" pos="-1.95 0.692500138 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0148_steel" type="box" class="rc_steel" pos="-1.91342059 0.696102895 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0149_steel" type="box" class="rc_steel" pos="-1.87824691 0.706772715 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0150_steel" type="box" class="rc_steel" pos="-1.84583066 0.724099562 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0151_steel" type="box" class="rc_steel" pos="-1.81741758 0.747417576 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0152_steel" type="box" class="rc_steel" pos="-1.79409956 0.775830658 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0153_steel" type="box" class="rc_steel" pos="-1.77677271 0.808246909 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0154_steel" type="box" class="rc_steel" pos="-1.7661029 0.843420592 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0155_steel" type="box" class="rc_steel" pos="-2.89250014 1.3 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0156_steel" type="box" class="rc_steel" pos="-2.8961029 1.33657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0157_steel" type="box" class="rc_steel" pos="-2.90677271 1.37175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0158_steel" type="box" class="rc_steel" pos="-2.92409956 1.40416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0159_steel" type="box" class="rc_steel" pos="-2.94741758 1.43258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0160_steel" type="box" class="rc_steel" pos="-2.97583066 1.45590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0161_steel" type="box" class="rc_steel" pos="-3.00824691 1.47322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0162_steel" type="box" class="rc_steel" pos="-3.04342059 1.4838971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0163_steel" type="box" class="rc_steel" pos="-3.08 1.48749986 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0164_steel" type="box" class="rc_steel" pos="-3.11657941 1.4838971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0165_steel" type="box" class="rc_steel" pos="-3.15175309 1.47322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0166_steel" type="box" class="rc_steel" pos="-3.18416934 1.45590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0167_steel" type="box" class="rc_steel" pos="-3.21258242 1.43258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0168_steel" type="box" class="rc_steel" pos="-3.23590044 1.40416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0169_steel" type="box" class="rc_steel" pos="-3.25322729 1.37175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0170_steel" type="box" class="rc_steel" pos="-3.2638971 1.33657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0171_steel" type="box" class="rc_steel" pos="-3.26749986 1.3 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0172_steel" type="box" class="rc_steel" pos="-3.2638971 1.26342059 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0173_steel" type="box" class="rc_steel" pos="-3.25322729 1.22824691 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0174_steel" type="box" class="rc_steel" pos="-3.23590044 1.19583066 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0175_steel" type="box" class="rc_steel" pos="-3.21258242 1.16741758 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0176_steel" type="box" class="rc_steel" pos="-3.18416934 1.14409956 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0177_steel" type="box" class="rc_steel" pos="-3.15175309 1.12677271 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0178_steel" type="box" class="rc_steel" pos="-3.11657941 1.1161029 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0179_steel" type="box" class="rc_steel" pos="-3.08 1.11250014 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0180_steel" type="box" class="rc_steel" pos="-3.04342059 1.1161029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0181_steel" type="box" class="rc_steel" pos="-3.00824691 1.12677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0182_steel" type="box" class="rc_steel" pos="-2.97583066 1.14409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0183_steel" type="box" class="rc_steel" pos="-2.94741758 1.16741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0184_steel" type="box" class="rc_steel" pos="-2.92409956 1.19583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0185_steel" type="box" class="rc_steel" pos="-2.90677271 1.22824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0186_steel" type="box" class="rc_steel" pos="-2.8961029 1.26342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0187_steel" type="box" class="rc_steel" pos="-3.16250014 -1 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0188_steel" type="box" class="rc_steel" pos="-3.1661029 -0.963420592 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0189_steel" type="box" class="rc_steel" pos="-3.17677271 -0.928246909 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0190_steel" type="box" class="rc_steel" pos="-3.19409956 -0.895830658 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0191_steel" type="box" class="rc_steel" pos="-3.21741758 -0.867417576 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0192_steel" type="box" class="rc_steel" pos="-3.24583066 -0.844099562 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0193_steel" type="box" class="rc_steel" pos="-3.27824691 -0.826772715 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0194_steel" type="box" class="rc_steel" pos="-3.31342059 -0.816102895 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0195_steel" type="box" class="rc_steel" pos="-3.35 -0.812500138 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0196_steel" type="box" class="rc_steel" pos="-3.38657941 -0.816102895 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0197_steel" type="box" class="rc_steel" pos="-3.42175309 -0.826772715 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0198_steel" type="box" class="rc_steel" pos="-3.45416934 -0.844099562 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0199_steel" type="box" class="rc_steel" pos="-3.48258242 -0.867417576 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0200_steel" type="box" class="rc_steel" pos="-3.50590044 -0.895830658 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0201_steel" type="box" class="rc_steel" pos="-3.52322729 -0.928246909 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0202_steel" type="box" class="rc_steel" pos="-3.5338971 -0.963420592 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0203_steel" type="box" class="rc_steel" pos="-3.53749986 -1 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0204_steel" type="box" class="rc_steel" pos="-3.5338971 -1.03657941 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0205_steel" type="box" class="rc_steel" pos="-3.52322729 -1.07175309 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0206_steel" type="box" class="rc_steel" pos="-3.50590044 -1.10416934 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0207_steel" type="box" class="rc_steel" pos="-3.48258242 -1.13258242 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0208_steel" type="box" class="rc_steel" pos="-3.45416934 -1.15590044 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0209_steel" type="box" class="rc_steel" pos="-3.42175309 -1.17322729 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0210_steel" type="box" class="rc_steel" pos="-3.38657941 -1.1838971 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0211_steel" type="box" class="rc_steel" pos="-3.35 -1.18749986 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0212_steel" type="box" class="rc_steel" pos="-3.31342059 -1.1838971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0213_steel" type="box" class="rc_steel" pos="-3.27824691 -1.17322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0214_steel" type="box" class="rc_steel" pos="-3.24583066 -1.15590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0215_steel" type="box" class="rc_steel" pos="-3.21741758 -1.13258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0216_steel" type="box" class="rc_steel" pos="-3.19409956 -1.10416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0217_steel" type="box" class="rc_steel" pos="-3.17677271 -1.07175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0218_steel" type="box" class="rc_steel" pos="-3.1661029 -1.03657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0219_steel" type="box" class="rc_steel" pos="-1.31250014 -2.5 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0220_steel" type="box" class="rc_steel" pos="-1.3161029 -2.46342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0221_steel" type="box" class="rc_steel" pos="-1.32677271 -2.42824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0222_steel" type="box" class="rc_steel" pos="-1.34409956 -2.39583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0223_steel" type="box" class="rc_steel" pos="-1.36741758 -2.36741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0224_steel" type="box" class="rc_steel" pos="-1.39583066 -2.34409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0225_steel" type="box" class="rc_steel" pos="-1.42824691 -2.32677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0226_steel" type="box" class="rc_steel" pos="-1.46342059 -2.3161029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0227_steel" type="box" class="rc_steel" pos="-1.5 -2.31250014 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0228_steel" type="box" class="rc_steel" pos="-1.53657941 -2.3161029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0229_steel" type="box" class="rc_steel" pos="-1.57175309 -2.32677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0230_steel" type="box" class="rc_steel" pos="-1.60416934 -2.34409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0231_steel" type="box" class="rc_steel" pos="-1.63258242 -2.36741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0232_steel" type="box" class="rc_steel" pos="-1.65590044 -2.39583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0233_steel" type="box" class="rc_steel" pos="-1.67322729 -2.42824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0234_steel" type="box" class="rc_steel" pos="-1.6838971 -2.46342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0235_steel" type="box" class="rc_steel" pos="-1.68749986 -2.5 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0236_steel" type="box" class="rc_steel" pos="-1.6838971 -2.53657941 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0237_steel" type="box" class="rc_steel" pos="-1.67322729 -2.57175309 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0238_steel" type="box" class="rc_steel" pos="-1.65590044 -2.60416934 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0239_steel" type="box" class="rc_steel" pos="-1.63258242 -2.63258242 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0240_steel" type="box" class="rc_steel" pos="-1.60416934 -2.65590044 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0241_steel" type="box" class="rc_steel" pos="-1.57175309 -2.67322729 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0242_steel" type="box" class="rc_steel" pos="-1.53657941 -2.6838971 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0243_steel" type="box" class="rc_steel" pos="-1.5 -2.68749986 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0244_steel" type="box" class="rc_steel" pos="-1.46342059 -2.6838971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0245_steel" type="box" class="rc_steel" pos="-1.42824691 -2.67322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0246_steel" type="box" class="rc_steel" pos="-1.39583066 -2.65590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0247_steel" type="box" class="rc_steel" pos="-1.36741758 -2.63258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0248_steel" type="box" class="rc_steel" pos="-1.34409956 -2.60416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0249_steel" type="box" class="rc_steel" pos="-1.32677271 -2.57175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0250_steel" type="box" class="rc_steel" pos="-1.3161029 -2.53657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0251_steel" type="box" class="rc_steel" pos="-2.21250014 -2.85 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0252_steel" type="box" class="rc_steel" pos="-2.2161029 -2.81342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0253_steel" type="box" class="rc_steel" pos="-2.22677271 -2.77824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0254_steel" type="box" class="rc_steel" pos="-2.24409956 -2.74583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0255_steel" type="box" class="rc_steel" pos="-2.26741758 -2.71741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0256_steel" type="box" class="rc_steel" pos="-2.29583066 -2.69409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0257_steel" type="box" class="rc_steel" pos="-2.32824691 -2.67677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0258_steel" type="box" class="rc_steel" pos="-2.36342059 -2.6661029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0259_steel" type="box" class="rc_steel" pos="-2.4 -2.66250014 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0260_steel" type="box" class="rc_steel" pos="-2.43657941 -2.6661029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0261_steel" type="box" class="rc_steel" pos="-2.47175309 -2.67677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0262_steel" type="box" class="rc_steel" pos="-2.50416934 -2.69409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0263_steel" type="box" class="rc_steel" pos="-2.53258242 -2.71741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0264_steel" type="box" class="rc_steel" pos="-2.55590044 -2.74583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0265_steel" type="box" class="rc_steel" pos="-2.57322729 -2.77824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0266_steel" type="box" class="rc_steel" pos="-2.5838971 -2.81342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0267_steel" type="box" class="rc_steel" pos="-2.58749986 -2.85 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0268_steel" type="box" class="rc_steel" pos="-2.5838971 -2.88657941 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0269_steel" type="box" class="rc_steel" pos="-2.57322729 -2.92175309 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0270_steel" type="box" class="rc_steel" pos="-2.55590044 -2.95416934 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0271_steel" type="box" class="rc_steel" pos="-2.53258242 -2.98258242 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0272_steel" type="box" class="rc_steel" pos="-2.50416934 -3.00590044 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0273_steel" type="box" class="rc_steel" pos="-2.47175309 -3.02322729 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0274_steel" type="box" class="rc_steel" pos="-2.43657941 -3.0338971 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0275_steel" type="box" class="rc_steel" pos="-2.4 -3.03749986 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0276_steel" type="box" class="rc_steel" pos="-2.36342059 -3.0338971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0277_steel" type="box" class="rc_steel" pos="-2.32824691 -3.02322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0278_steel" type="box" class="rc_steel" pos="-2.29583066 -3.00590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0279_steel" type="box" class="rc_steel" pos="-2.26741758 -2.98258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0280_steel" type="box" class="rc_steel" pos="-2.24409956 -2.95416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0281_steel" type="box" class="rc_steel" pos="-2.22677271 -2.92175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0282_steel" type="box" class="rc_steel" pos="-2.2161029 -2.88657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0283_steel" type="box" class="rc_steel" pos="0.687499862 2.435 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0284_steel" type="box" class="rc_steel" pos="0.683897105 2.47157941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0285_steel" type="box" class="rc_steel" pos="0.673227285 2.50675309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0286_steel" type="box" class="rc_steel" pos="0.655900438 2.53916934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0287_steel" type="box" class="rc_steel" pos="0.632582424 2.56758242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0288_steel" type="box" class="rc_steel" pos="0.604169342 2.59090044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0289_steel" type="box" class="rc_steel" pos="0.571753091 2.60822729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0290_steel" type="box" class="rc_steel" pos="0.536579408 2.6188971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0291_steel" type="box" class="rc_steel" pos="0.5 2.62249986 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0292_steel" type="box" class="rc_steel" pos="0.463420592 2.6188971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0293_steel" type="box" class="rc_steel" pos="0.428246909 2.60822729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0294_steel" type="box" class="rc_steel" pos="0.395830658 2.59090044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0295_steel" type="box" class="rc_steel" pos="0.367417576 2.56758242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0296_steel" type="box" class="rc_steel" pos="0.344099562 2.53916934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0297_steel" type="box" class="rc_steel" pos="0.326772715 2.50675309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0298_steel" type="box" class="rc_steel" pos="0.316102895 2.47157941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0299_steel" type="box" class="rc_steel" pos="0.312500138 2.435 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0300_steel" type="box" class="rc_steel" pos="0.316102895 2.39842059 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0301_steel" type="box" class="rc_steel" pos="0.326772715 2.36324691 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0302_steel" type="box" class="rc_steel" pos="0.344099562 2.33083066 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0303_steel" type="box" class="rc_steel" pos="0.367417576 2.30241758 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0304_steel" type="box" class="rc_steel" pos="0.395830658 2.27909956 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0305_steel" type="box" class="rc_steel" pos="0.428246909 2.26177271 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0306_steel" type="box" class="rc_steel" pos="0.463420592 2.2511029 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0307_steel" type="box" class="rc_steel" pos="0.5 2.24750014 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0308_steel" type="box" class="rc_steel" pos="0.536579408 2.2511029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0309_steel" type="box" class="rc_steel" pos="0.571753091 2.26177271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0310_steel" type="box" class="rc_steel" pos="0.604169342 2.27909956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0311_steel" type="box" class="rc_steel" pos="0.632582424 2.30241758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0312_steel" type="box" class="rc_steel" pos="0.655900438 2.33083066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0313_steel" type="box" class="rc_steel" pos="0.673227285 2.36324691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0314_steel" type="box" class="rc_steel" pos="0.683897105 2.39842059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0315_steel" type="box" class="rc_steel" pos="0.837499862 0.815 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0316_steel" type="box" class="rc_steel" pos="0.833897105 0.851579408 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0317_steel" type="box" class="rc_steel" pos="0.823227285 0.886753091 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0318_steel" type="box" class="rc_steel" pos="0.805900438 0.919169342 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0319_steel" type="box" class="rc_steel" pos="0.782582424 0.947582424 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0320_steel" type="box" class="rc_steel" pos="0.754169342 0.970900438 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0321_steel" type="box" class="rc_steel" pos="0.721753091 0.988227285 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0322_steel" type="box" class="rc_steel" pos="0.686579408 0.998897105 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0323_steel" type="box" class="rc_steel" pos="0.65 1.00249986 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0324_steel" type="box" class="rc_steel" pos="0.613420592 0.998897105 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0325_steel" type="box" class="rc_steel" pos="0.578246909 0.988227285 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0326_steel" type="box" class="rc_steel" pos="0.545830658 0.970900438 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0327_steel" type="box" class="rc_steel" pos="0.517417576 0.947582424 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0328_steel" type="box" class="rc_steel" pos="0.494099562 0.919169342 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0329_steel" type="box" class="rc_steel" pos="0.476772715 0.886753091 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0330_steel" type="box" class="rc_steel" pos="0.466102895 0.851579408 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0331_steel" type="box" class="rc_steel" pos="0.462500138 0.815 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0332_steel" type="box" class="rc_steel" pos="0.466102895 0.778420592 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0333_steel" type="box" class="rc_steel" pos="0.476772715 0.743246909 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0334_steel" type="box" class="rc_steel" pos="0.494099562 0.710830658 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0335_steel" type="box" class="rc_steel" pos="0.517417576 0.682417576 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0336_steel" type="box" class="rc_steel" pos="0.545830658 0.659099562 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0337_steel" type="box" class="rc_steel" pos="0.578246909 0.641772715 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0338_steel" type="box" class="rc_steel" pos="0.613420592 0.631102895 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0339_steel" type="box" class="rc_steel" pos="0.65 0.627500138 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0340_steel" type="box" class="rc_steel" pos="0.686579408 0.631102895 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0341_steel" type="box" class="rc_steel" pos="0.721753091 0.641772715 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0342_steel" type="box" class="rc_steel" pos="0.754169342 0.659099562 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0343_steel" type="box" class="rc_steel" pos="0.782582424 0.682417576 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0344_steel" type="box" class="rc_steel" pos="0.805900438 0.710830658 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0345_steel" type="box" class="rc_steel" pos="0.823227285 0.743246909 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0346_steel" type="box" class="rc_steel" pos="0.833897105 0.778420592 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0347_steel" type="box" class="rc_steel" pos="2.13749986 0.88 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0348_steel" type="box" class="rc_steel" pos="2.1338971 0.916579408 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0349_steel" type="box" class="rc_steel" pos="2.12322729 0.951753091 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0350_steel" type="box" class="rc_steel" pos="2.10590044 0.984169342 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0351_steel" type="box" class="rc_steel" pos="2.08258242 1.01258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0352_steel" type="box" class="rc_steel" pos="2.05416934 1.03590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0353_steel" type="box" class="rc_steel" pos="2.02175309 1.05322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0354_steel" type="box" class="rc_steel" pos="1.98657941 1.0638971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0355_steel" type="box" class="rc_steel" pos="1.95 1.06749986 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0356_steel" type="box" class="rc_steel" pos="1.91342059 1.0638971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0357_steel" type="box" class="rc_steel" pos="1.87824691 1.05322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0358_steel" type="box" class="rc_steel" pos="1.84583066 1.03590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0359_steel" type="box" class="rc_steel" pos="1.81741758 1.01258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0360_steel" type="box" class="rc_steel" pos="1.79409956 0.984169342 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0361_steel" type="box" class="rc_steel" pos="1.77677271 0.951753091 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0362_steel" type="box" class="rc_steel" pos="1.7661029 0.916579408 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0363_steel" type="box" class="rc_steel" pos="1.76250014 0.88 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0364_steel" type="box" class="rc_steel" pos="1.7661029 0.843420592 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0365_steel" type="box" class="rc_steel" pos="1.77677271 0.808246909 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0366_steel" type="box" class="rc_steel" pos="1.79409956 0.775830658 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0367_steel" type="box" class="rc_steel" pos="1.81741758 0.747417576 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0368_steel" type="box" class="rc_steel" pos="1.84583066 0.724099562 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0369_steel" type="box" class="rc_steel" pos="1.87824691 0.706772715 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0370_steel" type="box" class="rc_steel" pos="1.91342059 0.696102895 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0371_steel" type="box" class="rc_steel" pos="1.95 0.692500138 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0372_steel" type="box" class="rc_steel" pos="1.98657941 0.696102895 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0373_steel" type="box" class="rc_steel" pos="2.02175309 0.706772715 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0374_steel" type="box" class="rc_steel" pos="2.05416934 0.724099562 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0375_steel" type="box" class="rc_steel" pos="2.08258242 0.747417576 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0376_steel" type="box" class="rc_steel" pos="2.10590044 0.775830658 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0377_steel" type="box" class="rc_steel" pos="2.12322729 0.808246909 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0378_steel" type="box" class="rc_steel" pos="2.1338971 0.843420592 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0379_steel" type="box" class="rc_steel" pos="3.26749986 1.3 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0380_steel" type="box" class="rc_steel" pos="3.2638971 1.33657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0381_steel" type="box" class="rc_steel" pos="3.25322729 1.37175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0382_steel" type="box" class="rc_steel" pos="3.23590044 1.40416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0383_steel" type="box" class="rc_steel" pos="3.21258242 1.43258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0384_steel" type="box" class="rc_steel" pos="3.18416934 1.45590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0385_steel" type="box" class="rc_steel" pos="3.15175309 1.47322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0386_steel" type="box" class="rc_steel" pos="3.11657941 1.4838971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0387_steel" type="box" class="rc_steel" pos="3.08 1.48749986 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0388_steel" type="box" class="rc_steel" pos="3.04342059 1.4838971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0389_steel" type="box" class="rc_steel" pos="3.00824691 1.47322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0390_steel" type="box" class="rc_steel" pos="2.97583066 1.45590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0391_steel" type="box" class="rc_steel" pos="2.94741758 1.43258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0392_steel" type="box" class="rc_steel" pos="2.92409956 1.40416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0393_steel" type="box" class="rc_steel" pos="2.90677271 1.37175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0394_steel" type="box" class="rc_steel" pos="2.8961029 1.33657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0395_steel" type="box" class="rc_steel" pos="2.89250014 1.3 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0396_steel" type="box" class="rc_steel" pos="2.8961029 1.26342059 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0397_steel" type="box" class="rc_steel" pos="2.90677271 1.22824691 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0398_steel" type="box" class="rc_steel" pos="2.92409956 1.19583066 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0399_steel" type="box" class="rc_steel" pos="2.94741758 1.16741758 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0400_steel" type="box" class="rc_steel" pos="2.97583066 1.14409956 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0401_steel" type="box" class="rc_steel" pos="3.00824691 1.12677271 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0402_steel" type="box" class="rc_steel" pos="3.04342059 1.1161029 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0403_steel" type="box" class="rc_steel" pos="3.08 1.11250014 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0404_steel" type="box" class="rc_steel" pos="3.11657941 1.1161029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0405_steel" type="box" class="rc_steel" pos="3.15175309 1.12677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0406_steel" type="box" class="rc_steel" pos="3.18416934 1.14409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0407_steel" type="box" class="rc_steel" pos="3.21258242 1.16741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0408_steel" type="box" class="rc_steel" pos="3.23590044 1.19583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0409_steel" type="box" class="rc_steel" pos="3.25322729 1.22824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0410_steel" type="box" class="rc_steel" pos="3.2638971 1.26342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0411_steel" type="box" class="rc_steel" pos="3.53749986 -1 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0412_steel" type="box" class="rc_steel" pos="3.5338971 -0.963420592 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0413_steel" type="box" class="rc_steel" pos="3.52322729 -0.928246909 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0414_steel" type="box" class="rc_steel" pos="3.50590044 -0.895830658 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0415_steel" type="box" class="rc_steel" pos="3.48258242 -0.867417576 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0416_steel" type="box" class="rc_steel" pos="3.45416934 -0.844099562 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0417_steel" type="box" class="rc_steel" pos="3.42175309 -0.826772715 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0418_steel" type="box" class="rc_steel" pos="3.38657941 -0.816102895 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0419_steel" type="box" class="rc_steel" pos="3.35 -0.812500138 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0420_steel" type="box" class="rc_steel" pos="3.31342059 -0.816102895 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0421_steel" type="box" class="rc_steel" pos="3.27824691 -0.826772715 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0422_steel" type="box" class="rc_steel" pos="3.24583066 -0.844099562 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0423_steel" type="box" class="rc_steel" pos="3.21741758 -0.867417576 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0424_steel" type="box" class="rc_steel" pos="3.19409956 -0.895830658 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0425_steel" type="box" class="rc_steel" pos="3.17677271 -0.928246909 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0426_steel" type="box" class="rc_steel" pos="3.1661029 -0.963420592 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0427_steel" type="box" class="rc_steel" pos="3.16250014 -1 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0428_steel" type="box" class="rc_steel" pos="3.1661029 -1.03657941 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0429_steel" type="box" class="rc_steel" pos="3.17677271 -1.07175309 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0430_steel" type="box" class="rc_steel" pos="3.19409956 -1.10416934 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0431_steel" type="box" class="rc_steel" pos="3.21741758 -1.13258242 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0432_steel" type="box" class="rc_steel" pos="3.24583066 -1.15590044 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0433_steel" type="box" class="rc_steel" pos="3.27824691 -1.17322729 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0434_steel" type="box" class="rc_steel" pos="3.31342059 -1.1838971 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0435_steel" type="box" class="rc_steel" pos="3.35 -1.18749986 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0436_steel" type="box" class="rc_steel" pos="3.38657941 -1.1838971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0437_steel" type="box" class="rc_steel" pos="3.42175309 -1.17322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0438_steel" type="box" class="rc_steel" pos="3.45416934 -1.15590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0439_steel" type="box" class="rc_steel" pos="3.48258242 -1.13258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0440_steel" type="box" class="rc_steel" pos="3.50590044 -1.10416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0441_steel" type="box" class="rc_steel" pos="3.52322729 -1.07175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0442_steel" type="box" class="rc_steel" pos="3.5338971 -1.03657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0443_steel" type="box" class="rc_steel" pos="1.68749986 -2.5 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0444_steel" type="box" class="rc_steel" pos="1.6838971 -2.46342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0445_steel" type="box" class="rc_steel" pos="1.67322729 -2.42824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0446_steel" type="box" class="rc_steel" pos="1.65590044 -2.39583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0447_steel" type="box" class="rc_steel" pos="1.63258242 -2.36741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0448_steel" type="box" class="rc_steel" pos="1.60416934 -2.34409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0449_steel" type="box" class="rc_steel" pos="1.57175309 -2.32677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0450_steel" type="box" class="rc_steel" pos="1.53657941 -2.3161029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0451_steel" type="box" class="rc_steel" pos="1.5 -2.31250014 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0452_steel" type="box" class="rc_steel" pos="1.46342059 -2.3161029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0453_steel" type="box" class="rc_steel" pos="1.42824691 -2.32677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0454_steel" type="box" class="rc_steel" pos="1.39583066 -2.34409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0455_steel" type="box" class="rc_steel" pos="1.36741758 -2.36741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0456_steel" type="box" class="rc_steel" pos="1.34409956 -2.39583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0457_steel" type="box" class="rc_steel" pos="1.32677271 -2.42824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0458_steel" type="box" class="rc_steel" pos="1.3161029 -2.46342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0459_steel" type="box" class="rc_steel" pos="1.31250014 -2.5 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0460_steel" type="box" class="rc_steel" pos="1.3161029 -2.53657941 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0461_steel" type="box" class="rc_steel" pos="1.32677271 -2.57175309 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0462_steel" type="box" class="rc_steel" pos="1.34409956 -2.60416934 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0463_steel" type="box" class="rc_steel" pos="1.36741758 -2.63258242 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0464_steel" type="box" class="rc_steel" pos="1.39583066 -2.65590044 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0465_steel" type="box" class="rc_steel" pos="1.42824691 -2.67322729 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0466_steel" type="box" class="rc_steel" pos="1.46342059 -2.6838971 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0467_steel" type="box" class="rc_steel" pos="1.5 -2.68749986 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0468_steel" type="box" class="rc_steel" pos="1.53657941 -2.6838971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0469_steel" type="box" class="rc_steel" pos="1.57175309 -2.67322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0470_steel" type="box" class="rc_steel" pos="1.60416934 -2.65590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0471_steel" type="box" class="rc_steel" pos="1.63258242 -2.63258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0472_steel" type="box" class="rc_steel" pos="1.65590044 -2.60416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0473_steel" type="box" class="rc_steel" pos="1.67322729 -2.57175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0474_steel" type="box" class="rc_steel" pos="1.6838971 -2.53657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0475_steel" type="box" class="rc_steel" pos="2.58749986 -2.85 0.025" size="0.0125003442 0.019698301 0.025" quat="1 0 0 0" />
+      <geom name="rc2013_c0476_steel" type="box" class="rc_steel" pos="2.5838971 -2.81342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2013_c0477_steel" type="box" class="rc_steel" pos="2.57322729 -2.77824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0478_steel" type="box" class="rc_steel" pos="2.55590044 -2.74583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2013_c0479_steel" type="box" class="rc_steel" pos="2.53258242 -2.71741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0480_steel" type="box" class="rc_steel" pos="2.50416934 -2.69409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2013_c0481_steel" type="box" class="rc_steel" pos="2.47175309 -2.67677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0482_steel" type="box" class="rc_steel" pos="2.43657941 -2.6661029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2013_c0483_steel" type="box" class="rc_steel" pos="2.4 -2.66250014 0.025" size="0.0125003442 0.019698301 0.025" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0484_steel" type="box" class="rc_steel" pos="2.36342059 -2.6661029 0.025" size="0.0125003442 0.019698301 0.025" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0485_steel" type="box" class="rc_steel" pos="2.32824691 -2.67677271 0.025" size="0.0125003442 0.019698301 0.025" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0486_steel" type="box" class="rc_steel" pos="2.29583066 -2.69409956 0.025" size="0.0125003442 0.019698301 0.025" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0487_steel" type="box" class="rc_steel" pos="2.26741758 -2.71741758 0.025" size="0.0125003442 0.019698301 0.025" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0488_steel" type="box" class="rc_steel" pos="2.24409956 -2.74583066 0.025" size="0.0125003442 0.019698301 0.025" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0489_steel" type="box" class="rc_steel" pos="2.22677271 -2.77824691 0.025" size="0.0125003442 0.019698301 0.025" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0490_steel" type="box" class="rc_steel" pos="2.2161029 -2.81342059 0.025" size="0.0125003442 0.019698301 0.025" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0491_steel" type="box" class="rc_steel" pos="2.21250014 -2.85 0.025" size="0.0125003442 0.019698301 0.025" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0492_steel" type="box" class="rc_steel" pos="2.2161029 -2.88657941 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2013_c0493_steel" type="box" class="rc_steel" pos="2.22677271 -2.92175309 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0494_steel" type="box" class="rc_steel" pos="2.24409956 -2.95416934 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2013_c0495_steel" type="box" class="rc_steel" pos="2.26741758 -2.98258242 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0496_steel" type="box" class="rc_steel" pos="2.29583066 -3.00590044 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2013_c0497_steel" type="box" class="rc_steel" pos="2.32824691 -3.02322729 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0498_steel" type="box" class="rc_steel" pos="2.36342059 -3.0338971 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2013_c0499_steel" type="box" class="rc_steel" pos="2.4 -3.03749986 0.025" size="0.0125003442 0.019698301 0.025" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0500_steel" type="box" class="rc_steel" pos="2.43657941 -3.0338971 0.025" size="0.0125003442 0.019698301 0.025" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2013_c0501_steel" type="box" class="rc_steel" pos="2.47175309 -3.02322729 0.025" size="0.0125003442 0.019698301 0.025" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0502_steel" type="box" class="rc_steel" pos="2.50416934 -3.00590044 0.025" size="0.0125003442 0.019698301 0.025" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2013_c0503_steel" type="box" class="rc_steel" pos="2.53258242 -2.98258242 0.025" size="0.0125003442 0.019698301 0.025" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0504_steel" type="box" class="rc_steel" pos="2.55590044 -2.95416934 0.025" size="0.0125003442 0.019698301 0.025" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2013_c0505_steel" type="box" class="rc_steel" pos="2.57322729 -2.92175309 0.025" size="0.0125003442 0.019698301 0.025" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0506_steel" type="box" class="rc_steel" pos="2.5838971 -2.88657941 0.025" size="0.0125003442 0.019698301 0.025" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2013_c0507_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 6.95 0.0015" size="0.150000722 0.0015" zaxis="0 0 1" />
+      <geom name="rc2013_c0508_steel" type="box" class="rc_steel" pos="0.0540000411 6.95 0.741" size="0.00100069438 0.0109403265 0.738" quat="1 0 0 0" />
+      <geom name="rc2013_c0509_steel" type="box" class="rc_steel" pos="0.0498895327 6.97066492 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2013_c0510_steel" type="box" class="rc_steel" pos="0.0381837952 6.9881838 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2013_c0511_steel" type="box" class="rc_steel" pos="0.0206649211 6.99988953 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2013_c0512_steel" type="box" class="rc_steel" pos="3.30654887e-18 7.00400004 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0513_steel" type="box" class="rc_steel" pos="-0.0206649211 6.99988953 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0514_steel" type="box" class="rc_steel" pos="-0.0381837952 6.9881838 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0515_steel" type="box" class="rc_steel" pos="-0.0498895327 6.97066492 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0516_steel" type="box" class="rc_steel" pos="-0.0540000411 6.95 0.741" size="0.00100069438 0.0109403265 0.738" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2013_c0517_steel" type="box" class="rc_steel" pos="-0.0498895327 6.92933508 0.741" size="0.00100069438 0.0109403265 0.738" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2013_c0518_steel" type="box" class="rc_steel" pos="-0.0381837952 6.9118162 0.741" size="0.00100069438 0.0109403265 0.738" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2013_c0519_steel" type="box" class="rc_steel" pos="-0.0206649211 6.90011047 0.741" size="0.00100069438 0.0109403265 0.738" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2013_c0520_steel" type="box" class="rc_steel" pos="-9.91964662e-18 6.89599996 0.741" size="0.00100069438 0.0109403265 0.738" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2013_c0521_steel" type="box" class="rc_steel" pos="0.0206649211 6.90011047 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2013_c0522_steel" type="box" class="rc_steel" pos="0.0381837952 6.9118162 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2013_c0523_steel" type="box" class="rc_steel" pos="0.0498895327 6.92933508 0.741" size="0.00100069438 0.0109403265 0.738" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2013_c0524_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 6.95 1.4805" size="0.150000722 0.0015" zaxis="0 0 1" />
+      <geom name="rc2013_c0525_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 6.95 1.491" size="0.250000749 0.009" zaxis="0 0 1" />
+      <geom name="rc2013_c0526_steel" type="mesh" class="rc_steel" pos="0.0925 6.95 0.0405" mesh="rc2013_h0526" />
+      <geom name="rc2013_c0527_steel" type="mesh" class="rc_steel" pos="0.0925 6.95 1.4415" mesh="rc2013_h0527" />
+      <geom name="rc2013_c0528_steel" type="mesh" class="rc_steel" pos="0 7.0425 0.0405" mesh="rc2013_h0528" />
+      <geom name="rc2013_c0529_steel" type="mesh" class="rc_steel" pos="0 7.0425 1.4415" mesh="rc2013_h0529" />
+      <geom name="rc2013_c0530_steel" type="mesh" class="rc_steel" pos="-0.0925 6.95 0.0405" mesh="rc2013_h0530" />
+      <geom name="rc2013_c0531_steel" type="mesh" class="rc_steel" pos="-0.0925 6.95 1.4415" mesh="rc2013_h0531" />
+      <geom name="rc2013_c0532_steel" type="mesh" class="rc_steel" pos="0 6.8575 0.0405" mesh="rc2013_h0532" />
+      <geom name="rc2013_c0533_steel" type="mesh" class="rc_steel" pos="0 6.8575 1.4415" mesh="rc2013_h0533" />
+      <geom name="rc2013_v048" type="mesh" mesh="rc2013_v048" group="2" mass="0" contype="0" conaffinity="0" rgba="0 1 1 1" />
+      <geom name="rc2013_v049" type="mesh" mesh="rc2013_v049" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.6 0.8 1" />
+      <geom name="rc2013_v050" type="mesh" mesh="rc2013_v050" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.6 0.14902 1" />
+      <geom name="rc2013_v051" type="mesh" mesh="rc2013_v051" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+      <geom name="rc2013_v052" type="mesh" mesh="rc2013_v052" group="2" mass="0" contype="0" conaffinity="0" rgba="1 1 1 1" />
+      <geom name="rc2013_v053" type="mesh" mesh="rc2013_v053" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v054" type="mesh" mesh="rc2013_v054" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v055" type="mesh" mesh="rc2013_v055" group="2" mass="0" contype="0" conaffinity="0" rgba="0.8 0.8 0 1" />
+      <geom name="rc2013_v056" type="mesh" mesh="rc2013_v056" group="2" mass="0" contype="0" conaffinity="0" rgba="0.63922 0.71373 0.76863 1" />
+    </body>
+    <body name="leaf_01" pos="-0.4 -7.3 0.1">
+      <freejoint name="leaf_01_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0000_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v000" type="mesh" mesh="rc2013_v000" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v001" type="mesh" mesh="rc2013_v001" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_02" pos="-0.4 -6.9 0.1">
+      <freejoint name="leaf_02_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0001_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v002" type="mesh" mesh="rc2013_v002" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v003" type="mesh" mesh="rc2013_v003" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_03" pos="-0.4 -6.5 0.1">
+      <freejoint name="leaf_03_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0002_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v004" type="mesh" mesh="rc2013_v004" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v005" type="mesh" mesh="rc2013_v005" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_04" pos="-0.4 -6.1 0.1">
+      <freejoint name="leaf_04_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0003_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v006" type="mesh" mesh="rc2013_v006" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v007" type="mesh" mesh="rc2013_v007" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_05" pos="-0.8 -7.3 0.1">
+      <freejoint name="leaf_05_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0004_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v008" type="mesh" mesh="rc2013_v008" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v009" type="mesh" mesh="rc2013_v009" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_06" pos="-0.8 -6.9 0.1">
+      <freejoint name="leaf_06_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0005_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v010" type="mesh" mesh="rc2013_v010" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v011" type="mesh" mesh="rc2013_v011" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_07" pos="-0.8 -6.5 0.1">
+      <freejoint name="leaf_07_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0006_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v012" type="mesh" mesh="rc2013_v012" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v013" type="mesh" mesh="rc2013_v013" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_08" pos="-0.8 -6.1 0.1">
+      <freejoint name="leaf_08_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0007_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v014" type="mesh" mesh="rc2013_v014" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v015" type="mesh" mesh="rc2013_v015" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_09" pos="-1.2 -7.3 0.1">
+      <freejoint name="leaf_09_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0008_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v016" type="mesh" mesh="rc2013_v016" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v017" type="mesh" mesh="rc2013_v017" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_10" pos="-1.2 -6.9 0.1">
+      <freejoint name="leaf_10_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0009_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v018" type="mesh" mesh="rc2013_v018" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v019" type="mesh" mesh="rc2013_v019" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_11" pos="-1.2 -6.5 0.1">
+      <freejoint name="leaf_11_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0010_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v020" type="mesh" mesh="rc2013_v020" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v021" type="mesh" mesh="rc2013_v021" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_12" pos="-1.2 -6.1 0.1">
+      <freejoint name="leaf_12_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0011_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v022" type="mesh" mesh="rc2013_v022" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0 0 1" />
+      <geom name="rc2013_v023" type="mesh" mesh="rc2013_v023" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_13" pos="0.4 -7.3 0.1">
+      <freejoint name="leaf_13_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0012_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v024" type="mesh" mesh="rc2013_v024" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v025" type="mesh" mesh="rc2013_v025" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_14" pos="0.4 -6.9 0.1">
+      <freejoint name="leaf_14_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0013_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v026" type="mesh" mesh="rc2013_v026" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v027" type="mesh" mesh="rc2013_v027" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_15" pos="0.4 -6.5 0.1">
+      <freejoint name="leaf_15_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0014_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v028" type="mesh" mesh="rc2013_v028" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v029" type="mesh" mesh="rc2013_v029" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_16" pos="0.4 -6.1 0.1">
+      <freejoint name="leaf_16_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0015_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v030" type="mesh" mesh="rc2013_v030" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v031" type="mesh" mesh="rc2013_v031" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_17" pos="0.8 -7.3 0.1">
+      <freejoint name="leaf_17_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0016_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v032" type="mesh" mesh="rc2013_v032" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v033" type="mesh" mesh="rc2013_v033" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_18" pos="0.8 -6.9 0.1">
+      <freejoint name="leaf_18_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0017_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v034" type="mesh" mesh="rc2013_v034" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v035" type="mesh" mesh="rc2013_v035" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_19" pos="0.8 -6.5 0.1">
+      <freejoint name="leaf_19_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0018_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v036" type="mesh" mesh="rc2013_v036" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v037" type="mesh" mesh="rc2013_v037" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_20" pos="0.8 -6.1 0.1">
+      <freejoint name="leaf_20_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0019_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v038" type="mesh" mesh="rc2013_v038" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v039" type="mesh" mesh="rc2013_v039" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_21" pos="1.2 -7.3 0.1">
+      <freejoint name="leaf_21_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0020_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v040" type="mesh" mesh="rc2013_v040" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v041" type="mesh" mesh="rc2013_v041" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_22" pos="1.2 -6.9 0.1">
+      <freejoint name="leaf_22_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0021_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v042" type="mesh" mesh="rc2013_v042" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v043" type="mesh" mesh="rc2013_v043" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_23" pos="1.2 -6.5 0.1">
+      <freejoint name="leaf_23_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0022_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v044" type="mesh" mesh="rc2013_v044" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v045" type="mesh" mesh="rc2013_v045" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="leaf_24" pos="1.2 -6.1 0.1">
+      <freejoint name="leaf_24_joint" />
+      <inertial mass="0.2" pos="0 0 0" fullinertia="0.00144791667 0.00144791667 0.0015625 0 0 0" />
+      <geom name="rc2013_c0023_foam" type="cylinder" class="rc_foam" pos="0 0 0" size="0.125 0.1" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom name="rc2013_v046" type="mesh" mesh="rc2013_v046" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0 1 1" />
+      <geom name="rc2013_v047" type="mesh" mesh="rc2013_v047" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.49804 0.24706 1" />
+    </body>
+    <body name="bud_red_1" pos="-0.26 3.64 0">
+      <freejoint name="bud_red_1_joint" />
+      <inertial mass="0.25" pos="0 0 0.20908" fullinertia="0.0126199117 0.0126199117 0.0016654 0 0 0" />
+      <geom name="rc2013_c0024_foam" type="cylinder" class="rc_foam" pos="0 0 0.018" size="0.1 0.018" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.86 0.13 0.14 1" pos="0 0 0.018" size="0.1 0.018" />
+      <geom name="rc2013_c0025_foam" type="cylinder" class="rc_foam" pos="0 0 0.251" size="0.02 0.215" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.19 0.44 0.17 1" pos="0 0 0.251" size="0.02 0.215" />
+      <geom name="rc2013_c0026_foam" type="cylinder" class="rc_foam" pos="0 0 0.465" size="0.16 0.02" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.11 0.65 0.24 1" pos="0 0 0.465" size="0.16 0.02" />
+      <geom name="rc2013_c0027_foam" type="cylinder" class="rc_foam" pos="0 0 0.525" size="0.08 0.04" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.86 0.13 0.14 1" pos="0 0 0.525" size="0.08 0.04" />
+    </body>
+    <body name="bud_red_2" pos="-0.69 3.64 0">
+      <freejoint name="bud_red_2_joint" />
+      <inertial mass="0.25" pos="0 0 0.20908" fullinertia="0.0126199117 0.0126199117 0.0016654 0 0 0" />
+      <geom name="rc2013_c0028_foam" type="cylinder" class="rc_foam" pos="0 0 0.018" size="0.1 0.018" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.86 0.13 0.14 1" pos="0 0 0.018" size="0.1 0.018" />
+      <geom name="rc2013_c0029_foam" type="cylinder" class="rc_foam" pos="0 0 0.251" size="0.02 0.215" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.19 0.44 0.17 1" pos="0 0 0.251" size="0.02 0.215" />
+      <geom name="rc2013_c0030_foam" type="cylinder" class="rc_foam" pos="0 0 0.465" size="0.16 0.02" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.11 0.65 0.24 1" pos="0 0 0.465" size="0.16 0.02" />
+      <geom name="rc2013_c0031_foam" type="cylinder" class="rc_foam" pos="0 0 0.525" size="0.08 0.04" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.86 0.13 0.14 1" pos="0 0 0.525" size="0.08 0.04" />
+    </body>
+    <body name="bud_red_3" pos="-1.12 3.64 0">
+      <freejoint name="bud_red_3_joint" />
+      <inertial mass="0.25" pos="0 0 0.20908" fullinertia="0.0126199117 0.0126199117 0.0016654 0 0 0" />
+      <geom name="rc2013_c0032_foam" type="cylinder" class="rc_foam" pos="0 0 0.018" size="0.1 0.018" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.86 0.13 0.14 1" pos="0 0 0.018" size="0.1 0.018" />
+      <geom name="rc2013_c0033_foam" type="cylinder" class="rc_foam" pos="0 0 0.251" size="0.02 0.215" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.19 0.44 0.17 1" pos="0 0 0.251" size="0.02 0.215" />
+      <geom name="rc2013_c0034_foam" type="cylinder" class="rc_foam" pos="0 0 0.465" size="0.16 0.02" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.11 0.65 0.24 1" pos="0 0 0.465" size="0.16 0.02" />
+      <geom name="rc2013_c0035_foam" type="cylinder" class="rc_foam" pos="0 0 0.525" size="0.08 0.04" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.86 0.13 0.14 1" pos="0 0 0.525" size="0.08 0.04" />
+    </body>
+    <body name="bud_blue_1" pos="0.26 3.64 0">
+      <freejoint name="bud_blue_1_joint" />
+      <inertial mass="0.25" pos="0 0 0.20908" fullinertia="0.0126199117 0.0126199117 0.0016654 0 0 0" />
+      <geom name="rc2013_c0036_foam" type="cylinder" class="rc_foam" pos="0 0 0.018" size="0.1 0.018" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.08 0.32 0.94 1" pos="0 0 0.018" size="0.1 0.018" />
+      <geom name="rc2013_c0037_foam" type="cylinder" class="rc_foam" pos="0 0 0.251" size="0.02 0.215" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.19 0.44 0.17 1" pos="0 0 0.251" size="0.02 0.215" />
+      <geom name="rc2013_c0038_foam" type="cylinder" class="rc_foam" pos="0 0 0.465" size="0.16 0.02" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.11 0.65 0.24 1" pos="0 0 0.465" size="0.16 0.02" />
+      <geom name="rc2013_c0039_foam" type="cylinder" class="rc_foam" pos="0 0 0.525" size="0.08 0.04" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.08 0.32 0.94 1" pos="0 0 0.525" size="0.08 0.04" />
+    </body>
+    <body name="bud_blue_2" pos="0.69 3.64 0">
+      <freejoint name="bud_blue_2_joint" />
+      <inertial mass="0.25" pos="0 0 0.20908" fullinertia="0.0126199117 0.0126199117 0.0016654 0 0 0" />
+      <geom name="rc2013_c0040_foam" type="cylinder" class="rc_foam" pos="0 0 0.018" size="0.1 0.018" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.08 0.32 0.94 1" pos="0 0 0.018" size="0.1 0.018" />
+      <geom name="rc2013_c0041_foam" type="cylinder" class="rc_foam" pos="0 0 0.251" size="0.02 0.215" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.19 0.44 0.17 1" pos="0 0 0.251" size="0.02 0.215" />
+      <geom name="rc2013_c0042_foam" type="cylinder" class="rc_foam" pos="0 0 0.465" size="0.16 0.02" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.11 0.65 0.24 1" pos="0 0 0.465" size="0.16 0.02" />
+      <geom name="rc2013_c0043_foam" type="cylinder" class="rc_foam" pos="0 0 0.525" size="0.08 0.04" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.08 0.32 0.94 1" pos="0 0 0.525" size="0.08 0.04" />
+    </body>
+    <body name="bud_blue_3" pos="1.12 3.64 0">
+      <freejoint name="bud_blue_3_joint" />
+      <inertial mass="0.25" pos="0 0 0.20908" fullinertia="0.0126199117 0.0126199117 0.0016654 0 0 0" />
+      <geom name="rc2013_c0044_foam" type="cylinder" class="rc_foam" pos="0 0 0.018" size="0.1 0.018" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.08 0.32 0.94 1" pos="0 0 0.018" size="0.1 0.018" />
+      <geom name="rc2013_c0045_foam" type="cylinder" class="rc_foam" pos="0 0 0.251" size="0.02 0.215" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.19 0.44 0.17 1" pos="0 0 0.251" size="0.02 0.215" />
+      <geom name="rc2013_c0046_foam" type="cylinder" class="rc_foam" pos="0 0 0.465" size="0.16 0.02" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.11 0.65 0.24 1" pos="0 0 0.465" size="0.16 0.02" />
+      <geom name="rc2013_c0047_foam" type="cylinder" class="rc_foam" pos="0 0 0.525" size="0.08 0.04" zaxis="0 0 1" priority="2" solref=".006 1" />
+      <geom group="2" contype="0" conaffinity="0" mass="0" type="cylinder" rgba="0.08 0.32 0.94 1" pos="0 0 0.525" size="0.08 0.04" />
+    </body>
+  </worldbody>
+  <statistic center="0 0 0.737500028" extent="17.7674998" />
+</mujoco>

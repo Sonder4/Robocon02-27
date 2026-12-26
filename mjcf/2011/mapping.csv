@@ -1,0 +1,538 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2011_c0625_painted_wood
+公共区,01 · 场地,surface/detail,,0,
+起点,01 · 场地,surface/detail,,0,
+起点.001,01 · 场地,surface/detail,,0,
+起点.002,01 · 场地,surface/detail,,0,
+荷灯台,01 · 场地,extrusion,painted_wood,1,rc2011_c0626_painted_wood
+装饰区,01 · 场地,surface/detail,,0,
+起点.003,01 · 场地,surface/detail,,0,
+起点.004,01 · 场地,surface/detail,,0,
+起点.005,01 · 场地,surface/detail,,0,
+荷灯台.001,01 · 场地,extrusion,painted_wood,1,rc2011_c0627_painted_wood
+装饰区.001,01 · 场地,surface/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2011_c0628_painted_wood rc2011_c0629_painted_wood rc2011_c0630_painted_wood rc2011_c0631_painted_wood
+中线木栏,03 · 围栏,convex approx,painted_wood,1,rc2011_c0632_painted_wood
+中线木栏.001,03 · 围栏,convex approx,painted_wood,1,rc2011_c0633_painted_wood
+上台坡,03 · 围栏,convex approx,painted_wood,1,rc2011_c0634_painted_wood
+坡面引导线,03 · 围栏,graphic/detail,,0,
+坡面引导线.001,03 · 围栏,graphic/detail,,0,
+坡面引导线.002,03 · 围栏,graphic/detail,,0,
+坡面引导线.003,03 · 围栏,graphic/detail,,0,
+坡面引导线.004,03 · 围栏,graphic/detail,,0,
+坡面引导线.005,03 · 围栏,graphic/detail,,0,
+坡面引导线.006,03 · 围栏,graphic/detail,,0,
+坡面引导线.007,03 · 围栏,graphic/detail,,0,
+坡面引导线.008,03 · 围栏,graphic/detail,,0,
+坡面横线,03 · 围栏,graphic/detail,,0,
+坡上分隔,03 · 围栏,convex approx,painted_wood,1,rc2011_c0635_painted_wood
+上台坡.001,03 · 围栏,convex approx,painted_wood,1,rc2011_c0636_painted_wood
+坡面引导线.009,03 · 围栏,graphic/detail,,0,
+坡面引导线.010,03 · 围栏,graphic/detail,,0,
+坡面引导线.011,03 · 围栏,graphic/detail,,0,
+坡面引导线.012,03 · 围栏,graphic/detail,,0,
+坡面引导线.013,03 · 围栏,graphic/detail,,0,
+坡面引导线.014,03 · 围栏,graphic/detail,,0,
+坡面引导线.015,03 · 围栏,graphic/detail,,0,
+坡面引导线.016,03 · 围栏,graphic/detail,,0,
+坡面引导线.017,03 · 围栏,graphic/detail,,0,
+坡面横线.001,03 · 围栏,graphic/detail,,0,
+坡上分隔.001,03 · 围栏,convex approx,painted_wood,1,rc2011_c0637_painted_wood
+台面中线,03 · 围栏,convex approx,painted_wood,1,rc2011_c0638_painted_wood
+北通道,02 · 标线,graphic/detail,,0,
+南通道,02 · 标线,graphic/detail,,0,
+北通道.001,02 · 标线,graphic/detail,,0,
+南通道.001,02 · 标线,graphic/detail,,0,
+北通道.002,02 · 标线,graphic/detail,,0,
+南通道.002,02 · 标线,graphic/detail,,0,
+北通道.003,02 · 标线,graphic/detail,,0,
+南通道.003,02 · 标线,graphic/detail,,0,
+北通道.004,02 · 标线,graphic/detail,,0,
+南通道.004,02 · 标线,graphic/detail,,0,
+北通道.005,02 · 标线,graphic/detail,,0,
+北通道.006,02 · 标线,graphic/detail,,0,
+北通道.007,02 · 标线,graphic/detail,,0,
+北通道.008,02 · 标线,graphic/detail,,0,
+北通道.009,02 · 标线,graphic/detail,,0,
+起点区横线,02 · 标线,graphic/detail,,0,
+起点区横线.001,02 · 标线,graphic/detail,,0,
+起点区横线.002,02 · 标线,graphic/detail,,0,
+起点区横线.003,02 · 标线,graphic/detail,,0,
+起点区横线.004,02 · 标线,graphic/detail,,0,
+起点区横线.005,02 · 标线,graphic/detail,,0,
+地面横线,02 · 标线,graphic/detail,,0,
+台面横线,02 · 标线,graphic/detail,,0,
+地面横线.001,02 · 标线,graphic/detail,,0,
+台面横线.001,02 · 标线,graphic/detail,,0,
+地面横线.002,02 · 标线,graphic/detail,,0,
+台面横线.002,02 · 标线,graphic/detail,,0,
+地面横线.003,02 · 标线,graphic/detail,,0,
+台面横线.003,02 · 标线,graphic/detail,,0,
+地面横线.004,02 · 标线,graphic/detail,,0,
+台面横线.004,02 · 标线,graphic/detail,,0,
+地面横线.005,02 · 标线,graphic/detail,,0,
+台面横线.005,02 · 标线,graphic/detail,,0,
+地面横线.006,02 · 标线,graphic/detail,,0,
+台面横线.006,02 · 标线,graphic/detail,,0,
+台面纵线,02 · 标线,graphic/detail,,0,
+台面纵线.001,02 · 标线,graphic/detail,,0,
+台面纵线.002,02 · 标线,graphic/detail,,0,
+台面纵线.003,02 · 标线,graphic/detail,,0,
+台面纵线.004,02 · 标线,graphic/detail,,0,
+加密纵线,02 · 标线,graphic/detail,,0,
+加密纵线.001,02 · 标线,graphic/detail,,0,
+北通道.010,02 · 标线,graphic/detail,,0,
+南通道.005,02 · 标线,graphic/detail,,0,
+北通道.011,02 · 标线,graphic/detail,,0,
+南通道.006,02 · 标线,graphic/detail,,0,
+北通道.012,02 · 标线,graphic/detail,,0,
+南通道.007,02 · 标线,graphic/detail,,0,
+北通道.013,02 · 标线,graphic/detail,,0,
+南通道.008,02 · 标线,graphic/detail,,0,
+北通道.014,02 · 标线,graphic/detail,,0,
+南通道.009,02 · 标线,graphic/detail,,0,
+北通道.015,02 · 标线,graphic/detail,,0,
+北通道.016,02 · 标线,graphic/detail,,0,
+北通道.017,02 · 标线,graphic/detail,,0,
+北通道.018,02 · 标线,graphic/detail,,0,
+北通道.019,02 · 标线,graphic/detail,,0,
+起点区横线.006,02 · 标线,graphic/detail,,0,
+起点区横线.007,02 · 标线,graphic/detail,,0,
+起点区横线.008,02 · 标线,graphic/detail,,0,
+起点区横线.009,02 · 标线,graphic/detail,,0,
+起点区横线.010,02 · 标线,graphic/detail,,0,
+起点区横线.011,02 · 标线,graphic/detail,,0,
+地面横线.007,02 · 标线,graphic/detail,,0,
+台面横线.007,02 · 标线,graphic/detail,,0,
+地面横线.008,02 · 标线,graphic/detail,,0,
+台面横线.008,02 · 标线,graphic/detail,,0,
+地面横线.009,02 · 标线,graphic/detail,,0,
+台面横线.009,02 · 标线,graphic/detail,,0,
+地面横线.010,02 · 标线,graphic/detail,,0,
+台面横线.010,02 · 标线,graphic/detail,,0,
+地面横线.011,02 · 标线,graphic/detail,,0,
+台面横线.011,02 · 标线,graphic/detail,,0,
+地面横线.012,02 · 标线,graphic/detail,,0,
+台面横线.012,02 · 标线,graphic/detail,,0,
+地面横线.013,02 · 标线,graphic/detail,,0,
+台面横线.013,02 · 标线,graphic/detail,,0,
+台面纵线.005,02 · 标线,graphic/detail,,0,
+台面纵线.006,02 · 标线,graphic/detail,,0,
+台面纵线.007,02 · 标线,graphic/detail,,0,
+台面纵线.008,02 · 标线,graphic/detail,,0,
+台面纵线.009,02 · 标线,graphic/detail,,0,
+加密纵线.002,02 · 标线,graphic/detail,,0,
+加密纵线.003,02 · 标线,graphic/detail,,0,
+装饰点,04 · 设施,surface/detail,,0,
+装饰点圈,04 · 设施,graphic/detail,,0,
+边挡,04 · 设施,convex approx,painted_wood,1,rc2011_c0639_painted_wood
+装饰点.001,04 · 设施,surface/detail,,0,
+装饰点圈.001,04 · 设施,graphic/detail,,0,
+边挡.001,04 · 设施,convex approx,painted_wood,1,rc2011_c0640_painted_wood
+圆底板,04 · 设施,round post,painted_wood,1,rc2011_c0641_painted_wood
+立柱,04 · 设施,round post,steel,1,rc2011_c0642_steel
+定位柱,04 · 设施,convex approx,painted_wood,1,rc2011_c0643_painted_wood
+三角肋,04 · 设施,convex approx,painted_wood,1,rc2011_c0644_painted_wood
+三角肋.001,04 · 设施,convex approx,painted_wood,1,rc2011_c0645_painted_wood
+三角肋.002,04 · 设施,convex approx,painted_wood,1,rc2011_c0646_painted_wood
+三角肋.003,04 · 设施,convex approx,painted_wood,1,rc2011_c0647_painted_wood
+圆底板.001,04 · 设施,round post,painted_wood,1,rc2011_c0648_painted_wood
+立柱.001,04 · 设施,round post,steel,1,rc2011_c0649_steel
+定位柱.001,04 · 设施,convex approx,painted_wood,1,rc2011_c0650_painted_wood
+三角肋.004,04 · 设施,convex approx,painted_wood,1,rc2011_c0651_painted_wood
+三角肋.005,04 · 设施,convex approx,painted_wood,1,rc2011_c0652_painted_wood
+三角肋.006,04 · 设施,convex approx,painted_wood,1,rc2011_c0653_painted_wood
+三角肋.007,04 · 设施,convex approx,painted_wood,1,rc2011_c0654_painted_wood
+圆底板.002,04 · 设施,round post,painted_wood,1,rc2011_c0655_painted_wood
+立柱.002,04 · 设施,round post,steel,1,rc2011_c0656_steel
+定位柱.002,04 · 设施,convex approx,painted_wood,1,rc2011_c0657_painted_wood
+三角肋.008,04 · 设施,convex approx,painted_wood,1,rc2011_c0658_painted_wood
+三角肋.009,04 · 设施,convex approx,painted_wood,1,rc2011_c0659_painted_wood
+三角肋.010,04 · 设施,convex approx,painted_wood,1,rc2011_c0660_painted_wood
+三角肋.011,04 · 设施,convex approx,painted_wood,1,rc2011_c0661_painted_wood
+圆底板.003,04 · 设施,round post,painted_wood,1,rc2011_c0662_painted_wood
+立柱.003,04 · 设施,round post,steel,1,rc2011_c0663_steel
+定位柱.003,04 · 设施,convex approx,painted_wood,1,rc2011_c0664_painted_wood
+三角肋.012,04 · 设施,convex approx,painted_wood,1,rc2011_c0665_painted_wood
+三角肋.013,04 · 设施,convex approx,painted_wood,1,rc2011_c0666_painted_wood
+三角肋.014,04 · 设施,convex approx,painted_wood,1,rc2011_c0667_painted_wood
+三角肋.015,04 · 设施,convex approx,painted_wood,1,rc2011_c0668_painted_wood
+圆底板.004,04 · 设施,round post,painted_wood,1,rc2011_c0669_painted_wood
+立柱.004,04 · 设施,round post,steel,1,rc2011_c0670_steel
+定位柱.004,04 · 设施,convex approx,painted_wood,1,rc2011_c0671_painted_wood
+三角肋.016,04 · 设施,convex approx,painted_wood,1,rc2011_c0672_painted_wood
+三角肋.017,04 · 设施,convex approx,painted_wood,1,rc2011_c0673_painted_wood
+三角肋.018,04 · 设施,convex approx,painted_wood,1,rc2011_c0674_painted_wood
+三角肋.019,04 · 设施,convex approx,painted_wood,1,rc2011_c0675_painted_wood
+圆底板.005,04 · 设施,round post,painted_wood,1,rc2011_c0676_painted_wood
+立柱.005,04 · 设施,round post,steel,1,rc2011_c0677_steel
+定位柱.005,04 · 设施,convex approx,painted_wood,1,rc2011_c0678_painted_wood
+三角肋.020,04 · 设施,convex approx,painted_wood,1,rc2011_c0679_painted_wood
+三角肋.021,04 · 设施,convex approx,painted_wood,1,rc2011_c0680_painted_wood
+三角肋.022,04 · 设施,convex approx,painted_wood,1,rc2011_c0681_painted_wood
+三角肋.023,04 · 设施,convex approx,painted_wood,1,rc2011_c0682_painted_wood
+半圆底板,04 · 设施,extrusion,painted_wood,1,rc2011_c0683_painted_wood
+立柱.006,04 · 设施,round post,steel,1,rc2011_c0684_steel
+定位柱.006,04 · 设施,convex approx,painted_wood,1,rc2011_c0685_painted_wood
+三角肋.024,04 · 设施,convex approx,painted_wood,1,rc2011_c0686_painted_wood
+三角肋.025,04 · 设施,convex approx,painted_wood,1,rc2011_c0687_painted_wood
+三角肋.026,04 · 设施,convex approx,painted_wood,1,rc2011_c0688_painted_wood
+半圆底板.001,04 · 设施,extrusion,painted_wood,1,rc2011_c0689_painted_wood
+立柱.007,04 · 设施,round post,steel,1,rc2011_c0690_steel
+定位柱.007,04 · 设施,convex approx,painted_wood,1,rc2011_c0691_painted_wood
+三角肋.027,04 · 设施,convex approx,painted_wood,1,rc2011_c0692_painted_wood
+三角肋.028,04 · 设施,convex approx,painted_wood,1,rc2011_c0693_painted_wood
+三角肋.029,04 · 设施,convex approx,painted_wood,1,rc2011_c0694_painted_wood
+半圆底板.002,04 · 设施,extrusion,painted_wood,1,rc2011_c0695_painted_wood
+立柱.008,04 · 设施,round post,steel,1,rc2011_c0696_steel
+定位柱.008,04 · 设施,convex approx,painted_wood,1,rc2011_c0697_painted_wood
+三角肋.030,04 · 设施,convex approx,painted_wood,1,rc2011_c0698_painted_wood
+三角肋.031,04 · 设施,convex approx,painted_wood,1,rc2011_c0699_painted_wood
+三角肋.032,04 · 设施,convex approx,painted_wood,1,rc2011_c0700_painted_wood
+半圆底板.003,04 · 设施,extrusion,painted_wood,1,rc2011_c0701_painted_wood
+立柱.009,04 · 设施,round post,steel,1,rc2011_c0702_steel
+定位柱.009,04 · 设施,convex approx,painted_wood,1,rc2011_c0703_painted_wood
+三角肋.033,04 · 设施,convex approx,painted_wood,1,rc2011_c0704_painted_wood
+三角肋.034,04 · 设施,convex approx,painted_wood,1,rc2011_c0705_painted_wood
+三角肋.035,04 · 设施,convex approx,painted_wood,1,rc2011_c0706_painted_wood
+圆底板.006,04 · 设施,round post,painted_wood,1,rc2011_c0707_painted_wood
+立柱.010,04 · 设施,round post,steel,1,rc2011_c0708_steel
+定位柱.010,04 · 设施,convex approx,painted_wood,1,rc2011_c0709_painted_wood
+三角肋.036,04 · 设施,convex approx,painted_wood,1,rc2011_c0710_painted_wood
+三角肋.037,04 · 设施,convex approx,painted_wood,1,rc2011_c0711_painted_wood
+三角肋.038,04 · 设施,convex approx,painted_wood,1,rc2011_c0712_painted_wood
+三角肋.039,04 · 设施,convex approx,painted_wood,1,rc2011_c0713_painted_wood
+圆底板.007,04 · 设施,round post,painted_wood,1,rc2011_c0714_painted_wood
+立柱.011,04 · 设施,round post,steel,1,rc2011_c0715_steel
+定位柱.011,04 · 设施,convex approx,painted_wood,1,rc2011_c0716_painted_wood
+三角肋.040,04 · 设施,convex approx,painted_wood,1,rc2011_c0717_painted_wood
+三角肋.041,04 · 设施,convex approx,painted_wood,1,rc2011_c0718_painted_wood
+三角肋.042,04 · 设施,convex approx,painted_wood,1,rc2011_c0719_painted_wood
+三角肋.043,04 · 设施,convex approx,painted_wood,1,rc2011_c0720_painted_wood
+圆底板.008,04 · 设施,round post,painted_wood,1,rc2011_c0721_painted_wood
+立柱.012,04 · 设施,round post,steel,1,rc2011_c0722_steel
+定位柱.012,04 · 设施,convex approx,painted_wood,1,rc2011_c0723_painted_wood
+三角肋.044,04 · 设施,convex approx,painted_wood,1,rc2011_c0724_painted_wood
+三角肋.045,04 · 设施,convex approx,painted_wood,1,rc2011_c0725_painted_wood
+三角肋.046,04 · 设施,convex approx,painted_wood,1,rc2011_c0726_painted_wood
+三角肋.047,04 · 设施,convex approx,painted_wood,1,rc2011_c0727_painted_wood
+圆底板.009,04 · 设施,round post,painted_wood,1,rc2011_c0728_painted_wood
+立柱.013,04 · 设施,round post,steel,1,rc2011_c0729_steel
+定位柱.013,04 · 设施,convex approx,painted_wood,1,rc2011_c0730_painted_wood
+三角肋.048,04 · 设施,convex approx,painted_wood,1,rc2011_c0731_painted_wood
+三角肋.049,04 · 设施,convex approx,painted_wood,1,rc2011_c0732_painted_wood
+三角肋.050,04 · 设施,convex approx,painted_wood,1,rc2011_c0733_painted_wood
+三角肋.051,04 · 设施,convex approx,painted_wood,1,rc2011_c0734_painted_wood
+圆底板.010,04 · 设施,round post,painted_wood,1,rc2011_c0735_painted_wood
+立柱.014,04 · 设施,round post,steel,1,rc2011_c0736_steel
+定位柱.014,04 · 设施,convex approx,painted_wood,1,rc2011_c0737_painted_wood
+三角肋.052,04 · 设施,convex approx,painted_wood,1,rc2011_c0738_painted_wood
+三角肋.053,04 · 设施,convex approx,painted_wood,1,rc2011_c0739_painted_wood
+三角肋.054,04 · 设施,convex approx,painted_wood,1,rc2011_c0740_painted_wood
+三角肋.055,04 · 设施,convex approx,painted_wood,1,rc2011_c0741_painted_wood
+圆底板.011,04 · 设施,round post,painted_wood,1,rc2011_c0742_painted_wood
+立柱.015,04 · 设施,round post,steel,1,rc2011_c0743_steel
+短定位柱,04 · 设施,round post,painted_wood,1,rc2011_c0744_painted_wood
+三角肋.056,04 · 设施,convex approx,painted_wood,1,rc2011_c0745_painted_wood
+三角肋.057,04 · 设施,convex approx,painted_wood,1,rc2011_c0746_painted_wood
+三角肋.058,04 · 设施,convex approx,painted_wood,1,rc2011_c0747_painted_wood
+三角肋.059,04 · 设施,convex approx,painted_wood,1,rc2011_c0748_painted_wood
+圆底板.012,04 · 设施,round post,painted_wood,1,rc2011_c0749_painted_wood
+立柱.016,04 · 设施,round post,steel,1,rc2011_c0750_steel
+定位柱.015,04 · 设施,convex approx,painted_wood,1,rc2011_c0751_painted_wood
+三角肋.060,04 · 设施,convex approx,painted_wood,1,rc2011_c0752_painted_wood
+三角肋.061,04 · 设施,convex approx,painted_wood,1,rc2011_c0753_painted_wood
+三角肋.062,04 · 设施,convex approx,painted_wood,1,rc2011_c0754_painted_wood
+三角肋.063,04 · 设施,convex approx,painted_wood,1,rc2011_c0755_painted_wood
+圆底板.013,04 · 设施,round post,painted_wood,1,rc2011_c0756_painted_wood
+立柱.017,04 · 设施,round post,steel,1,rc2011_c0757_steel
+短定位柱.001,04 · 设施,round post,painted_wood,1,rc2011_c0758_painted_wood
+三角肋.064,04 · 设施,convex approx,painted_wood,1,rc2011_c0759_painted_wood
+三角肋.065,04 · 设施,convex approx,painted_wood,1,rc2011_c0760_painted_wood
+三角肋.066,04 · 设施,convex approx,painted_wood,1,rc2011_c0761_painted_wood
+三角肋.067,04 · 设施,convex approx,painted_wood,1,rc2011_c0762_painted_wood
+圆底板.014,04 · 设施,round post,painted_wood,1,rc2011_c0763_painted_wood
+立柱.018,04 · 设施,round post,steel,1,rc2011_c0764_steel
+定位柱.016,04 · 设施,convex approx,painted_wood,1,rc2011_c0765_painted_wood
+三角肋.068,04 · 设施,convex approx,painted_wood,1,rc2011_c0766_painted_wood
+三角肋.069,04 · 设施,convex approx,painted_wood,1,rc2011_c0767_painted_wood
+三角肋.070,04 · 设施,convex approx,painted_wood,1,rc2011_c0768_painted_wood
+三角肋.071,04 · 设施,convex approx,painted_wood,1,rc2011_c0769_painted_wood
+圆底板.015,04 · 设施,round post,painted_wood,1,rc2011_c0770_painted_wood
+立柱.019,04 · 设施,round post,steel,1,rc2011_c0771_steel
+定位柱.017,04 · 设施,convex approx,painted_wood,1,rc2011_c0772_painted_wood
+三角肋.072,04 · 设施,convex approx,painted_wood,1,rc2011_c0773_painted_wood
+三角肋.073,04 · 设施,convex approx,painted_wood,1,rc2011_c0774_painted_wood
+三角肋.074,04 · 设施,convex approx,painted_wood,1,rc2011_c0775_painted_wood
+三角肋.075,04 · 设施,convex approx,painted_wood,1,rc2011_c0776_painted_wood
+圆底板.016,04 · 设施,round post,painted_wood,1,rc2011_c0777_painted_wood
+立柱.020,04 · 设施,round post,steel,1,rc2011_c0778_steel
+定位柱.018,04 · 设施,convex approx,painted_wood,1,rc2011_c0779_painted_wood
+三角肋.076,04 · 设施,convex approx,painted_wood,1,rc2011_c0780_painted_wood
+三角肋.077,04 · 设施,convex approx,painted_wood,1,rc2011_c0781_painted_wood
+三角肋.078,04 · 设施,convex approx,painted_wood,1,rc2011_c0782_painted_wood
+三角肋.079,04 · 设施,convex approx,painted_wood,1,rc2011_c0783_painted_wood
+半圆底板.004,04 · 设施,extrusion,painted_wood,1,rc2011_c0784_painted_wood
+立柱.021,04 · 设施,round post,steel,1,rc2011_c0785_steel
+定位柱.019,04 · 设施,convex approx,painted_wood,1,rc2011_c0786_painted_wood
+三角肋.080,04 · 设施,convex approx,painted_wood,1,rc2011_c0787_painted_wood
+三角肋.081,04 · 设施,convex approx,painted_wood,1,rc2011_c0788_painted_wood
+三角肋.082,04 · 设施,convex approx,painted_wood,1,rc2011_c0789_painted_wood
+半圆底板.005,04 · 设施,extrusion,painted_wood,1,rc2011_c0790_painted_wood
+立柱.022,04 · 设施,round post,steel,1,rc2011_c0791_steel
+定位柱.020,04 · 设施,convex approx,painted_wood,1,rc2011_c0792_painted_wood
+三角肋.083,04 · 设施,convex approx,painted_wood,1,rc2011_c0793_painted_wood
+三角肋.084,04 · 设施,convex approx,painted_wood,1,rc2011_c0794_painted_wood
+三角肋.085,04 · 设施,convex approx,painted_wood,1,rc2011_c0795_painted_wood
+半圆底板.006,04 · 设施,extrusion,painted_wood,1,rc2011_c0796_painted_wood
+立柱.023,04 · 设施,round post,steel,1,rc2011_c0797_steel
+定位柱.021,04 · 设施,convex approx,painted_wood,1,rc2011_c0798_painted_wood
+三角肋.086,04 · 设施,convex approx,painted_wood,1,rc2011_c0799_painted_wood
+三角肋.087,04 · 设施,convex approx,painted_wood,1,rc2011_c0800_painted_wood
+三角肋.088,04 · 设施,convex approx,painted_wood,1,rc2011_c0801_painted_wood
+半圆底板.007,04 · 设施,extrusion,painted_wood,1,rc2011_c0802_painted_wood
+立柱.024,04 · 设施,round post,steel,1,rc2011_c0803_steel
+定位柱.022,04 · 设施,convex approx,painted_wood,1,rc2011_c0804_painted_wood
+三角肋.089,04 · 设施,convex approx,painted_wood,1,rc2011_c0805_painted_wood
+三角肋.090,04 · 设施,convex approx,painted_wood,1,rc2011_c0806_painted_wood
+三角肋.091,04 · 设施,convex approx,painted_wood,1,rc2011_c0807_painted_wood
+圆底板.017,04 · 设施,round post,painted_wood,1,rc2011_c0808_painted_wood
+立柱.025,04 · 设施,round post,steel,1,rc2011_c0809_steel
+定位柱.023,04 · 设施,convex approx,painted_wood,1,rc2011_c0810_painted_wood
+三角肋.092,04 · 设施,convex approx,painted_wood,1,rc2011_c0811_painted_wood
+三角肋.093,04 · 设施,convex approx,painted_wood,1,rc2011_c0812_painted_wood
+三角肋.094,04 · 设施,convex approx,painted_wood,1,rc2011_c0813_painted_wood
+三角肋.095,04 · 设施,convex approx,painted_wood,1,rc2011_c0814_painted_wood
+圆底板.018,04 · 设施,round post,painted_wood,1,rc2011_c0815_painted_wood
+立柱.026,04 · 设施,round post,steel,1,rc2011_c0816_steel
+定位柱.024,04 · 设施,convex approx,painted_wood,1,rc2011_c0817_painted_wood
+三角肋.096,04 · 设施,convex approx,painted_wood,1,rc2011_c0818_painted_wood
+三角肋.097,04 · 设施,convex approx,painted_wood,1,rc2011_c0819_painted_wood
+三角肋.098,04 · 设施,convex approx,painted_wood,1,rc2011_c0820_painted_wood
+三角肋.099,04 · 设施,convex approx,painted_wood,1,rc2011_c0821_painted_wood
+圆底板.019,04 · 设施,round post,painted_wood,1,rc2011_c0822_painted_wood
+立柱.027,04 · 设施,round post,steel,1,rc2011_c0823_steel
+定位柱.025,04 · 设施,convex approx,painted_wood,1,rc2011_c0824_painted_wood
+三角肋.100,04 · 设施,convex approx,painted_wood,1,rc2011_c0825_painted_wood
+三角肋.101,04 · 设施,convex approx,painted_wood,1,rc2011_c0826_painted_wood
+三角肋.102,04 · 设施,convex approx,painted_wood,1,rc2011_c0827_painted_wood
+三角肋.103,04 · 设施,convex approx,painted_wood,1,rc2011_c0828_painted_wood
+圆底板.020,04 · 设施,round post,painted_wood,1,rc2011_c0829_painted_wood
+立柱.028,04 · 设施,round post,steel,1,rc2011_c0830_steel
+定位柱.026,04 · 设施,convex approx,painted_wood,1,rc2011_c0831_painted_wood
+三角肋.104,04 · 设施,convex approx,painted_wood,1,rc2011_c0832_painted_wood
+三角肋.105,04 · 设施,convex approx,painted_wood,1,rc2011_c0833_painted_wood
+三角肋.106,04 · 设施,convex approx,painted_wood,1,rc2011_c0834_painted_wood
+三角肋.107,04 · 设施,convex approx,painted_wood,1,rc2011_c0835_painted_wood
+圆底板.021,04 · 设施,round post,painted_wood,1,rc2011_c0836_painted_wood
+立柱.029,04 · 设施,round post,steel,1,rc2011_c0837_steel
+定位柱.027,04 · 设施,convex approx,painted_wood,1,rc2011_c0838_painted_wood
+三角肋.108,04 · 设施,convex approx,painted_wood,1,rc2011_c0839_painted_wood
+三角肋.109,04 · 设施,convex approx,painted_wood,1,rc2011_c0840_painted_wood
+三角肋.110,04 · 设施,convex approx,painted_wood,1,rc2011_c0841_painted_wood
+三角肋.111,04 · 设施,convex approx,painted_wood,1,rc2011_c0842_painted_wood
+圆底板.022,04 · 设施,round post,painted_wood,1,rc2011_c0843_painted_wood
+立柱.030,04 · 设施,round post,steel,1,rc2011_c0844_steel
+短定位柱.002,04 · 设施,round post,painted_wood,1,rc2011_c0845_painted_wood
+三角肋.112,04 · 设施,convex approx,painted_wood,1,rc2011_c0846_painted_wood
+三角肋.113,04 · 设施,convex approx,painted_wood,1,rc2011_c0847_painted_wood
+三角肋.114,04 · 设施,convex approx,painted_wood,1,rc2011_c0848_painted_wood
+三角肋.115,04 · 设施,convex approx,painted_wood,1,rc2011_c0849_painted_wood
+圆底板.023,04 · 设施,round post,painted_wood,1,rc2011_c0850_painted_wood
+立柱.031,04 · 设施,round post,steel,1,rc2011_c0851_steel
+定位柱.028,04 · 设施,convex approx,painted_wood,1,rc2011_c0852_painted_wood
+三角肋.116,04 · 设施,convex approx,painted_wood,1,rc2011_c0853_painted_wood
+三角肋.117,04 · 设施,convex approx,painted_wood,1,rc2011_c0854_painted_wood
+三角肋.118,04 · 设施,convex approx,painted_wood,1,rc2011_c0855_painted_wood
+三角肋.119,04 · 设施,convex approx,painted_wood,1,rc2011_c0856_painted_wood
+圆底板.024,04 · 设施,round post,painted_wood,1,rc2011_c0857_painted_wood
+立柱.032,04 · 设施,round post,steel,1,rc2011_c0858_steel
+短定位柱.003,04 · 设施,round post,painted_wood,1,rc2011_c0859_painted_wood
+三角肋.120,04 · 设施,convex approx,painted_wood,1,rc2011_c0860_painted_wood
+三角肋.121,04 · 设施,convex approx,painted_wood,1,rc2011_c0861_painted_wood
+三角肋.122,04 · 设施,convex approx,painted_wood,1,rc2011_c0862_painted_wood
+三角肋.123,04 · 设施,convex approx,painted_wood,1,rc2011_c0863_painted_wood
+圆底板.025,04 · 设施,round post,painted_wood,1,rc2011_c0864_painted_wood
+立柱.033,04 · 设施,round post,steel,1,rc2011_c0865_steel
+定位柱.029,04 · 设施,convex approx,painted_wood,1,rc2011_c0866_painted_wood
+三角肋.124,04 · 设施,convex approx,painted_wood,1,rc2011_c0867_painted_wood
+三角肋.125,04 · 设施,convex approx,painted_wood,1,rc2011_c0868_painted_wood
+三角肋.126,04 · 设施,convex approx,painted_wood,1,rc2011_c0869_painted_wood
+三角肋.127,04 · 设施,convex approx,painted_wood,1,rc2011_c0870_painted_wood
+圆底板.026,04 · 设施,round post,painted_wood,1,rc2011_c0871_painted_wood
+立柱.034,04 · 设施,round post,steel,1,rc2011_c0872_steel
+定位柱.030,04 · 设施,convex approx,painted_wood,1,rc2011_c0873_painted_wood
+三角肋.128,04 · 设施,convex approx,painted_wood,1,rc2011_c0874_painted_wood
+三角肋.129,04 · 设施,convex approx,painted_wood,1,rc2011_c0875_painted_wood
+三角肋.130,04 · 设施,convex approx,painted_wood,1,rc2011_c0876_painted_wood
+三角肋.131,04 · 设施,convex approx,painted_wood,1,rc2011_c0877_painted_wood
+圆底板.027,04 · 设施,round post,painted_wood,1,rc2011_c0878_painted_wood
+立柱.035,04 · 设施,round post,steel,1,rc2011_c0879_steel
+定位柱.031,04 · 设施,convex approx,painted_wood,1,rc2011_c0880_painted_wood
+三角肋.132,04 · 设施,convex approx,painted_wood,1,rc2011_c0881_painted_wood
+三角肋.133,04 · 设施,convex approx,painted_wood,1,rc2011_c0882_painted_wood
+三角肋.134,04 · 设施,convex approx,painted_wood,1,rc2011_c0883_painted_wood
+三角肋.135,04 · 设施,convex approx,painted_wood,1,rc2011_c0884_painted_wood
+河岸,06 · 河面,extrusion,painted_wood,4,rc2011_c0885_painted_wood rc2011_c0886_painted_wood rc2011_c0887_painted_wood rc2011_c0888_painted_wood
+波纹,06 · 河面,graphic/detail,,0,
+悬挂框架,06 · 河面,convex approx,painted_wood,1,rc2011_c0889_painted_wood
+河面吊索,06 · 河面,tendon river_wire0,,0,
+河面托杆,06 · 河面,slide river_deck,painted_wood,2,rc2011_c0000_painted_wood rc2011_c0001_painted_wood
+悬挂框架.001,06 · 河面,convex approx,painted_wood,1,rc2011_c0890_painted_wood
+河面吊索.001,06 · 河面,tendon river_wire1,,0,
+河面托杆.001,06 · 河面,detail river_deck,,0,
+悬挂横梁,06 · 河面,convex approx,steel,1,rc2011_c0891_steel
+波纹.001,06 · 河面,graphic/detail,,0,
+悬挂框架.002,06 · 河面,convex approx,painted_wood,1,rc2011_c0892_painted_wood
+河面吊索.002,06 · 河面,tendon river_wire2,,0,
+河面托杆.002,06 · 河面,detail river_deck,,0,
+悬挂框架.003,06 · 河面,convex approx,painted_wood,1,rc2011_c0893_painted_wood
+河面吊索.003,06 · 河面,tendon river_wire3,,0,
+河面托杆.003,06 · 河面,detail river_deck,,0,
+悬挂横梁.001,06 · 河面,convex approx,steel,1,rc2011_c0894_steel
+河面板,06 · 河面,detail river_deck,,0,
+河面中线,06 · 河面,detail river_deck,,0,
+花瓣底座,05 · 道具,dynamic petal_01,foam,23,rc2011_c0002_foam rc2011_c0003_foam rc2011_c0004_foam rc2011_c0005_foam rc2011_c0006_foam rc2011_c0007_foam rc2011_c0008_foam rc2011_c0009_foam rc2011_c0010_foam rc2011_c0011_foam rc2011_c0012_foam rc2011_c0013_foam rc2011_c0014_foam rc2011_c0015_foam rc2011_c0016_foam rc2011_c0017_foam rc2011_c0018_foam rc2011_c0019_foam rc2011_c0020_foam rc2011_c0021_foam rc2011_c0022_foam rc2011_c0023_foam rc2011_c0024_foam
+彩面,05 · 道具,detail petal_01,,0,
+莲瓣,05 · 道具,detail petal_01,,0,
+莲瓣.001,05 · 道具,detail petal_01,,0,
+莲瓣.002,05 · 道具,detail petal_01,,0,
+花底座,05 · 道具,dynamic flower_01,foam,35,rc2011_c0025_foam rc2011_c0026_foam rc2011_c0027_foam rc2011_c0028_foam rc2011_c0029_foam rc2011_c0030_foam rc2011_c0031_foam rc2011_c0032_foam rc2011_c0033_foam rc2011_c0034_foam rc2011_c0035_foam rc2011_c0036_foam rc2011_c0037_foam rc2011_c0038_foam rc2011_c0039_foam rc2011_c0040_foam rc2011_c0041_foam rc2011_c0042_foam rc2011_c0043_foam rc2011_c0044_foam rc2011_c0045_foam rc2011_c0046_foam rc2011_c0047_foam rc2011_c0048_foam rc2011_c0049_foam rc2011_c0050_foam rc2011_c0051_foam rc2011_c0052_foam rc2011_c0053_foam rc2011_c0054_foam rc2011_c0055_foam rc2011_c0056_foam rc2011_c0057_foam rc2011_c0058_foam rc2011_c0059_foam
+彩面.001,05 · 道具,detail flower_01,,0,
+插孔,05 · 道具,detail flower_01,,0,
+花叶,05 · 道具,detail flower_01,,0,
+花叶.001,05 · 道具,detail flower_01,,0,
+花叶.002,05 · 道具,detail flower_01,,0,
+插孔.001,05 · 道具,detail flower_01,,0,
+花叶.003,05 · 道具,detail flower_01,,0,
+花叶.004,05 · 道具,detail flower_01,,0,
+花叶.005,05 · 道具,detail flower_01,,0,
+插孔.002,05 · 道具,detail flower_01,,0,
+花叶.006,05 · 道具,detail flower_01,,0,
+花叶.007,05 · 道具,detail flower_01,,0,
+花叶.008,05 · 道具,detail flower_01,,0,
+花瓣底座.001,05 · 道具,dynamic petal_02,foam,23,rc2011_c0060_foam rc2011_c0061_foam rc2011_c0062_foam rc2011_c0063_foam rc2011_c0064_foam rc2011_c0065_foam rc2011_c0066_foam rc2011_c0067_foam rc2011_c0068_foam rc2011_c0069_foam rc2011_c0070_foam rc2011_c0071_foam rc2011_c0072_foam rc2011_c0073_foam rc2011_c0074_foam rc2011_c0075_foam rc2011_c0076_foam rc2011_c0077_foam rc2011_c0078_foam rc2011_c0079_foam rc2011_c0080_foam rc2011_c0081_foam rc2011_c0082_foam
+彩面.002,05 · 道具,detail petal_02,,0,
+莲瓣.003,05 · 道具,detail petal_02,,0,
+莲瓣.004,05 · 道具,detail petal_02,,0,
+莲瓣.005,05 · 道具,detail petal_02,,0,
+花底座.001,05 · 道具,dynamic flower_02,foam,35,rc2011_c0083_foam rc2011_c0084_foam rc2011_c0085_foam rc2011_c0086_foam rc2011_c0087_foam rc2011_c0088_foam rc2011_c0089_foam rc2011_c0090_foam rc2011_c0091_foam rc2011_c0092_foam rc2011_c0093_foam rc2011_c0094_foam rc2011_c0095_foam rc2011_c0096_foam rc2011_c0097_foam rc2011_c0098_foam rc2011_c0099_foam rc2011_c0100_foam rc2011_c0101_foam rc2011_c0102_foam rc2011_c0103_foam rc2011_c0104_foam rc2011_c0105_foam rc2011_c0106_foam rc2011_c0107_foam rc2011_c0108_foam rc2011_c0109_foam rc2011_c0110_foam rc2011_c0111_foam rc2011_c0112_foam rc2011_c0113_foam rc2011_c0114_foam rc2011_c0115_foam rc2011_c0116_foam rc2011_c0117_foam
+彩面.003,05 · 道具,detail flower_02,,0,
+插孔.003,05 · 道具,detail flower_02,,0,
+花叶.009,05 · 道具,detail flower_02,,0,
+花叶.010,05 · 道具,detail flower_02,,0,
+花叶.011,05 · 道具,detail flower_02,,0,
+插孔.004,05 · 道具,detail flower_02,,0,
+花叶.012,05 · 道具,detail flower_02,,0,
+花叶.013,05 · 道具,detail flower_02,,0,
+花叶.014,05 · 道具,detail flower_02,,0,
+插孔.005,05 · 道具,detail flower_02,,0,
+花叶.015,05 · 道具,detail flower_02,,0,
+花叶.016,05 · 道具,detail flower_02,,0,
+花叶.017,05 · 道具,detail flower_02,,0,
+灯座,05 · 道具,dynamic candle_01,foam,21,rc2011_c0118_foam rc2011_c0119_foam rc2011_c0120_foam rc2011_c0121_foam rc2011_c0122_foam rc2011_c0123_foam rc2011_c0124_foam rc2011_c0125_foam rc2011_c0126_foam rc2011_c0127_foam rc2011_c0128_foam rc2011_c0129_foam rc2011_c0130_foam rc2011_c0131_foam rc2011_c0132_foam rc2011_c0133_foam rc2011_c0134_foam rc2011_c0135_foam rc2011_c0136_foam rc2011_c0137_foam rc2011_c0138_foam
+灯座贴面,05 · 道具,detail candle_01,,0,
+蜡烛,05 · 道具,detail candle_01,,0,
+烛帽,05 · 道具,dynamic flame_01,plastic,14,rc2011_c0139_plastic rc2011_c0140_plastic rc2011_c0141_plastic rc2011_c0142_plastic rc2011_c0143_plastic rc2011_c0144_plastic rc2011_c0145_plastic rc2011_c0146_plastic rc2011_c0147_plastic rc2011_c0148_plastic rc2011_c0149_plastic rc2011_c0150_plastic rc2011_c0151_plastic rc2011_c0152_plastic
+烛焰,05 · 道具,detail flame_01,,0,
+灯座.001,05 · 道具,dynamic candle_02,foam,21,rc2011_c0153_foam rc2011_c0154_foam rc2011_c0155_foam rc2011_c0156_foam rc2011_c0157_foam rc2011_c0158_foam rc2011_c0159_foam rc2011_c0160_foam rc2011_c0161_foam rc2011_c0162_foam rc2011_c0163_foam rc2011_c0164_foam rc2011_c0165_foam rc2011_c0166_foam rc2011_c0167_foam rc2011_c0168_foam rc2011_c0169_foam rc2011_c0170_foam rc2011_c0171_foam rc2011_c0172_foam rc2011_c0173_foam
+灯座贴面.001,05 · 道具,detail candle_02,,0,
+蜡烛.001,05 · 道具,detail candle_02,,0,
+烛帽.001,05 · 道具,dynamic flame_02,plastic,14,rc2011_c0174_plastic rc2011_c0175_plastic rc2011_c0176_plastic rc2011_c0177_plastic rc2011_c0178_plastic rc2011_c0179_plastic rc2011_c0180_plastic rc2011_c0181_plastic rc2011_c0182_plastic rc2011_c0183_plastic rc2011_c0184_plastic rc2011_c0185_plastic rc2011_c0186_plastic rc2011_c0187_plastic
+烛焰.001,05 · 道具,detail flame_02,,0,
+香炉底座,05 · 道具,dynamic incense_pot_01,foam,38,rc2011_c0188_foam rc2011_c0189_foam rc2011_c0190_foam rc2011_c0191_foam rc2011_c0192_foam rc2011_c0193_foam rc2011_c0194_foam rc2011_c0195_foam rc2011_c0196_foam rc2011_c0197_foam rc2011_c0198_foam rc2011_c0199_foam rc2011_c0200_foam rc2011_c0201_foam rc2011_c0202_foam rc2011_c0203_foam rc2011_c0204_foam rc2011_c0205_foam rc2011_c0206_foam rc2011_c0207_foam rc2011_c0208_foam rc2011_c0209_foam rc2011_c0210_foam rc2011_c0211_foam rc2011_c0212_foam rc2011_c0213_foam rc2011_c0214_foam rc2011_c0215_foam rc2011_c0216_foam rc2011_c0217_foam rc2011_c0218_foam rc2011_c0219_foam rc2011_c0220_foam rc2011_c0221_foam rc2011_c0222_foam rc2011_c0223_foam rc2011_c0224_foam rc2011_c0225_foam
+彩面.004,05 · 道具,detail incense_pot_01,,0,
+香枝,05 · 道具,dynamic stick_01,plastic,1,rc2011_c0226_plastic
+香头,05 · 道具,detail stick_01,,0,
+香枝.001,05 · 道具,dynamic stick_02,plastic,1,rc2011_c0227_plastic
+香头.001,05 · 道具,detail stick_02,,0,
+香枝.002,05 · 道具,dynamic stick_03,plastic,1,rc2011_c0228_plastic
+香头.002,05 · 道具,detail stick_03,,0,
+香炉底座.001,05 · 道具,dynamic incense_pot_02,foam,38,rc2011_c0229_foam rc2011_c0230_foam rc2011_c0231_foam rc2011_c0232_foam rc2011_c0233_foam rc2011_c0234_foam rc2011_c0235_foam rc2011_c0236_foam rc2011_c0237_foam rc2011_c0238_foam rc2011_c0239_foam rc2011_c0240_foam rc2011_c0241_foam rc2011_c0242_foam rc2011_c0243_foam rc2011_c0244_foam rc2011_c0245_foam rc2011_c0246_foam rc2011_c0247_foam rc2011_c0248_foam rc2011_c0249_foam rc2011_c0250_foam rc2011_c0251_foam rc2011_c0252_foam rc2011_c0253_foam rc2011_c0254_foam rc2011_c0255_foam rc2011_c0256_foam rc2011_c0257_foam rc2011_c0258_foam rc2011_c0259_foam rc2011_c0260_foam rc2011_c0261_foam rc2011_c0262_foam rc2011_c0263_foam rc2011_c0264_foam rc2011_c0265_foam rc2011_c0266_foam
+彩面.005,05 · 道具,detail incense_pot_02,,0,
+香枝.003,05 · 道具,dynamic stick_04,plastic,1,rc2011_c0267_plastic
+香头.003,05 · 道具,detail stick_04,,0,
+香枝.004,05 · 道具,dynamic stick_05,plastic,1,rc2011_c0268_plastic
+香头.004,05 · 道具,detail stick_05,,0,
+香枝.005,05 · 道具,dynamic stick_06,plastic,1,rc2011_c0269_plastic
+香头.005,05 · 道具,detail stick_06,,0,
+香炉底座.002,05 · 道具,dynamic incense_pot_03,foam,38,rc2011_c0270_foam rc2011_c0271_foam rc2011_c0272_foam rc2011_c0273_foam rc2011_c0274_foam rc2011_c0275_foam rc2011_c0276_foam rc2011_c0277_foam rc2011_c0278_foam rc2011_c0279_foam rc2011_c0280_foam rc2011_c0281_foam rc2011_c0282_foam rc2011_c0283_foam rc2011_c0284_foam rc2011_c0285_foam rc2011_c0286_foam rc2011_c0287_foam rc2011_c0288_foam rc2011_c0289_foam rc2011_c0290_foam rc2011_c0291_foam rc2011_c0292_foam rc2011_c0293_foam rc2011_c0294_foam rc2011_c0295_foam rc2011_c0296_foam rc2011_c0297_foam rc2011_c0298_foam rc2011_c0299_foam rc2011_c0300_foam rc2011_c0301_foam rc2011_c0302_foam rc2011_c0303_foam rc2011_c0304_foam rc2011_c0305_foam rc2011_c0306_foam rc2011_c0307_foam
+彩面.006,05 · 道具,detail incense_pot_03,,0,
+香枝.006,05 · 道具,dynamic stick_07,plastic,1,rc2011_c0308_plastic
+香头.006,05 · 道具,detail stick_07,,0,
+香枝.007,05 · 道具,dynamic stick_08,plastic,1,rc2011_c0309_plastic
+香头.007,05 · 道具,detail stick_08,,0,
+香枝.008,05 · 道具,dynamic stick_09,plastic,1,rc2011_c0310_plastic
+香头.008,05 · 道具,detail stick_09,,0,
+花瓣底座.002,05 · 道具,dynamic petal_03,foam,23,rc2011_c0311_foam rc2011_c0312_foam rc2011_c0313_foam rc2011_c0314_foam rc2011_c0315_foam rc2011_c0316_foam rc2011_c0317_foam rc2011_c0318_foam rc2011_c0319_foam rc2011_c0320_foam rc2011_c0321_foam rc2011_c0322_foam rc2011_c0323_foam rc2011_c0324_foam rc2011_c0325_foam rc2011_c0326_foam rc2011_c0327_foam rc2011_c0328_foam rc2011_c0329_foam rc2011_c0330_foam rc2011_c0331_foam rc2011_c0332_foam rc2011_c0333_foam
+彩面.007,05 · 道具,detail petal_03,,0,
+莲瓣.006,05 · 道具,detail petal_03,,0,
+莲瓣.007,05 · 道具,detail petal_03,,0,
+莲瓣.008,05 · 道具,detail petal_03,,0,
+花底座.002,05 · 道具,dynamic flower_03,foam,36,rc2011_c0334_foam rc2011_c0335_foam rc2011_c0336_foam rc2011_c0337_foam rc2011_c0338_foam rc2011_c0339_foam rc2011_c0340_foam rc2011_c0341_foam rc2011_c0342_foam rc2011_c0343_foam rc2011_c0344_foam rc2011_c0345_foam rc2011_c0346_foam rc2011_c0347_foam rc2011_c0348_foam rc2011_c0349_foam rc2011_c0350_foam rc2011_c0351_foam rc2011_c0352_foam rc2011_c0353_foam rc2011_c0354_foam rc2011_c0355_foam rc2011_c0356_foam rc2011_c0357_foam rc2011_c0358_foam rc2011_c0359_foam rc2011_c0360_foam rc2011_c0361_foam rc2011_c0362_foam rc2011_c0363_foam rc2011_c0364_foam rc2011_c0365_foam rc2011_c0366_foam rc2011_c0367_foam rc2011_c0368_foam rc2011_c0369_foam
+彩面.008,05 · 道具,detail flower_03,,0,
+插孔.006,05 · 道具,detail flower_03,,0,
+花叶.018,05 · 道具,detail flower_03,,0,
+花叶.019,05 · 道具,detail flower_03,,0,
+花叶.020,05 · 道具,detail flower_03,,0,
+插孔.007,05 · 道具,detail flower_03,,0,
+花叶.021,05 · 道具,detail flower_03,,0,
+花叶.022,05 · 道具,detail flower_03,,0,
+花叶.023,05 · 道具,detail flower_03,,0,
+插孔.008,05 · 道具,detail flower_03,,0,
+花叶.024,05 · 道具,detail flower_03,,0,
+花叶.025,05 · 道具,detail flower_03,,0,
+花叶.026,05 · 道具,detail flower_03,,0,
+花瓣底座.003,05 · 道具,dynamic petal_04,foam,23,rc2011_c0370_foam rc2011_c0371_foam rc2011_c0372_foam rc2011_c0373_foam rc2011_c0374_foam rc2011_c0375_foam rc2011_c0376_foam rc2011_c0377_foam rc2011_c0378_foam rc2011_c0379_foam rc2011_c0380_foam rc2011_c0381_foam rc2011_c0382_foam rc2011_c0383_foam rc2011_c0384_foam rc2011_c0385_foam rc2011_c0386_foam rc2011_c0387_foam rc2011_c0388_foam rc2011_c0389_foam rc2011_c0390_foam rc2011_c0391_foam rc2011_c0392_foam
+彩面.009,05 · 道具,detail petal_04,,0,
+莲瓣.009,05 · 道具,detail petal_04,,0,
+莲瓣.010,05 · 道具,detail petal_04,,0,
+莲瓣.011,05 · 道具,detail petal_04,,0,
+花底座.003,05 · 道具,dynamic flower_04,foam,36,rc2011_c0393_foam rc2011_c0394_foam rc2011_c0395_foam rc2011_c0396_foam rc2011_c0397_foam rc2011_c0398_foam rc2011_c0399_foam rc2011_c0400_foam rc2011_c0401_foam rc2011_c0402_foam rc2011_c0403_foam rc2011_c0404_foam rc2011_c0405_foam rc2011_c0406_foam rc2011_c0407_foam rc2011_c0408_foam rc2011_c0409_foam rc2011_c0410_foam rc2011_c0411_foam rc2011_c0412_foam rc2011_c0413_foam rc2011_c0414_foam rc2011_c0415_foam rc2011_c0416_foam rc2011_c0417_foam rc2011_c0418_foam rc2011_c0419_foam rc2011_c0420_foam rc2011_c0421_foam rc2011_c0422_foam rc2011_c0423_foam rc2011_c0424_foam rc2011_c0425_foam rc2011_c0426_foam rc2011_c0427_foam rc2011_c0428_foam
+彩面.010,05 · 道具,detail flower_04,,0,
+插孔.009,05 · 道具,detail flower_04,,0,
+花叶.027,05 · 道具,detail flower_04,,0,
+花叶.028,05 · 道具,detail flower_04,,0,
+花叶.029,05 · 道具,detail flower_04,,0,
+插孔.010,05 · 道具,detail flower_04,,0,
+花叶.030,05 · 道具,detail flower_04,,0,
+花叶.031,05 · 道具,detail flower_04,,0,
+花叶.032,05 · 道具,detail flower_04,,0,
+插孔.011,05 · 道具,detail flower_04,,0,
+花叶.033,05 · 道具,detail flower_04,,0,
+花叶.034,05 · 道具,detail flower_04,,0,
+花叶.035,05 · 道具,detail flower_04,,0,
+灯座.002,05 · 道具,dynamic candle_03,foam,21,rc2011_c0429_foam rc2011_c0430_foam rc2011_c0431_foam rc2011_c0432_foam rc2011_c0433_foam rc2011_c0434_foam rc2011_c0435_foam rc2011_c0436_foam rc2011_c0437_foam rc2011_c0438_foam rc2011_c0439_foam rc2011_c0440_foam rc2011_c0441_foam rc2011_c0442_foam rc2011_c0443_foam rc2011_c0444_foam rc2011_c0445_foam rc2011_c0446_foam rc2011_c0447_foam rc2011_c0448_foam rc2011_c0449_foam
+灯座贴面.002,05 · 道具,detail candle_03,,0,
+蜡烛.002,05 · 道具,detail candle_03,,0,
+烛帽.002,05 · 道具,dynamic flame_03,plastic,14,rc2011_c0450_plastic rc2011_c0451_plastic rc2011_c0452_plastic rc2011_c0453_plastic rc2011_c0454_plastic rc2011_c0455_plastic rc2011_c0456_plastic rc2011_c0457_plastic rc2011_c0458_plastic rc2011_c0459_plastic rc2011_c0460_plastic rc2011_c0461_plastic rc2011_c0462_plastic rc2011_c0463_plastic
+烛焰.002,05 · 道具,detail flame_03,,0,
+灯座.003,05 · 道具,dynamic candle_04,foam,21,rc2011_c0464_foam rc2011_c0465_foam rc2011_c0466_foam rc2011_c0467_foam rc2011_c0468_foam rc2011_c0469_foam rc2011_c0470_foam rc2011_c0471_foam rc2011_c0472_foam rc2011_c0473_foam rc2011_c0474_foam rc2011_c0475_foam rc2011_c0476_foam rc2011_c0477_foam rc2011_c0478_foam rc2011_c0479_foam rc2011_c0480_foam rc2011_c0481_foam rc2011_c0482_foam rc2011_c0483_foam rc2011_c0484_foam
+灯座贴面.003,05 · 道具,detail candle_04,,0,
+蜡烛.003,05 · 道具,detail candle_04,,0,
+烛帽.003,05 · 道具,dynamic flame_04,plastic,14,rc2011_c0485_plastic rc2011_c0486_plastic rc2011_c0487_plastic rc2011_c0488_plastic rc2011_c0489_plastic rc2011_c0490_plastic rc2011_c0491_plastic rc2011_c0492_plastic rc2011_c0493_plastic rc2011_c0494_plastic rc2011_c0495_plastic rc2011_c0496_plastic rc2011_c0497_plastic rc2011_c0498_plastic
+烛焰.003,05 · 道具,detail flame_04,,0,
+香炉底座.003,05 · 道具,dynamic incense_pot_04,foam,39,rc2011_c0499_foam rc2011_c0500_foam rc2011_c0501_foam rc2011_c0502_foam rc2011_c0503_foam rc2011_c0504_foam rc2011_c0505_foam rc2011_c0506_foam rc2011_c0507_foam rc2011_c0508_foam rc2011_c0509_foam rc2011_c0510_foam rc2011_c0511_foam rc2011_c0512_foam rc2011_c0513_foam rc2011_c0514_foam rc2011_c0515_foam rc2011_c0516_foam rc2011_c0517_foam rc2011_c0518_foam rc2011_c0519_foam rc2011_c0520_foam rc2011_c0521_foam rc2011_c0522_foam rc2011_c0523_foam rc2011_c0524_foam rc2011_c0525_foam rc2011_c0526_foam rc2011_c0527_foam rc2011_c0528_foam rc2011_c0529_foam rc2011_c0530_foam rc2011_c0531_foam rc2011_c0532_foam rc2011_c0533_foam rc2011_c0534_foam rc2011_c0535_foam rc2011_c0536_foam rc2011_c0537_foam
+彩面.011,05 · 道具,detail incense_pot_04,,0,
+香枝.009,05 · 道具,dynamic stick_10,plastic,1,rc2011_c0538_plastic
+香头.009,05 · 道具,detail stick_10,,0,
+香枝.010,05 · 道具,dynamic stick_11,plastic,1,rc2011_c0539_plastic
+香头.010,05 · 道具,detail stick_11,,0,
+香枝.011,05 · 道具,dynamic stick_12,plastic,1,rc2011_c0540_plastic
+香头.011,05 · 道具,detail stick_12,,0,
+香炉底座.004,05 · 道具,dynamic incense_pot_05,foam,39,rc2011_c0541_foam rc2011_c0542_foam rc2011_c0543_foam rc2011_c0544_foam rc2011_c0545_foam rc2011_c0546_foam rc2011_c0547_foam rc2011_c0548_foam rc2011_c0549_foam rc2011_c0550_foam rc2011_c0551_foam rc2011_c0552_foam rc2011_c0553_foam rc2011_c0554_foam rc2011_c0555_foam rc2011_c0556_foam rc2011_c0557_foam rc2011_c0558_foam rc2011_c0559_foam rc2011_c0560_foam rc2011_c0561_foam rc2011_c0562_foam rc2011_c0563_foam rc2011_c0564_foam rc2011_c0565_foam rc2011_c0566_foam rc2011_c0567_foam rc2011_c0568_foam rc2011_c0569_foam rc2011_c0570_foam rc2011_c0571_foam rc2011_c0572_foam rc2011_c0573_foam rc2011_c0574_foam rc2011_c0575_foam rc2011_c0576_foam rc2011_c0577_foam rc2011_c0578_foam rc2011_c0579_foam
+彩面.012,05 · 道具,detail incense_pot_05,,0,
+香枝.012,05 · 道具,dynamic stick_13,plastic,1,rc2011_c0580_plastic
+香头.012,05 · 道具,detail stick_13,,0,
+香枝.013,05 · 道具,dynamic stick_14,plastic,1,rc2011_c0581_plastic
+香头.013,05 · 道具,detail stick_14,,0,
+香枝.014,05 · 道具,dynamic stick_15,plastic,1,rc2011_c0582_plastic
+香头.014,05 · 道具,detail stick_15,,0,
+香炉底座.005,05 · 道具,dynamic incense_pot_06,foam,39,rc2011_c0583_foam rc2011_c0584_foam rc2011_c0585_foam rc2011_c0586_foam rc2011_c0587_foam rc2011_c0588_foam rc2011_c0589_foam rc2011_c0590_foam rc2011_c0591_foam rc2011_c0592_foam rc2011_c0593_foam rc2011_c0594_foam rc2011_c0595_foam rc2011_c0596_foam rc2011_c0597_foam rc2011_c0598_foam rc2011_c0599_foam rc2011_c0600_foam rc2011_c0601_foam rc2011_c0602_foam rc2011_c0603_foam rc2011_c0604_foam rc2011_c0605_foam rc2011_c0606_foam rc2011_c0607_foam rc2011_c0608_foam rc2011_c0609_foam rc2011_c0610_foam rc2011_c0611_foam rc2011_c0612_foam rc2011_c0613_foam rc2011_c0614_foam rc2011_c0615_foam rc2011_c0616_foam rc2011_c0617_foam rc2011_c0618_foam rc2011_c0619_foam rc2011_c0620_foam rc2011_c0621_foam
+彩面.013,05 · 道具,detail incense_pot_06,,0,
+香枝.015,05 · 道具,dynamic stick_16,plastic,1,rc2011_c0622_plastic
+香头.015,05 · 道具,detail stick_16,,0,
+香枝.016,05 · 道具,dynamic stick_17,plastic,1,rc2011_c0623_plastic
+香头.016,05 · 道具,detail stick_17,,0,
+香枝.017,05 · 道具,dynamic stick_18,plastic,1,rc2011_c0624_plastic
+香头.017,05 · 道具,detail stick_18,,0,

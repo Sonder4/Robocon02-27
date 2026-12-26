@@ -1,0 +1,496 @@
+﻿source,collection,mode,profile,count,collision_geoms
+手动区,01 · 场地,polygon deck,painted_wood,1,rc2003_c0140_painted_wood
+自动区,01 · 场地,surface/detail,,0,
+存球区,01 · 场地,surface/detail,,0,
+存球区.001,01 · 场地,surface/detail,,0,
+十六边形木围栏,03 · 围栏,extrusion,painted_wood,16,rc2003_c0141_painted_wood rc2003_c0142_painted_wood rc2003_c0143_painted_wood rc2003_c0144_painted_wood rc2003_c0145_painted_wood rc2003_c0146_painted_wood rc2003_c0147_painted_wood rc2003_c0148_painted_wood rc2003_c0149_painted_wood rc2003_c0150_painted_wood rc2003_c0151_painted_wood rc2003_c0152_painted_wood rc2003_c0153_painted_wood rc2003_c0154_painted_wood rc2003_c0155_painted_wood rc2003_c0156_painted_wood
+十六边形木围栏.001,03 · 围栏,extrusion,painted_wood,16,rc2003_c0157_painted_wood rc2003_c0158_painted_wood rc2003_c0159_painted_wood rc2003_c0160_painted_wood rc2003_c0161_painted_wood rc2003_c0162_painted_wood rc2003_c0163_painted_wood rc2003_c0164_painted_wood rc2003_c0165_painted_wood rc2003_c0166_painted_wood rc2003_c0167_painted_wood rc2003_c0168_painted_wood rc2003_c0169_painted_wood rc2003_c0170_painted_wood rc2003_c0171_painted_wood rc2003_c0172_painted_wood
+手动起点,03 · 围栏,surface/detail,,0,
+自动起点,03 · 围栏,surface/detail,,0,
+手动起点.001,03 · 围栏,surface/detail,,0,
+自动起点.001,03 · 围栏,surface/detail,,0,
+球位,05 · 道具,graphic/detail,,0,
+藤球,05 · 道具,dynamic rc2003_takraw_01,plastic,1,rc2003_c0000_plastic
+藤片,05 · 道具,detail rc2003_takraw_01,,0,
+藤片.001,05 · 道具,detail rc2003_takraw_01,,0,
+藤片.002,05 · 道具,detail rc2003_takraw_01,,0,
+球位.001,05 · 道具,graphic/detail,,0,
+藤球.001,05 · 道具,dynamic rc2003_takraw_02,plastic,1,rc2003_c0001_plastic
+藤片.003,05 · 道具,detail rc2003_takraw_02,,0,
+藤片.004,05 · 道具,detail rc2003_takraw_02,,0,
+藤片.005,05 · 道具,detail rc2003_takraw_02,,0,
+球位.002,05 · 道具,graphic/detail,,0,
+藤球.002,05 · 道具,dynamic rc2003_takraw_03,plastic,1,rc2003_c0002_plastic
+藤片.006,05 · 道具,detail rc2003_takraw_03,,0,
+藤片.007,05 · 道具,detail rc2003_takraw_03,,0,
+藤片.008,05 · 道具,detail rc2003_takraw_03,,0,
+球位.003,05 · 道具,graphic/detail,,0,
+藤球.003,05 · 道具,dynamic rc2003_takraw_04,plastic,1,rc2003_c0003_plastic
+藤片.009,05 · 道具,detail rc2003_takraw_04,,0,
+藤片.010,05 · 道具,detail rc2003_takraw_04,,0,
+藤片.011,05 · 道具,detail rc2003_takraw_04,,0,
+球位.004,05 · 道具,graphic/detail,,0,
+藤球.004,05 · 道具,dynamic rc2003_takraw_05,plastic,1,rc2003_c0004_plastic
+藤片.012,05 · 道具,detail rc2003_takraw_05,,0,
+藤片.013,05 · 道具,detail rc2003_takraw_05,,0,
+藤片.014,05 · 道具,detail rc2003_takraw_05,,0,
+球位.005,05 · 道具,graphic/detail,,0,
+藤球.005,05 · 道具,dynamic rc2003_takraw_06,plastic,1,rc2003_c0005_plastic
+藤片.015,05 · 道具,detail rc2003_takraw_06,,0,
+藤片.016,05 · 道具,detail rc2003_takraw_06,,0,
+藤片.017,05 · 道具,detail rc2003_takraw_06,,0,
+球位.006,05 · 道具,graphic/detail,,0,
+藤球.006,05 · 道具,dynamic rc2003_takraw_07,plastic,1,rc2003_c0006_plastic
+藤片.018,05 · 道具,detail rc2003_takraw_07,,0,
+藤片.019,05 · 道具,detail rc2003_takraw_07,,0,
+藤片.020,05 · 道具,detail rc2003_takraw_07,,0,
+球位.007,05 · 道具,graphic/detail,,0,
+藤球.007,05 · 道具,dynamic rc2003_takraw_08,plastic,1,rc2003_c0007_plastic
+藤片.021,05 · 道具,detail rc2003_takraw_08,,0,
+藤片.022,05 · 道具,detail rc2003_takraw_08,,0,
+藤片.023,05 · 道具,detail rc2003_takraw_08,,0,
+球位.008,05 · 道具,graphic/detail,,0,
+藤球.008,05 · 道具,dynamic rc2003_takraw_09,plastic,1,rc2003_c0008_plastic
+藤片.024,05 · 道具,detail rc2003_takraw_09,,0,
+藤片.025,05 · 道具,detail rc2003_takraw_09,,0,
+藤片.026,05 · 道具,detail rc2003_takraw_09,,0,
+球位.009,05 · 道具,graphic/detail,,0,
+藤球.009,05 · 道具,dynamic rc2003_takraw_10,plastic,1,rc2003_c0009_plastic
+藤片.027,05 · 道具,detail rc2003_takraw_10,,0,
+藤片.028,05 · 道具,detail rc2003_takraw_10,,0,
+藤片.029,05 · 道具,detail rc2003_takraw_10,,0,
+球位.010,05 · 道具,graphic/detail,,0,
+藤球.010,05 · 道具,dynamic rc2003_takraw_11,plastic,1,rc2003_c0010_plastic
+藤片.030,05 · 道具,detail rc2003_takraw_11,,0,
+藤片.031,05 · 道具,detail rc2003_takraw_11,,0,
+藤片.032,05 · 道具,detail rc2003_takraw_11,,0,
+球位.011,05 · 道具,graphic/detail,,0,
+藤球.011,05 · 道具,dynamic rc2003_takraw_12,plastic,1,rc2003_c0011_plastic
+藤片.033,05 · 道具,detail rc2003_takraw_12,,0,
+藤片.034,05 · 道具,detail rc2003_takraw_12,,0,
+藤片.035,05 · 道具,detail rc2003_takraw_12,,0,
+球位.012,05 · 道具,graphic/detail,,0,
+藤球.012,05 · 道具,dynamic rc2003_takraw_13,plastic,1,rc2003_c0012_plastic
+藤片.036,05 · 道具,detail rc2003_takraw_13,,0,
+藤片.037,05 · 道具,detail rc2003_takraw_13,,0,
+藤片.038,05 · 道具,detail rc2003_takraw_13,,0,
+球位.013,05 · 道具,graphic/detail,,0,
+藤球.013,05 · 道具,dynamic rc2003_takraw_14,plastic,1,rc2003_c0013_plastic
+藤片.039,05 · 道具,detail rc2003_takraw_14,,0,
+藤片.040,05 · 道具,detail rc2003_takraw_14,,0,
+藤片.041,05 · 道具,detail rc2003_takraw_14,,0,
+球位.014,05 · 道具,graphic/detail,,0,
+藤球.014,05 · 道具,dynamic rc2003_takraw_15,plastic,1,rc2003_c0014_plastic
+藤片.042,05 · 道具,detail rc2003_takraw_15,,0,
+藤片.043,05 · 道具,detail rc2003_takraw_15,,0,
+藤片.044,05 · 道具,detail rc2003_takraw_15,,0,
+球位.015,05 · 道具,graphic/detail,,0,
+藤球.015,05 · 道具,dynamic rc2003_takraw_16,plastic,1,rc2003_c0015_plastic
+藤片.045,05 · 道具,detail rc2003_takraw_16,,0,
+藤片.046,05 · 道具,detail rc2003_takraw_16,,0,
+藤片.047,05 · 道具,detail rc2003_takraw_16,,0,
+球位.016,05 · 道具,graphic/detail,,0,
+藤球.016,05 · 道具,dynamic rc2003_takraw_17,plastic,1,rc2003_c0016_plastic
+藤片.048,05 · 道具,detail rc2003_takraw_17,,0,
+藤片.049,05 · 道具,detail rc2003_takraw_17,,0,
+藤片.050,05 · 道具,detail rc2003_takraw_17,,0,
+球位.017,05 · 道具,graphic/detail,,0,
+藤球.017,05 · 道具,dynamic rc2003_takraw_18,plastic,1,rc2003_c0017_plastic
+藤片.051,05 · 道具,detail rc2003_takraw_18,,0,
+藤片.052,05 · 道具,detail rc2003_takraw_18,,0,
+藤片.053,05 · 道具,detail rc2003_takraw_18,,0,
+球位.018,05 · 道具,graphic/detail,,0,
+藤球.018,05 · 道具,dynamic rc2003_takraw_19,plastic,1,rc2003_c0018_plastic
+藤片.054,05 · 道具,detail rc2003_takraw_19,,0,
+藤片.055,05 · 道具,detail rc2003_takraw_19,,0,
+藤片.056,05 · 道具,detail rc2003_takraw_19,,0,
+球位.019,05 · 道具,graphic/detail,,0,
+藤球.019,05 · 道具,dynamic rc2003_takraw_20,plastic,1,rc2003_c0019_plastic
+藤片.057,05 · 道具,detail rc2003_takraw_20,,0,
+藤片.058,05 · 道具,detail rc2003_takraw_20,,0,
+藤片.059,05 · 道具,detail rc2003_takraw_20,,0,
+球位.020,05 · 道具,graphic/detail,,0,
+藤球.020,05 · 道具,dynamic rc2003_takraw_21,plastic,1,rc2003_c0020_plastic
+藤片.060,05 · 道具,detail rc2003_takraw_21,,0,
+藤片.061,05 · 道具,detail rc2003_takraw_21,,0,
+藤片.062,05 · 道具,detail rc2003_takraw_21,,0,
+球位.021,05 · 道具,graphic/detail,,0,
+藤球.021,05 · 道具,dynamic rc2003_takraw_22,plastic,1,rc2003_c0021_plastic
+藤片.063,05 · 道具,detail rc2003_takraw_22,,0,
+藤片.064,05 · 道具,detail rc2003_takraw_22,,0,
+藤片.065,05 · 道具,detail rc2003_takraw_22,,0,
+球位.022,05 · 道具,graphic/detail,,0,
+藤球.022,05 · 道具,dynamic rc2003_takraw_23,plastic,1,rc2003_c0022_plastic
+藤片.066,05 · 道具,detail rc2003_takraw_23,,0,
+藤片.067,05 · 道具,detail rc2003_takraw_23,,0,
+藤片.068,05 · 道具,detail rc2003_takraw_23,,0,
+球位.023,05 · 道具,graphic/detail,,0,
+藤球.023,05 · 道具,dynamic rc2003_takraw_24,plastic,1,rc2003_c0023_plastic
+藤片.069,05 · 道具,detail rc2003_takraw_24,,0,
+藤片.070,05 · 道具,detail rc2003_takraw_24,,0,
+藤片.071,05 · 道具,detail rc2003_takraw_24,,0,
+球位.024,05 · 道具,graphic/detail,,0,
+藤球.024,05 · 道具,dynamic rc2003_takraw_25,plastic,1,rc2003_c0024_plastic
+藤片.072,05 · 道具,detail rc2003_takraw_25,,0,
+藤片.073,05 · 道具,detail rc2003_takraw_25,,0,
+藤片.074,05 · 道具,detail rc2003_takraw_25,,0,
+球位.025,05 · 道具,graphic/detail,,0,
+藤球.025,05 · 道具,dynamic rc2003_takraw_26,plastic,1,rc2003_c0025_plastic
+藤片.075,05 · 道具,detail rc2003_takraw_26,,0,
+藤片.076,05 · 道具,detail rc2003_takraw_26,,0,
+藤片.077,05 · 道具,detail rc2003_takraw_26,,0,
+球位.026,05 · 道具,graphic/detail,,0,
+藤球.026,05 · 道具,dynamic rc2003_takraw_27,plastic,1,rc2003_c0026_plastic
+藤片.078,05 · 道具,detail rc2003_takraw_27,,0,
+藤片.079,05 · 道具,detail rc2003_takraw_27,,0,
+藤片.080,05 · 道具,detail rc2003_takraw_27,,0,
+球位.027,05 · 道具,graphic/detail,,0,
+藤球.027,05 · 道具,dynamic rc2003_takraw_28,plastic,1,rc2003_c0027_plastic
+藤片.081,05 · 道具,detail rc2003_takraw_28,,0,
+藤片.082,05 · 道具,detail rc2003_takraw_28,,0,
+藤片.083,05 · 道具,detail rc2003_takraw_28,,0,
+球位.028,05 · 道具,graphic/detail,,0,
+藤球.028,05 · 道具,dynamic rc2003_takraw_29,plastic,1,rc2003_c0028_plastic
+藤片.084,05 · 道具,detail rc2003_takraw_29,,0,
+藤片.085,05 · 道具,detail rc2003_takraw_29,,0,
+藤片.086,05 · 道具,detail rc2003_takraw_29,,0,
+球位.029,05 · 道具,graphic/detail,,0,
+藤球.029,05 · 道具,dynamic rc2003_takraw_30,plastic,1,rc2003_c0029_plastic
+藤片.087,05 · 道具,detail rc2003_takraw_30,,0,
+藤片.088,05 · 道具,detail rc2003_takraw_30,,0,
+藤片.089,05 · 道具,detail rc2003_takraw_30,,0,
+球位.030,05 · 道具,graphic/detail,,0,
+藤球.030,05 · 道具,dynamic rc2003_takraw_31,plastic,1,rc2003_c0030_plastic
+藤片.090,05 · 道具,detail rc2003_takraw_31,,0,
+藤片.091,05 · 道具,detail rc2003_takraw_31,,0,
+藤片.092,05 · 道具,detail rc2003_takraw_31,,0,
+球位.031,05 · 道具,graphic/detail,,0,
+藤球.031,05 · 道具,dynamic rc2003_takraw_32,plastic,1,rc2003_c0031_plastic
+藤片.093,05 · 道具,detail rc2003_takraw_32,,0,
+藤片.094,05 · 道具,detail rc2003_takraw_32,,0,
+藤片.095,05 · 道具,detail rc2003_takraw_32,,0,
+圆形引导线,02 · 标线,graphic/detail,,0,
+圆形引导线.001,02 · 标线,graphic/detail,,0,
+径向白线,02 · 标线,graphic/detail,,0,
+径向白线.001,02 · 标线,graphic/detail,,0,
+径向白线.002,02 · 标线,graphic/detail,,0,
+径向白线.003,02 · 标线,graphic/detail,,0,
+径向白线.004,02 · 标线,graphic/detail,,0,
+径向白线.005,02 · 标线,graphic/detail,,0,
+径向白线.006,02 · 标线,graphic/detail,,0,
+径向白线.007,02 · 标线,graphic/detail,,0,
+篮下白盘,02 · 标线,graphic/detail,,0,
+篮下白盘.001,02 · 标线,graphic/detail,,0,
+篮下白盘.002,02 · 标线,graphic/detail,,0,
+篮下白盘.003,02 · 标线,graphic/detail,,0,
+篮下白盘.004,02 · 标线,graphic/detail,,0,
+篮下白盘.005,02 · 标线,graphic/detail,,0,
+篮下白盘.006,02 · 标线,graphic/detail,,0,
+篮下白盘.007,02 · 标线,graphic/detail,,0,
+篮下白盘.008,02 · 标线,graphic/detail,,0,
+立柱底板,04 · 设施,convex approx,steel,1,rc2003_c0173_steel
+钢管立柱,04 · 设施,round post,steel,1,rc2003_c0174_steel
+底座套筒,04 · 设施,round post,steel,1,rc2003_c0175_steel
+抱箍,04 · 设施,round post,steel,1,rc2003_c0176_steel
+抱箍.001,04 · 设施,round post,steel,1,rc2003_c0177_steel
+抱箍.002,04 · 设施,round post,steel,1,rc2003_c0178_steel
+锚栓,04 · 设施,extrusion,steel,1,rc2003_c0179_steel
+锚栓.001,04 · 设施,extrusion,steel,1,rc2003_c0180_steel
+锚栓.002,04 · 设施,extrusion,steel,1,rc2003_c0181_steel
+锚栓.003,04 · 设施,extrusion,steel,1,rc2003_c0182_steel
+锚栓.004,04 · 设施,extrusion,steel,1,rc2003_c0183_steel
+锚栓.005,04 · 设施,extrusion,steel,1,rc2003_c0184_steel
+立柱底板.001,04 · 设施,convex approx,steel,1,rc2003_c0185_steel
+钢管立柱.001,04 · 设施,round post,steel,1,rc2003_c0186_steel
+底座套筒.001,04 · 设施,round post,steel,1,rc2003_c0187_steel
+抱箍.003,04 · 设施,round post,steel,1,rc2003_c0188_steel
+抱箍.004,04 · 设施,round post,steel,1,rc2003_c0189_steel
+抱箍.005,04 · 设施,round post,steel,1,rc2003_c0190_steel
+锚栓.006,04 · 设施,extrusion,steel,1,rc2003_c0191_steel
+锚栓.007,04 · 设施,extrusion,steel,1,rc2003_c0192_steel
+锚栓.008,04 · 设施,extrusion,steel,1,rc2003_c0193_steel
+锚栓.009,04 · 设施,extrusion,steel,1,rc2003_c0194_steel
+锚栓.010,04 · 设施,extrusion,steel,1,rc2003_c0195_steel
+锚栓.011,04 · 设施,extrusion,steel,1,rc2003_c0196_steel
+立柱底板.002,04 · 设施,convex approx,steel,1,rc2003_c0197_steel
+钢管立柱.002,04 · 设施,round post,steel,1,rc2003_c0198_steel
+底座套筒.002,04 · 设施,round post,steel,1,rc2003_c0199_steel
+抱箍.006,04 · 设施,round post,steel,1,rc2003_c0200_steel
+抱箍.007,04 · 设施,round post,steel,1,rc2003_c0201_steel
+抱箍.008,04 · 设施,round post,steel,1,rc2003_c0202_steel
+锚栓.012,04 · 设施,extrusion,steel,1,rc2003_c0203_steel
+锚栓.013,04 · 设施,extrusion,steel,1,rc2003_c0204_steel
+锚栓.014,04 · 设施,extrusion,steel,1,rc2003_c0205_steel
+锚栓.015,04 · 设施,extrusion,steel,1,rc2003_c0206_steel
+锚栓.016,04 · 设施,extrusion,steel,1,rc2003_c0207_steel
+锚栓.017,04 · 设施,extrusion,steel,1,rc2003_c0208_steel
+立柱底板.003,04 · 设施,convex approx,steel,1,rc2003_c0209_steel
+钢管立柱.003,04 · 设施,round post,steel,1,rc2003_c0210_steel
+底座套筒.003,04 · 设施,round post,steel,1,rc2003_c0211_steel
+抱箍.009,04 · 设施,round post,steel,1,rc2003_c0212_steel
+抱箍.010,04 · 设施,round post,steel,1,rc2003_c0213_steel
+抱箍.011,04 · 设施,round post,steel,1,rc2003_c0214_steel
+锚栓.018,04 · 设施,extrusion,steel,1,rc2003_c0215_steel
+锚栓.019,04 · 设施,extrusion,steel,1,rc2003_c0216_steel
+锚栓.020,04 · 设施,extrusion,steel,1,rc2003_c0217_steel
+锚栓.021,04 · 设施,extrusion,steel,1,rc2003_c0218_steel
+锚栓.022,04 · 设施,extrusion,steel,1,rc2003_c0219_steel
+锚栓.023,04 · 设施,extrusion,steel,1,rc2003_c0220_steel
+桁架横梁,06 · 十字桁架,convex approx,steel,1,rc2003_c0221_steel
+桁架横梁.001,06 · 十字桁架,convex approx,steel,1,rc2003_c0222_steel
+桁架腹杆,06 · 十字桁架,convex approx,steel,1,rc2003_c0223_steel
+桁架立杆,06 · 十字桁架,convex approx,steel,1,rc2003_c0224_steel
+桁架腹杆.001,06 · 十字桁架,convex approx,steel,1,rc2003_c0225_steel
+桁架立杆.001,06 · 十字桁架,convex approx,steel,1,rc2003_c0226_steel
+桁架腹杆.002,06 · 十字桁架,convex approx,steel,1,rc2003_c0227_steel
+桁架立杆.002,06 · 十字桁架,convex approx,steel,1,rc2003_c0228_steel
+桁架腹杆.003,06 · 十字桁架,convex approx,steel,1,rc2003_c0229_steel
+桁架立杆.003,06 · 十字桁架,convex approx,steel,1,rc2003_c0230_steel
+桁架腹杆.004,06 · 十字桁架,convex approx,steel,1,rc2003_c0231_steel
+桁架立杆.004,06 · 十字桁架,convex approx,steel,1,rc2003_c0232_steel
+桁架腹杆.005,06 · 十字桁架,convex approx,steel,1,rc2003_c0233_steel
+桁架立杆.005,06 · 十字桁架,convex approx,steel,1,rc2003_c0234_steel
+桁架腹杆.006,06 · 十字桁架,convex approx,steel,1,rc2003_c0235_steel
+桁架立杆.006,06 · 十字桁架,convex approx,steel,1,rc2003_c0236_steel
+桁架腹杆.007,06 · 十字桁架,convex approx,steel,1,rc2003_c0237_steel
+桁架立杆.007,06 · 十字桁架,convex approx,steel,1,rc2003_c0238_steel
+桁架腹杆.008,06 · 十字桁架,convex approx,steel,1,rc2003_c0239_steel
+桁架立杆.008,06 · 十字桁架,convex approx,steel,1,rc2003_c0240_steel
+桁架腹杆.009,06 · 十字桁架,convex approx,steel,1,rc2003_c0241_steel
+桁架立杆.009,06 · 十字桁架,convex approx,steel,1,rc2003_c0242_steel
+桁架腹杆.010,06 · 十字桁架,convex approx,steel,1,rc2003_c0243_steel
+桁架立杆.010,06 · 十字桁架,convex approx,steel,1,rc2003_c0244_steel
+桁架腹杆.011,06 · 十字桁架,convex approx,steel,1,rc2003_c0245_steel
+桁架立杆.011,06 · 十字桁架,convex approx,steel,1,rc2003_c0246_steel
+桁架腹杆.012,06 · 十字桁架,convex approx,steel,1,rc2003_c0247_steel
+桁架立杆.012,06 · 十字桁架,convex approx,steel,1,rc2003_c0248_steel
+桁架腹杆.013,06 · 十字桁架,convex approx,steel,1,rc2003_c0249_steel
+桁架立杆.013,06 · 十字桁架,convex approx,steel,1,rc2003_c0250_steel
+斜撑,06 · 十字桁架,convex approx,steel,1,rc2003_c0251_steel
+桁架横梁.002,06 · 十字桁架,convex approx,steel,1,rc2003_c0252_steel
+桁架横梁.003,06 · 十字桁架,convex approx,steel,1,rc2003_c0253_steel
+桁架腹杆.014,06 · 十字桁架,convex approx,steel,1,rc2003_c0254_steel
+桁架立杆.014,06 · 十字桁架,convex approx,steel,1,rc2003_c0255_steel
+桁架腹杆.015,06 · 十字桁架,convex approx,steel,1,rc2003_c0256_steel
+桁架立杆.015,06 · 十字桁架,convex approx,steel,1,rc2003_c0257_steel
+桁架腹杆.016,06 · 十字桁架,convex approx,steel,1,rc2003_c0258_steel
+桁架立杆.016,06 · 十字桁架,convex approx,steel,1,rc2003_c0259_steel
+桁架腹杆.017,06 · 十字桁架,convex approx,steel,1,rc2003_c0260_steel
+桁架立杆.017,06 · 十字桁架,convex approx,steel,1,rc2003_c0261_steel
+桁架腹杆.018,06 · 十字桁架,convex approx,steel,1,rc2003_c0262_steel
+桁架立杆.018,06 · 十字桁架,convex approx,steel,1,rc2003_c0263_steel
+桁架腹杆.019,06 · 十字桁架,convex approx,steel,1,rc2003_c0264_steel
+桁架立杆.019,06 · 十字桁架,convex approx,steel,1,rc2003_c0265_steel
+桁架腹杆.020,06 · 十字桁架,convex approx,steel,1,rc2003_c0266_steel
+桁架立杆.020,06 · 十字桁架,convex approx,steel,1,rc2003_c0267_steel
+桁架腹杆.021,06 · 十字桁架,convex approx,steel,1,rc2003_c0268_steel
+桁架立杆.021,06 · 十字桁架,convex approx,steel,1,rc2003_c0269_steel
+桁架腹杆.022,06 · 十字桁架,convex approx,steel,1,rc2003_c0270_steel
+桁架立杆.022,06 · 十字桁架,convex approx,steel,1,rc2003_c0271_steel
+桁架腹杆.023,06 · 十字桁架,convex approx,steel,1,rc2003_c0272_steel
+桁架立杆.023,06 · 十字桁架,convex approx,steel,1,rc2003_c0273_steel
+桁架腹杆.024,06 · 十字桁架,convex approx,steel,1,rc2003_c0274_steel
+桁架立杆.024,06 · 十字桁架,convex approx,steel,1,rc2003_c0275_steel
+桁架腹杆.025,06 · 十字桁架,convex approx,steel,1,rc2003_c0276_steel
+桁架立杆.025,06 · 十字桁架,convex approx,steel,1,rc2003_c0277_steel
+桁架腹杆.026,06 · 十字桁架,convex approx,steel,1,rc2003_c0278_steel
+桁架立杆.026,06 · 十字桁架,convex approx,steel,1,rc2003_c0279_steel
+桁架腹杆.027,06 · 十字桁架,convex approx,steel,1,rc2003_c0280_steel
+桁架立杆.027,06 · 十字桁架,convex approx,steel,1,rc2003_c0281_steel
+斜撑.001,06 · 十字桁架,convex approx,steel,1,rc2003_c0282_steel
+桁架横梁.004,06 · 十字桁架,convex approx,steel,1,rc2003_c0283_steel
+桁架横梁.005,06 · 十字桁架,convex approx,steel,1,rc2003_c0284_steel
+桁架腹杆.028,06 · 十字桁架,convex approx,steel,1,rc2003_c0285_steel
+桁架立杆.028,06 · 十字桁架,convex approx,steel,1,rc2003_c0286_steel
+桁架腹杆.029,06 · 十字桁架,convex approx,steel,1,rc2003_c0287_steel
+桁架立杆.029,06 · 十字桁架,convex approx,steel,1,rc2003_c0288_steel
+桁架腹杆.030,06 · 十字桁架,convex approx,steel,1,rc2003_c0289_steel
+桁架立杆.030,06 · 十字桁架,convex approx,steel,1,rc2003_c0290_steel
+桁架腹杆.031,06 · 十字桁架,convex approx,steel,1,rc2003_c0291_steel
+桁架立杆.031,06 · 十字桁架,convex approx,steel,1,rc2003_c0292_steel
+桁架腹杆.032,06 · 十字桁架,convex approx,steel,1,rc2003_c0293_steel
+桁架立杆.032,06 · 十字桁架,convex approx,steel,1,rc2003_c0294_steel
+桁架腹杆.033,06 · 十字桁架,convex approx,steel,1,rc2003_c0295_steel
+桁架立杆.033,06 · 十字桁架,convex approx,steel,1,rc2003_c0296_steel
+桁架腹杆.034,06 · 十字桁架,convex approx,steel,1,rc2003_c0297_steel
+桁架立杆.034,06 · 十字桁架,convex approx,steel,1,rc2003_c0298_steel
+桁架腹杆.035,06 · 十字桁架,convex approx,steel,1,rc2003_c0299_steel
+桁架立杆.035,06 · 十字桁架,convex approx,steel,1,rc2003_c0300_steel
+桁架腹杆.036,06 · 十字桁架,convex approx,steel,1,rc2003_c0301_steel
+桁架立杆.036,06 · 十字桁架,convex approx,steel,1,rc2003_c0302_steel
+桁架腹杆.037,06 · 十字桁架,convex approx,steel,1,rc2003_c0303_steel
+桁架立杆.037,06 · 十字桁架,convex approx,steel,1,rc2003_c0304_steel
+桁架腹杆.038,06 · 十字桁架,convex approx,steel,1,rc2003_c0305_steel
+桁架立杆.038,06 · 十字桁架,convex approx,steel,1,rc2003_c0306_steel
+桁架腹杆.039,06 · 十字桁架,convex approx,steel,1,rc2003_c0307_steel
+桁架立杆.039,06 · 十字桁架,convex approx,steel,1,rc2003_c0308_steel
+桁架腹杆.040,06 · 十字桁架,convex approx,steel,1,rc2003_c0309_steel
+桁架立杆.040,06 · 十字桁架,convex approx,steel,1,rc2003_c0310_steel
+桁架腹杆.041,06 · 十字桁架,convex approx,steel,1,rc2003_c0311_steel
+桁架立杆.041,06 · 十字桁架,convex approx,steel,1,rc2003_c0312_steel
+斜撑.002,06 · 十字桁架,convex approx,steel,1,rc2003_c0313_steel
+桁架横梁.006,06 · 十字桁架,convex approx,steel,1,rc2003_c0314_steel
+桁架横梁.007,06 · 十字桁架,convex approx,steel,1,rc2003_c0315_steel
+桁架腹杆.042,06 · 十字桁架,convex approx,steel,1,rc2003_c0316_steel
+桁架立杆.042,06 · 十字桁架,convex approx,steel,1,rc2003_c0317_steel
+桁架腹杆.043,06 · 十字桁架,convex approx,steel,1,rc2003_c0318_steel
+桁架立杆.043,06 · 十字桁架,convex approx,steel,1,rc2003_c0319_steel
+桁架腹杆.044,06 · 十字桁架,convex approx,steel,1,rc2003_c0320_steel
+桁架立杆.044,06 · 十字桁架,convex approx,steel,1,rc2003_c0321_steel
+桁架腹杆.045,06 · 十字桁架,convex approx,steel,1,rc2003_c0322_steel
+桁架立杆.045,06 · 十字桁架,convex approx,steel,1,rc2003_c0323_steel
+桁架腹杆.046,06 · 十字桁架,convex approx,steel,1,rc2003_c0324_steel
+桁架立杆.046,06 · 十字桁架,convex approx,steel,1,rc2003_c0325_steel
+桁架腹杆.047,06 · 十字桁架,convex approx,steel,1,rc2003_c0326_steel
+桁架立杆.047,06 · 十字桁架,convex approx,steel,1,rc2003_c0327_steel
+桁架腹杆.048,06 · 十字桁架,convex approx,steel,1,rc2003_c0328_steel
+桁架立杆.048,06 · 十字桁架,convex approx,steel,1,rc2003_c0329_steel
+桁架腹杆.049,06 · 十字桁架,convex approx,steel,1,rc2003_c0330_steel
+桁架立杆.049,06 · 十字桁架,convex approx,steel,1,rc2003_c0331_steel
+桁架腹杆.050,06 · 十字桁架,convex approx,steel,1,rc2003_c0332_steel
+桁架立杆.050,06 · 十字桁架,convex approx,steel,1,rc2003_c0333_steel
+桁架腹杆.051,06 · 十字桁架,convex approx,steel,1,rc2003_c0334_steel
+桁架立杆.051,06 · 十字桁架,convex approx,steel,1,rc2003_c0335_steel
+桁架腹杆.052,06 · 十字桁架,convex approx,steel,1,rc2003_c0336_steel
+桁架立杆.052,06 · 十字桁架,convex approx,steel,1,rc2003_c0337_steel
+桁架腹杆.053,06 · 十字桁架,convex approx,steel,1,rc2003_c0338_steel
+桁架立杆.053,06 · 十字桁架,convex approx,steel,1,rc2003_c0339_steel
+桁架腹杆.054,06 · 十字桁架,convex approx,steel,1,rc2003_c0340_steel
+桁架立杆.054,06 · 十字桁架,convex approx,steel,1,rc2003_c0341_steel
+桁架腹杆.055,06 · 十字桁架,convex approx,steel,1,rc2003_c0342_steel
+桁架立杆.055,06 · 十字桁架,convex approx,steel,1,rc2003_c0343_steel
+斜撑.003,06 · 十字桁架,convex approx,steel,1,rc2003_c0344_steel
+挂扣,07 · 三面篮,annulus,painted_wood,20,rc2003_c0345_painted_wood rc2003_c0346_painted_wood rc2003_c0347_painted_wood rc2003_c0348_painted_wood rc2003_c0349_painted_wood rc2003_c0350_painted_wood rc2003_c0351_painted_wood rc2003_c0352_painted_wood rc2003_c0353_painted_wood rc2003_c0354_painted_wood rc2003_c0355_painted_wood rc2003_c0356_painted_wood rc2003_c0357_painted_wood rc2003_c0358_painted_wood rc2003_c0359_painted_wood rc2003_c0360_painted_wood rc2003_c0361_painted_wood rc2003_c0362_painted_wood rc2003_c0363_painted_wood rc2003_c0364_painted_wood
+中心撑圈,07 · 三面篮,oriented hoop,painted_wood,20,rc2003_c0365_painted_wood rc2003_c0366_painted_wood rc2003_c0367_painted_wood rc2003_c0368_painted_wood rc2003_c0369_painted_wood rc2003_c0370_painted_wood rc2003_c0371_painted_wood rc2003_c0372_painted_wood rc2003_c0373_painted_wood rc2003_c0374_painted_wood rc2003_c0375_painted_wood rc2003_c0376_painted_wood rc2003_c0377_painted_wood rc2003_c0378_painted_wood rc2003_c0379_painted_wood rc2003_c0380_painted_wood rc2003_c0381_painted_wood rc2003_c0382_painted_wood rc2003_c0383_painted_wood rc2003_c0384_painted_wood
+三色篮圈,07 · 三面篮,oriented hoop,steel,32,rc2003_c0385_steel rc2003_c0386_steel rc2003_c0387_steel rc2003_c0388_steel rc2003_c0389_steel rc2003_c0390_steel rc2003_c0391_steel rc2003_c0392_steel rc2003_c0393_steel rc2003_c0394_steel rc2003_c0395_steel rc2003_c0396_steel rc2003_c0397_steel rc2003_c0398_steel rc2003_c0399_steel rc2003_c0400_steel rc2003_c0401_steel rc2003_c0402_steel rc2003_c0403_steel rc2003_c0404_steel rc2003_c0405_steel rc2003_c0406_steel rc2003_c0407_steel rc2003_c0408_steel rc2003_c0409_steel rc2003_c0410_steel rc2003_c0411_steel rc2003_c0412_steel rc2003_c0413_steel rc2003_c0414_steel rc2003_c0415_steel rc2003_c0416_steel
+篮架,07 · 三面篮,round post,painted_wood,1,rc2003_c0417_painted_wood
+内支架,07 · 三面篮,round post,steel,1,rc2003_c0418_steel
+三色篮圈.001,07 · 三面篮,oriented hoop,steel,32,rc2003_c0419_steel rc2003_c0420_steel rc2003_c0421_steel rc2003_c0422_steel rc2003_c0423_steel rc2003_c0424_steel rc2003_c0425_steel rc2003_c0426_steel rc2003_c0427_steel rc2003_c0428_steel rc2003_c0429_steel rc2003_c0430_steel rc2003_c0431_steel rc2003_c0432_steel rc2003_c0433_steel rc2003_c0434_steel rc2003_c0435_steel rc2003_c0436_steel rc2003_c0437_steel rc2003_c0438_steel rc2003_c0439_steel rc2003_c0440_steel rc2003_c0441_steel rc2003_c0442_steel rc2003_c0443_steel rc2003_c0444_steel rc2003_c0445_steel rc2003_c0446_steel rc2003_c0447_steel rc2003_c0448_steel rc2003_c0449_steel rc2003_c0450_steel
+篮架.001,07 · 三面篮,round post,painted_wood,1,rc2003_c0451_painted_wood
+内支架.001,07 · 三面篮,round post,steel,1,rc2003_c0452_steel
+三色篮圈.002,07 · 三面篮,oriented hoop,steel,32,rc2003_c0453_steel rc2003_c0454_steel rc2003_c0455_steel rc2003_c0456_steel rc2003_c0457_steel rc2003_c0458_steel rc2003_c0459_steel rc2003_c0460_steel rc2003_c0461_steel rc2003_c0462_steel rc2003_c0463_steel rc2003_c0464_steel rc2003_c0465_steel rc2003_c0466_steel rc2003_c0467_steel rc2003_c0468_steel rc2003_c0469_steel rc2003_c0470_steel rc2003_c0471_steel rc2003_c0472_steel rc2003_c0473_steel rc2003_c0474_steel rc2003_c0475_steel rc2003_c0476_steel rc2003_c0477_steel rc2003_c0478_steel rc2003_c0479_steel rc2003_c0480_steel rc2003_c0481_steel rc2003_c0482_steel rc2003_c0483_steel rc2003_c0484_steel
+篮架.002,07 · 三面篮,round post,painted_wood,1,rc2003_c0485_painted_wood
+内支架.002,07 · 三面篮,round post,steel,1,rc2003_c0486_steel
+编织网袋,07 · 三面篮,net rc2003_field,carpet,12,rc2003_c0032_carpet rc2003_c0033_carpet rc2003_c0034_carpet rc2003_c0035_carpet rc2003_c0036_carpet rc2003_c0037_carpet rc2003_c0038_carpet rc2003_c0039_carpet rc2003_c0040_carpet rc2003_c0041_carpet rc2003_c0042_carpet rc2003_c0043_carpet
+袋底,07 · 三面篮,annulus,painted_wood,20,rc2003_c0487_painted_wood rc2003_c0488_painted_wood rc2003_c0489_painted_wood rc2003_c0490_painted_wood rc2003_c0491_painted_wood rc2003_c0492_painted_wood rc2003_c0493_painted_wood rc2003_c0494_painted_wood rc2003_c0495_painted_wood rc2003_c0496_painted_wood rc2003_c0497_painted_wood rc2003_c0498_painted_wood rc2003_c0499_painted_wood rc2003_c0500_painted_wood rc2003_c0501_painted_wood rc2003_c0502_painted_wood rc2003_c0503_painted_wood rc2003_c0504_painted_wood rc2003_c0505_painted_wood rc2003_c0506_painted_wood
+网底,07 · 三面篮,convex approx,painted_wood,1,rc2003_c0507_painted_wood
+悬吊杆,07 · 三面篮,round post,steel,1,rc2003_c0508_steel
+挂扣.001,07 · 三面篮,annulus,painted_wood,20,rc2003_c0509_painted_wood rc2003_c0510_painted_wood rc2003_c0511_painted_wood rc2003_c0512_painted_wood rc2003_c0513_painted_wood rc2003_c0514_painted_wood rc2003_c0515_painted_wood rc2003_c0516_painted_wood rc2003_c0517_painted_wood rc2003_c0518_painted_wood rc2003_c0519_painted_wood rc2003_c0520_painted_wood rc2003_c0521_painted_wood rc2003_c0522_painted_wood rc2003_c0523_painted_wood rc2003_c0524_painted_wood rc2003_c0525_painted_wood rc2003_c0526_painted_wood rc2003_c0527_painted_wood rc2003_c0528_painted_wood
+中心撑圈.001,07 · 三面篮,oriented hoop,painted_wood,20,rc2003_c0529_painted_wood rc2003_c0530_painted_wood rc2003_c0531_painted_wood rc2003_c0532_painted_wood rc2003_c0533_painted_wood rc2003_c0534_painted_wood rc2003_c0535_painted_wood rc2003_c0536_painted_wood rc2003_c0537_painted_wood rc2003_c0538_painted_wood rc2003_c0539_painted_wood rc2003_c0540_painted_wood rc2003_c0541_painted_wood rc2003_c0542_painted_wood rc2003_c0543_painted_wood rc2003_c0544_painted_wood rc2003_c0545_painted_wood rc2003_c0546_painted_wood rc2003_c0547_painted_wood rc2003_c0548_painted_wood
+三色篮圈.003,07 · 三面篮,oriented hoop,steel,32,rc2003_c0549_steel rc2003_c0550_steel rc2003_c0551_steel rc2003_c0552_steel rc2003_c0553_steel rc2003_c0554_steel rc2003_c0555_steel rc2003_c0556_steel rc2003_c0557_steel rc2003_c0558_steel rc2003_c0559_steel rc2003_c0560_steel rc2003_c0561_steel rc2003_c0562_steel rc2003_c0563_steel rc2003_c0564_steel rc2003_c0565_steel rc2003_c0566_steel rc2003_c0567_steel rc2003_c0568_steel rc2003_c0569_steel rc2003_c0570_steel rc2003_c0571_steel rc2003_c0572_steel rc2003_c0573_steel rc2003_c0574_steel rc2003_c0575_steel rc2003_c0576_steel rc2003_c0577_steel rc2003_c0578_steel rc2003_c0579_steel rc2003_c0580_steel
+篮架.003,07 · 三面篮,round post,painted_wood,1,rc2003_c0581_painted_wood
+内支架.003,07 · 三面篮,round post,steel,1,rc2003_c0582_steel
+三色篮圈.004,07 · 三面篮,oriented hoop,steel,32,rc2003_c0583_steel rc2003_c0584_steel rc2003_c0585_steel rc2003_c0586_steel rc2003_c0587_steel rc2003_c0588_steel rc2003_c0589_steel rc2003_c0590_steel rc2003_c0591_steel rc2003_c0592_steel rc2003_c0593_steel rc2003_c0594_steel rc2003_c0595_steel rc2003_c0596_steel rc2003_c0597_steel rc2003_c0598_steel rc2003_c0599_steel rc2003_c0600_steel rc2003_c0601_steel rc2003_c0602_steel rc2003_c0603_steel rc2003_c0604_steel rc2003_c0605_steel rc2003_c0606_steel rc2003_c0607_steel rc2003_c0608_steel rc2003_c0609_steel rc2003_c0610_steel rc2003_c0611_steel rc2003_c0612_steel rc2003_c0613_steel rc2003_c0614_steel
+篮架.004,07 · 三面篮,round post,painted_wood,1,rc2003_c0615_painted_wood
+内支架.004,07 · 三面篮,round post,steel,1,rc2003_c0616_steel
+三色篮圈.005,07 · 三面篮,oriented hoop,steel,32,rc2003_c0617_steel rc2003_c0618_steel rc2003_c0619_steel rc2003_c0620_steel rc2003_c0621_steel rc2003_c0622_steel rc2003_c0623_steel rc2003_c0624_steel rc2003_c0625_steel rc2003_c0626_steel rc2003_c0627_steel rc2003_c0628_steel rc2003_c0629_steel rc2003_c0630_steel rc2003_c0631_steel rc2003_c0632_steel rc2003_c0633_steel rc2003_c0634_steel rc2003_c0635_steel rc2003_c0636_steel rc2003_c0637_steel rc2003_c0638_steel rc2003_c0639_steel rc2003_c0640_steel rc2003_c0641_steel rc2003_c0642_steel rc2003_c0643_steel rc2003_c0644_steel rc2003_c0645_steel rc2003_c0646_steel rc2003_c0647_steel rc2003_c0648_steel
+篮架.005,07 · 三面篮,round post,painted_wood,1,rc2003_c0649_painted_wood
+内支架.005,07 · 三面篮,round post,steel,1,rc2003_c0650_steel
+编织网袋.001,07 · 三面篮,net rc2003_field,carpet,12,rc2003_c0044_carpet rc2003_c0045_carpet rc2003_c0046_carpet rc2003_c0047_carpet rc2003_c0048_carpet rc2003_c0049_carpet rc2003_c0050_carpet rc2003_c0051_carpet rc2003_c0052_carpet rc2003_c0053_carpet rc2003_c0054_carpet rc2003_c0055_carpet
+袋底.001,07 · 三面篮,annulus,painted_wood,20,rc2003_c0651_painted_wood rc2003_c0652_painted_wood rc2003_c0653_painted_wood rc2003_c0654_painted_wood rc2003_c0655_painted_wood rc2003_c0656_painted_wood rc2003_c0657_painted_wood rc2003_c0658_painted_wood rc2003_c0659_painted_wood rc2003_c0660_painted_wood rc2003_c0661_painted_wood rc2003_c0662_painted_wood rc2003_c0663_painted_wood rc2003_c0664_painted_wood rc2003_c0665_painted_wood rc2003_c0666_painted_wood rc2003_c0667_painted_wood rc2003_c0668_painted_wood rc2003_c0669_painted_wood rc2003_c0670_painted_wood
+网底.001,07 · 三面篮,convex approx,painted_wood,1,rc2003_c0671_painted_wood
+悬吊杆.001,07 · 三面篮,round post,steel,1,rc2003_c0672_steel
+挂扣.002,07 · 三面篮,annulus,painted_wood,20,rc2003_c0673_painted_wood rc2003_c0674_painted_wood rc2003_c0675_painted_wood rc2003_c0676_painted_wood rc2003_c0677_painted_wood rc2003_c0678_painted_wood rc2003_c0679_painted_wood rc2003_c0680_painted_wood rc2003_c0681_painted_wood rc2003_c0682_painted_wood rc2003_c0683_painted_wood rc2003_c0684_painted_wood rc2003_c0685_painted_wood rc2003_c0686_painted_wood rc2003_c0687_painted_wood rc2003_c0688_painted_wood rc2003_c0689_painted_wood rc2003_c0690_painted_wood rc2003_c0691_painted_wood rc2003_c0692_painted_wood
+中心撑圈.002,07 · 三面篮,oriented hoop,painted_wood,20,rc2003_c0693_painted_wood rc2003_c0694_painted_wood rc2003_c0695_painted_wood rc2003_c0696_painted_wood rc2003_c0697_painted_wood rc2003_c0698_painted_wood rc2003_c0699_painted_wood rc2003_c0700_painted_wood rc2003_c0701_painted_wood rc2003_c0702_painted_wood rc2003_c0703_painted_wood rc2003_c0704_painted_wood rc2003_c0705_painted_wood rc2003_c0706_painted_wood rc2003_c0707_painted_wood rc2003_c0708_painted_wood rc2003_c0709_painted_wood rc2003_c0710_painted_wood rc2003_c0711_painted_wood rc2003_c0712_painted_wood
+三色篮圈.006,07 · 三面篮,oriented hoop,steel,32,rc2003_c0713_steel rc2003_c0714_steel rc2003_c0715_steel rc2003_c0716_steel rc2003_c0717_steel rc2003_c0718_steel rc2003_c0719_steel rc2003_c0720_steel rc2003_c0721_steel rc2003_c0722_steel rc2003_c0723_steel rc2003_c0724_steel rc2003_c0725_steel rc2003_c0726_steel rc2003_c0727_steel rc2003_c0728_steel rc2003_c0729_steel rc2003_c0730_steel rc2003_c0731_steel rc2003_c0732_steel rc2003_c0733_steel rc2003_c0734_steel rc2003_c0735_steel rc2003_c0736_steel rc2003_c0737_steel rc2003_c0738_steel rc2003_c0739_steel rc2003_c0740_steel rc2003_c0741_steel rc2003_c0742_steel rc2003_c0743_steel rc2003_c0744_steel
+篮架.006,07 · 三面篮,round post,painted_wood,1,rc2003_c0745_painted_wood
+内支架.006,07 · 三面篮,round post,steel,1,rc2003_c0746_steel
+三色篮圈.007,07 · 三面篮,oriented hoop,steel,32,rc2003_c0747_steel rc2003_c0748_steel rc2003_c0749_steel rc2003_c0750_steel rc2003_c0751_steel rc2003_c0752_steel rc2003_c0753_steel rc2003_c0754_steel rc2003_c0755_steel rc2003_c0756_steel rc2003_c0757_steel rc2003_c0758_steel rc2003_c0759_steel rc2003_c0760_steel rc2003_c0761_steel rc2003_c0762_steel rc2003_c0763_steel rc2003_c0764_steel rc2003_c0765_steel rc2003_c0766_steel rc2003_c0767_steel rc2003_c0768_steel rc2003_c0769_steel rc2003_c0770_steel rc2003_c0771_steel rc2003_c0772_steel rc2003_c0773_steel rc2003_c0774_steel rc2003_c0775_steel rc2003_c0776_steel rc2003_c0777_steel rc2003_c0778_steel
+篮架.007,07 · 三面篮,round post,painted_wood,1,rc2003_c0779_painted_wood
+内支架.007,07 · 三面篮,round post,steel,1,rc2003_c0780_steel
+三色篮圈.008,07 · 三面篮,oriented hoop,steel,32,rc2003_c0781_steel rc2003_c0782_steel rc2003_c0783_steel rc2003_c0784_steel rc2003_c0785_steel rc2003_c0786_steel rc2003_c0787_steel rc2003_c0788_steel rc2003_c0789_steel rc2003_c0790_steel rc2003_c0791_steel rc2003_c0792_steel rc2003_c0793_steel rc2003_c0794_steel rc2003_c0795_steel rc2003_c0796_steel rc2003_c0797_steel rc2003_c0798_steel rc2003_c0799_steel rc2003_c0800_steel rc2003_c0801_steel rc2003_c0802_steel rc2003_c0803_steel rc2003_c0804_steel rc2003_c0805_steel rc2003_c0806_steel rc2003_c0807_steel rc2003_c0808_steel rc2003_c0809_steel rc2003_c0810_steel rc2003_c0811_steel rc2003_c0812_steel
+篮架.008,07 · 三面篮,round post,painted_wood,1,rc2003_c0813_painted_wood
+内支架.008,07 · 三面篮,round post,steel,1,rc2003_c0814_steel
+编织网袋.002,07 · 三面篮,net rc2003_field,carpet,12,rc2003_c0056_carpet rc2003_c0057_carpet rc2003_c0058_carpet rc2003_c0059_carpet rc2003_c0060_carpet rc2003_c0061_carpet rc2003_c0062_carpet rc2003_c0063_carpet rc2003_c0064_carpet rc2003_c0065_carpet rc2003_c0066_carpet rc2003_c0067_carpet
+袋底.002,07 · 三面篮,annulus,painted_wood,20,rc2003_c0815_painted_wood rc2003_c0816_painted_wood rc2003_c0817_painted_wood rc2003_c0818_painted_wood rc2003_c0819_painted_wood rc2003_c0820_painted_wood rc2003_c0821_painted_wood rc2003_c0822_painted_wood rc2003_c0823_painted_wood rc2003_c0824_painted_wood rc2003_c0825_painted_wood rc2003_c0826_painted_wood rc2003_c0827_painted_wood rc2003_c0828_painted_wood rc2003_c0829_painted_wood rc2003_c0830_painted_wood rc2003_c0831_painted_wood rc2003_c0832_painted_wood rc2003_c0833_painted_wood rc2003_c0834_painted_wood
+网底.002,07 · 三面篮,convex approx,painted_wood,1,rc2003_c0835_painted_wood
+悬吊杆.002,07 · 三面篮,round post,steel,1,rc2003_c0836_steel
+挂扣.003,07 · 三面篮,annulus,painted_wood,20,rc2003_c0837_painted_wood rc2003_c0838_painted_wood rc2003_c0839_painted_wood rc2003_c0840_painted_wood rc2003_c0841_painted_wood rc2003_c0842_painted_wood rc2003_c0843_painted_wood rc2003_c0844_painted_wood rc2003_c0845_painted_wood rc2003_c0846_painted_wood rc2003_c0847_painted_wood rc2003_c0848_painted_wood rc2003_c0849_painted_wood rc2003_c0850_painted_wood rc2003_c0851_painted_wood rc2003_c0852_painted_wood rc2003_c0853_painted_wood rc2003_c0854_painted_wood rc2003_c0855_painted_wood rc2003_c0856_painted_wood
+中心撑圈.003,07 · 三面篮,oriented hoop,painted_wood,20,rc2003_c0857_painted_wood rc2003_c0858_painted_wood rc2003_c0859_painted_wood rc2003_c0860_painted_wood rc2003_c0861_painted_wood rc2003_c0862_painted_wood rc2003_c0863_painted_wood rc2003_c0864_painted_wood rc2003_c0865_painted_wood rc2003_c0866_painted_wood rc2003_c0867_painted_wood rc2003_c0868_painted_wood rc2003_c0869_painted_wood rc2003_c0870_painted_wood rc2003_c0871_painted_wood rc2003_c0872_painted_wood rc2003_c0873_painted_wood rc2003_c0874_painted_wood rc2003_c0875_painted_wood rc2003_c0876_painted_wood
+三色篮圈.009,07 · 三面篮,oriented hoop,steel,32,rc2003_c0877_steel rc2003_c0878_steel rc2003_c0879_steel rc2003_c0880_steel rc2003_c0881_steel rc2003_c0882_steel rc2003_c0883_steel rc2003_c0884_steel rc2003_c0885_steel rc2003_c0886_steel rc2003_c0887_steel rc2003_c0888_steel rc2003_c0889_steel rc2003_c0890_steel rc2003_c0891_steel rc2003_c0892_steel rc2003_c0893_steel rc2003_c0894_steel rc2003_c0895_steel rc2003_c0896_steel rc2003_c0897_steel rc2003_c0898_steel rc2003_c0899_steel rc2003_c0900_steel rc2003_c0901_steel rc2003_c0902_steel rc2003_c0903_steel rc2003_c0904_steel rc2003_c0905_steel rc2003_c0906_steel rc2003_c0907_steel rc2003_c0908_steel
+篮架.009,07 · 三面篮,round post,painted_wood,1,rc2003_c0909_painted_wood
+内支架.009,07 · 三面篮,round post,steel,1,rc2003_c0910_steel
+三色篮圈.010,07 · 三面篮,oriented hoop,steel,32,rc2003_c0911_steel rc2003_c0912_steel rc2003_c0913_steel rc2003_c0914_steel rc2003_c0915_steel rc2003_c0916_steel rc2003_c0917_steel rc2003_c0918_steel rc2003_c0919_steel rc2003_c0920_steel rc2003_c0921_steel rc2003_c0922_steel rc2003_c0923_steel rc2003_c0924_steel rc2003_c0925_steel rc2003_c0926_steel rc2003_c0927_steel rc2003_c0928_steel rc2003_c0929_steel rc2003_c0930_steel rc2003_c0931_steel rc2003_c0932_steel rc2003_c0933_steel rc2003_c0934_steel rc2003_c0935_steel rc2003_c0936_steel rc2003_c0937_steel rc2003_c0938_steel rc2003_c0939_steel rc2003_c0940_steel rc2003_c0941_steel rc2003_c0942_steel
+篮架.010,07 · 三面篮,round post,painted_wood,1,rc2003_c0943_painted_wood
+内支架.010,07 · 三面篮,round post,steel,1,rc2003_c0944_steel
+三色篮圈.011,07 · 三面篮,oriented hoop,steel,32,rc2003_c0945_steel rc2003_c0946_steel rc2003_c0947_steel rc2003_c0948_steel rc2003_c0949_steel rc2003_c0950_steel rc2003_c0951_steel rc2003_c0952_steel rc2003_c0953_steel rc2003_c0954_steel rc2003_c0955_steel rc2003_c0956_steel rc2003_c0957_steel rc2003_c0958_steel rc2003_c0959_steel rc2003_c0960_steel rc2003_c0961_steel rc2003_c0962_steel rc2003_c0963_steel rc2003_c0964_steel rc2003_c0965_steel rc2003_c0966_steel rc2003_c0967_steel rc2003_c0968_steel rc2003_c0969_steel rc2003_c0970_steel rc2003_c0971_steel rc2003_c0972_steel rc2003_c0973_steel rc2003_c0974_steel rc2003_c0975_steel rc2003_c0976_steel
+篮架.011,07 · 三面篮,round post,painted_wood,1,rc2003_c0977_painted_wood
+内支架.011,07 · 三面篮,round post,steel,1,rc2003_c0978_steel
+编织网袋.003,07 · 三面篮,net rc2003_field,carpet,12,rc2003_c0068_carpet rc2003_c0069_carpet rc2003_c0070_carpet rc2003_c0071_carpet rc2003_c0072_carpet rc2003_c0073_carpet rc2003_c0074_carpet rc2003_c0075_carpet rc2003_c0076_carpet rc2003_c0077_carpet rc2003_c0078_carpet rc2003_c0079_carpet
+袋底.003,07 · 三面篮,annulus,painted_wood,20,rc2003_c0979_painted_wood rc2003_c0980_painted_wood rc2003_c0981_painted_wood rc2003_c0982_painted_wood rc2003_c0983_painted_wood rc2003_c0984_painted_wood rc2003_c0985_painted_wood rc2003_c0986_painted_wood rc2003_c0987_painted_wood rc2003_c0988_painted_wood rc2003_c0989_painted_wood rc2003_c0990_painted_wood rc2003_c0991_painted_wood rc2003_c0992_painted_wood rc2003_c0993_painted_wood rc2003_c0994_painted_wood rc2003_c0995_painted_wood rc2003_c0996_painted_wood rc2003_c0997_painted_wood rc2003_c0998_painted_wood
+网底.003,07 · 三面篮,convex approx,painted_wood,1,rc2003_c0999_painted_wood
+悬吊杆.003,07 · 三面篮,round post,steel,1,rc2003_c1000_steel
+挂扣.004,07 · 三面篮,annulus,painted_wood,20,rc2003_c1001_painted_wood rc2003_c1002_painted_wood rc2003_c1003_painted_wood rc2003_c1004_painted_wood rc2003_c1005_painted_wood rc2003_c1006_painted_wood rc2003_c1007_painted_wood rc2003_c1008_painted_wood rc2003_c1009_painted_wood rc2003_c1010_painted_wood rc2003_c1011_painted_wood rc2003_c1012_painted_wood rc2003_c1013_painted_wood rc2003_c1014_painted_wood rc2003_c1015_painted_wood rc2003_c1016_painted_wood rc2003_c1017_painted_wood rc2003_c1018_painted_wood rc2003_c1019_painted_wood rc2003_c1020_painted_wood
+中心撑圈.004,07 · 三面篮,oriented hoop,painted_wood,20,rc2003_c1021_painted_wood rc2003_c1022_painted_wood rc2003_c1023_painted_wood rc2003_c1024_painted_wood rc2003_c1025_painted_wood rc2003_c1026_painted_wood rc2003_c1027_painted_wood rc2003_c1028_painted_wood rc2003_c1029_painted_wood rc2003_c1030_painted_wood rc2003_c1031_painted_wood rc2003_c1032_painted_wood rc2003_c1033_painted_wood rc2003_c1034_painted_wood rc2003_c1035_painted_wood rc2003_c1036_painted_wood rc2003_c1037_painted_wood rc2003_c1038_painted_wood rc2003_c1039_painted_wood rc2003_c1040_painted_wood
+三色篮圈.012,07 · 三面篮,oriented hoop,steel,32,rc2003_c1041_steel rc2003_c1042_steel rc2003_c1043_steel rc2003_c1044_steel rc2003_c1045_steel rc2003_c1046_steel rc2003_c1047_steel rc2003_c1048_steel rc2003_c1049_steel rc2003_c1050_steel rc2003_c1051_steel rc2003_c1052_steel rc2003_c1053_steel rc2003_c1054_steel rc2003_c1055_steel rc2003_c1056_steel rc2003_c1057_steel rc2003_c1058_steel rc2003_c1059_steel rc2003_c1060_steel rc2003_c1061_steel rc2003_c1062_steel rc2003_c1063_steel rc2003_c1064_steel rc2003_c1065_steel rc2003_c1066_steel rc2003_c1067_steel rc2003_c1068_steel rc2003_c1069_steel rc2003_c1070_steel rc2003_c1071_steel rc2003_c1072_steel
+篮架.012,07 · 三面篮,round post,painted_wood,1,rc2003_c1073_painted_wood
+内支架.012,07 · 三面篮,round post,steel,1,rc2003_c1074_steel
+三色篮圈.013,07 · 三面篮,oriented hoop,steel,32,rc2003_c1075_steel rc2003_c1076_steel rc2003_c1077_steel rc2003_c1078_steel rc2003_c1079_steel rc2003_c1080_steel rc2003_c1081_steel rc2003_c1082_steel rc2003_c1083_steel rc2003_c1084_steel rc2003_c1085_steel rc2003_c1086_steel rc2003_c1087_steel rc2003_c1088_steel rc2003_c1089_steel rc2003_c1090_steel rc2003_c1091_steel rc2003_c1092_steel rc2003_c1093_steel rc2003_c1094_steel rc2003_c1095_steel rc2003_c1096_steel rc2003_c1097_steel rc2003_c1098_steel rc2003_c1099_steel rc2003_c1100_steel rc2003_c1101_steel rc2003_c1102_steel rc2003_c1103_steel rc2003_c1104_steel rc2003_c1105_steel rc2003_c1106_steel
+篮架.013,07 · 三面篮,round post,painted_wood,1,rc2003_c1107_painted_wood
+内支架.013,07 · 三面篮,round post,steel,1,rc2003_c1108_steel
+三色篮圈.014,07 · 三面篮,oriented hoop,steel,32,rc2003_c1109_steel rc2003_c1110_steel rc2003_c1111_steel rc2003_c1112_steel rc2003_c1113_steel rc2003_c1114_steel rc2003_c1115_steel rc2003_c1116_steel rc2003_c1117_steel rc2003_c1118_steel rc2003_c1119_steel rc2003_c1120_steel rc2003_c1121_steel rc2003_c1122_steel rc2003_c1123_steel rc2003_c1124_steel rc2003_c1125_steel rc2003_c1126_steel rc2003_c1127_steel rc2003_c1128_steel rc2003_c1129_steel rc2003_c1130_steel rc2003_c1131_steel rc2003_c1132_steel rc2003_c1133_steel rc2003_c1134_steel rc2003_c1135_steel rc2003_c1136_steel rc2003_c1137_steel rc2003_c1138_steel rc2003_c1139_steel rc2003_c1140_steel
+篮架.014,07 · 三面篮,round post,painted_wood,1,rc2003_c1141_painted_wood
+内支架.014,07 · 三面篮,round post,steel,1,rc2003_c1142_steel
+编织网袋.004,07 · 三面篮,net rc2003_field,carpet,12,rc2003_c0080_carpet rc2003_c0081_carpet rc2003_c0082_carpet rc2003_c0083_carpet rc2003_c0084_carpet rc2003_c0085_carpet rc2003_c0086_carpet rc2003_c0087_carpet rc2003_c0088_carpet rc2003_c0089_carpet rc2003_c0090_carpet rc2003_c0091_carpet
+袋底.004,07 · 三面篮,annulus,painted_wood,20,rc2003_c1143_painted_wood rc2003_c1144_painted_wood rc2003_c1145_painted_wood rc2003_c1146_painted_wood rc2003_c1147_painted_wood rc2003_c1148_painted_wood rc2003_c1149_painted_wood rc2003_c1150_painted_wood rc2003_c1151_painted_wood rc2003_c1152_painted_wood rc2003_c1153_painted_wood rc2003_c1154_painted_wood rc2003_c1155_painted_wood rc2003_c1156_painted_wood rc2003_c1157_painted_wood rc2003_c1158_painted_wood rc2003_c1159_painted_wood rc2003_c1160_painted_wood rc2003_c1161_painted_wood rc2003_c1162_painted_wood
+网底.004,07 · 三面篮,convex approx,painted_wood,1,rc2003_c1163_painted_wood
+悬吊杆.004,07 · 三面篮,round post,steel,1,rc2003_c1164_steel
+挂扣.005,07 · 三面篮,annulus,painted_wood,20,rc2003_c1165_painted_wood rc2003_c1166_painted_wood rc2003_c1167_painted_wood rc2003_c1168_painted_wood rc2003_c1169_painted_wood rc2003_c1170_painted_wood rc2003_c1171_painted_wood rc2003_c1172_painted_wood rc2003_c1173_painted_wood rc2003_c1174_painted_wood rc2003_c1175_painted_wood rc2003_c1176_painted_wood rc2003_c1177_painted_wood rc2003_c1178_painted_wood rc2003_c1179_painted_wood rc2003_c1180_painted_wood rc2003_c1181_painted_wood rc2003_c1182_painted_wood rc2003_c1183_painted_wood rc2003_c1184_painted_wood
+中心撑圈.005,07 · 三面篮,oriented hoop,painted_wood,20,rc2003_c1185_painted_wood rc2003_c1186_painted_wood rc2003_c1187_painted_wood rc2003_c1188_painted_wood rc2003_c1189_painted_wood rc2003_c1190_painted_wood rc2003_c1191_painted_wood rc2003_c1192_painted_wood rc2003_c1193_painted_wood rc2003_c1194_painted_wood rc2003_c1195_painted_wood rc2003_c1196_painted_wood rc2003_c1197_painted_wood rc2003_c1198_painted_wood rc2003_c1199_painted_wood rc2003_c1200_painted_wood rc2003_c1201_painted_wood rc2003_c1202_painted_wood rc2003_c1203_painted_wood rc2003_c1204_painted_wood
+三色篮圈.015,07 · 三面篮,oriented hoop,steel,32,rc2003_c1205_steel rc2003_c1206_steel rc2003_c1207_steel rc2003_c1208_steel rc2003_c1209_steel rc2003_c1210_steel rc2003_c1211_steel rc2003_c1212_steel rc2003_c1213_steel rc2003_c1214_steel rc2003_c1215_steel rc2003_c1216_steel rc2003_c1217_steel rc2003_c1218_steel rc2003_c1219_steel rc2003_c1220_steel rc2003_c1221_steel rc2003_c1222_steel rc2003_c1223_steel rc2003_c1224_steel rc2003_c1225_steel rc2003_c1226_steel rc2003_c1227_steel rc2003_c1228_steel rc2003_c1229_steel rc2003_c1230_steel rc2003_c1231_steel rc2003_c1232_steel rc2003_c1233_steel rc2003_c1234_steel rc2003_c1235_steel rc2003_c1236_steel
+篮架.015,07 · 三面篮,round post,painted_wood,1,rc2003_c1237_painted_wood
+内支架.015,07 · 三面篮,round post,steel,1,rc2003_c1238_steel
+三色篮圈.016,07 · 三面篮,oriented hoop,steel,32,rc2003_c1239_steel rc2003_c1240_steel rc2003_c1241_steel rc2003_c1242_steel rc2003_c1243_steel rc2003_c1244_steel rc2003_c1245_steel rc2003_c1246_steel rc2003_c1247_steel rc2003_c1248_steel rc2003_c1249_steel rc2003_c1250_steel rc2003_c1251_steel rc2003_c1252_steel rc2003_c1253_steel rc2003_c1254_steel rc2003_c1255_steel rc2003_c1256_steel rc2003_c1257_steel rc2003_c1258_steel rc2003_c1259_steel rc2003_c1260_steel rc2003_c1261_steel rc2003_c1262_steel rc2003_c1263_steel rc2003_c1264_steel rc2003_c1265_steel rc2003_c1266_steel rc2003_c1267_steel rc2003_c1268_steel rc2003_c1269_steel rc2003_c1270_steel
+篮架.016,07 · 三面篮,round post,painted_wood,1,rc2003_c1271_painted_wood
+内支架.016,07 · 三面篮,round post,steel,1,rc2003_c1272_steel
+三色篮圈.017,07 · 三面篮,oriented hoop,steel,32,rc2003_c1273_steel rc2003_c1274_steel rc2003_c1275_steel rc2003_c1276_steel rc2003_c1277_steel rc2003_c1278_steel rc2003_c1279_steel rc2003_c1280_steel rc2003_c1281_steel rc2003_c1282_steel rc2003_c1283_steel rc2003_c1284_steel rc2003_c1285_steel rc2003_c1286_steel rc2003_c1287_steel rc2003_c1288_steel rc2003_c1289_steel rc2003_c1290_steel rc2003_c1291_steel rc2003_c1292_steel rc2003_c1293_steel rc2003_c1294_steel rc2003_c1295_steel rc2003_c1296_steel rc2003_c1297_steel rc2003_c1298_steel rc2003_c1299_steel rc2003_c1300_steel rc2003_c1301_steel rc2003_c1302_steel rc2003_c1303_steel rc2003_c1304_steel
+篮架.017,07 · 三面篮,round post,painted_wood,1,rc2003_c1305_painted_wood
+内支架.017,07 · 三面篮,round post,steel,1,rc2003_c1306_steel
+编织网袋.005,07 · 三面篮,net rc2003_field,carpet,12,rc2003_c0092_carpet rc2003_c0093_carpet rc2003_c0094_carpet rc2003_c0095_carpet rc2003_c0096_carpet rc2003_c0097_carpet rc2003_c0098_carpet rc2003_c0099_carpet rc2003_c0100_carpet rc2003_c0101_carpet rc2003_c0102_carpet rc2003_c0103_carpet
+袋底.005,07 · 三面篮,annulus,painted_wood,20,rc2003_c1307_painted_wood rc2003_c1308_painted_wood rc2003_c1309_painted_wood rc2003_c1310_painted_wood rc2003_c1311_painted_wood rc2003_c1312_painted_wood rc2003_c1313_painted_wood rc2003_c1314_painted_wood rc2003_c1315_painted_wood rc2003_c1316_painted_wood rc2003_c1317_painted_wood rc2003_c1318_painted_wood rc2003_c1319_painted_wood rc2003_c1320_painted_wood rc2003_c1321_painted_wood rc2003_c1322_painted_wood rc2003_c1323_painted_wood rc2003_c1324_painted_wood rc2003_c1325_painted_wood rc2003_c1326_painted_wood
+网底.005,07 · 三面篮,convex approx,painted_wood,1,rc2003_c1327_painted_wood
+悬吊杆.005,07 · 三面篮,round post,steel,1,rc2003_c1328_steel
+挂扣.006,07 · 三面篮,annulus,painted_wood,20,rc2003_c1329_painted_wood rc2003_c1330_painted_wood rc2003_c1331_painted_wood rc2003_c1332_painted_wood rc2003_c1333_painted_wood rc2003_c1334_painted_wood rc2003_c1335_painted_wood rc2003_c1336_painted_wood rc2003_c1337_painted_wood rc2003_c1338_painted_wood rc2003_c1339_painted_wood rc2003_c1340_painted_wood rc2003_c1341_painted_wood rc2003_c1342_painted_wood rc2003_c1343_painted_wood rc2003_c1344_painted_wood rc2003_c1345_painted_wood rc2003_c1346_painted_wood rc2003_c1347_painted_wood rc2003_c1348_painted_wood
+中心撑圈.006,07 · 三面篮,oriented hoop,painted_wood,20,rc2003_c1349_painted_wood rc2003_c1350_painted_wood rc2003_c1351_painted_wood rc2003_c1352_painted_wood rc2003_c1353_painted_wood rc2003_c1354_painted_wood rc2003_c1355_painted_wood rc2003_c1356_painted_wood rc2003_c1357_painted_wood rc2003_c1358_painted_wood rc2003_c1359_painted_wood rc2003_c1360_painted_wood rc2003_c1361_painted_wood rc2003_c1362_painted_wood rc2003_c1363_painted_wood rc2003_c1364_painted_wood rc2003_c1365_painted_wood rc2003_c1366_painted_wood rc2003_c1367_painted_wood rc2003_c1368_painted_wood
+三色篮圈.018,07 · 三面篮,oriented hoop,steel,32,rc2003_c1369_steel rc2003_c1370_steel rc2003_c1371_steel rc2003_c1372_steel rc2003_c1373_steel rc2003_c1374_steel rc2003_c1375_steel rc2003_c1376_steel rc2003_c1377_steel rc2003_c1378_steel rc2003_c1379_steel rc2003_c1380_steel rc2003_c1381_steel rc2003_c1382_steel rc2003_c1383_steel rc2003_c1384_steel rc2003_c1385_steel rc2003_c1386_steel rc2003_c1387_steel rc2003_c1388_steel rc2003_c1389_steel rc2003_c1390_steel rc2003_c1391_steel rc2003_c1392_steel rc2003_c1393_steel rc2003_c1394_steel rc2003_c1395_steel rc2003_c1396_steel rc2003_c1397_steel rc2003_c1398_steel rc2003_c1399_steel rc2003_c1400_steel
+篮架.018,07 · 三面篮,round post,painted_wood,1,rc2003_c1401_painted_wood
+内支架.018,07 · 三面篮,round post,steel,1,rc2003_c1402_steel
+三色篮圈.019,07 · 三面篮,oriented hoop,steel,32,rc2003_c1403_steel rc2003_c1404_steel rc2003_c1405_steel rc2003_c1406_steel rc2003_c1407_steel rc2003_c1408_steel rc2003_c1409_steel rc2003_c1410_steel rc2003_c1411_steel rc2003_c1412_steel rc2003_c1413_steel rc2003_c1414_steel rc2003_c1415_steel rc2003_c1416_steel rc2003_c1417_steel rc2003_c1418_steel rc2003_c1419_steel rc2003_c1420_steel rc2003_c1421_steel rc2003_c1422_steel rc2003_c1423_steel rc2003_c1424_steel rc2003_c1425_steel rc2003_c1426_steel rc2003_c1427_steel rc2003_c1428_steel rc2003_c1429_steel rc2003_c1430_steel rc2003_c1431_steel rc2003_c1432_steel rc2003_c1433_steel rc2003_c1434_steel
+篮架.019,07 · 三面篮,round post,painted_wood,1,rc2003_c1435_painted_wood
+内支架.019,07 · 三面篮,round post,steel,1,rc2003_c1436_steel
+三色篮圈.020,07 · 三面篮,oriented hoop,steel,32,rc2003_c1437_steel rc2003_c1438_steel rc2003_c1439_steel rc2003_c1440_steel rc2003_c1441_steel rc2003_c1442_steel rc2003_c1443_steel rc2003_c1444_steel rc2003_c1445_steel rc2003_c1446_steel rc2003_c1447_steel rc2003_c1448_steel rc2003_c1449_steel rc2003_c1450_steel rc2003_c1451_steel rc2003_c1452_steel rc2003_c1453_steel rc2003_c1454_steel rc2003_c1455_steel rc2003_c1456_steel rc2003_c1457_steel rc2003_c1458_steel rc2003_c1459_steel rc2003_c1460_steel rc2003_c1461_steel rc2003_c1462_steel rc2003_c1463_steel rc2003_c1464_steel rc2003_c1465_steel rc2003_c1466_steel rc2003_c1467_steel rc2003_c1468_steel
+篮架.020,07 · 三面篮,round post,painted_wood,1,rc2003_c1469_painted_wood
+内支架.020,07 · 三面篮,round post,steel,1,rc2003_c1470_steel
+编织网袋.006,07 · 三面篮,net rc2003_field,carpet,12,rc2003_c0104_carpet rc2003_c0105_carpet rc2003_c0106_carpet rc2003_c0107_carpet rc2003_c0108_carpet rc2003_c0109_carpet rc2003_c0110_carpet rc2003_c0111_carpet rc2003_c0112_carpet rc2003_c0113_carpet rc2003_c0114_carpet rc2003_c0115_carpet
+袋底.006,07 · 三面篮,annulus,painted_wood,20,rc2003_c1471_painted_wood rc2003_c1472_painted_wood rc2003_c1473_painted_wood rc2003_c1474_painted_wood rc2003_c1475_painted_wood rc2003_c1476_painted_wood rc2003_c1477_painted_wood rc2003_c1478_painted_wood rc2003_c1479_painted_wood rc2003_c1480_painted_wood rc2003_c1481_painted_wood rc2003_c1482_painted_wood rc2003_c1483_painted_wood rc2003_c1484_painted_wood rc2003_c1485_painted_wood rc2003_c1486_painted_wood rc2003_c1487_painted_wood rc2003_c1488_painted_wood rc2003_c1489_painted_wood rc2003_c1490_painted_wood
+网底.006,07 · 三面篮,convex approx,painted_wood,1,rc2003_c1491_painted_wood
+悬吊杆.006,07 · 三面篮,round post,steel,1,rc2003_c1492_steel
+挂扣.007,07 · 三面篮,annulus,painted_wood,20,rc2003_c1493_painted_wood rc2003_c1494_painted_wood rc2003_c1495_painted_wood rc2003_c1496_painted_wood rc2003_c1497_painted_wood rc2003_c1498_painted_wood rc2003_c1499_painted_wood rc2003_c1500_painted_wood rc2003_c1501_painted_wood rc2003_c1502_painted_wood rc2003_c1503_painted_wood rc2003_c1504_painted_wood rc2003_c1505_painted_wood rc2003_c1506_painted_wood rc2003_c1507_painted_wood rc2003_c1508_painted_wood rc2003_c1509_painted_wood rc2003_c1510_painted_wood rc2003_c1511_painted_wood rc2003_c1512_painted_wood
+中心撑圈.007,07 · 三面篮,oriented hoop,painted_wood,20,rc2003_c1513_painted_wood rc2003_c1514_painted_wood rc2003_c1515_painted_wood rc2003_c1516_painted_wood rc2003_c1517_painted_wood rc2003_c1518_painted_wood rc2003_c1519_painted_wood rc2003_c1520_painted_wood rc2003_c1521_painted_wood rc2003_c1522_painted_wood rc2003_c1523_painted_wood rc2003_c1524_painted_wood rc2003_c1525_painted_wood rc2003_c1526_painted_wood rc2003_c1527_painted_wood rc2003_c1528_painted_wood rc2003_c1529_painted_wood rc2003_c1530_painted_wood rc2003_c1531_painted_wood rc2003_c1532_painted_wood
+三色篮圈.021,07 · 三面篮,oriented hoop,steel,32,rc2003_c1533_steel rc2003_c1534_steel rc2003_c1535_steel rc2003_c1536_steel rc2003_c1537_steel rc2003_c1538_steel rc2003_c1539_steel rc2003_c1540_steel rc2003_c1541_steel rc2003_c1542_steel rc2003_c1543_steel rc2003_c1544_steel rc2003_c1545_steel rc2003_c1546_steel rc2003_c1547_steel rc2003_c1548_steel rc2003_c1549_steel rc2003_c1550_steel rc2003_c1551_steel rc2003_c1552_steel rc2003_c1553_steel rc2003_c1554_steel rc2003_c1555_steel rc2003_c1556_steel rc2003_c1557_steel rc2003_c1558_steel rc2003_c1559_steel rc2003_c1560_steel rc2003_c1561_steel rc2003_c1562_steel rc2003_c1563_steel rc2003_c1564_steel
+篮架.021,07 · 三面篮,round post,painted_wood,1,rc2003_c1565_painted_wood
+内支架.021,07 · 三面篮,round post,steel,1,rc2003_c1566_steel
+三色篮圈.022,07 · 三面篮,oriented hoop,steel,32,rc2003_c1567_steel rc2003_c1568_steel rc2003_c1569_steel rc2003_c1570_steel rc2003_c1571_steel rc2003_c1572_steel rc2003_c1573_steel rc2003_c1574_steel rc2003_c1575_steel rc2003_c1576_steel rc2003_c1577_steel rc2003_c1578_steel rc2003_c1579_steel rc2003_c1580_steel rc2003_c1581_steel rc2003_c1582_steel rc2003_c1583_steel rc2003_c1584_steel rc2003_c1585_steel rc2003_c1586_steel rc2003_c1587_steel rc2003_c1588_steel rc2003_c1589_steel rc2003_c1590_steel rc2003_c1591_steel rc2003_c1592_steel rc2003_c1593_steel rc2003_c1594_steel rc2003_c1595_steel rc2003_c1596_steel rc2003_c1597_steel rc2003_c1598_steel
+篮架.022,07 · 三面篮,round post,painted_wood,1,rc2003_c1599_painted_wood
+内支架.022,07 · 三面篮,round post,steel,1,rc2003_c1600_steel
+三色篮圈.023,07 · 三面篮,oriented hoop,steel,32,rc2003_c1601_steel rc2003_c1602_steel rc2003_c1603_steel rc2003_c1604_steel rc2003_c1605_steel rc2003_c1606_steel rc2003_c1607_steel rc2003_c1608_steel rc2003_c1609_steel rc2003_c1610_steel rc2003_c1611_steel rc2003_c1612_steel rc2003_c1613_steel rc2003_c1614_steel rc2003_c1615_steel rc2003_c1616_steel rc2003_c1617_steel rc2003_c1618_steel rc2003_c1619_steel rc2003_c1620_steel rc2003_c1621_steel rc2003_c1622_steel rc2003_c1623_steel rc2003_c1624_steel rc2003_c1625_steel rc2003_c1626_steel rc2003_c1627_steel rc2003_c1628_steel rc2003_c1629_steel rc2003_c1630_steel rc2003_c1631_steel rc2003_c1632_steel
+篮架.023,07 · 三面篮,round post,painted_wood,1,rc2003_c1633_painted_wood
+内支架.023,07 · 三面篮,round post,steel,1,rc2003_c1634_steel
+编织网袋.007,07 · 三面篮,net rc2003_field,carpet,12,rc2003_c0116_carpet rc2003_c0117_carpet rc2003_c0118_carpet rc2003_c0119_carpet rc2003_c0120_carpet rc2003_c0121_carpet rc2003_c0122_carpet rc2003_c0123_carpet rc2003_c0124_carpet rc2003_c0125_carpet rc2003_c0126_carpet rc2003_c0127_carpet
+袋底.007,07 · 三面篮,annulus,painted_wood,20,rc2003_c1635_painted_wood rc2003_c1636_painted_wood rc2003_c1637_painted_wood rc2003_c1638_painted_wood rc2003_c1639_painted_wood rc2003_c1640_painted_wood rc2003_c1641_painted_wood rc2003_c1642_painted_wood rc2003_c1643_painted_wood rc2003_c1644_painted_wood rc2003_c1645_painted_wood rc2003_c1646_painted_wood rc2003_c1647_painted_wood rc2003_c1648_painted_wood rc2003_c1649_painted_wood rc2003_c1650_painted_wood rc2003_c1651_painted_wood rc2003_c1652_painted_wood rc2003_c1653_painted_wood rc2003_c1654_painted_wood
+网底.007,07 · 三面篮,convex approx,painted_wood,1,rc2003_c1655_painted_wood
+悬吊杆.007,07 · 三面篮,round post,steel,1,rc2003_c1656_steel
+挂扣.008,07 · 三面篮,annulus,painted_wood,20,rc2003_c1657_painted_wood rc2003_c1658_painted_wood rc2003_c1659_painted_wood rc2003_c1660_painted_wood rc2003_c1661_painted_wood rc2003_c1662_painted_wood rc2003_c1663_painted_wood rc2003_c1664_painted_wood rc2003_c1665_painted_wood rc2003_c1666_painted_wood rc2003_c1667_painted_wood rc2003_c1668_painted_wood rc2003_c1669_painted_wood rc2003_c1670_painted_wood rc2003_c1671_painted_wood rc2003_c1672_painted_wood rc2003_c1673_painted_wood rc2003_c1674_painted_wood rc2003_c1675_painted_wood rc2003_c1676_painted_wood
+中心撑圈.008,07 · 三面篮,oriented hoop,painted_wood,20,rc2003_c1677_painted_wood rc2003_c1678_painted_wood rc2003_c1679_painted_wood rc2003_c1680_painted_wood rc2003_c1681_painted_wood rc2003_c1682_painted_wood rc2003_c1683_painted_wood rc2003_c1684_painted_wood rc2003_c1685_painted_wood rc2003_c1686_painted_wood rc2003_c1687_painted_wood rc2003_c1688_painted_wood rc2003_c1689_painted_wood rc2003_c1690_painted_wood rc2003_c1691_painted_wood rc2003_c1692_painted_wood rc2003_c1693_painted_wood rc2003_c1694_painted_wood rc2003_c1695_painted_wood rc2003_c1696_painted_wood
+三色篮圈.024,07 · 三面篮,oriented hoop,steel,32,rc2003_c1697_steel rc2003_c1698_steel rc2003_c1699_steel rc2003_c1700_steel rc2003_c1701_steel rc2003_c1702_steel rc2003_c1703_steel rc2003_c1704_steel rc2003_c1705_steel rc2003_c1706_steel rc2003_c1707_steel rc2003_c1708_steel rc2003_c1709_steel rc2003_c1710_steel rc2003_c1711_steel rc2003_c1712_steel rc2003_c1713_steel rc2003_c1714_steel rc2003_c1715_steel rc2003_c1716_steel rc2003_c1717_steel rc2003_c1718_steel rc2003_c1719_steel rc2003_c1720_steel rc2003_c1721_steel rc2003_c1722_steel rc2003_c1723_steel rc2003_c1724_steel rc2003_c1725_steel rc2003_c1726_steel rc2003_c1727_steel rc2003_c1728_steel
+篮架.024,07 · 三面篮,round post,painted_wood,1,rc2003_c1729_painted_wood
+内支架.024,07 · 三面篮,round post,steel,1,rc2003_c1730_steel
+三色篮圈.025,07 · 三面篮,oriented hoop,steel,32,rc2003_c1731_steel rc2003_c1732_steel rc2003_c1733_steel rc2003_c1734_steel rc2003_c1735_steel rc2003_c1736_steel rc2003_c1737_steel rc2003_c1738_steel rc2003_c1739_steel rc2003_c1740_steel rc2003_c1741_steel rc2003_c1742_steel rc2003_c1743_steel rc2003_c1744_steel rc2003_c1745_steel rc2003_c1746_steel rc2003_c1747_steel rc2003_c1748_steel rc2003_c1749_steel rc2003_c1750_steel rc2003_c1751_steel rc2003_c1752_steel rc2003_c1753_steel rc2003_c1754_steel rc2003_c1755_steel rc2003_c1756_steel rc2003_c1757_steel rc2003_c1758_steel rc2003_c1759_steel rc2003_c1760_steel rc2003_c1761_steel rc2003_c1762_steel
+篮架.025,07 · 三面篮,round post,painted_wood,1,rc2003_c1763_painted_wood
+内支架.025,07 · 三面篮,round post,steel,1,rc2003_c1764_steel
+三色篮圈.026,07 · 三面篮,oriented hoop,steel,32,rc2003_c1765_steel rc2003_c1766_steel rc2003_c1767_steel rc2003_c1768_steel rc2003_c1769_steel rc2003_c1770_steel rc2003_c1771_steel rc2003_c1772_steel rc2003_c1773_steel rc2003_c1774_steel rc2003_c1775_steel rc2003_c1776_steel rc2003_c1777_steel rc2003_c1778_steel rc2003_c1779_steel rc2003_c1780_steel rc2003_c1781_steel rc2003_c1782_steel rc2003_c1783_steel rc2003_c1784_steel rc2003_c1785_steel rc2003_c1786_steel rc2003_c1787_steel rc2003_c1788_steel rc2003_c1789_steel rc2003_c1790_steel rc2003_c1791_steel rc2003_c1792_steel rc2003_c1793_steel rc2003_c1794_steel rc2003_c1795_steel rc2003_c1796_steel
+篮架.026,07 · 三面篮,round post,painted_wood,1,rc2003_c1797_painted_wood
+内支架.026,07 · 三面篮,round post,steel,1,rc2003_c1798_steel
+编织网袋.008,07 · 三面篮,net rc2003_field,carpet,12,rc2003_c0128_carpet rc2003_c0129_carpet rc2003_c0130_carpet rc2003_c0131_carpet rc2003_c0132_carpet rc2003_c0133_carpet rc2003_c0134_carpet rc2003_c0135_carpet rc2003_c0136_carpet rc2003_c0137_carpet rc2003_c0138_carpet rc2003_c0139_carpet
+袋底.008,07 · 三面篮,annulus,painted_wood,20,rc2003_c1799_painted_wood rc2003_c1800_painted_wood rc2003_c1801_painted_wood rc2003_c1802_painted_wood rc2003_c1803_painted_wood rc2003_c1804_painted_wood rc2003_c1805_painted_wood rc2003_c1806_painted_wood rc2003_c1807_painted_wood rc2003_c1808_painted_wood rc2003_c1809_painted_wood rc2003_c1810_painted_wood rc2003_c1811_painted_wood rc2003_c1812_painted_wood rc2003_c1813_painted_wood rc2003_c1814_painted_wood rc2003_c1815_painted_wood rc2003_c1816_painted_wood rc2003_c1817_painted_wood rc2003_c1818_painted_wood
+网底.008,07 · 三面篮,convex approx,painted_wood,1,rc2003_c1819_painted_wood

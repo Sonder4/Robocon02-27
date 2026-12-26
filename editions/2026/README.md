@@ -8,7 +8,7 @@
 
 机器人组装兵器、穿越高低相间的梅林，收集武林秘籍并在九宫格排阵。中国赛模型采用规则 V6、图册 V3。
 
-**[中国赛 V6](rules/zh/2026-China-Rulebook-V6.pdf)**　·　**[English rules](rules/en/2026-ABU-Rulebook.pdf)**　·　[图册 V3](drawings/cn/2026-China-Field-V3.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2026/model/ROBOCON-2026.blend)
+**[中国赛 V6](rules/zh/2026-China-Rulebook-V6.pdf)**　·　**[English rules](rules/en/2026-ABU-Rulebook.pdf)**　·　[图册 V3](drawings/cn/2026-China-Field-V3.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2026/model/ROBOCON-2026.blend)　·　[MuJoCo MJCF](../../mjcf/2026/)
 
 [![2026 年武林探秘比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

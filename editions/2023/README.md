@@ -8,7 +8,7 @@
 
 两台机器人把圆环投向护城河内不同高度的立柱，在吴哥区域争夺计分位置。
 
-**[修订 5](rules/zh/2023-China-Rulebook.pdf)**　·　**[English rules](rules/en/2023-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2023-ABU-Game-Field.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2023/model/ROBOCON-2023.blend)
+**[修订 5](rules/zh/2023-China-Rulebook.pdf)**　·　**[English rules](rules/en/2023-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2023-ABU-Game-Field.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2023/model/ROBOCON-2023.blend)　·　[MuJoCo MJCF](../../mjcf/2023/)
 
 [![2023 年吴哥之花比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

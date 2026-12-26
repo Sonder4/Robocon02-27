@@ -7,3 +7,7 @@
 Thumbs.db
 __pycache__/
 renders/
+
+/mjcf/audit/bodies-*.csv
+/mjcf/audit/modern-*.json
+/mjcf/20??/flight-*.json

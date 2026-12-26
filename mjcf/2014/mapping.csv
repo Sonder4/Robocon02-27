@@ -1,0 +1,361 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2014_c0042_painted_wood
+蓝方家长区,01 · 场地,surface/detail,,0,
+儿童区,01 · 场地,surface/detail,,0,
+儿童区.001,01 · 场地,surface/detail,,0,
+儿童区.002,01 · 场地,surface/detail,,0,
+儿童区.003,01 · 场地,surface/detail,,0,
+儿童区.004,01 · 场地,surface/detail,,0,
+分界线,01 · 场地,graphic/detail,,0,
+外接起点,03 · 围栏,convex approx,painted_wood,1,rc2014_c0043_painted_wood
+外围挡,03 · 围栏,extrusion,painted_wood,5,rc2014_c0044_painted_wood rc2014_c0045_painted_wood rc2014_c0046_painted_wood rc2014_c0047_painted_wood rc2014_c0048_painted_wood
+外接起点.001,03 · 围栏,convex approx,painted_wood,1,rc2014_c0049_painted_wood
+外围挡.001,03 · 围栏,extrusion,painted_wood,5,rc2014_c0050_painted_wood rc2014_c0051_painted_wood rc2014_c0052_painted_wood rc2014_c0053_painted_wood rc2014_c0054_painted_wood
+支脚,04 · 跷跷板,round post,steel,1,rc2014_c0055_steel
+地脚螺帽,04 · 跷跷板,extrusion,steel,1,rc2014_c0056_steel
+地脚螺帽.001,04 · 跷跷板,extrusion,steel,1,rc2014_c0057_steel
+地脚螺帽.002,04 · 跷跷板,extrusion,steel,1,rc2014_c0058_steel
+地脚螺帽.003,04 · 跷跷板,extrusion,steel,1,rc2014_c0059_steel
+三角支架,04 · 跷跷板,round post,steel,1,rc2014_c0060_steel
+支脚.001,04 · 跷跷板,round post,steel,1,rc2014_c0061_steel
+地脚螺帽.004,04 · 跷跷板,extrusion,steel,1,rc2014_c0062_steel
+地脚螺帽.005,04 · 跷跷板,extrusion,steel,1,rc2014_c0063_steel
+地脚螺帽.006,04 · 跷跷板,extrusion,steel,1,rc2014_c0064_steel
+地脚螺帽.007,04 · 跷跷板,extrusion,steel,1,rc2014_c0065_steel
+三角支架.001,04 · 跷跷板,round post,steel,1,rc2014_c0066_steel
+支腿横撑,04 · 跷跷板,round post,steel,1,rc2014_c0067_steel
+顶部横撑,04 · 跷跷板,round post,steel,1,rc2014_c0068_steel
+跷板龙骨,04 · 跷跷板,hinge seesaw_1,steel,14,rc2014_c0000_steel rc2014_c0001_steel rc2014_c0002_steel rc2014_c0003_steel rc2014_c0004_steel rc2014_c0005_steel rc2014_c0006_steel rc2014_c0007_steel rc2014_c0008_steel rc2014_c0009_steel rc2014_c0010_steel rc2014_c0011_steel rc2014_c0012_steel rc2014_c0013_steel
+跷板座,04 · 跷跷板,detail seesaw_1,,0,
+扶手柱,04 · 跷跷板,detail seesaw_1,,0,
+扶手柱.001,04 · 跷跷板,detail seesaw_1,,0,
+握把,04 · 跷跷板,detail seesaw_1,,0,
+止挡,04 · 跷跷板,detail seesaw_1,,0,
+泡沫套,04 · 跷跷板,detail seesaw_1,,0,
+支脚.002,04 · 跷跷板,round post,steel,1,rc2014_c0069_steel
+地脚螺帽.008,04 · 跷跷板,extrusion,steel,1,rc2014_c0070_steel
+地脚螺帽.009,04 · 跷跷板,extrusion,steel,1,rc2014_c0071_steel
+地脚螺帽.010,04 · 跷跷板,extrusion,steel,1,rc2014_c0072_steel
+地脚螺帽.011,04 · 跷跷板,extrusion,steel,1,rc2014_c0073_steel
+三角支架.002,04 · 跷跷板,round post,steel,1,rc2014_c0074_steel
+支脚.003,04 · 跷跷板,round post,steel,1,rc2014_c0075_steel
+地脚螺帽.012,04 · 跷跷板,extrusion,steel,1,rc2014_c0076_steel
+地脚螺帽.013,04 · 跷跷板,extrusion,steel,1,rc2014_c0077_steel
+地脚螺帽.014,04 · 跷跷板,extrusion,steel,1,rc2014_c0078_steel
+地脚螺帽.015,04 · 跷跷板,extrusion,steel,1,rc2014_c0079_steel
+三角支架.003,04 · 跷跷板,round post,steel,1,rc2014_c0080_steel
+支腿横撑.001,04 · 跷跷板,round post,steel,1,rc2014_c0081_steel
+顶部横撑.001,04 · 跷跷板,round post,steel,1,rc2014_c0082_steel
+跷板龙骨.001,04 · 跷跷板,detail seesaw_1,,0,
+跷板座.001,04 · 跷跷板,detail seesaw_1,,0,
+扶手柱.002,04 · 跷跷板,detail seesaw_1,,0,
+扶手柱.003,04 · 跷跷板,detail seesaw_1,,0,
+握把.001,04 · 跷跷板,detail seesaw_1,,0,
+止挡.001,04 · 跷跷板,detail seesaw_1,,0,
+泡沫套.001,04 · 跷跷板,detail seesaw_1,,0,
+跷板转轴,04 · 跷跷板,round post,steel,1,rc2014_c0083_steel
+支脚.004,04 · 跷跷板,round post,steel,1,rc2014_c0084_steel
+地脚螺帽.016,04 · 跷跷板,extrusion,steel,1,rc2014_c0085_steel
+地脚螺帽.017,04 · 跷跷板,extrusion,steel,1,rc2014_c0086_steel
+地脚螺帽.018,04 · 跷跷板,extrusion,steel,1,rc2014_c0087_steel
+地脚螺帽.019,04 · 跷跷板,extrusion,steel,1,rc2014_c0088_steel
+三角支架.004,04 · 跷跷板,round post,steel,1,rc2014_c0089_steel
+支脚.005,04 · 跷跷板,round post,steel,1,rc2014_c0090_steel
+地脚螺帽.020,04 · 跷跷板,extrusion,steel,1,rc2014_c0091_steel
+地脚螺帽.021,04 · 跷跷板,extrusion,steel,1,rc2014_c0092_steel
+地脚螺帽.022,04 · 跷跷板,extrusion,steel,1,rc2014_c0093_steel
+地脚螺帽.023,04 · 跷跷板,extrusion,steel,1,rc2014_c0094_steel
+三角支架.005,04 · 跷跷板,round post,steel,1,rc2014_c0095_steel
+支腿横撑.002,04 · 跷跷板,round post,steel,1,rc2014_c0096_steel
+顶部横撑.002,04 · 跷跷板,round post,steel,1,rc2014_c0097_steel
+跷板龙骨.002,04 · 跷跷板,hinge seesaw_2,steel,14,rc2014_c0021_steel rc2014_c0022_steel rc2014_c0023_steel rc2014_c0024_steel rc2014_c0025_steel rc2014_c0026_steel rc2014_c0027_steel rc2014_c0028_steel rc2014_c0029_steel rc2014_c0030_steel rc2014_c0031_steel rc2014_c0032_steel rc2014_c0033_steel rc2014_c0034_steel
+跷板座.002,04 · 跷跷板,detail seesaw_2,,0,
+扶手柱.004,04 · 跷跷板,detail seesaw_2,,0,
+扶手柱.005,04 · 跷跷板,detail seesaw_2,,0,
+握把.002,04 · 跷跷板,detail seesaw_2,,0,
+止挡.002,04 · 跷跷板,detail seesaw_2,,0,
+泡沫套.002,04 · 跷跷板,detail seesaw_2,,0,
+支脚.006,04 · 跷跷板,round post,steel,1,rc2014_c0098_steel
+地脚螺帽.024,04 · 跷跷板,extrusion,steel,1,rc2014_c0099_steel
+地脚螺帽.025,04 · 跷跷板,extrusion,steel,1,rc2014_c0100_steel
+地脚螺帽.026,04 · 跷跷板,extrusion,steel,1,rc2014_c0101_steel
+地脚螺帽.027,04 · 跷跷板,extrusion,steel,1,rc2014_c0102_steel
+三角支架.006,04 · 跷跷板,round post,steel,1,rc2014_c0103_steel
+支脚.007,04 · 跷跷板,round post,steel,1,rc2014_c0104_steel
+地脚螺帽.028,04 · 跷跷板,extrusion,steel,1,rc2014_c0105_steel
+地脚螺帽.029,04 · 跷跷板,extrusion,steel,1,rc2014_c0106_steel
+地脚螺帽.030,04 · 跷跷板,extrusion,steel,1,rc2014_c0107_steel
+地脚螺帽.031,04 · 跷跷板,extrusion,steel,1,rc2014_c0108_steel
+三角支架.007,04 · 跷跷板,round post,steel,1,rc2014_c0109_steel
+支腿横撑.003,04 · 跷跷板,round post,steel,1,rc2014_c0110_steel
+顶部横撑.003,04 · 跷跷板,round post,steel,1,rc2014_c0111_steel
+跷板龙骨.003,04 · 跷跷板,detail seesaw_2,,0,
+跷板座.003,04 · 跷跷板,detail seesaw_2,,0,
+扶手柱.006,04 · 跷跷板,detail seesaw_2,,0,
+扶手柱.007,04 · 跷跷板,detail seesaw_2,,0,
+握把.003,04 · 跷跷板,detail seesaw_2,,0,
+止挡.003,04 · 跷跷板,detail seesaw_2,,0,
+泡沫套.003,04 · 跷跷板,detail seesaw_2,,0,
+跷板转轴.001,04 · 跷跷板,round post,steel,1,rc2014_c0112_steel
+支脚.008,05 · 圆盘杆,round post,steel,1,rc2014_c0113_steel
+地脚螺帽.032,05 · 圆盘杆,extrusion,steel,1,rc2014_c0114_steel
+地脚螺帽.033,05 · 圆盘杆,extrusion,steel,1,rc2014_c0115_steel
+地脚螺帽.034,05 · 圆盘杆,extrusion,steel,1,rc2014_c0116_steel
+地脚螺帽.035,05 · 圆盘杆,extrusion,steel,1,rc2014_c0117_steel
+攀爬立杆,05 · 圆盘杆,round post,steel,1,rc2014_c0118_steel
+踏盘,05 · 圆盘杆,round post,steel,1,rc2014_c0119_steel
+支撑片,05 · 圆盘杆,convex approx,steel,1,rc2014_c0120_steel
+支撑片.001,05 · 圆盘杆,convex approx,steel,1,rc2014_c0121_steel
+支撑片.002,05 · 圆盘杆,convex approx,steel,1,rc2014_c0122_steel
+支撑片.003,05 · 圆盘杆,convex approx,steel,1,rc2014_c0123_steel
+支脚.009,05 · 圆盘杆,round post,steel,1,rc2014_c0124_steel
+地脚螺帽.036,05 · 圆盘杆,extrusion,steel,1,rc2014_c0125_steel
+地脚螺帽.037,05 · 圆盘杆,extrusion,steel,1,rc2014_c0126_steel
+地脚螺帽.038,05 · 圆盘杆,extrusion,steel,1,rc2014_c0127_steel
+地脚螺帽.039,05 · 圆盘杆,extrusion,steel,1,rc2014_c0128_steel
+攀爬立杆.001,05 · 圆盘杆,round post,steel,1,rc2014_c0129_steel
+踏盘.001,05 · 圆盘杆,round post,steel,1,rc2014_c0130_steel
+支撑片.004,05 · 圆盘杆,convex approx,steel,1,rc2014_c0131_steel
+支撑片.005,05 · 圆盘杆,convex approx,steel,1,rc2014_c0132_steel
+支撑片.006,05 · 圆盘杆,convex approx,steel,1,rc2014_c0133_steel
+支撑片.007,05 · 圆盘杆,convex approx,steel,1,rc2014_c0134_steel
+支脚.010,05 · 圆盘杆,round post,steel,1,rc2014_c0135_steel
+地脚螺帽.040,05 · 圆盘杆,extrusion,steel,1,rc2014_c0136_steel
+地脚螺帽.041,05 · 圆盘杆,extrusion,steel,1,rc2014_c0137_steel
+地脚螺帽.042,05 · 圆盘杆,extrusion,steel,1,rc2014_c0138_steel
+地脚螺帽.043,05 · 圆盘杆,extrusion,steel,1,rc2014_c0139_steel
+攀爬立杆.002,05 · 圆盘杆,round post,steel,1,rc2014_c0140_steel
+踏盘.002,05 · 圆盘杆,round post,steel,1,rc2014_c0141_steel
+支撑片.008,05 · 圆盘杆,convex approx,steel,1,rc2014_c0142_steel
+支撑片.009,05 · 圆盘杆,convex approx,steel,1,rc2014_c0143_steel
+支撑片.010,05 · 圆盘杆,convex approx,steel,1,rc2014_c0144_steel
+支撑片.011,05 · 圆盘杆,convex approx,steel,1,rc2014_c0145_steel
+支脚.011,05 · 圆盘杆,round post,steel,1,rc2014_c0146_steel
+地脚螺帽.044,05 · 圆盘杆,extrusion,steel,1,rc2014_c0147_steel
+地脚螺帽.045,05 · 圆盘杆,extrusion,steel,1,rc2014_c0148_steel
+地脚螺帽.046,05 · 圆盘杆,extrusion,steel,1,rc2014_c0149_steel
+地脚螺帽.047,05 · 圆盘杆,extrusion,steel,1,rc2014_c0150_steel
+攀爬立杆.003,05 · 圆盘杆,round post,steel,1,rc2014_c0151_steel
+踏盘.003,05 · 圆盘杆,round post,steel,1,rc2014_c0152_steel
+支撑片.012,05 · 圆盘杆,convex approx,steel,1,rc2014_c0153_steel
+支撑片.013,05 · 圆盘杆,convex approx,steel,1,rc2014_c0154_steel
+支撑片.014,05 · 圆盘杆,convex approx,steel,1,rc2014_c0155_steel
+支撑片.015,05 · 圆盘杆,convex approx,steel,1,rc2014_c0156_steel
+支脚.012,05 · 圆盘杆,round post,steel,1,rc2014_c0157_steel
+地脚螺帽.048,05 · 圆盘杆,extrusion,steel,1,rc2014_c0158_steel
+地脚螺帽.049,05 · 圆盘杆,extrusion,steel,1,rc2014_c0159_steel
+地脚螺帽.050,05 · 圆盘杆,extrusion,steel,1,rc2014_c0160_steel
+地脚螺帽.051,05 · 圆盘杆,extrusion,steel,1,rc2014_c0161_steel
+攀爬立杆.004,05 · 圆盘杆,round post,steel,1,rc2014_c0162_steel
+踏盘.004,05 · 圆盘杆,round post,steel,1,rc2014_c0163_steel
+支撑片.016,05 · 圆盘杆,convex approx,steel,1,rc2014_c0164_steel
+支撑片.017,05 · 圆盘杆,convex approx,steel,1,rc2014_c0165_steel
+支撑片.018,05 · 圆盘杆,convex approx,steel,1,rc2014_c0166_steel
+支撑片.019,05 · 圆盘杆,convex approx,steel,1,rc2014_c0167_steel
+支脚.013,05 · 圆盘杆,round post,steel,1,rc2014_c0168_steel
+地脚螺帽.052,05 · 圆盘杆,extrusion,steel,1,rc2014_c0169_steel
+地脚螺帽.053,05 · 圆盘杆,extrusion,steel,1,rc2014_c0170_steel
+地脚螺帽.054,05 · 圆盘杆,extrusion,steel,1,rc2014_c0171_steel
+地脚螺帽.055,05 · 圆盘杆,extrusion,steel,1,rc2014_c0172_steel
+攀爬立杆.005,05 · 圆盘杆,round post,steel,1,rc2014_c0173_steel
+踏盘.005,05 · 圆盘杆,round post,steel,1,rc2014_c0174_steel
+支撑片.020,05 · 圆盘杆,convex approx,steel,1,rc2014_c0175_steel
+支撑片.021,05 · 圆盘杆,convex approx,steel,1,rc2014_c0176_steel
+支撑片.022,05 · 圆盘杆,convex approx,steel,1,rc2014_c0177_steel
+支撑片.023,05 · 圆盘杆,convex approx,steel,1,rc2014_c0178_steel
+支脚.014,05 · 圆盘杆,round post,steel,1,rc2014_c0179_steel
+地脚螺帽.056,05 · 圆盘杆,extrusion,steel,1,rc2014_c0180_steel
+地脚螺帽.057,05 · 圆盘杆,extrusion,steel,1,rc2014_c0181_steel
+地脚螺帽.058,05 · 圆盘杆,extrusion,steel,1,rc2014_c0182_steel
+地脚螺帽.059,05 · 圆盘杆,extrusion,steel,1,rc2014_c0183_steel
+攀爬立杆.006,05 · 圆盘杆,round post,steel,1,rc2014_c0184_steel
+踏盘.006,05 · 圆盘杆,round post,steel,1,rc2014_c0185_steel
+支撑片.024,05 · 圆盘杆,convex approx,steel,1,rc2014_c0186_steel
+支撑片.025,05 · 圆盘杆,convex approx,steel,1,rc2014_c0187_steel
+支撑片.026,05 · 圆盘杆,convex approx,steel,1,rc2014_c0188_steel
+支撑片.027,05 · 圆盘杆,convex approx,steel,1,rc2014_c0189_steel
+支脚.015,05 · 圆盘杆,round post,steel,1,rc2014_c0190_steel
+地脚螺帽.060,05 · 圆盘杆,extrusion,steel,1,rc2014_c0191_steel
+地脚螺帽.061,05 · 圆盘杆,extrusion,steel,1,rc2014_c0192_steel
+地脚螺帽.062,05 · 圆盘杆,extrusion,steel,1,rc2014_c0193_steel
+地脚螺帽.063,05 · 圆盘杆,extrusion,steel,1,rc2014_c0194_steel
+攀爬立杆.007,05 · 圆盘杆,round post,steel,1,rc2014_c0195_steel
+踏盘.007,05 · 圆盘杆,round post,steel,1,rc2014_c0196_steel
+支撑片.028,05 · 圆盘杆,convex approx,steel,1,rc2014_c0197_steel
+支撑片.029,05 · 圆盘杆,convex approx,steel,1,rc2014_c0198_steel
+支撑片.030,05 · 圆盘杆,convex approx,steel,1,rc2014_c0199_steel
+支撑片.031,05 · 圆盘杆,convex approx,steel,1,rc2014_c0200_steel
+秋千上梁,06 · 秋千,round post,steel,1,rc2014_c0201_steel
+支脚.016,06 · 秋千,round post,steel,1,rc2014_c0202_steel
+地脚螺帽.064,06 · 秋千,extrusion,steel,1,rc2014_c0203_steel
+地脚螺帽.065,06 · 秋千,extrusion,steel,1,rc2014_c0204_steel
+地脚螺帽.066,06 · 秋千,extrusion,steel,1,rc2014_c0205_steel
+地脚螺帽.067,06 · 秋千,extrusion,steel,1,rc2014_c0206_steel
+立柱,06 · 秋千,round post,steel,1,rc2014_c0207_steel
+支脚.017,06 · 秋千,round post,steel,1,rc2014_c0208_steel
+地脚螺帽.068,06 · 秋千,extrusion,steel,1,rc2014_c0209_steel
+地脚螺帽.069,06 · 秋千,extrusion,steel,1,rc2014_c0210_steel
+地脚螺帽.070,06 · 秋千,extrusion,steel,1,rc2014_c0211_steel
+地脚螺帽.071,06 · 秋千,extrusion,steel,1,rc2014_c0212_steel
+斜支撑,06 · 秋千,round post,steel,1,rc2014_c0213_steel
+支脚.018,06 · 秋千,round post,steel,1,rc2014_c0214_steel
+地脚螺帽.072,06 · 秋千,extrusion,steel,1,rc2014_c0215_steel
+地脚螺帽.073,06 · 秋千,extrusion,steel,1,rc2014_c0216_steel
+地脚螺帽.074,06 · 秋千,extrusion,steel,1,rc2014_c0217_steel
+地脚螺帽.075,06 · 秋千,extrusion,steel,1,rc2014_c0218_steel
+斜支撑.001,06 · 秋千,round post,steel,1,rc2014_c0219_steel
+支脚.019,06 · 秋千,round post,steel,1,rc2014_c0220_steel
+地脚螺帽.076,06 · 秋千,extrusion,steel,1,rc2014_c0221_steel
+地脚螺帽.077,06 · 秋千,extrusion,steel,1,rc2014_c0222_steel
+地脚螺帽.078,06 · 秋千,extrusion,steel,1,rc2014_c0223_steel
+地脚螺帽.079,06 · 秋千,extrusion,steel,1,rc2014_c0224_steel
+立柱.001,06 · 秋千,round post,steel,1,rc2014_c0225_steel
+支脚.020,06 · 秋千,round post,steel,1,rc2014_c0226_steel
+地脚螺帽.080,06 · 秋千,extrusion,steel,1,rc2014_c0227_steel
+地脚螺帽.081,06 · 秋千,extrusion,steel,1,rc2014_c0228_steel
+地脚螺帽.082,06 · 秋千,extrusion,steel,1,rc2014_c0229_steel
+地脚螺帽.083,06 · 秋千,extrusion,steel,1,rc2014_c0230_steel
+斜支撑.002,06 · 秋千,round post,steel,1,rc2014_c0231_steel
+支脚.021,06 · 秋千,round post,steel,1,rc2014_c0232_steel
+地脚螺帽.084,06 · 秋千,extrusion,steel,1,rc2014_c0233_steel
+地脚螺帽.085,06 · 秋千,extrusion,steel,1,rc2014_c0234_steel
+地脚螺帽.086,06 · 秋千,extrusion,steel,1,rc2014_c0235_steel
+地脚螺帽.087,06 · 秋千,extrusion,steel,1,rc2014_c0236_steel
+斜支撑.003,06 · 秋千,round post,steel,1,rc2014_c0237_steel
+支脚.022,06 · 秋千,round post,steel,1,rc2014_c0238_steel
+地脚螺帽.088,06 · 秋千,extrusion,steel,1,rc2014_c0239_steel
+地脚螺帽.089,06 · 秋千,extrusion,steel,1,rc2014_c0240_steel
+地脚螺帽.090,06 · 秋千,extrusion,steel,1,rc2014_c0241_steel
+地脚螺帽.091,06 · 秋千,extrusion,steel,1,rc2014_c0242_steel
+立柱.002,06 · 秋千,round post,steel,1,rc2014_c0243_steel
+支脚.023,06 · 秋千,round post,steel,1,rc2014_c0244_steel
+地脚螺帽.092,06 · 秋千,extrusion,steel,1,rc2014_c0245_steel
+地脚螺帽.093,06 · 秋千,extrusion,steel,1,rc2014_c0246_steel
+地脚螺帽.094,06 · 秋千,extrusion,steel,1,rc2014_c0247_steel
+地脚螺帽.095,06 · 秋千,extrusion,steel,1,rc2014_c0248_steel
+斜支撑.004,06 · 秋千,round post,steel,1,rc2014_c0249_steel
+支脚.024,06 · 秋千,round post,steel,1,rc2014_c0250_steel
+地脚螺帽.096,06 · 秋千,extrusion,steel,1,rc2014_c0251_steel
+地脚螺帽.097,06 · 秋千,extrusion,steel,1,rc2014_c0252_steel
+地脚螺帽.098,06 · 秋千,extrusion,steel,1,rc2014_c0253_steel
+地脚螺帽.099,06 · 秋千,extrusion,steel,1,rc2014_c0254_steel
+斜支撑.005,06 · 秋千,round post,steel,1,rc2014_c0255_steel
+秋千座,06 · 秋千,hinge swing_1,steel,5,rc2014_c0014_steel rc2014_c0015_steel rc2014_c0016_steel rc2014_c0017_steel rc2014_c0018_steel
+吊环,06 · 秋千,oriented hoop,steel,20,rc2014_c0256_steel rc2014_c0257_steel rc2014_c0258_steel rc2014_c0259_steel rc2014_c0260_steel rc2014_c0261_steel rc2014_c0262_steel rc2014_c0263_steel rc2014_c0264_steel rc2014_c0265_steel rc2014_c0266_steel rc2014_c0267_steel rc2014_c0268_steel rc2014_c0269_steel rc2014_c0270_steel rc2014_c0271_steel rc2014_c0272_steel rc2014_c0273_steel rc2014_c0274_steel rc2014_c0275_steel
+吊链,06 · 秋千,detail swing_1,,0,
+吊链.001,06 · 秋千,detail swing_1,,0,
+吊环.001,06 · 秋千,oriented hoop,steel,20,rc2014_c0276_steel rc2014_c0277_steel rc2014_c0278_steel rc2014_c0279_steel rc2014_c0280_steel rc2014_c0281_steel rc2014_c0282_steel rc2014_c0283_steel rc2014_c0284_steel rc2014_c0285_steel rc2014_c0286_steel rc2014_c0287_steel rc2014_c0288_steel rc2014_c0289_steel rc2014_c0290_steel rc2014_c0291_steel rc2014_c0292_steel rc2014_c0293_steel rc2014_c0294_steel rc2014_c0295_steel
+吊链.002,06 · 秋千,detail swing_1,,0,
+吊链.003,06 · 秋千,detail swing_1,,0,
+支脚.025,06 · 秋千,round post,steel,1,rc2014_c0296_steel
+地脚螺帽.100,06 · 秋千,extrusion,steel,1,rc2014_c0297_steel
+地脚螺帽.101,06 · 秋千,extrusion,steel,1,rc2014_c0298_steel
+地脚螺帽.102,06 · 秋千,extrusion,steel,1,rc2014_c0299_steel
+地脚螺帽.103,06 · 秋千,extrusion,steel,1,rc2014_c0300_steel
+旗杆,06 · 秋千,round post,steel,1,rc2014_c0301_steel
+判定旗,06 · 秋千,convex approx,painted_wood,1,rc2014_c0302_painted_wood
+秋千座.001,06 · 秋千,hinge swing_2,steel,5,rc2014_c0035_steel rc2014_c0036_steel rc2014_c0037_steel rc2014_c0038_steel rc2014_c0039_steel
+吊环.002,06 · 秋千,oriented hoop,steel,20,rc2014_c0303_steel rc2014_c0304_steel rc2014_c0305_steel rc2014_c0306_steel rc2014_c0307_steel rc2014_c0308_steel rc2014_c0309_steel rc2014_c0310_steel rc2014_c0311_steel rc2014_c0312_steel rc2014_c0313_steel rc2014_c0314_steel rc2014_c0315_steel rc2014_c0316_steel rc2014_c0317_steel rc2014_c0318_steel rc2014_c0319_steel rc2014_c0320_steel rc2014_c0321_steel rc2014_c0322_steel
+吊链.004,06 · 秋千,detail swing_2,,0,
+吊链.005,06 · 秋千,detail swing_2,,0,
+吊环.003,06 · 秋千,oriented hoop,steel,20,rc2014_c0323_steel rc2014_c0324_steel rc2014_c0325_steel rc2014_c0326_steel rc2014_c0327_steel rc2014_c0328_steel rc2014_c0329_steel rc2014_c0330_steel rc2014_c0331_steel rc2014_c0332_steel rc2014_c0333_steel rc2014_c0334_steel rc2014_c0335_steel rc2014_c0336_steel rc2014_c0337_steel rc2014_c0338_steel rc2014_c0339_steel rc2014_c0340_steel rc2014_c0341_steel rc2014_c0342_steel
+吊链.006,06 · 秋千,detail swing_2,,0,
+吊链.007,06 · 秋千,detail swing_2,,0,
+支脚.026,06 · 秋千,round post,steel,1,rc2014_c0343_steel
+地脚螺帽.104,06 · 秋千,extrusion,steel,1,rc2014_c0344_steel
+地脚螺帽.105,06 · 秋千,extrusion,steel,1,rc2014_c0345_steel
+地脚螺帽.106,06 · 秋千,extrusion,steel,1,rc2014_c0346_steel
+地脚螺帽.107,06 · 秋千,extrusion,steel,1,rc2014_c0347_steel
+旗杆.001,06 · 秋千,round post,steel,1,rc2014_c0348_steel
+判定旗.001,06 · 秋千,convex approx,painted_wood,1,rc2014_c0349_painted_wood
+支脚.027,07 · 中央攀爬架,round post,steel,1,rc2014_c0350_steel
+地脚螺帽.108,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0351_steel
+地脚螺帽.109,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0352_steel
+地脚螺帽.110,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0353_steel
+地脚螺帽.111,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0354_steel
+支撑立柱,07 · 中央攀爬架,round post,steel,1,rc2014_c0355_steel
+支脚.028,07 · 中央攀爬架,round post,steel,1,rc2014_c0356_steel
+地脚螺帽.112,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0357_steel
+地脚螺帽.113,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0358_steel
+地脚螺帽.114,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0359_steel
+地脚螺帽.115,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0360_steel
+支撑立柱.001,07 · 中央攀爬架,round post,steel,1,rc2014_c0361_steel
+支脚.029,07 · 中央攀爬架,round post,steel,1,rc2014_c0362_steel
+地脚螺帽.116,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0363_steel
+地脚螺帽.117,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0364_steel
+地脚螺帽.118,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0365_steel
+地脚螺帽.119,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0366_steel
+支撑立柱.002,07 · 中央攀爬架,round post,steel,1,rc2014_c0367_steel
+支脚.030,07 · 中央攀爬架,round post,steel,1,rc2014_c0368_steel
+地脚螺帽.120,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0369_steel
+地脚螺帽.121,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0370_steel
+地脚螺帽.122,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0371_steel
+地脚螺帽.123,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0372_steel
+支撑立柱.003,07 · 中央攀爬架,round post,steel,1,rc2014_c0373_steel
+支脚.031,07 · 中央攀爬架,round post,steel,1,rc2014_c0374_steel
+地脚螺帽.124,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0375_steel
+地脚螺帽.125,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0376_steel
+地脚螺帽.126,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0377_steel
+地脚螺帽.127,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0378_steel
+支撑立柱.004,07 · 中央攀爬架,round post,steel,1,rc2014_c0379_steel
+支脚.032,07 · 中央攀爬架,round post,steel,1,rc2014_c0380_steel
+地脚螺帽.128,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0381_steel
+地脚螺帽.129,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0382_steel
+地脚螺帽.130,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0383_steel
+地脚螺帽.131,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0384_steel
+支撑立柱.005,07 · 中央攀爬架,round post,steel,1,rc2014_c0385_steel
+平台,07 · 中央攀爬架,convex approx,painted_wood,1,rc2014_c0386_painted_wood
+支脚.033,07 · 中央攀爬架,round post,steel,1,rc2014_c0387_steel
+地脚螺帽.132,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0388_steel
+地脚螺帽.133,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0389_steel
+地脚螺帽.134,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0390_steel
+地脚螺帽.135,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0391_steel
+梯侧梁,07 · 中央攀爬架,round post,steel,1,rc2014_c0392_steel
+梯过渡,07 · 中央攀爬架,round post,steel,1,rc2014_c0393_steel
+支脚.034,07 · 中央攀爬架,round post,steel,1,rc2014_c0394_steel
+地脚螺帽.136,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0395_steel
+地脚螺帽.137,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0396_steel
+地脚螺帽.138,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0397_steel
+地脚螺帽.139,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0398_steel
+梯侧梁.001,07 · 中央攀爬架,round post,steel,1,rc2014_c0399_steel
+梯过渡.001,07 · 中央攀爬架,round post,steel,1,rc2014_c0400_steel
+踏棍,07 · 中央攀爬架,round post,steel,1,rc2014_c0401_steel
+踏棍.001,07 · 中央攀爬架,round post,steel,1,rc2014_c0402_steel
+踏棍.002,07 · 中央攀爬架,round post,steel,1,rc2014_c0403_steel
+踏棍.003,07 · 中央攀爬架,round post,steel,1,rc2014_c0404_steel
+踏棍.004,07 · 中央攀爬架,round post,steel,1,rc2014_c0405_steel
+扶栏,07 · 中央攀爬架,round post,steel,1,rc2014_c0406_steel
+栏柱,07 · 中央攀爬架,round post,steel,1,rc2014_c0407_steel
+栏柱.001,07 · 中央攀爬架,round post,steel,1,rc2014_c0408_steel
+栏柱.002,07 · 中央攀爬架,round post,steel,1,rc2014_c0409_steel
+栏柱.003,07 · 中央攀爬架,round post,steel,1,rc2014_c0410_steel
+栏柱.004,07 · 中央攀爬架,round post,steel,1,rc2014_c0411_steel
+平台.001,07 · 中央攀爬架,convex approx,painted_wood,1,rc2014_c0412_painted_wood
+支脚.035,07 · 中央攀爬架,round post,steel,1,rc2014_c0413_steel
+地脚螺帽.140,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0414_steel
+地脚螺帽.141,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0415_steel
+地脚螺帽.142,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0416_steel
+地脚螺帽.143,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0417_steel
+梯侧梁.002,07 · 中央攀爬架,round post,steel,1,rc2014_c0418_steel
+梯过渡.002,07 · 中央攀爬架,round post,steel,1,rc2014_c0419_steel
+支脚.036,07 · 中央攀爬架,round post,steel,1,rc2014_c0420_steel
+地脚螺帽.144,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0421_steel
+地脚螺帽.145,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0422_steel
+地脚螺帽.146,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0423_steel
+地脚螺帽.147,07 · 中央攀爬架,extrusion,steel,1,rc2014_c0424_steel
+梯侧梁.003,07 · 中央攀爬架,round post,steel,1,rc2014_c0425_steel
+梯过渡.003,07 · 中央攀爬架,round post,steel,1,rc2014_c0426_steel
+踏棍.005,07 · 中央攀爬架,round post,steel,1,rc2014_c0427_steel
+踏棍.006,07 · 中央攀爬架,round post,steel,1,rc2014_c0428_steel
+踏棍.007,07 · 中央攀爬架,round post,steel,1,rc2014_c0429_steel
+踏棍.008,07 · 中央攀爬架,round post,steel,1,rc2014_c0430_steel
+踏棍.009,07 · 中央攀爬架,round post,steel,1,rc2014_c0431_steel
+扶栏.001,07 · 中央攀爬架,round post,steel,1,rc2014_c0432_steel
+栏柱.005,07 · 中央攀爬架,round post,steel,1,rc2014_c0433_steel
+栏柱.006,07 · 中央攀爬架,round post,steel,1,rc2014_c0434_steel
+栏柱.007,07 · 中央攀爬架,round post,steel,1,rc2014_c0435_steel
+栏柱.008,07 · 中央攀爬架,round post,steel,1,rc2014_c0436_steel
+栏柱.009,07 · 中央攀爬架,round post,steel,1,rc2014_c0437_steel
+平台隔板,07 · 中央攀爬架,convex approx,painted_wood,1,rc2014_c0438_painted_wood
+shabaash_1,added,dynamic shabaash_1,aluminum,2,rc2014_c0019_aluminum rc2014_c0020_aluminum
+shabaash_2,added,dynamic shabaash_2,aluminum,2,rc2014_c0040_aluminum rc2014_c0041_aluminum

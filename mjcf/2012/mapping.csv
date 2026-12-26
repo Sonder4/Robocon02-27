@@ -1,0 +1,297 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2012_c0424_painted_wood
+手动区,01 · 场地,surface/detail,,0,
+手动起点,01 · 场地,surface/detail,,0,
+收集起点,01 · 场地,surface/detail,,0,
+S1,01 · 场地,surface/detail,,0,
+S2,01 · 场地,surface/detail,,0,
+自动起点,01 · 场地,surface/detail,,0,
+L1,01 · 场地,surface/detail,,0,
+L2,01 · 场地,extrusion,painted_wood,1,rc2012_c0425_painted_wood
+L3,01 · 场地,extrusion,painted_wood,1,rc2012_c0426_painted_wood
+岛面队色,01 · 场地,graphic/detail,,0,
+落篮区,01 · 场地,surface/detail,,0,
+手动区.001,01 · 场地,surface/detail,,0,
+手动起点.001,01 · 场地,surface/detail,,0,
+收集起点.001,01 · 场地,surface/detail,,0,
+S1.001,01 · 场地,surface/detail,,0,
+S2.001,01 · 场地,surface/detail,,0,
+自动起点.001,01 · 场地,surface/detail,,0,
+L1.001,01 · 场地,surface/detail,,0,
+L2.001,01 · 场地,extrusion,painted_wood,1,rc2012_c0427_painted_wood
+L3.001,01 · 场地,extrusion,painted_wood,1,rc2012_c0428_painted_wood
+岛面队色.001,01 · 场地,graphic/detail,,0,
+落篮区.001,01 · 场地,surface/detail,,0,
+外围挡,03 · 围栏,extrusion,painted_wood,4,rc2012_c0429_painted_wood rc2012_c0430_painted_wood rc2012_c0431_painted_wood rc2012_c0432_painted_wood
+中央栏,03 · 围栏,convex approx,painted_wood,1,rc2012_c0433_painted_wood
+桥顶中央栏,03 · 围栏,convex approx,painted_wood,1,rc2012_c0434_painted_wood
+桥中央栏,03 · 围栏,convex approx,painted_wood,1,rc2012_c0435_painted_wood
+桥中央栏.001,03 · 围栏,convex approx,painted_wood,1,rc2012_c0436_painted_wood
+岛前隔板,03 · 围栏,convex approx,painted_wood,1,rc2012_c0437_painted_wood
+隔栏,03 · 围栏,extrusion,painted_wood,3,rc2012_c0438_painted_wood rc2012_c0439_painted_wood rc2012_c0440_painted_wood
+南区隔栏,03 · 围栏,extrusion,painted_wood,2,rc2012_c0441_painted_wood rc2012_c0442_painted_wood
+障碍条,03 · 围栏,convex approx,painted_wood,1,rc2012_c0443_painted_wood
+障碍条.001,03 · 围栏,convex approx,painted_wood,1,rc2012_c0444_painted_wood
+障碍条.002,03 · 围栏,convex approx,painted_wood,1,rc2012_c0445_painted_wood
+障碍条.003,03 · 围栏,convex approx,painted_wood,1,rc2012_c0446_painted_wood
+隔栏.001,03 · 围栏,extrusion,painted_wood,3,rc2012_c0447_painted_wood rc2012_c0448_painted_wood rc2012_c0449_painted_wood
+南区隔栏.001,03 · 围栏,extrusion,painted_wood,2,rc2012_c0450_painted_wood rc2012_c0451_painted_wood
+障碍条.004,03 · 围栏,convex approx,painted_wood,1,rc2012_c0452_painted_wood
+障碍条.005,03 · 围栏,convex approx,painted_wood,1,rc2012_c0453_painted_wood
+障碍条.006,03 · 围栏,convex approx,painted_wood,1,rc2012_c0454_painted_wood
+障碍条.007,03 · 围栏,convex approx,painted_wood,1,rc2012_c0455_painted_wood
+公共台,04 · 设施,recessed rc2012_field,painted_wood,52,rc2012_c0000_painted_wood rc2012_c0001_painted_wood rc2012_c0002_painted_wood rc2012_c0003_painted_wood rc2012_c0004_painted_wood rc2012_c0005_painted_wood rc2012_c0006_painted_wood rc2012_c0007_painted_wood rc2012_c0008_painted_wood rc2012_c0009_painted_wood rc2012_c0010_painted_wood rc2012_c0011_painted_wood rc2012_c0012_painted_wood rc2012_c0013_painted_wood rc2012_c0014_painted_wood rc2012_c0015_painted_wood rc2012_c0016_painted_wood rc2012_c0017_painted_wood rc2012_c0018_painted_wood rc2012_c0019_painted_wood rc2012_c0020_painted_wood rc2012_c0021_painted_wood rc2012_c0022_painted_wood rc2012_c0023_painted_wood rc2012_c0024_painted_wood rc2012_c0025_painted_wood rc2012_c0026_painted_wood rc2012_c0027_painted_wood rc2012_c0028_painted_wood rc2012_c0029_painted_wood rc2012_c0030_painted_wood rc2012_c0031_painted_wood rc2012_c0032_painted_wood rc2012_c0033_painted_wood rc2012_c0034_painted_wood rc2012_c0035_painted_wood rc2012_c0036_painted_wood rc2012_c0037_painted_wood rc2012_c0038_painted_wood rc2012_c0039_painted_wood rc2012_c0040_painted_wood rc2012_c0041_painted_wood rc2012_c0042_painted_wood rc2012_c0043_painted_wood rc2012_c0044_painted_wood rc2012_c0045_painted_wood rc2012_c0046_painted_wood rc2012_c0047_painted_wood rc2012_c0048_painted_wood rc2012_c0049_painted_wood rc2012_c0050_painted_wood rc2012_c0051_painted_wood
+包山岛,04 · 设施,convex approx,painted_wood,1,rc2012_c0456_painted_wood
+过桥面,04 · 设施,convex approx,painted_wood,1,rc2012_c0457_painted_wood
+顺桥线,04 · 设施,graphic/detail,,0,
+顺桥线.001,04 · 设施,graphic/detail,,0,
+顺桥线.002,04 · 设施,graphic/detail,,0,
+桥横线,04 · 设施,graphic/detail,,0,
+桥横线.001,04 · 设施,graphic/detail,,0,
+过桥面.001,04 · 设施,extrusion,painted_wood,1,rc2012_c0458_painted_wood
+顺桥线.003,04 · 设施,graphic/detail,,0,
+顺桥线.004,04 · 设施,graphic/detail,,0,
+顺桥线.005,04 · 设施,graphic/detail,,0,
+桥横线.002,04 · 设施,graphic/detail,,0,
+桥横线.003,04 · 设施,graphic/detail,,0,
+桥横线.004,04 · 设施,graphic/detail,,0,
+过桥面.002,04 · 设施,convex approx,painted_wood,1,rc2012_c0459_painted_wood
+顺桥线.006,04 · 设施,graphic/detail,,0,
+顺桥线.007,04 · 设施,graphic/detail,,0,
+顺桥线.008,04 · 设施,graphic/detail,,0,
+桥横线.005,04 · 设施,graphic/detail,,0,
+桥横线.006,04 · 设施,graphic/detail,,0,
+隧道拱,04 · 设施,open arch,steel,50,rc2012_c0460_steel rc2012_c0461_steel rc2012_c0462_steel rc2012_c0463_steel rc2012_c0464_steel rc2012_c0465_steel rc2012_c0466_steel rc2012_c0467_steel rc2012_c0468_steel rc2012_c0469_steel rc2012_c0470_steel rc2012_c0471_steel rc2012_c0472_steel rc2012_c0473_steel rc2012_c0474_steel rc2012_c0475_steel rc2012_c0476_steel rc2012_c0477_steel rc2012_c0478_steel rc2012_c0479_steel rc2012_c0480_steel rc2012_c0481_steel rc2012_c0482_steel rc2012_c0483_steel rc2012_c0484_steel rc2012_c0485_steel rc2012_c0486_steel rc2012_c0487_steel rc2012_c0488_steel rc2012_c0489_steel rc2012_c0490_steel rc2012_c0491_steel rc2012_c0492_steel rc2012_c0493_steel rc2012_c0494_steel rc2012_c0495_steel rc2012_c0496_steel rc2012_c0497_steel rc2012_c0498_steel rc2012_c0499_steel rc2012_c0500_steel rc2012_c0501_steel rc2012_c0502_steel rc2012_c0503_steel rc2012_c0504_steel rc2012_c0505_steel rc2012_c0506_steel rc2012_c0507_steel rc2012_c0508_steel rc2012_c0509_steel
+隧道彩条,04 · 设施,graphic/detail,,0,
+隧道彩条.001,04 · 设施,graphic/detail,,0,
+隧道拱.001,04 · 设施,open arch,steel,50,rc2012_c0510_steel rc2012_c0511_steel rc2012_c0512_steel rc2012_c0513_steel rc2012_c0514_steel rc2012_c0515_steel rc2012_c0516_steel rc2012_c0517_steel rc2012_c0518_steel rc2012_c0519_steel rc2012_c0520_steel rc2012_c0521_steel rc2012_c0522_steel rc2012_c0523_steel rc2012_c0524_steel rc2012_c0525_steel rc2012_c0526_steel rc2012_c0527_steel rc2012_c0528_steel rc2012_c0529_steel rc2012_c0530_steel rc2012_c0531_steel rc2012_c0532_steel rc2012_c0533_steel rc2012_c0534_steel rc2012_c0535_steel rc2012_c0536_steel rc2012_c0537_steel rc2012_c0538_steel rc2012_c0539_steel rc2012_c0540_steel rc2012_c0541_steel rc2012_c0542_steel rc2012_c0543_steel rc2012_c0544_steel rc2012_c0545_steel rc2012_c0546_steel rc2012_c0547_steel rc2012_c0548_steel rc2012_c0549_steel rc2012_c0550_steel rc2012_c0551_steel rc2012_c0552_steel rc2012_c0553_steel rc2012_c0554_steel rc2012_c0555_steel rc2012_c0556_steel rc2012_c0557_steel rc2012_c0558_steel rc2012_c0559_steel
+隧道彩条.002,04 · 设施,graphic/detail,,0,
+隧道彩条.003,04 · 设施,graphic/detail,,0,
+隧道拱.002,04 · 设施,open arch,steel,50,rc2012_c0560_steel rc2012_c0561_steel rc2012_c0562_steel rc2012_c0563_steel rc2012_c0564_steel rc2012_c0565_steel rc2012_c0566_steel rc2012_c0567_steel rc2012_c0568_steel rc2012_c0569_steel rc2012_c0570_steel rc2012_c0571_steel rc2012_c0572_steel rc2012_c0573_steel rc2012_c0574_steel rc2012_c0575_steel rc2012_c0576_steel rc2012_c0577_steel rc2012_c0578_steel rc2012_c0579_steel rc2012_c0580_steel rc2012_c0581_steel rc2012_c0582_steel rc2012_c0583_steel rc2012_c0584_steel rc2012_c0585_steel rc2012_c0586_steel rc2012_c0587_steel rc2012_c0588_steel rc2012_c0589_steel rc2012_c0590_steel rc2012_c0591_steel rc2012_c0592_steel rc2012_c0593_steel rc2012_c0594_steel rc2012_c0595_steel rc2012_c0596_steel rc2012_c0597_steel rc2012_c0598_steel rc2012_c0599_steel rc2012_c0600_steel rc2012_c0601_steel rc2012_c0602_steel rc2012_c0603_steel rc2012_c0604_steel rc2012_c0605_steel rc2012_c0606_steel rc2012_c0607_steel rc2012_c0608_steel rc2012_c0609_steel
+隧道彩条.004,04 · 设施,graphic/detail,,0,
+隧道彩条.005,04 · 设施,graphic/detail,,0,
+隧道拱.003,04 · 设施,open arch,steel,50,rc2012_c0610_steel rc2012_c0611_steel rc2012_c0612_steel rc2012_c0613_steel rc2012_c0614_steel rc2012_c0615_steel rc2012_c0616_steel rc2012_c0617_steel rc2012_c0618_steel rc2012_c0619_steel rc2012_c0620_steel rc2012_c0621_steel rc2012_c0622_steel rc2012_c0623_steel rc2012_c0624_steel rc2012_c0625_steel rc2012_c0626_steel rc2012_c0627_steel rc2012_c0628_steel rc2012_c0629_steel rc2012_c0630_steel rc2012_c0631_steel rc2012_c0632_steel rc2012_c0633_steel rc2012_c0634_steel rc2012_c0635_steel rc2012_c0636_steel rc2012_c0637_steel rc2012_c0638_steel rc2012_c0639_steel rc2012_c0640_steel rc2012_c0641_steel rc2012_c0642_steel rc2012_c0643_steel rc2012_c0644_steel rc2012_c0645_steel rc2012_c0646_steel rc2012_c0647_steel rc2012_c0648_steel rc2012_c0649_steel rc2012_c0650_steel rc2012_c0651_steel rc2012_c0652_steel rc2012_c0653_steel rc2012_c0654_steel rc2012_c0655_steel rc2012_c0656_steel rc2012_c0657_steel rc2012_c0658_steel rc2012_c0659_steel
+隧道彩条.006,04 · 设施,graphic/detail,,0,
+隧道彩条.007,04 · 设施,graphic/detail,,0,
+隧道拱.004,04 · 设施,open arch,steel,50,rc2012_c0660_steel rc2012_c0661_steel rc2012_c0662_steel rc2012_c0663_steel rc2012_c0664_steel rc2012_c0665_steel rc2012_c0666_steel rc2012_c0667_steel rc2012_c0668_steel rc2012_c0669_steel rc2012_c0670_steel rc2012_c0671_steel rc2012_c0672_steel rc2012_c0673_steel rc2012_c0674_steel rc2012_c0675_steel rc2012_c0676_steel rc2012_c0677_steel rc2012_c0678_steel rc2012_c0679_steel rc2012_c0680_steel rc2012_c0681_steel rc2012_c0682_steel rc2012_c0683_steel rc2012_c0684_steel rc2012_c0685_steel rc2012_c0686_steel rc2012_c0687_steel rc2012_c0688_steel rc2012_c0689_steel rc2012_c0690_steel rc2012_c0691_steel rc2012_c0692_steel rc2012_c0693_steel rc2012_c0694_steel rc2012_c0695_steel rc2012_c0696_steel rc2012_c0697_steel rc2012_c0698_steel rc2012_c0699_steel rc2012_c0700_steel rc2012_c0701_steel rc2012_c0702_steel rc2012_c0703_steel rc2012_c0704_steel rc2012_c0705_steel rc2012_c0706_steel rc2012_c0707_steel rc2012_c0708_steel rc2012_c0709_steel
+隧道彩条.008,04 · 设施,graphic/detail,,0,
+隧道彩条.009,04 · 设施,graphic/detail,,0,
+透明侧板,04 · 设施,convex approx,acrylic,1,rc2012_c0710_acrylic
+隧道纵梁,04 · 设施,convex approx,steel,1,rc2012_c0711_steel
+隧道纵梁.001,04 · 设施,convex approx,steel,1,rc2012_c0712_steel
+隧道纵梁.002,04 · 设施,convex approx,steel,1,rc2012_c0713_steel
+透明侧板.001,04 · 设施,convex approx,acrylic,1,rc2012_c0714_acrylic
+隧道纵梁.003,04 · 设施,convex approx,steel,1,rc2012_c0715_steel
+隧道纵梁.004,04 · 设施,convex approx,steel,1,rc2012_c0716_steel
+隧道纵梁.005,04 · 设施,convex approx,steel,1,rc2012_c0717_steel
+令牌箱,04 · 设施,slotted rc2012_field,painted_wood,14,rc2012_c0106_painted_wood rc2012_c0107_painted_wood rc2012_c0108_painted_wood rc2012_c0109_painted_wood rc2012_c0110_painted_wood rc2012_c0111_painted_wood rc2012_c0112_painted_wood rc2012_c0113_painted_wood rc2012_c0114_painted_wood rc2012_c0115_painted_wood rc2012_c0116_painted_wood rc2012_c0117_painted_wood rc2012_c0118_painted_wood rc2012_c0119_painted_wood
+令牌箱上栏,04 · 设施,detail rc2012_field,,0,
+令牌箱上栏.001,04 · 设施,detail rc2012_field,,0,
+令牌箱窗,04 · 设施,detail rc2012_field,,0,
+令牌槽边,04 · 设施,detail rc2012_field,,0,
+令牌箱窗.001,04 · 设施,detail rc2012_field,,0,
+令牌槽边.001,04 · 设施,detail rc2012_field,,0,
+令牌座,04 · 设施,round post,steel,1,rc2012_c0718_steel
+令牌杆,04 · 设施,round post,steel,1,rc2012_c0719_steel
+令牌托,04 · 设施,grooved rc2012_field,steel,48,rc2012_c0326_steel rc2012_c0327_steel rc2012_c0328_steel rc2012_c0329_steel rc2012_c0330_steel rc2012_c0331_steel rc2012_c0332_steel rc2012_c0333_steel rc2012_c0334_steel rc2012_c0335_steel rc2012_c0336_steel rc2012_c0337_steel rc2012_c0338_steel rc2012_c0339_steel rc2012_c0340_steel rc2012_c0341_steel rc2012_c0342_steel rc2012_c0343_steel rc2012_c0344_steel rc2012_c0345_steel rc2012_c0346_steel rc2012_c0347_steel rc2012_c0348_steel rc2012_c0349_steel rc2012_c0350_steel rc2012_c0351_steel rc2012_c0352_steel rc2012_c0353_steel rc2012_c0354_steel rc2012_c0355_steel rc2012_c0356_steel rc2012_c0357_steel rc2012_c0358_steel rc2012_c0359_steel rc2012_c0360_steel rc2012_c0361_steel rc2012_c0362_steel rc2012_c0363_steel rc2012_c0364_steel rc2012_c0365_steel rc2012_c0366_steel rc2012_c0367_steel rc2012_c0368_steel rc2012_c0369_steel rc2012_c0370_steel rc2012_c0371_steel rc2012_c0372_steel rc2012_c0373_steel
+过桥面.003,04 · 设施,convex approx,painted_wood,1,rc2012_c0720_painted_wood
+顺桥线.009,04 · 设施,graphic/detail,,0,
+顺桥线.010,04 · 设施,graphic/detail,,0,
+顺桥线.011,04 · 设施,graphic/detail,,0,
+桥横线.007,04 · 设施,graphic/detail,,0,
+桥横线.008,04 · 设施,graphic/detail,,0,
+过桥面.004,04 · 设施,extrusion,painted_wood,1,rc2012_c0721_painted_wood
+顺桥线.012,04 · 设施,graphic/detail,,0,
+顺桥线.013,04 · 设施,graphic/detail,,0,
+顺桥线.014,04 · 设施,graphic/detail,,0,
+桥横线.009,04 · 设施,graphic/detail,,0,
+桥横线.010,04 · 设施,graphic/detail,,0,
+桥横线.011,04 · 设施,graphic/detail,,0,
+过桥面.005,04 · 设施,convex approx,painted_wood,1,rc2012_c0722_painted_wood
+顺桥线.015,04 · 设施,graphic/detail,,0,
+顺桥线.016,04 · 设施,graphic/detail,,0,
+顺桥线.017,04 · 设施,graphic/detail,,0,
+桥横线.012,04 · 设施,graphic/detail,,0,
+桥横线.013,04 · 设施,graphic/detail,,0,
+隧道拱.005,04 · 设施,open arch,steel,50,rc2012_c0723_steel rc2012_c0724_steel rc2012_c0725_steel rc2012_c0726_steel rc2012_c0727_steel rc2012_c0728_steel rc2012_c0729_steel rc2012_c0730_steel rc2012_c0731_steel rc2012_c0732_steel rc2012_c0733_steel rc2012_c0734_steel rc2012_c0735_steel rc2012_c0736_steel rc2012_c0737_steel rc2012_c0738_steel rc2012_c0739_steel rc2012_c0740_steel rc2012_c0741_steel rc2012_c0742_steel rc2012_c0743_steel rc2012_c0744_steel rc2012_c0745_steel rc2012_c0746_steel rc2012_c0747_steel rc2012_c0748_steel rc2012_c0749_steel rc2012_c0750_steel rc2012_c0751_steel rc2012_c0752_steel rc2012_c0753_steel rc2012_c0754_steel rc2012_c0755_steel rc2012_c0756_steel rc2012_c0757_steel rc2012_c0758_steel rc2012_c0759_steel rc2012_c0760_steel rc2012_c0761_steel rc2012_c0762_steel rc2012_c0763_steel rc2012_c0764_steel rc2012_c0765_steel rc2012_c0766_steel rc2012_c0767_steel rc2012_c0768_steel rc2012_c0769_steel rc2012_c0770_steel rc2012_c0771_steel rc2012_c0772_steel
+隧道彩条.010,04 · 设施,graphic/detail,,0,
+隧道彩条.011,04 · 设施,graphic/detail,,0,
+隧道拱.006,04 · 设施,open arch,steel,50,rc2012_c0773_steel rc2012_c0774_steel rc2012_c0775_steel rc2012_c0776_steel rc2012_c0777_steel rc2012_c0778_steel rc2012_c0779_steel rc2012_c0780_steel rc2012_c0781_steel rc2012_c0782_steel rc2012_c0783_steel rc2012_c0784_steel rc2012_c0785_steel rc2012_c0786_steel rc2012_c0787_steel rc2012_c0788_steel rc2012_c0789_steel rc2012_c0790_steel rc2012_c0791_steel rc2012_c0792_steel rc2012_c0793_steel rc2012_c0794_steel rc2012_c0795_steel rc2012_c0796_steel rc2012_c0797_steel rc2012_c0798_steel rc2012_c0799_steel rc2012_c0800_steel rc2012_c0801_steel rc2012_c0802_steel rc2012_c0803_steel rc2012_c0804_steel rc2012_c0805_steel rc2012_c0806_steel rc2012_c0807_steel rc2012_c0808_steel rc2012_c0809_steel rc2012_c0810_steel rc2012_c0811_steel rc2012_c0812_steel rc2012_c0813_steel rc2012_c0814_steel rc2012_c0815_steel rc2012_c0816_steel rc2012_c0817_steel rc2012_c0818_steel rc2012_c0819_steel rc2012_c0820_steel rc2012_c0821_steel rc2012_c0822_steel
+隧道彩条.012,04 · 设施,graphic/detail,,0,
+隧道彩条.013,04 · 设施,graphic/detail,,0,
+隧道拱.007,04 · 设施,open arch,steel,50,rc2012_c0823_steel rc2012_c0824_steel rc2012_c0825_steel rc2012_c0826_steel rc2012_c0827_steel rc2012_c0828_steel rc2012_c0829_steel rc2012_c0830_steel rc2012_c0831_steel rc2012_c0832_steel rc2012_c0833_steel rc2012_c0834_steel rc2012_c0835_steel rc2012_c0836_steel rc2012_c0837_steel rc2012_c0838_steel rc2012_c0839_steel rc2012_c0840_steel rc2012_c0841_steel rc2012_c0842_steel rc2012_c0843_steel rc2012_c0844_steel rc2012_c0845_steel rc2012_c0846_steel rc2012_c0847_steel rc2012_c0848_steel rc2012_c0849_steel rc2012_c0850_steel rc2012_c0851_steel rc2012_c0852_steel rc2012_c0853_steel rc2012_c0854_steel rc2012_c0855_steel rc2012_c0856_steel rc2012_c0857_steel rc2012_c0858_steel rc2012_c0859_steel rc2012_c0860_steel rc2012_c0861_steel rc2012_c0862_steel rc2012_c0863_steel rc2012_c0864_steel rc2012_c0865_steel rc2012_c0866_steel rc2012_c0867_steel rc2012_c0868_steel rc2012_c0869_steel rc2012_c0870_steel rc2012_c0871_steel rc2012_c0872_steel
+隧道彩条.014,04 · 设施,graphic/detail,,0,
+隧道彩条.015,04 · 设施,graphic/detail,,0,
+隧道拱.008,04 · 设施,open arch,steel,50,rc2012_c0873_steel rc2012_c0874_steel rc2012_c0875_steel rc2012_c0876_steel rc2012_c0877_steel rc2012_c0878_steel rc2012_c0879_steel rc2012_c0880_steel rc2012_c0881_steel rc2012_c0882_steel rc2012_c0883_steel rc2012_c0884_steel rc2012_c0885_steel rc2012_c0886_steel rc2012_c0887_steel rc2012_c0888_steel rc2012_c0889_steel rc2012_c0890_steel rc2012_c0891_steel rc2012_c0892_steel rc2012_c0893_steel rc2012_c0894_steel rc2012_c0895_steel rc2012_c0896_steel rc2012_c0897_steel rc2012_c0898_steel rc2012_c0899_steel rc2012_c0900_steel rc2012_c0901_steel rc2012_c0902_steel rc2012_c0903_steel rc2012_c0904_steel rc2012_c0905_steel rc2012_c0906_steel rc2012_c0907_steel rc2012_c0908_steel rc2012_c0909_steel rc2012_c0910_steel rc2012_c0911_steel rc2012_c0912_steel rc2012_c0913_steel rc2012_c0914_steel rc2012_c0915_steel rc2012_c0916_steel rc2012_c0917_steel rc2012_c0918_steel rc2012_c0919_steel rc2012_c0920_steel rc2012_c0921_steel rc2012_c0922_steel
+隧道彩条.016,04 · 设施,graphic/detail,,0,
+隧道彩条.017,04 · 设施,graphic/detail,,0,
+隧道拱.009,04 · 设施,open arch,steel,50,rc2012_c0923_steel rc2012_c0924_steel rc2012_c0925_steel rc2012_c0926_steel rc2012_c0927_steel rc2012_c0928_steel rc2012_c0929_steel rc2012_c0930_steel rc2012_c0931_steel rc2012_c0932_steel rc2012_c0933_steel rc2012_c0934_steel rc2012_c0935_steel rc2012_c0936_steel rc2012_c0937_steel rc2012_c0938_steel rc2012_c0939_steel rc2012_c0940_steel rc2012_c0941_steel rc2012_c0942_steel rc2012_c0943_steel rc2012_c0944_steel rc2012_c0945_steel rc2012_c0946_steel rc2012_c0947_steel rc2012_c0948_steel rc2012_c0949_steel rc2012_c0950_steel rc2012_c0951_steel rc2012_c0952_steel rc2012_c0953_steel rc2012_c0954_steel rc2012_c0955_steel rc2012_c0956_steel rc2012_c0957_steel rc2012_c0958_steel rc2012_c0959_steel rc2012_c0960_steel rc2012_c0961_steel rc2012_c0962_steel rc2012_c0963_steel rc2012_c0964_steel rc2012_c0965_steel rc2012_c0966_steel rc2012_c0967_steel rc2012_c0968_steel rc2012_c0969_steel rc2012_c0970_steel rc2012_c0971_steel rc2012_c0972_steel
+隧道彩条.018,04 · 设施,graphic/detail,,0,
+隧道彩条.019,04 · 设施,graphic/detail,,0,
+透明侧板.002,04 · 设施,convex approx,acrylic,1,rc2012_c0973_acrylic
+隧道纵梁.006,04 · 设施,convex approx,steel,1,rc2012_c0974_steel
+隧道纵梁.007,04 · 设施,convex approx,steel,1,rc2012_c0975_steel
+隧道纵梁.008,04 · 设施,convex approx,steel,1,rc2012_c0976_steel
+透明侧板.003,04 · 设施,convex approx,acrylic,1,rc2012_c0977_acrylic
+隧道纵梁.009,04 · 设施,convex approx,steel,1,rc2012_c0978_steel
+隧道纵梁.010,04 · 设施,convex approx,steel,1,rc2012_c0979_steel
+隧道纵梁.011,04 · 设施,convex approx,steel,1,rc2012_c0980_steel
+令牌箱.001,04 · 设施,slotted rc2012_field,painted_wood,14,rc2012_c0120_painted_wood rc2012_c0121_painted_wood rc2012_c0122_painted_wood rc2012_c0123_painted_wood rc2012_c0124_painted_wood rc2012_c0125_painted_wood rc2012_c0126_painted_wood rc2012_c0127_painted_wood rc2012_c0128_painted_wood rc2012_c0129_painted_wood rc2012_c0130_painted_wood rc2012_c0131_painted_wood rc2012_c0132_painted_wood rc2012_c0133_painted_wood
+令牌箱上栏.002,04 · 设施,detail rc2012_field,,0,
+令牌箱上栏.003,04 · 设施,detail rc2012_field,,0,
+令牌箱窗.002,04 · 设施,detail rc2012_field,,0,
+令牌槽边.002,04 · 设施,detail rc2012_field,,0,
+令牌箱窗.003,04 · 设施,detail rc2012_field,,0,
+令牌槽边.003,04 · 设施,detail rc2012_field,,0,
+令牌座.001,04 · 设施,round post,steel,1,rc2012_c0981_steel
+令牌杆.001,04 · 设施,round post,steel,1,rc2012_c0982_steel
+令牌托.001,04 · 设施,grooved rc2012_field,steel,48,rc2012_c0375_steel rc2012_c0376_steel rc2012_c0377_steel rc2012_c0378_steel rc2012_c0379_steel rc2012_c0380_steel rc2012_c0381_steel rc2012_c0382_steel rc2012_c0383_steel rc2012_c0384_steel rc2012_c0385_steel rc2012_c0386_steel rc2012_c0387_steel rc2012_c0388_steel rc2012_c0389_steel rc2012_c0390_steel rc2012_c0391_steel rc2012_c0392_steel rc2012_c0393_steel rc2012_c0394_steel rc2012_c0395_steel rc2012_c0396_steel rc2012_c0397_steel rc2012_c0398_steel rc2012_c0399_steel rc2012_c0400_steel rc2012_c0401_steel rc2012_c0402_steel rc2012_c0403_steel rc2012_c0404_steel rc2012_c0405_steel rc2012_c0406_steel rc2012_c0407_steel rc2012_c0408_steel rc2012_c0409_steel rc2012_c0410_steel rc2012_c0411_steel rc2012_c0412_steel rc2012_c0413_steel rc2012_c0414_steel rc2012_c0415_steel rc2012_c0416_steel rc2012_c0417_steel rc2012_c0418_steel rc2012_c0419_steel rc2012_c0420_steel rc2012_c0421_steel rc2012_c0422_steel
+篮底,05 · 道具,dynamic basket_1,plastic,27,rc2012_c0052_plastic rc2012_c0053_plastic rc2012_c0054_plastic rc2012_c0055_plastic rc2012_c0056_plastic rc2012_c0057_plastic rc2012_c0058_plastic rc2012_c0059_plastic rc2012_c0060_plastic rc2012_c0061_plastic rc2012_c0062_plastic rc2012_c0063_plastic rc2012_c0064_plastic rc2012_c0065_plastic rc2012_c0066_plastic rc2012_c0067_plastic rc2012_c0068_plastic rc2012_c0069_plastic rc2012_c0070_plastic rc2012_c0071_plastic rc2012_c0072_plastic rc2012_c0073_plastic rc2012_c0074_plastic rc2012_c0075_plastic rc2012_c0076_plastic rc2012_c0077_plastic rc2012_c0078_plastic
+篮杆,05 · 道具,detail basket_1,,0,
+篮盘,05 · 道具,detail basket_1,,0,
+篮网,05 · 道具,detail basket_1,,0,
+篮圈,05 · 道具,detail basket_1,,0,
+篮圈.001,05 · 道具,detail basket_1,,0,
+篮底.001,05 · 道具,dynamic basket_2,plastic,27,rc2012_c0079_plastic rc2012_c0080_plastic rc2012_c0081_plastic rc2012_c0082_plastic rc2012_c0083_plastic rc2012_c0084_plastic rc2012_c0085_plastic rc2012_c0086_plastic rc2012_c0087_plastic rc2012_c0088_plastic rc2012_c0089_plastic rc2012_c0090_plastic rc2012_c0091_plastic rc2012_c0092_plastic rc2012_c0093_plastic rc2012_c0094_plastic rc2012_c0095_plastic rc2012_c0096_plastic rc2012_c0097_plastic rc2012_c0098_plastic rc2012_c0099_plastic rc2012_c0100_plastic rc2012_c0101_plastic rc2012_c0102_plastic rc2012_c0103_plastic rc2012_c0104_plastic rc2012_c0105_plastic
+篮杆.001,05 · 道具,detail basket_2,,0,
+篮盘.001,05 · 道具,detail basket_2,,0,
+篮网.001,05 · 道具,detail basket_2,,0,
+篮圈.002,05 · 道具,detail basket_2,,0,
+篮圈.003,05 · 道具,detail basket_2,,0,
+令牌,05 · 道具,dynamic token_1,foam,1,rc2012_c0374_foam
+令牌.001,05 · 道具,dynamic token_2,foam,1,rc2012_c0423_foam
+纵向网格,02 · 标线,graphic/detail,,0,
+纵向网格.001,02 · 标线,graphic/detail,,0,
+纵向网格.002,02 · 标线,graphic/detail,,0,
+纵向网格.003,02 · 标线,graphic/detail,,0,
+纵向网格.004,02 · 标线,graphic/detail,,0,
+纵向网格.005,02 · 标线,graphic/detail,,0,
+纵向网格.006,02 · 标线,graphic/detail,,0,
+横向网格,02 · 标线,graphic/detail,,0,
+横向网格.001,02 · 标线,graphic/detail,,0,
+横向网格.002,02 · 标线,graphic/detail,,0,
+横向网格.003,02 · 标线,graphic/detail,,0,
+横向网格.004,02 · 标线,graphic/detail,,0,
+横向网格.005,02 · 标线,graphic/detail,,0,
+横向网格.006,02 · 标线,graphic/detail,,0,
+横向网格.007,02 · 标线,graphic/detail,,0,
+横向网格.008,02 · 标线,graphic/detail,,0,
+纵向网格.010,02 · 标线,graphic/detail,,0,
+纵向网格.011,02 · 标线,graphic/detail,,0,
+纵向网格.012,02 · 标线,graphic/detail,,0,
+纵向网格.013,02 · 标线,graphic/detail,,0,
+纵向网格.014,02 · 标线,graphic/detail,,0,
+纵向网格.015,02 · 标线,graphic/detail,,0,
+纵向网格.016,02 · 标线,graphic/detail,,0,
+纵向网格.017,02 · 标线,graphic/detail,,0,
+横向网格.009,02 · 标线,graphic/detail,,0,
+横向网格.010,02 · 标线,graphic/detail,,0,
+接缝白线,02 · 标线,graphic/detail,,0,
+接缝白线.001,02 · 标线,graphic/detail,,0,
+接缝白线.002,02 · 标线,graphic/detail,,0,
+接缝白线.003,02 · 标线,graphic/detail,,0,
+短纵线,02 · 标线,graphic/detail,,0,
+短横线,02 · 标线,graphic/detail,,0,
+短横线.001,02 · 标线,graphic/detail,,0,
+纵向网格.022,02 · 标线,graphic/detail,,0,
+纵向网格.023,02 · 标线,graphic/detail,,0,
+纵向网格.024,02 · 标线,graphic/detail,,0,
+横向网格.012,02 · 标线,graphic/detail,,0,
+横向网格.013,02 · 标线,graphic/detail,,0,
+横向网格.014,02 · 标线,graphic/detail,,0,
+延伸线,02 · 标线,graphic/detail,,0,
+延伸线.001,02 · 标线,graphic/detail,,0,
+延伸线.002,02 · 标线,graphic/detail,,0,
+延伸线.003,02 · 标线,graphic/detail,,0,
+延伸线.004,02 · 标线,graphic/detail,,0,
+延伸线.005,02 · 标线,graphic/detail,,0,
+岛面白线,02 · 标线,graphic/detail,,0,
+岛面内线,02 · 标线,graphic/detail,,0,
+岛横线,02 · 标线,graphic/detail,,0,
+纵向网格.025,02 · 标线,graphic/detail,,0,
+纵向网格.026,02 · 标线,graphic/detail,,0,
+纵向网格.027,02 · 标线,graphic/detail,,0,
+纵向网格.028,02 · 标线,graphic/detail,,0,
+纵向网格.029,02 · 标线,graphic/detail,,0,
+纵向网格.030,02 · 标线,graphic/detail,,0,
+纵向网格.031,02 · 标线,graphic/detail,,0,
+横向网格.015,02 · 标线,graphic/detail,,0,
+横向网格.016,02 · 标线,graphic/detail,,0,
+横向网格.017,02 · 标线,graphic/detail,,0,
+横向网格.018,02 · 标线,graphic/detail,,0,
+横向网格.019,02 · 标线,graphic/detail,,0,
+横向网格.020,02 · 标线,graphic/detail,,0,
+横向网格.021,02 · 标线,graphic/detail,,0,
+横向网格.022,02 · 标线,graphic/detail,,0,
+横向网格.023,02 · 标线,graphic/detail,,0,
+纵向网格.035,02 · 标线,graphic/detail,,0,
+纵向网格.036,02 · 标线,graphic/detail,,0,
+纵向网格.037,02 · 标线,graphic/detail,,0,
+纵向网格.038,02 · 标线,graphic/detail,,0,
+纵向网格.039,02 · 标线,graphic/detail,,0,
+纵向网格.040,02 · 标线,graphic/detail,,0,
+纵向网格.041,02 · 标线,graphic/detail,,0,
+纵向网格.042,02 · 标线,graphic/detail,,0,
+横向网格.024,02 · 标线,graphic/detail,,0,
+横向网格.025,02 · 标线,graphic/detail,,0,
+接缝白线.004,02 · 标线,graphic/detail,,0,
+接缝白线.005,02 · 标线,graphic/detail,,0,
+接缝白线.006,02 · 标线,graphic/detail,,0,
+接缝白线.007,02 · 标线,graphic/detail,,0,
+短纵线.001,02 · 标线,graphic/detail,,0,
+短横线.002,02 · 标线,graphic/detail,,0,
+短横线.003,02 · 标线,graphic/detail,,0,
+纵向网格.046,02 · 标线,graphic/detail,,0,
+纵向网格.047,02 · 标线,graphic/detail,,0,
+纵向网格.048,02 · 标线,graphic/detail,,0,
+纵向网格.049,02 · 标线,graphic/detail,,0,
+横向网格.027,02 · 标线,graphic/detail,,0,
+横向网格.028,02 · 标线,graphic/detail,,0,
+横向网格.029,02 · 标线,graphic/detail,,0,
+延伸线.006,02 · 标线,graphic/detail,,0,
+延伸线.007,02 · 标线,graphic/detail,,0,
+延伸线.008,02 · 标线,graphic/detail,,0,
+延伸线.009,02 · 标线,graphic/detail,,0,
+延伸线.010,02 · 标线,graphic/detail,,0,
+延伸线.011,02 · 标线,graphic/detail,,0,
+岛面白线.001,02 · 标线,graphic/detail,,0,
+岛面内线.001,02 · 标线,graphic/detail,,0,
+岛横线.001,02 · 标线,graphic/detail,,0,
+木塔基,06 · 包山,round post,painted_wood,1,rc2012_c0983_painted_wood
+中轴,06 · 包山,round post,painted_wood,1,rc2012_c0984_painted_wood
+亚克力分隔板,06 · 包山,convex approx,acrylic,1,rc2012_c0985_acrylic
+塔盘,06 · 包山,round post,painted_wood,1,rc2012_c0986_painted_wood
+包定位钉,06 · 包山,round post,painted_wood,1,rc2012_c0987_painted_wood
+平安包,06 · 包山,dynamic bun_01,foam,12,rc2012_c0134_foam rc2012_c0135_foam rc2012_c0136_foam rc2012_c0137_foam rc2012_c0138_foam rc2012_c0139_foam rc2012_c0140_foam rc2012_c0141_foam rc2012_c0142_foam rc2012_c0143_foam rc2012_c0144_foam rc2012_c0145_foam
+包定位钉.001,06 · 包山,round post,painted_wood,1,rc2012_c0988_painted_wood
+平安包.001,06 · 包山,dynamic bun_02,foam,12,rc2012_c0146_foam rc2012_c0147_foam rc2012_c0148_foam rc2012_c0149_foam rc2012_c0150_foam rc2012_c0151_foam rc2012_c0152_foam rc2012_c0153_foam rc2012_c0154_foam rc2012_c0155_foam rc2012_c0156_foam rc2012_c0157_foam
+包定位钉.002,06 · 包山,round post,painted_wood,1,rc2012_c0989_painted_wood
+平安包.002,06 · 包山,dynamic bun_03,foam,12,rc2012_c0158_foam rc2012_c0159_foam rc2012_c0160_foam rc2012_c0161_foam rc2012_c0162_foam rc2012_c0163_foam rc2012_c0164_foam rc2012_c0165_foam rc2012_c0166_foam rc2012_c0167_foam rc2012_c0168_foam rc2012_c0169_foam
+包定位钉.003,06 · 包山,round post,painted_wood,1,rc2012_c0990_painted_wood
+平安包.003,06 · 包山,dynamic bun_04,foam,12,rc2012_c0170_foam rc2012_c0171_foam rc2012_c0172_foam rc2012_c0173_foam rc2012_c0174_foam rc2012_c0175_foam rc2012_c0176_foam rc2012_c0177_foam rc2012_c0178_foam rc2012_c0179_foam rc2012_c0180_foam rc2012_c0181_foam
+包定位钉.004,06 · 包山,round post,painted_wood,1,rc2012_c0991_painted_wood
+平安包.004,06 · 包山,dynamic bun_05,foam,12,rc2012_c0182_foam rc2012_c0183_foam rc2012_c0184_foam rc2012_c0185_foam rc2012_c0186_foam rc2012_c0187_foam rc2012_c0188_foam rc2012_c0189_foam rc2012_c0190_foam rc2012_c0191_foam rc2012_c0192_foam rc2012_c0193_foam
+包定位钉.005,06 · 包山,round post,painted_wood,1,rc2012_c0992_painted_wood
+平安包.005,06 · 包山,dynamic bun_06,foam,12,rc2012_c0194_foam rc2012_c0195_foam rc2012_c0196_foam rc2012_c0197_foam rc2012_c0198_foam rc2012_c0199_foam rc2012_c0200_foam rc2012_c0201_foam rc2012_c0202_foam rc2012_c0203_foam rc2012_c0204_foam rc2012_c0205_foam
+包定位钉.006,06 · 包山,round post,painted_wood,1,rc2012_c0993_painted_wood
+平安包.006,06 · 包山,dynamic bun_07,foam,12,rc2012_c0206_foam rc2012_c0207_foam rc2012_c0208_foam rc2012_c0209_foam rc2012_c0210_foam rc2012_c0211_foam rc2012_c0212_foam rc2012_c0213_foam rc2012_c0214_foam rc2012_c0215_foam rc2012_c0216_foam rc2012_c0217_foam
+包定位钉.007,06 · 包山,round post,painted_wood,1,rc2012_c0994_painted_wood
+平安包.007,06 · 包山,dynamic bun_08,foam,12,rc2012_c0218_foam rc2012_c0219_foam rc2012_c0220_foam rc2012_c0221_foam rc2012_c0222_foam rc2012_c0223_foam rc2012_c0224_foam rc2012_c0225_foam rc2012_c0226_foam rc2012_c0227_foam rc2012_c0228_foam rc2012_c0229_foam
+塔盘.001,06 · 包山,round post,painted_wood,1,rc2012_c0995_painted_wood
+包定位钉.008,06 · 包山,round post,painted_wood,1,rc2012_c0996_painted_wood
+平安包.008,06 · 包山,dynamic bun_09,foam,12,rc2012_c0230_foam rc2012_c0231_foam rc2012_c0232_foam rc2012_c0233_foam rc2012_c0234_foam rc2012_c0235_foam rc2012_c0236_foam rc2012_c0237_foam rc2012_c0238_foam rc2012_c0239_foam rc2012_c0240_foam rc2012_c0241_foam
+包定位钉.009,06 · 包山,round post,painted_wood,1,rc2012_c0997_painted_wood
+平安包.009,06 · 包山,dynamic bun_10,foam,12,rc2012_c0242_foam rc2012_c0243_foam rc2012_c0244_foam rc2012_c0245_foam rc2012_c0246_foam rc2012_c0247_foam rc2012_c0248_foam rc2012_c0249_foam rc2012_c0250_foam rc2012_c0251_foam rc2012_c0252_foam rc2012_c0253_foam
+包定位钉.010,06 · 包山,round post,painted_wood,1,rc2012_c0998_painted_wood
+平安包.010,06 · 包山,dynamic bun_11,foam,12,rc2012_c0254_foam rc2012_c0255_foam rc2012_c0256_foam rc2012_c0257_foam rc2012_c0258_foam rc2012_c0259_foam rc2012_c0260_foam rc2012_c0261_foam rc2012_c0262_foam rc2012_c0263_foam rc2012_c0264_foam rc2012_c0265_foam
+包定位钉.011,06 · 包山,round post,painted_wood,1,rc2012_c0999_painted_wood
+平安包.011,06 · 包山,dynamic bun_12,foam,12,rc2012_c0266_foam rc2012_c0267_foam rc2012_c0268_foam rc2012_c0269_foam rc2012_c0270_foam rc2012_c0271_foam rc2012_c0272_foam rc2012_c0273_foam rc2012_c0274_foam rc2012_c0275_foam rc2012_c0276_foam rc2012_c0277_foam
+包定位钉.012,06 · 包山,round post,painted_wood,1,rc2012_c1000_painted_wood
+平安包.012,06 · 包山,dynamic bun_13,foam,12,rc2012_c0278_foam rc2012_c0279_foam rc2012_c0280_foam rc2012_c0281_foam rc2012_c0282_foam rc2012_c0283_foam rc2012_c0284_foam rc2012_c0285_foam rc2012_c0286_foam rc2012_c0287_foam rc2012_c0288_foam rc2012_c0289_foam
+包定位钉.013,06 · 包山,round post,painted_wood,1,rc2012_c1001_painted_wood
+平安包.013,06 · 包山,dynamic bun_14,foam,12,rc2012_c0290_foam rc2012_c0291_foam rc2012_c0292_foam rc2012_c0293_foam rc2012_c0294_foam rc2012_c0295_foam rc2012_c0296_foam rc2012_c0297_foam rc2012_c0298_foam rc2012_c0299_foam rc2012_c0300_foam rc2012_c0301_foam
+塔盘.002,06 · 包山,round post,painted_wood,1,rc2012_c1002_painted_wood
+包定位钉.014,06 · 包山,round post,painted_wood,1,rc2012_c1003_painted_wood
+平安包.014,06 · 包山,dynamic bun_15,foam,12,rc2012_c0302_foam rc2012_c0303_foam rc2012_c0304_foam rc2012_c0305_foam rc2012_c0306_foam rc2012_c0307_foam rc2012_c0308_foam rc2012_c0309_foam rc2012_c0310_foam rc2012_c0311_foam rc2012_c0312_foam rc2012_c0313_foam
+包定位钉.015,06 · 包山,round post,painted_wood,1,rc2012_c1004_painted_wood
+平安包.015,06 · 包山,dynamic bun_16,foam,12,rc2012_c0314_foam rc2012_c0315_foam rc2012_c0316_foam rc2012_c0317_foam rc2012_c0318_foam rc2012_c0319_foam rc2012_c0320_foam rc2012_c0321_foam rc2012_c0322_foam rc2012_c0323_foam rc2012_c0324_foam rc2012_c0325_foam

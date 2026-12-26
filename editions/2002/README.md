@@ -8,7 +8,7 @@
 
 将沙滩球投入山顶、山腰和山麓的 17 个圆筒。占据含山顶筒的五筒对角线可实现 REACH，决赛阶段另有球数要求。
 
-**[国际规则中译](rules/zh/2002-ABU-zh-reference.pdf)**　·　**[English rules](rules/en/2002-ABU-Rulebook.pdf)**　·　[复建图](drawings/2002-model-plan.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2002/model/ROBOCON-2002.blend)
+**[国际规则中译](rules/zh/2002-ABU-zh-reference.pdf)**　·　**[English rules](rules/en/2002-ABU-Rulebook.pdf)**　·　[复建图](drawings/2002-model-plan.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2002/model/ROBOCON-2002.blend)　·　[MuJoCo MJCF](../../mjcf/2002/)
 
 [![2002 年富士山之巅比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

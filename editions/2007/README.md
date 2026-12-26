@@ -8,7 +8,7 @@
 
 国际场地以十边形引导线连接岛屿。机器人搬运珍珠，争取在中央排出 V 形。中国赛《华夏之光》另有规则，图纸与模型均对应国际赛。
 
-**[华夏之光](rules/zh/2007-China-CCTV-20070206.pdf)**　·　**[English rules](rules/en/2007-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2007-Layout.jpg)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2007/model/ROBOCON-2007.blend)
+**[华夏之光](rules/zh/2007-China-CCTV-20070206.pdf)**　·　**[English rules](rules/en/2007-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2007-Layout.jpg)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2007/model/ROBOCON-2007.blend)　·　[MuJoCo MJCF](../../mjcf/2007/)
 
 [![2007 年下龙湾探索比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

@@ -1,0 +1,168 @@
+﻿source,collection,mode,profile,count,collision_geoms
+场地基面,01 · 场地,deck,painted_wood,1,rc2006_c0140_painted_wood
+建造区,01 · 场地,surface/detail,,0,
+高速区,01 · 场地,surface/detail,,0,
+自动起点,01 · 场地,surface/detail,,0,
+手动起点,01 · 场地,surface/detail,,0,
+双塔区,01 · 场地,surface/detail,,0,
+储存区,01 · 场地,surface/detail,,0,
+禁入区,01 · 场地,surface/detail,,0,
+一分箱,01 · 场地,surface/detail,,0,
+高速区.001,01 · 场地,surface/detail,,0,
+自动起点.001,01 · 场地,surface/detail,,0,
+手动起点.001,01 · 场地,surface/detail,,0,
+双塔区.001,01 · 场地,surface/detail,,0,
+储存区.001,01 · 场地,surface/detail,,0,
+禁入区.001,01 · 场地,surface/detail,,0,
+一分箱.001,01 · 场地,surface/detail,,0,
+场外围栏,03 · 围栏,extrusion,painted_wood,4,rc2006_c0141_painted_wood rc2006_c0142_painted_wood rc2006_c0143_painted_wood rc2006_c0144_painted_wood
+禁入围栏,03 · 围栏,extrusion,painted_wood,4,rc2006_c0145_painted_wood rc2006_c0146_painted_wood rc2006_c0147_painted_wood rc2006_c0148_painted_wood
+一分箱围栏,03 · 围栏,extrusion,painted_wood,3,rc2006_c0149_painted_wood rc2006_c0150_painted_wood rc2006_c0151_painted_wood
+高速区围栏,03 · 围栏,extrusion,painted_wood,4,rc2006_c0152_painted_wood rc2006_c0153_painted_wood rc2006_c0154_painted_wood rc2006_c0155_painted_wood
+禁入围栏.001,03 · 围栏,extrusion,painted_wood,4,rc2006_c0156_painted_wood rc2006_c0157_painted_wood rc2006_c0158_painted_wood rc2006_c0159_painted_wood
+一分箱围栏.001,03 · 围栏,extrusion,painted_wood,3,rc2006_c0160_painted_wood rc2006_c0161_painted_wood rc2006_c0162_painted_wood
+高速区围栏.001,03 · 围栏,extrusion,painted_wood,4,rc2006_c0163_painted_wood rc2006_c0164_painted_wood rc2006_c0165_painted_wood rc2006_c0166_painted_wood
+纵向网格,02 · 标线,graphic/detail,,0,
+纵向网格.001,02 · 标线,graphic/detail,,0,
+纵向网格.002,02 · 标线,graphic/detail,,0,
+纵向网格.003,02 · 标线,graphic/detail,,0,
+纵向网格.004,02 · 标线,graphic/detail,,0,
+纵向网格.005,02 · 标线,graphic/detail,,0,
+纵向网格.006,02 · 标线,graphic/detail,,0,
+纵向网格.007,02 · 标线,graphic/detail,,0,
+纵向网格.008,02 · 标线,graphic/detail,,0,
+纵向网格.009,02 · 标线,graphic/detail,,0,
+纵向网格.010,02 · 标线,graphic/detail,,0,
+纵向网格.011,02 · 标线,graphic/detail,,0,
+纵向网格.012,02 · 标线,graphic/detail,,0,
+纵向网格.013,02 · 标线,graphic/detail,,0,
+纵向网格.014,02 · 标线,graphic/detail,,0,
+纵向网格.015,02 · 标线,graphic/detail,,0,
+纵向网格.016,02 · 标线,graphic/detail,,0,
+纵向网格.017,02 · 标线,graphic/detail,,0,
+纵向网格.018,02 · 标线,graphic/detail,,0,
+横向网格,02 · 标线,graphic/detail,,0,
+横向网格.001,02 · 标线,graphic/detail,,0,
+横向网格.002,02 · 标线,graphic/detail,,0,
+横向网格.003,02 · 标线,graphic/detail,,0,
+横向网格.004,02 · 标线,graphic/detail,,0,
+横向网格.005,02 · 标线,graphic/detail,,0,
+横向网格.006,02 · 标线,graphic/detail,,0,
+纵向网格.019,02 · 标线,graphic/detail,,0,
+纵向网格.020,02 · 标线,graphic/detail,,0,
+纵向网格.021,02 · 标线,graphic/detail,,0,
+纵向网格.022,02 · 标线,graphic/detail,,0,
+纵向网格.023,02 · 标线,graphic/detail,,0,
+纵向网格.024,02 · 标线,graphic/detail,,0,
+纵向网格.025,02 · 标线,graphic/detail,,0,
+纵向网格.026,02 · 标线,graphic/detail,,0,
+纵向网格.027,02 · 标线,graphic/detail,,0,
+纵向网格.028,02 · 标线,graphic/detail,,0,
+纵向网格.029,02 · 标线,graphic/detail,,0,
+纵向网格.030,02 · 标线,graphic/detail,,0,
+纵向网格.031,02 · 标线,graphic/detail,,0,
+纵向网格.032,02 · 标线,graphic/detail,,0,
+纵向网格.033,02 · 标线,graphic/detail,,0,
+横向网格.007,02 · 标线,graphic/detail,,0,
+横向网格.008,02 · 标线,graphic/detail,,0,
+横向网格.009,02 · 标线,graphic/detail,,0,
+纵向网格.034,02 · 标线,graphic/detail,,0,
+纵向网格.035,02 · 标线,graphic/detail,,0,
+纵向网格.036,02 · 标线,graphic/detail,,0,
+纵向网格.037,02 · 标线,graphic/detail,,0,
+纵向网格.038,02 · 标线,graphic/detail,,0,
+纵向网格.039,02 · 标线,graphic/detail,,0,
+纵向网格.040,02 · 标线,graphic/detail,,0,
+横向网格.010,02 · 标线,graphic/detail,,0,
+建造区界,02 · 标线,graphic/detail,,0,
+高速区界,02 · 标线,graphic/detail,,0,
+高速区虚线,02 · 标线,graphic/detail,,0,
+高速区虚线.001,02 · 标线,graphic/detail,,0,
+高速区虚线.002,02 · 标线,graphic/detail,,0,
+高速区虚线.003,02 · 标线,graphic/detail,,0,
+高速区虚线.004,02 · 标线,graphic/detail,,0,
+高速区虚线.005,02 · 标线,graphic/detail,,0,
+高速区虚线.006,02 · 标线,graphic/detail,,0,
+高速区虚线.007,02 · 标线,graphic/detail,,0,
+高速区虚线.008,02 · 标线,graphic/detail,,0,
+高速区虚线.009,02 · 标线,graphic/detail,,0,
+高速区虚线.010,02 · 标线,graphic/detail,,0,
+高速区虚线.011,02 · 标线,graphic/detail,,0,
+起点横线,02 · 标线,graphic/detail,,0,
+起点纵线,02 · 标线,graphic/detail,,0,
+起点纵线.001,02 · 标线,graphic/detail,,0,
+纵向网格.041,02 · 标线,graphic/detail,,0,
+纵向网格.042,02 · 标线,graphic/detail,,0,
+纵向网格.043,02 · 标线,graphic/detail,,0,
+纵向网格.044,02 · 标线,graphic/detail,,0,
+纵向网格.045,02 · 标线,graphic/detail,,0,
+纵向网格.046,02 · 标线,graphic/detail,,0,
+纵向网格.047,02 · 标线,graphic/detail,,0,
+纵向网格.048,02 · 标线,graphic/detail,,0,
+纵向网格.049,02 · 标线,graphic/detail,,0,
+纵向网格.050,02 · 标线,graphic/detail,,0,
+纵向网格.051,02 · 标线,graphic/detail,,0,
+纵向网格.052,02 · 标线,graphic/detail,,0,
+纵向网格.053,02 · 标线,graphic/detail,,0,
+纵向网格.054,02 · 标线,graphic/detail,,0,
+纵向网格.055,02 · 标线,graphic/detail,,0,
+横向网格.011,02 · 标线,graphic/detail,,0,
+横向网格.012,02 · 标线,graphic/detail,,0,
+横向网格.013,02 · 标线,graphic/detail,,0,
+纵向网格.056,02 · 标线,graphic/detail,,0,
+纵向网格.057,02 · 标线,graphic/detail,,0,
+纵向网格.058,02 · 标线,graphic/detail,,0,
+纵向网格.059,02 · 标线,graphic/detail,,0,
+纵向网格.060,02 · 标线,graphic/detail,,0,
+纵向网格.061,02 · 标线,graphic/detail,,0,
+纵向网格.062,02 · 标线,graphic/detail,,0,
+横向网格.014,02 · 标线,graphic/detail,,0,
+建造区界.001,02 · 标线,graphic/detail,,0,
+高速区界.001,02 · 标线,graphic/detail,,0,
+高速区虚线.012,02 · 标线,graphic/detail,,0,
+高速区虚线.013,02 · 标线,graphic/detail,,0,
+高速区虚线.014,02 · 标线,graphic/detail,,0,
+高速区虚线.015,02 · 标线,graphic/detail,,0,
+高速区虚线.016,02 · 标线,graphic/detail,,0,
+高速区虚线.017,02 · 标线,graphic/detail,,0,
+高速区虚线.018,02 · 标线,graphic/detail,,0,
+高速区虚线.019,02 · 标线,graphic/detail,,0,
+高速区虚线.020,02 · 标线,graphic/detail,,0,
+高速区虚线.021,02 · 标线,graphic/detail,,0,
+高速区虚线.022,02 · 标线,graphic/detail,,0,
+高速区虚线.023,02 · 标线,graphic/detail,,0,
+起点横线.001,02 · 标线,graphic/detail,,0,
+起点纵线.002,02 · 标线,graphic/detail,,0,
+起点纵线.003,02 · 标线,graphic/detail,,0,
+双塔底座,04 · 设施,round post,steel,1,rc2006_c0167_steel
+双塔立杆,04 · 设施,round post,aluminum,1,rc2006_c0168_aluminum
+双塔塔尖,04 · 设施,stepped spire,painted_wood,3,rc2006_c0169_painted_wood rc2006_c0170_painted_wood rc2006_c0171_painted_wood
+双塔底座.001,04 · 设施,round post,steel,1,rc2006_c0172_steel
+双塔立杆.001,04 · 设施,round post,aluminum,1,rc2006_c0173_aluminum
+双塔塔尖.001,04 · 设施,stepped spire,painted_wood,3,rc2006_c0174_painted_wood rc2006_c0175_painted_wood rc2006_c0176_painted_wood
+桥塔底座,04 · 设施,round post,steel,1,rc2006_c0177_steel
+桥塔钢管,04 · 设施,round post,aluminum,1,rc2006_c0178_aluminum
+透明增高座,04 · 设施,hollow profile,acrylic,32,rc2006_c0179_acrylic rc2006_c0180_acrylic rc2006_c0181_acrylic rc2006_c0182_acrylic rc2006_c0183_acrylic rc2006_c0184_acrylic rc2006_c0185_acrylic rc2006_c0186_acrylic rc2006_c0187_acrylic rc2006_c0188_acrylic rc2006_c0189_acrylic rc2006_c0190_acrylic rc2006_c0191_acrylic rc2006_c0192_acrylic rc2006_c0193_acrylic rc2006_c0194_acrylic rc2006_c0195_acrylic rc2006_c0196_acrylic rc2006_c0197_acrylic rc2006_c0198_acrylic rc2006_c0199_acrylic rc2006_c0200_acrylic rc2006_c0201_acrylic rc2006_c0202_acrylic rc2006_c0203_acrylic rc2006_c0204_acrylic rc2006_c0205_acrylic rc2006_c0206_acrylic rc2006_c0207_acrylic rc2006_c0208_acrylic rc2006_c0209_acrylic rc2006_c0210_acrylic
+透明座上缘,04 · 设施,convex approx,acrylic,1,rc2006_c0211_acrylic
+桥塔底座.001,04 · 设施,round post,steel,1,rc2006_c0212_steel
+桥塔钢管.001,04 · 设施,round post,aluminum,1,rc2006_c0213_aluminum
+透明增高座.001,04 · 设施,hollow profile,acrylic,32,rc2006_c0214_acrylic rc2006_c0215_acrylic rc2006_c0216_acrylic rc2006_c0217_acrylic rc2006_c0218_acrylic rc2006_c0219_acrylic rc2006_c0220_acrylic rc2006_c0221_acrylic rc2006_c0222_acrylic rc2006_c0223_acrylic rc2006_c0224_acrylic rc2006_c0225_acrylic rc2006_c0226_acrylic rc2006_c0227_acrylic rc2006_c0228_acrylic rc2006_c0229_acrylic rc2006_c0230_acrylic rc2006_c0231_acrylic rc2006_c0232_acrylic rc2006_c0233_acrylic rc2006_c0234_acrylic rc2006_c0235_acrylic rc2006_c0236_acrylic rc2006_c0237_acrylic rc2006_c0238_acrylic rc2006_c0239_acrylic rc2006_c0240_acrylic rc2006_c0241_acrylic rc2006_c0242_acrylic rc2006_c0243_acrylic rc2006_c0244_acrylic rc2006_c0245_acrylic
+透明座上缘.001,04 · 设施,convex approx,acrylic,1,rc2006_c0246_acrylic
+桥塔底座.002,04 · 设施,round post,steel,1,rc2006_c0247_steel
+桥塔钢管.002,04 · 设施,round post,aluminum,1,rc2006_c0248_aluminum
+透明增高座.002,04 · 设施,hollow profile,acrylic,32,rc2006_c0249_acrylic rc2006_c0250_acrylic rc2006_c0251_acrylic rc2006_c0252_acrylic rc2006_c0253_acrylic rc2006_c0254_acrylic rc2006_c0255_acrylic rc2006_c0256_acrylic rc2006_c0257_acrylic rc2006_c0258_acrylic rc2006_c0259_acrylic rc2006_c0260_acrylic rc2006_c0261_acrylic rc2006_c0262_acrylic rc2006_c0263_acrylic rc2006_c0264_acrylic rc2006_c0265_acrylic rc2006_c0266_acrylic rc2006_c0267_acrylic rc2006_c0268_acrylic rc2006_c0269_acrylic rc2006_c0270_acrylic rc2006_c0271_acrylic rc2006_c0272_acrylic rc2006_c0273_acrylic rc2006_c0274_acrylic rc2006_c0275_acrylic rc2006_c0276_acrylic rc2006_c0277_acrylic rc2006_c0278_acrylic rc2006_c0279_acrylic rc2006_c0280_acrylic
+透明座上缘.002,04 · 设施,convex approx,acrylic,1,rc2006_c0281_acrylic
+U形积木,05 · 道具,dynamic rc2006_ublock_01,foam,10,rc2006_c0000_foam rc2006_c0001_foam rc2006_c0002_foam rc2006_c0003_foam rc2006_c0004_foam rc2006_c0005_foam rc2006_c0006_foam rc2006_c0007_foam rc2006_c0008_foam rc2006_c0009_foam
+U形积木.001,05 · 道具,dynamic rc2006_ublock_02,foam,10,rc2006_c0010_foam rc2006_c0011_foam rc2006_c0012_foam rc2006_c0013_foam rc2006_c0014_foam rc2006_c0015_foam rc2006_c0016_foam rc2006_c0017_foam rc2006_c0018_foam rc2006_c0019_foam
+U形积木.002,05 · 道具,dynamic rc2006_ublock_03,foam,10,rc2006_c0020_foam rc2006_c0021_foam rc2006_c0022_foam rc2006_c0023_foam rc2006_c0024_foam rc2006_c0025_foam rc2006_c0026_foam rc2006_c0027_foam rc2006_c0028_foam rc2006_c0029_foam
+U形积木.003,05 · 道具,dynamic rc2006_ublock_04,foam,10,rc2006_c0030_foam rc2006_c0031_foam rc2006_c0032_foam rc2006_c0033_foam rc2006_c0034_foam rc2006_c0035_foam rc2006_c0036_foam rc2006_c0037_foam rc2006_c0038_foam rc2006_c0039_foam
+U形积木.004,05 · 道具,dynamic rc2006_ublock_05,foam,10,rc2006_c0040_foam rc2006_c0041_foam rc2006_c0042_foam rc2006_c0043_foam rc2006_c0044_foam rc2006_c0045_foam rc2006_c0046_foam rc2006_c0047_foam rc2006_c0048_foam rc2006_c0049_foam
+U形积木.005,05 · 道具,dynamic rc2006_ublock_06,foam,10,rc2006_c0050_foam rc2006_c0051_foam rc2006_c0052_foam rc2006_c0053_foam rc2006_c0054_foam rc2006_c0055_foam rc2006_c0056_foam rc2006_c0057_foam rc2006_c0058_foam rc2006_c0059_foam
+U形积木.006,05 · 道具,dynamic rc2006_ublock_07,foam,10,rc2006_c0060_foam rc2006_c0061_foam rc2006_c0062_foam rc2006_c0063_foam rc2006_c0064_foam rc2006_c0065_foam rc2006_c0066_foam rc2006_c0067_foam rc2006_c0068_foam rc2006_c0069_foam
+U形积木.007,05 · 道具,dynamic rc2006_ublock_08,foam,10,rc2006_c0070_foam rc2006_c0071_foam rc2006_c0072_foam rc2006_c0073_foam rc2006_c0074_foam rc2006_c0075_foam rc2006_c0076_foam rc2006_c0077_foam rc2006_c0078_foam rc2006_c0079_foam
+U形积木.008,05 · 道具,dynamic rc2006_ublock_09,foam,10,rc2006_c0080_foam rc2006_c0081_foam rc2006_c0082_foam rc2006_c0083_foam rc2006_c0084_foam rc2006_c0085_foam rc2006_c0086_foam rc2006_c0087_foam rc2006_c0088_foam rc2006_c0089_foam
+U形积木.009,05 · 道具,dynamic rc2006_ublock_10,foam,10,rc2006_c0090_foam rc2006_c0091_foam rc2006_c0092_foam rc2006_c0093_foam rc2006_c0094_foam rc2006_c0095_foam rc2006_c0096_foam rc2006_c0097_foam rc2006_c0098_foam rc2006_c0099_foam
+U形积木.010,05 · 道具,dynamic rc2006_ublock_11,foam,10,rc2006_c0100_foam rc2006_c0101_foam rc2006_c0102_foam rc2006_c0103_foam rc2006_c0104_foam rc2006_c0105_foam rc2006_c0106_foam rc2006_c0107_foam rc2006_c0108_foam rc2006_c0109_foam
+U形积木.011,05 · 道具,dynamic rc2006_ublock_12,foam,10,rc2006_c0110_foam rc2006_c0111_foam rc2006_c0112_foam rc2006_c0113_foam rc2006_c0114_foam rc2006_c0115_foam rc2006_c0116_foam rc2006_c0117_foam rc2006_c0118_foam rc2006_c0119_foam
+U形积木.012,05 · 道具,dynamic rc2006_ublock_13,foam,10,rc2006_c0120_foam rc2006_c0121_foam rc2006_c0122_foam rc2006_c0123_foam rc2006_c0124_foam rc2006_c0125_foam rc2006_c0126_foam rc2006_c0127_foam rc2006_c0128_foam rc2006_c0129_foam
+U形积木.013,05 · 道具,dynamic rc2006_ublock_14,foam,10,rc2006_c0130_foam rc2006_c0131_foam rc2006_c0132_foam rc2006_c0133_foam rc2006_c0134_foam rc2006_c0135_foam rc2006_c0136_foam rc2006_c0137_foam rc2006_c0138_foam rc2006_c0139_foam

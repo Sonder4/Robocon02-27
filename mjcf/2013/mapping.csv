@@ -1,0 +1,95 @@
+﻿source,collection,mode,profile,count,collision_geoms
+太空区,01 · 场地,polygon deck,painted_wood,1,rc2013_c0048_painted_wood
+地球,01 · 场地,surface/detail,,0,
+绿色树冠,01 · 场地,surface/detail,,0,
+八边场围栏,03 · 围栏,extrusion,steel,8,rc2013_c0049_steel rc2013_c0050_steel rc2013_c0051_steel rc2013_c0052_steel rc2013_c0053_steel rc2013_c0054_steel rc2013_c0055_steel rc2013_c0056_steel
+本初子午线,03 · 围栏,convex approx,steel,1,rc2013_c0057_steel
+本初子午线.001,03 · 围栏,convex approx,steel,1,rc2013_c0058_steel
+赤道,02 · 标线,graphic/detail,,0,
+地球界,02 · 标线,graphic/detail,,0,
+经线,02 · 标线,graphic/detail,,0,
+经线.001,02 · 标线,graphic/detail,,0,
+纬线,02 · 标线,graphic/detail,,0,
+纬线.001,02 · 标线,graphic/detail,,0,
+限制线一,02 · 标线,graphic/detail,,0,
+限制线二,02 · 标线,graphic/detail,,0,
+起点,02 · 标线,graphic/detail,,0,
+起点.001,02 · 标线,graphic/detail,,0,
+经线.002,02 · 标线,graphic/detail,,0,
+经线.003,02 · 标线,graphic/detail,,0,
+纬线.002,02 · 标线,graphic/detail,,0,
+纬线.003,02 · 标线,graphic/detail,,0,
+限制线一.001,02 · 标线,graphic/detail,,0,
+限制线二.001,02 · 标线,graphic/detail,,0,
+起点.002,02 · 标线,graphic/detail,,0,
+起点.003,02 · 标线,graphic/detail,,0,
+植叶区,04 · 设施,surface/detail,,0,
+植叶钢环,04 · 设施,annulus,steel,32,rc2013_c0059_steel rc2013_c0060_steel rc2013_c0061_steel rc2013_c0062_steel rc2013_c0063_steel rc2013_c0064_steel rc2013_c0065_steel rc2013_c0066_steel rc2013_c0067_steel rc2013_c0068_steel rc2013_c0069_steel rc2013_c0070_steel rc2013_c0071_steel rc2013_c0072_steel rc2013_c0073_steel rc2013_c0074_steel rc2013_c0075_steel rc2013_c0076_steel rc2013_c0077_steel rc2013_c0078_steel rc2013_c0079_steel rc2013_c0080_steel rc2013_c0081_steel rc2013_c0082_steel rc2013_c0083_steel rc2013_c0084_steel rc2013_c0085_steel rc2013_c0086_steel rc2013_c0087_steel rc2013_c0088_steel rc2013_c0089_steel rc2013_c0090_steel
+植叶区.001,04 · 设施,surface/detail,,0,
+植叶钢环.001,04 · 设施,annulus,steel,32,rc2013_c0091_steel rc2013_c0092_steel rc2013_c0093_steel rc2013_c0094_steel rc2013_c0095_steel rc2013_c0096_steel rc2013_c0097_steel rc2013_c0098_steel rc2013_c0099_steel rc2013_c0100_steel rc2013_c0101_steel rc2013_c0102_steel rc2013_c0103_steel rc2013_c0104_steel rc2013_c0105_steel rc2013_c0106_steel rc2013_c0107_steel rc2013_c0108_steel rc2013_c0109_steel rc2013_c0110_steel rc2013_c0111_steel rc2013_c0112_steel rc2013_c0113_steel rc2013_c0114_steel rc2013_c0115_steel rc2013_c0116_steel rc2013_c0117_steel rc2013_c0118_steel rc2013_c0119_steel rc2013_c0120_steel rc2013_c0121_steel rc2013_c0122_steel
+植叶区.002,04 · 设施,surface/detail,,0,
+植叶钢环.002,04 · 设施,annulus,steel,32,rc2013_c0123_steel rc2013_c0124_steel rc2013_c0125_steel rc2013_c0126_steel rc2013_c0127_steel rc2013_c0128_steel rc2013_c0129_steel rc2013_c0130_steel rc2013_c0131_steel rc2013_c0132_steel rc2013_c0133_steel rc2013_c0134_steel rc2013_c0135_steel rc2013_c0136_steel rc2013_c0137_steel rc2013_c0138_steel rc2013_c0139_steel rc2013_c0140_steel rc2013_c0141_steel rc2013_c0142_steel rc2013_c0143_steel rc2013_c0144_steel rc2013_c0145_steel rc2013_c0146_steel rc2013_c0147_steel rc2013_c0148_steel rc2013_c0149_steel rc2013_c0150_steel rc2013_c0151_steel rc2013_c0152_steel rc2013_c0153_steel rc2013_c0154_steel
+植叶区.003,04 · 设施,surface/detail,,0,
+植叶钢环.003,04 · 设施,annulus,steel,32,rc2013_c0155_steel rc2013_c0156_steel rc2013_c0157_steel rc2013_c0158_steel rc2013_c0159_steel rc2013_c0160_steel rc2013_c0161_steel rc2013_c0162_steel rc2013_c0163_steel rc2013_c0164_steel rc2013_c0165_steel rc2013_c0166_steel rc2013_c0167_steel rc2013_c0168_steel rc2013_c0169_steel rc2013_c0170_steel rc2013_c0171_steel rc2013_c0172_steel rc2013_c0173_steel rc2013_c0174_steel rc2013_c0175_steel rc2013_c0176_steel rc2013_c0177_steel rc2013_c0178_steel rc2013_c0179_steel rc2013_c0180_steel rc2013_c0181_steel rc2013_c0182_steel rc2013_c0183_steel rc2013_c0184_steel rc2013_c0185_steel rc2013_c0186_steel
+植叶区.004,04 · 设施,surface/detail,,0,
+植叶钢环.004,04 · 设施,annulus,steel,32,rc2013_c0187_steel rc2013_c0188_steel rc2013_c0189_steel rc2013_c0190_steel rc2013_c0191_steel rc2013_c0192_steel rc2013_c0193_steel rc2013_c0194_steel rc2013_c0195_steel rc2013_c0196_steel rc2013_c0197_steel rc2013_c0198_steel rc2013_c0199_steel rc2013_c0200_steel rc2013_c0201_steel rc2013_c0202_steel rc2013_c0203_steel rc2013_c0204_steel rc2013_c0205_steel rc2013_c0206_steel rc2013_c0207_steel rc2013_c0208_steel rc2013_c0209_steel rc2013_c0210_steel rc2013_c0211_steel rc2013_c0212_steel rc2013_c0213_steel rc2013_c0214_steel rc2013_c0215_steel rc2013_c0216_steel rc2013_c0217_steel rc2013_c0218_steel
+植叶区.005,04 · 设施,surface/detail,,0,
+植叶钢环.005,04 · 设施,annulus,steel,32,rc2013_c0219_steel rc2013_c0220_steel rc2013_c0221_steel rc2013_c0222_steel rc2013_c0223_steel rc2013_c0224_steel rc2013_c0225_steel rc2013_c0226_steel rc2013_c0227_steel rc2013_c0228_steel rc2013_c0229_steel rc2013_c0230_steel rc2013_c0231_steel rc2013_c0232_steel rc2013_c0233_steel rc2013_c0234_steel rc2013_c0235_steel rc2013_c0236_steel rc2013_c0237_steel rc2013_c0238_steel rc2013_c0239_steel rc2013_c0240_steel rc2013_c0241_steel rc2013_c0242_steel rc2013_c0243_steel rc2013_c0244_steel rc2013_c0245_steel rc2013_c0246_steel rc2013_c0247_steel rc2013_c0248_steel rc2013_c0249_steel rc2013_c0250_steel
+植叶区.006,04 · 设施,surface/detail,,0,
+植叶钢环.006,04 · 设施,annulus,steel,32,rc2013_c0251_steel rc2013_c0252_steel rc2013_c0253_steel rc2013_c0254_steel rc2013_c0255_steel rc2013_c0256_steel rc2013_c0257_steel rc2013_c0258_steel rc2013_c0259_steel rc2013_c0260_steel rc2013_c0261_steel rc2013_c0262_steel rc2013_c0263_steel rc2013_c0264_steel rc2013_c0265_steel rc2013_c0266_steel rc2013_c0267_steel rc2013_c0268_steel rc2013_c0269_steel rc2013_c0270_steel rc2013_c0271_steel rc2013_c0272_steel rc2013_c0273_steel rc2013_c0274_steel rc2013_c0275_steel rc2013_c0276_steel rc2013_c0277_steel rc2013_c0278_steel rc2013_c0279_steel rc2013_c0280_steel rc2013_c0281_steel rc2013_c0282_steel
+植叶区.007,04 · 设施,surface/detail,,0,
+植叶钢环.007,04 · 设施,annulus,steel,32,rc2013_c0283_steel rc2013_c0284_steel rc2013_c0285_steel rc2013_c0286_steel rc2013_c0287_steel rc2013_c0288_steel rc2013_c0289_steel rc2013_c0290_steel rc2013_c0291_steel rc2013_c0292_steel rc2013_c0293_steel rc2013_c0294_steel rc2013_c0295_steel rc2013_c0296_steel rc2013_c0297_steel rc2013_c0298_steel rc2013_c0299_steel rc2013_c0300_steel rc2013_c0301_steel rc2013_c0302_steel rc2013_c0303_steel rc2013_c0304_steel rc2013_c0305_steel rc2013_c0306_steel rc2013_c0307_steel rc2013_c0308_steel rc2013_c0309_steel rc2013_c0310_steel rc2013_c0311_steel rc2013_c0312_steel rc2013_c0313_steel rc2013_c0314_steel
+植叶区.008,04 · 设施,surface/detail,,0,
+植叶钢环.008,04 · 设施,annulus,steel,32,rc2013_c0315_steel rc2013_c0316_steel rc2013_c0317_steel rc2013_c0318_steel rc2013_c0319_steel rc2013_c0320_steel rc2013_c0321_steel rc2013_c0322_steel rc2013_c0323_steel rc2013_c0324_steel rc2013_c0325_steel rc2013_c0326_steel rc2013_c0327_steel rc2013_c0328_steel rc2013_c0329_steel rc2013_c0330_steel rc2013_c0331_steel rc2013_c0332_steel rc2013_c0333_steel rc2013_c0334_steel rc2013_c0335_steel rc2013_c0336_steel rc2013_c0337_steel rc2013_c0338_steel rc2013_c0339_steel rc2013_c0340_steel rc2013_c0341_steel rc2013_c0342_steel rc2013_c0343_steel rc2013_c0344_steel rc2013_c0345_steel rc2013_c0346_steel
+植叶区.009,04 · 设施,surface/detail,,0,
+植叶钢环.009,04 · 设施,annulus,steel,32,rc2013_c0347_steel rc2013_c0348_steel rc2013_c0349_steel rc2013_c0350_steel rc2013_c0351_steel rc2013_c0352_steel rc2013_c0353_steel rc2013_c0354_steel rc2013_c0355_steel rc2013_c0356_steel rc2013_c0357_steel rc2013_c0358_steel rc2013_c0359_steel rc2013_c0360_steel rc2013_c0361_steel rc2013_c0362_steel rc2013_c0363_steel rc2013_c0364_steel rc2013_c0365_steel rc2013_c0366_steel rc2013_c0367_steel rc2013_c0368_steel rc2013_c0369_steel rc2013_c0370_steel rc2013_c0371_steel rc2013_c0372_steel rc2013_c0373_steel rc2013_c0374_steel rc2013_c0375_steel rc2013_c0376_steel rc2013_c0377_steel rc2013_c0378_steel
+植叶区.010,04 · 设施,surface/detail,,0,
+植叶钢环.010,04 · 设施,annulus,steel,32,rc2013_c0379_steel rc2013_c0380_steel rc2013_c0381_steel rc2013_c0382_steel rc2013_c0383_steel rc2013_c0384_steel rc2013_c0385_steel rc2013_c0386_steel rc2013_c0387_steel rc2013_c0388_steel rc2013_c0389_steel rc2013_c0390_steel rc2013_c0391_steel rc2013_c0392_steel rc2013_c0393_steel rc2013_c0394_steel rc2013_c0395_steel rc2013_c0396_steel rc2013_c0397_steel rc2013_c0398_steel rc2013_c0399_steel rc2013_c0400_steel rc2013_c0401_steel rc2013_c0402_steel rc2013_c0403_steel rc2013_c0404_steel rc2013_c0405_steel rc2013_c0406_steel rc2013_c0407_steel rc2013_c0408_steel rc2013_c0409_steel rc2013_c0410_steel
+植叶区.011,04 · 设施,surface/detail,,0,
+植叶钢环.011,04 · 设施,annulus,steel,32,rc2013_c0411_steel rc2013_c0412_steel rc2013_c0413_steel rc2013_c0414_steel rc2013_c0415_steel rc2013_c0416_steel rc2013_c0417_steel rc2013_c0418_steel rc2013_c0419_steel rc2013_c0420_steel rc2013_c0421_steel rc2013_c0422_steel rc2013_c0423_steel rc2013_c0424_steel rc2013_c0425_steel rc2013_c0426_steel rc2013_c0427_steel rc2013_c0428_steel rc2013_c0429_steel rc2013_c0430_steel rc2013_c0431_steel rc2013_c0432_steel rc2013_c0433_steel rc2013_c0434_steel rc2013_c0435_steel rc2013_c0436_steel rc2013_c0437_steel rc2013_c0438_steel rc2013_c0439_steel rc2013_c0440_steel rc2013_c0441_steel rc2013_c0442_steel
+植叶区.012,04 · 设施,surface/detail,,0,
+植叶钢环.012,04 · 设施,annulus,steel,32,rc2013_c0443_steel rc2013_c0444_steel rc2013_c0445_steel rc2013_c0446_steel rc2013_c0447_steel rc2013_c0448_steel rc2013_c0449_steel rc2013_c0450_steel rc2013_c0451_steel rc2013_c0452_steel rc2013_c0453_steel rc2013_c0454_steel rc2013_c0455_steel rc2013_c0456_steel rc2013_c0457_steel rc2013_c0458_steel rc2013_c0459_steel rc2013_c0460_steel rc2013_c0461_steel rc2013_c0462_steel rc2013_c0463_steel rc2013_c0464_steel rc2013_c0465_steel rc2013_c0466_steel rc2013_c0467_steel rc2013_c0468_steel rc2013_c0469_steel rc2013_c0470_steel rc2013_c0471_steel rc2013_c0472_steel rc2013_c0473_steel rc2013_c0474_steel
+植叶区.013,04 · 设施,surface/detail,,0,
+植叶钢环.013,04 · 设施,annulus,steel,32,rc2013_c0475_steel rc2013_c0476_steel rc2013_c0477_steel rc2013_c0478_steel rc2013_c0479_steel rc2013_c0480_steel rc2013_c0481_steel rc2013_c0482_steel rc2013_c0483_steel rc2013_c0484_steel rc2013_c0485_steel rc2013_c0486_steel rc2013_c0487_steel rc2013_c0488_steel rc2013_c0489_steel rc2013_c0490_steel rc2013_c0491_steel rc2013_c0492_steel rc2013_c0493_steel rc2013_c0494_steel rc2013_c0495_steel rc2013_c0496_steel rc2013_c0497_steel rc2013_c0498_steel rc2013_c0499_steel rc2013_c0500_steel rc2013_c0501_steel rc2013_c0502_steel rc2013_c0503_steel rc2013_c0504_steel rc2013_c0505_steel rc2013_c0506_steel
+月台底座,04 · 设施,round post,painted_wood,1,rc2013_c0507_painted_wood
+月台立柱,04 · 设施,hollow profile,steel,16,rc2013_c0508_steel rc2013_c0509_steel rc2013_c0510_steel rc2013_c0511_steel rc2013_c0512_steel rc2013_c0513_steel rc2013_c0514_steel rc2013_c0515_steel rc2013_c0516_steel rc2013_c0517_steel rc2013_c0518_steel rc2013_c0519_steel rc2013_c0520_steel rc2013_c0521_steel rc2013_c0522_steel rc2013_c0523_steel
+月台托板,04 · 设施,round post,painted_wood,1,rc2013_c0524_painted_wood
+月亮,04 · 设施,round post,painted_wood,1,rc2013_c0525_painted_wood
+加劲片,04 · 设施,convex approx,steel,1,rc2013_c0526_steel
+加劲片.001,04 · 设施,convex approx,steel,1,rc2013_c0527_steel
+加劲片.002,04 · 设施,convex approx,steel,1,rc2013_c0528_steel
+加劲片.003,04 · 设施,convex approx,steel,1,rc2013_c0529_steel
+加劲片.004,04 · 设施,convex approx,steel,1,rc2013_c0530_steel
+加劲片.005,04 · 设施,convex approx,steel,1,rc2013_c0531_steel
+加劲片.006,04 · 设施,convex approx,steel,1,rc2013_c0532_steel
+加劲片.007,04 · 设施,convex approx,steel,1,rc2013_c0533_steel
+树叶圆块,05 · 道具,dynamic leaf_01,foam,1,rc2013_c0000_foam
+树叶圆块.001,05 · 道具,dynamic leaf_02,foam,1,rc2013_c0001_foam
+树叶圆块.002,05 · 道具,dynamic leaf_03,foam,1,rc2013_c0002_foam
+树叶圆块.003,05 · 道具,dynamic leaf_04,foam,1,rc2013_c0003_foam
+树叶圆块.004,05 · 道具,dynamic leaf_05,foam,1,rc2013_c0004_foam
+树叶圆块.005,05 · 道具,dynamic leaf_06,foam,1,rc2013_c0005_foam
+树叶圆块.006,05 · 道具,dynamic leaf_07,foam,1,rc2013_c0006_foam
+树叶圆块.007,05 · 道具,dynamic leaf_08,foam,1,rc2013_c0007_foam
+树叶圆块.008,05 · 道具,dynamic leaf_09,foam,1,rc2013_c0008_foam
+树叶圆块.009,05 · 道具,dynamic leaf_10,foam,1,rc2013_c0009_foam
+树叶圆块.010,05 · 道具,dynamic leaf_11,foam,1,rc2013_c0010_foam
+树叶圆块.011,05 · 道具,dynamic leaf_12,foam,1,rc2013_c0011_foam
+树叶圆块.012,05 · 道具,dynamic leaf_13,foam,1,rc2013_c0012_foam
+树叶圆块.013,05 · 道具,dynamic leaf_14,foam,1,rc2013_c0013_foam
+树叶圆块.014,05 · 道具,dynamic leaf_15,foam,1,rc2013_c0014_foam
+树叶圆块.015,05 · 道具,dynamic leaf_16,foam,1,rc2013_c0015_foam
+树叶圆块.016,05 · 道具,dynamic leaf_17,foam,1,rc2013_c0016_foam
+树叶圆块.017,05 · 道具,dynamic leaf_18,foam,1,rc2013_c0017_foam
+树叶圆块.018,05 · 道具,dynamic leaf_19,foam,1,rc2013_c0018_foam
+树叶圆块.019,05 · 道具,dynamic leaf_20,foam,1,rc2013_c0019_foam
+树叶圆块.020,05 · 道具,dynamic leaf_21,foam,1,rc2013_c0020_foam
+树叶圆块.021,05 · 道具,dynamic leaf_22,foam,1,rc2013_c0021_foam
+树叶圆块.022,05 · 道具,dynamic leaf_23,foam,1,rc2013_c0022_foam
+树叶圆块.023,05 · 道具,dynamic leaf_24,foam,1,rc2013_c0023_foam
+bud_red_1,added,dynamic bud_red_1,foam,4,rc2013_c0024_foam rc2013_c0025_foam rc2013_c0026_foam rc2013_c0027_foam
+bud_red_2,added,dynamic bud_red_2,foam,4,rc2013_c0028_foam rc2013_c0029_foam rc2013_c0030_foam rc2013_c0031_foam
+bud_red_3,added,dynamic bud_red_3,foam,4,rc2013_c0032_foam rc2013_c0033_foam rc2013_c0034_foam rc2013_c0035_foam
+bud_blue_1,added,dynamic bud_blue_1,foam,4,rc2013_c0036_foam rc2013_c0037_foam rc2013_c0038_foam rc2013_c0039_foam
+bud_blue_2,added,dynamic bud_blue_2,foam,4,rc2013_c0040_foam rc2013_c0041_foam rc2013_c0042_foam rc2013_c0043_foam
+bud_blue_3,added,dynamic bud_blue_3,foam,4,rc2013_c0044_foam rc2013_c0045_foam rc2013_c0046_foam rc2013_c0047_foam

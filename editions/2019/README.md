@@ -8,7 +8,7 @@
 
 机器人穿过林杆、桥梁和沙丘，交接令牌并投掷兽骨。四足机器人登上高地，举起令牌完成任务。
 
-**[中国赛](rules/zh/2019-China-Archive-B.pdf)**　·　**[English rules](rules/en/2019-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2019-ABU-Appendix-02.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2019/model/ROBOCON-2019.blend)
+**[中国赛](rules/zh/2019-China-Archive-B.pdf)**　·　**[English rules](rules/en/2019-ABU-Rulebook.pdf)**　·　[场地图](drawings/abu/2019-ABU-Appendix-02.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2019/model/ROBOCON-2019.blend)　·　[MuJoCo MJCF](../../mjcf/2019/)
 
 [![2019 年快马加鞭比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

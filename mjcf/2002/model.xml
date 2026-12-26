@@ -1,0 +1,894 @@
+<mujoco model="ROBOCON 2002">
+  <compiler angle="radian" inertiafromgeom="auto" autolimits="true" />
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" impratio="5" iterations="60" tolerance="1e-9" />
+  <visual>
+    <global azimuth="110" elevation="-52" offwidth="1600" offheight="1200" />
+    <map znear="0.002" zfar="8" />
+    <headlight ambient="0.52 0.52 0.52" diffuse="0.45 0.45 0.45" specular="0.05 0.05 0.05" />
+    <rgba fog="0.13 0.16 0.2 1" />
+    <quality shadowsize="2048" />
+  </visual>
+  <default>
+    <default class="rc_vinyl">
+      <geom group="3" priority="1" condim="4" friction="0.82 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_painted_wood">
+      <geom group="3" priority="1" condim="4" friction="0.68 0.0025 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plywood">
+      <geom group="3" priority="1" condim="4" friction="0.74 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_concrete">
+      <geom group="3" priority="1" condim="4" friction="0.9 0.0035 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_steel">
+      <geom group="3" priority="1" condim="4" friction="0.46 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_aluminum">
+      <geom group="3" priority="1" condim="4" friction="0.5 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plastic">
+      <geom group="3" priority="1" condim="4" friction="0.52 0.002 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_acrylic">
+      <geom group="3" priority="1" condim="4" friction="0.48 0.0015 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_rubber">
+      <geom group="3" priority="1" condim="4" friction="1.05 0.005 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_carpet">
+      <geom group="3" priority="1" condim="4" friction="0.85 0.004 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_foam">
+      <geom group="3" priority="1" condim="4" friction="0.83 0.005 0" solref="0.014 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_cardboard">
+      <geom group="3" priority="1" condim="4" friction="0.57 0.003 0" solref="0.008 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="rc2002_v000" file="meshes/rc2002_v000.obj" inertia="shell" />
+    <mesh name="rc2002_v001" file="meshes/rc2002_v001.obj" inertia="shell" />
+    <mesh name="rc2002_v002" file="meshes/rc2002_v002.obj" inertia="shell" />
+    <mesh name="rc2002_v003" file="meshes/rc2002_v003.obj" inertia="shell" />
+    <mesh name="rc2002_v004" file="meshes/rc2002_v004.obj" inertia="shell" />
+    <mesh name="rc2002_v005" file="meshes/rc2002_v005.obj" inertia="shell" />
+    <mesh name="rc2002_v006" file="meshes/rc2002_v006.obj" inertia="shell" />
+    <mesh name="rc2002_v007" file="meshes/rc2002_v007.obj" inertia="shell" />
+    <mesh name="rc2002_v008" file="meshes/rc2002_v008.obj" inertia="shell" />
+    <mesh name="rc2002_v009" file="meshes/rc2002_v009.obj" inertia="shell" />
+    <mesh name="rc2002_v010" file="meshes/rc2002_v010.obj" inertia="shell" />
+    <mesh name="rc2002_v011" file="meshes/rc2002_v011.obj" inertia="shell" />
+    <mesh name="rc2002_v012" file="meshes/rc2002_v012.obj" inertia="shell" />
+    <mesh name="rc2002_v013" file="meshes/rc2002_v013.obj" inertia="shell" />
+    <mesh name="rc2002_v014" file="meshes/rc2002_v014.obj" inertia="shell" />
+    <mesh name="rc2002_v015" file="meshes/rc2002_v015.obj" inertia="shell" />
+    <mesh name="rc2002_v016" file="meshes/rc2002_v016.obj" inertia="shell" />
+    <mesh name="rc2002_v017" file="meshes/rc2002_v017.obj" inertia="shell" />
+    <mesh name="rc2002_v018" file="meshes/rc2002_v018.obj" inertia="shell" />
+    <mesh name="rc2002_v019" file="meshes/rc2002_v019.obj" inertia="shell" />
+    <mesh name="rc2002_v020" file="meshes/rc2002_v020.obj" inertia="shell" />
+    <mesh name="rc2002_v021" file="meshes/rc2002_v021.obj" inertia="shell" />
+    <mesh name="rc2002_v022" file="meshes/rc2002_v022.obj" inertia="shell" />
+    <mesh name="rc2002_v023" file="meshes/rc2002_v023.obj" inertia="shell" />
+    <mesh name="rc2002_v024" file="meshes/rc2002_v024.obj" inertia="shell" />
+    <mesh name="rc2002_v025" file="meshes/rc2002_v025.obj" inertia="shell" />
+    <mesh name="rc2002_v026" file="meshes/rc2002_v026.obj" inertia="shell" />
+    <mesh name="rc2002_v027" file="meshes/rc2002_v027.obj" inertia="shell" />
+    <mesh name="rc2002_v028" file="meshes/rc2002_v028.obj" inertia="shell" />
+    <mesh name="rc2002_v029" file="meshes/rc2002_v029.obj" inertia="shell" />
+    <mesh name="rc2002_v030" file="meshes/rc2002_v030.obj" inertia="shell" />
+    <mesh name="rc2002_v031" file="meshes/rc2002_v031.obj" inertia="shell" />
+    <mesh name="rc2002_v032" file="meshes/rc2002_v032.obj" inertia="shell" />
+    <mesh name="rc2002_v033" file="meshes/rc2002_v033.obj" inertia="shell" />
+    <mesh name="rc2002_v034" file="meshes/rc2002_v034.obj" inertia="shell" />
+    <mesh name="rc2002_v035" file="meshes/rc2002_v035.obj" inertia="shell" />
+    <mesh name="rc2002_v036" file="meshes/rc2002_v036.obj" inertia="shell" />
+    <mesh name="rc2002_v037" file="meshes/rc2002_v037.obj" inertia="shell" />
+    <mesh name="rc2002_v038" file="meshes/rc2002_v038.obj" inertia="shell" />
+    <mesh name="rc2002_v039" file="meshes/rc2002_v039.obj" inertia="shell" />
+    <mesh name="rc2002_v040" file="meshes/rc2002_v040.obj" inertia="shell" />
+    <mesh name="rc2002_v041" file="meshes/rc2002_v041.obj" inertia="shell" />
+  </asset>
+  <worldbody>
+    <camera name="rc_plan" pos="0 0.899999619 30.8637002" fovy="42" />
+    <camera name="rc_view" pos="8.68756007 -17.8468405 22.9037602" xyaxes="0.82 0.38 0 -0.3724 0.8036 0.8168" fovy="47" />
+    <light pos="0 0.899999619 23.3610002" dir="0.3 0.4 -1" diffuse="0.3 0.3 0.3" specular="0.04 0.04 0.04" castshadow="false" />
+    <body name="rc2002_field">
+      <geom name="rc2002_c0032_painted_wood" type="box" class="rc_painted_wood" pos="0 0.9 -0.01" size="9.900001 9.9 0.01" />
+      <geom name="rc2002_c0033_painted_wood" type="box" class="rc_painted_wood" pos="-9.92 0.9 0.05" size="0.02 9.9 0.05" />
+      <geom name="rc2002_c0034_painted_wood" type="box" class="rc_painted_wood" pos="0 -9.02 0.05" size="9.94 0.02 0.05" />
+      <geom name="rc2002_c0035_painted_wood" type="box" class="rc_painted_wood" pos="9.92 0.9 0.05" size="0.02 9.9 0.05" />
+      <geom name="rc2002_c0036_painted_wood" type="box" class="rc_painted_wood" pos="0 10.82 0.05" size="9.94 0.02 0.05" />
+      <geom name="rc2002_c0037_painted_wood" type="box" class="rc_painted_wood" pos="-5.415 0.75 0.015" size="0.015 6.15 0.015" />
+      <geom name="rc2002_c0038_painted_wood" type="box" class="rc_painted_wood" pos="0 -5.415 0.015" size="5.43 0.015 0.015" />
+      <geom name="rc2002_c0039_painted_wood" type="box" class="rc_painted_wood" pos="5.415 0.75 0.015" size="0.015 6.15 0.015" />
+      <geom name="rc2002_c0040_painted_wood" type="box" class="rc_painted_wood" pos="0 6.915 0.015" size="5.43 0.015 0.015" />
+      <geom name="rc2002_c0041_acrylic" type="box" class="rc_acrylic" pos="0.221999952 0 0.5" size="0.00300049652 0.0221606099 0.5" quat="1 0 0 0" />
+      <geom name="rc2002_c0042_acrylic" type="box" class="rc_acrylic" pos="0.217734285 0.0433100421 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0043_acrylic" type="box" class="rc_acrylic" pos="0.205101212 0.0849557036 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0044_acrylic" type="box" class="rc_acrylic" pos="0.184586214 0.123336565 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0045_acrylic" type="box" class="rc_acrylic" pos="0.156977671 0.156977671 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0046_acrylic" type="box" class="rc_acrylic" pos="0.123336565 0.184586214 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0047_acrylic" type="box" class="rc_acrylic" pos="0.0849557036 0.205101212 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0048_acrylic" type="box" class="rc_acrylic" pos="0.0433100421 0.217734285 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0049_acrylic" type="box" class="rc_acrylic" pos="1.35935765e-17 0.221999952 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0050_acrylic" type="box" class="rc_acrylic" pos="-0.0433100421 0.217734285 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0051_acrylic" type="box" class="rc_acrylic" pos="-0.0849557036 0.205101212 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0052_acrylic" type="box" class="rc_acrylic" pos="-0.123336565 0.184586214 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0053_acrylic" type="box" class="rc_acrylic" pos="-0.156977671 0.156977671 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0054_acrylic" type="box" class="rc_acrylic" pos="-0.184586214 0.123336565 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0055_acrylic" type="box" class="rc_acrylic" pos="-0.205101212 0.0849557036 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0056_acrylic" type="box" class="rc_acrylic" pos="-0.217734285 0.0433100421 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0057_acrylic" type="box" class="rc_acrylic" pos="-0.221999952 2.71871531e-17 0.5" size="0.00300049652 0.0221606099 0.5" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0058_acrylic" type="box" class="rc_acrylic" pos="-0.217734285 -0.0433100421 0.5" size="0.00300049652 0.0221606099 0.5" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0059_acrylic" type="box" class="rc_acrylic" pos="-0.205101212 -0.0849557036 0.5" size="0.00300049652 0.0221606099 0.5" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0060_acrylic" type="box" class="rc_acrylic" pos="-0.184586214 -0.123336565 0.5" size="0.00300049652 0.0221606099 0.5" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0061_acrylic" type="box" class="rc_acrylic" pos="-0.156977671 -0.156977671 0.5" size="0.00300049652 0.0221606099 0.5" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0062_acrylic" type="box" class="rc_acrylic" pos="-0.123336565 -0.184586214 0.5" size="0.00300049652 0.0221606099 0.5" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0063_acrylic" type="box" class="rc_acrylic" pos="-0.0849557036 -0.205101212 0.5" size="0.00300049652 0.0221606099 0.5" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0064_acrylic" type="box" class="rc_acrylic" pos="-0.0433100421 -0.217734285 0.5" size="0.00300049652 0.0221606099 0.5" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0065_acrylic" type="box" class="rc_acrylic" pos="-4.07807296e-17 -0.221999952 0.5" size="0.00300049652 0.0221606099 0.5" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0066_acrylic" type="box" class="rc_acrylic" pos="0.0433100421 -0.217734285 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0067_acrylic" type="box" class="rc_acrylic" pos="0.0849557036 -0.205101212 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0068_acrylic" type="box" class="rc_acrylic" pos="0.123336565 -0.184586214 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0069_acrylic" type="box" class="rc_acrylic" pos="0.156977671 -0.156977671 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0070_acrylic" type="box" class="rc_acrylic" pos="0.184586214 -0.123336565 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0071_acrylic" type="box" class="rc_acrylic" pos="0.205101212 -0.0849557036 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0072_acrylic" type="box" class="rc_acrylic" pos="0.217734285 -0.0433100421 0.5" size="0.00300049652 0.0221606099 0.5" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0073_acrylic" type="box" class="rc_acrylic" pos="-1.57800005 1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="1 0 0 0" />
+      <geom name="rc2002_c0074_acrylic" type="box" class="rc_acrylic" pos="-1.58226571 1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0075_acrylic" type="box" class="rc_acrylic" pos="-1.59489879 1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0076_acrylic" type="box" class="rc_acrylic" pos="-1.61541379 1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0077_acrylic" type="box" class="rc_acrylic" pos="-1.64302233 1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0078_acrylic" type="box" class="rc_acrylic" pos="-1.67666343 1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0079_acrylic" type="box" class="rc_acrylic" pos="-1.7150443 2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0080_acrylic" type="box" class="rc_acrylic" pos="-1.75668996 2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0081_acrylic" type="box" class="rc_acrylic" pos="-1.8 2.02199995 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0082_acrylic" type="box" class="rc_acrylic" pos="-1.84331004 2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0083_acrylic" type="box" class="rc_acrylic" pos="-1.8849557 2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0084_acrylic" type="box" class="rc_acrylic" pos="-1.92333657 1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0085_acrylic" type="box" class="rc_acrylic" pos="-1.95697767 1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0086_acrylic" type="box" class="rc_acrylic" pos="-1.98458621 1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0087_acrylic" type="box" class="rc_acrylic" pos="-2.00510121 1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0088_acrylic" type="box" class="rc_acrylic" pos="-2.01773429 1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0089_acrylic" type="box" class="rc_acrylic" pos="-2.02199995 1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0090_acrylic" type="box" class="rc_acrylic" pos="-2.01773429 1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0091_acrylic" type="box" class="rc_acrylic" pos="-2.00510121 1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0092_acrylic" type="box" class="rc_acrylic" pos="-1.98458621 1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0093_acrylic" type="box" class="rc_acrylic" pos="-1.95697767 1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0094_acrylic" type="box" class="rc_acrylic" pos="-1.92333657 1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0095_acrylic" type="box" class="rc_acrylic" pos="-1.8849557 1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0096_acrylic" type="box" class="rc_acrylic" pos="-1.84331004 1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0097_acrylic" type="box" class="rc_acrylic" pos="-1.8 1.57800005 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0098_acrylic" type="box" class="rc_acrylic" pos="-1.75668996 1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0099_acrylic" type="box" class="rc_acrylic" pos="-1.7150443 1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0100_acrylic" type="box" class="rc_acrylic" pos="-1.67666343 1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0101_acrylic" type="box" class="rc_acrylic" pos="-1.64302233 1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0102_acrylic" type="box" class="rc_acrylic" pos="-1.61541379 1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0103_acrylic" type="box" class="rc_acrylic" pos="-1.59489879 1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0104_acrylic" type="box" class="rc_acrylic" pos="-1.58226571 1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0105_acrylic" type="box" class="rc_acrylic" pos="0.221999952 1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="1 0 0 0" />
+      <geom name="rc2002_c0106_acrylic" type="box" class="rc_acrylic" pos="0.217734285 1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0107_acrylic" type="box" class="rc_acrylic" pos="0.205101212 1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0108_acrylic" type="box" class="rc_acrylic" pos="0.184586214 1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0109_acrylic" type="box" class="rc_acrylic" pos="0.156977671 1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0110_acrylic" type="box" class="rc_acrylic" pos="0.123336565 1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0111_acrylic" type="box" class="rc_acrylic" pos="0.0849557036 2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0112_acrylic" type="box" class="rc_acrylic" pos="0.0433100421 2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0113_acrylic" type="box" class="rc_acrylic" pos="1.35935765e-17 2.02199995 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0114_acrylic" type="box" class="rc_acrylic" pos="-0.0433100421 2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0115_acrylic" type="box" class="rc_acrylic" pos="-0.0849557036 2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0116_acrylic" type="box" class="rc_acrylic" pos="-0.123336565 1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0117_acrylic" type="box" class="rc_acrylic" pos="-0.156977671 1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0118_acrylic" type="box" class="rc_acrylic" pos="-0.184586214 1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0119_acrylic" type="box" class="rc_acrylic" pos="-0.205101212 1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0120_acrylic" type="box" class="rc_acrylic" pos="-0.217734285 1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0121_acrylic" type="box" class="rc_acrylic" pos="-0.221999952 1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0122_acrylic" type="box" class="rc_acrylic" pos="-0.217734285 1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0123_acrylic" type="box" class="rc_acrylic" pos="-0.205101212 1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0124_acrylic" type="box" class="rc_acrylic" pos="-0.184586214 1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0125_acrylic" type="box" class="rc_acrylic" pos="-0.156977671 1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0126_acrylic" type="box" class="rc_acrylic" pos="-0.123336565 1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0127_acrylic" type="box" class="rc_acrylic" pos="-0.0849557036 1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0128_acrylic" type="box" class="rc_acrylic" pos="-0.0433100421 1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0129_acrylic" type="box" class="rc_acrylic" pos="-4.07807296e-17 1.57800005 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0130_acrylic" type="box" class="rc_acrylic" pos="0.0433100421 1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0131_acrylic" type="box" class="rc_acrylic" pos="0.0849557036 1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0132_acrylic" type="box" class="rc_acrylic" pos="0.123336565 1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0133_acrylic" type="box" class="rc_acrylic" pos="0.156977671 1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0134_acrylic" type="box" class="rc_acrylic" pos="0.184586214 1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0135_acrylic" type="box" class="rc_acrylic" pos="0.205101212 1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0136_acrylic" type="box" class="rc_acrylic" pos="0.217734285 1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0137_acrylic" type="box" class="rc_acrylic" pos="2.02199995 1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="1 0 0 0" />
+      <geom name="rc2002_c0138_acrylic" type="box" class="rc_acrylic" pos="2.01773429 1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0139_acrylic" type="box" class="rc_acrylic" pos="2.00510121 1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0140_acrylic" type="box" class="rc_acrylic" pos="1.98458621 1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0141_acrylic" type="box" class="rc_acrylic" pos="1.95697767 1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0142_acrylic" type="box" class="rc_acrylic" pos="1.92333657 1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0143_acrylic" type="box" class="rc_acrylic" pos="1.8849557 2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0144_acrylic" type="box" class="rc_acrylic" pos="1.84331004 2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0145_acrylic" type="box" class="rc_acrylic" pos="1.8 2.02199995 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0146_acrylic" type="box" class="rc_acrylic" pos="1.75668996 2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0147_acrylic" type="box" class="rc_acrylic" pos="1.7150443 2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0148_acrylic" type="box" class="rc_acrylic" pos="1.67666343 1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0149_acrylic" type="box" class="rc_acrylic" pos="1.64302233 1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0150_acrylic" type="box" class="rc_acrylic" pos="1.61541379 1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0151_acrylic" type="box" class="rc_acrylic" pos="1.59489879 1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0152_acrylic" type="box" class="rc_acrylic" pos="1.58226571 1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0153_acrylic" type="box" class="rc_acrylic" pos="1.57800005 1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0154_acrylic" type="box" class="rc_acrylic" pos="1.58226571 1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0155_acrylic" type="box" class="rc_acrylic" pos="1.59489879 1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0156_acrylic" type="box" class="rc_acrylic" pos="1.61541379 1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0157_acrylic" type="box" class="rc_acrylic" pos="1.64302233 1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0158_acrylic" type="box" class="rc_acrylic" pos="1.67666343 1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0159_acrylic" type="box" class="rc_acrylic" pos="1.7150443 1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0160_acrylic" type="box" class="rc_acrylic" pos="1.75668996 1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0161_acrylic" type="box" class="rc_acrylic" pos="1.8 1.57800005 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0162_acrylic" type="box" class="rc_acrylic" pos="1.84331004 1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0163_acrylic" type="box" class="rc_acrylic" pos="1.8849557 1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0164_acrylic" type="box" class="rc_acrylic" pos="1.92333657 1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0165_acrylic" type="box" class="rc_acrylic" pos="1.95697767 1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0166_acrylic" type="box" class="rc_acrylic" pos="1.98458621 1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0167_acrylic" type="box" class="rc_acrylic" pos="2.00510121 1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0168_acrylic" type="box" class="rc_acrylic" pos="2.01773429 1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0169_acrylic" type="box" class="rc_acrylic" pos="-1.57800005 0 0.3" size="0.00300049652 0.0221606099 0.3" quat="1 0 0 0" />
+      <geom name="rc2002_c0170_acrylic" type="box" class="rc_acrylic" pos="-1.58226571 0.0433100421 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0171_acrylic" type="box" class="rc_acrylic" pos="-1.59489879 0.0849557036 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0172_acrylic" type="box" class="rc_acrylic" pos="-1.61541379 0.123336565 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0173_acrylic" type="box" class="rc_acrylic" pos="-1.64302233 0.156977671 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0174_acrylic" type="box" class="rc_acrylic" pos="-1.67666343 0.184586214 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0175_acrylic" type="box" class="rc_acrylic" pos="-1.7150443 0.205101212 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0176_acrylic" type="box" class="rc_acrylic" pos="-1.75668996 0.217734285 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0177_acrylic" type="box" class="rc_acrylic" pos="-1.8 0.221999952 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0178_acrylic" type="box" class="rc_acrylic" pos="-1.84331004 0.217734285 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0179_acrylic" type="box" class="rc_acrylic" pos="-1.8849557 0.205101212 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0180_acrylic" type="box" class="rc_acrylic" pos="-1.92333657 0.184586214 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0181_acrylic" type="box" class="rc_acrylic" pos="-1.95697767 0.156977671 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0182_acrylic" type="box" class="rc_acrylic" pos="-1.98458621 0.123336565 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0183_acrylic" type="box" class="rc_acrylic" pos="-2.00510121 0.0849557036 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0184_acrylic" type="box" class="rc_acrylic" pos="-2.01773429 0.0433100421 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0185_acrylic" type="box" class="rc_acrylic" pos="-2.02199995 2.71871531e-17 0.3" size="0.00300049652 0.0221606099 0.3" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0186_acrylic" type="box" class="rc_acrylic" pos="-2.01773429 -0.0433100421 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0187_acrylic" type="box" class="rc_acrylic" pos="-2.00510121 -0.0849557036 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0188_acrylic" type="box" class="rc_acrylic" pos="-1.98458621 -0.123336565 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0189_acrylic" type="box" class="rc_acrylic" pos="-1.95697767 -0.156977671 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0190_acrylic" type="box" class="rc_acrylic" pos="-1.92333657 -0.184586214 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0191_acrylic" type="box" class="rc_acrylic" pos="-1.8849557 -0.205101212 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0192_acrylic" type="box" class="rc_acrylic" pos="-1.84331004 -0.217734285 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0193_acrylic" type="box" class="rc_acrylic" pos="-1.8 -0.221999952 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0194_acrylic" type="box" class="rc_acrylic" pos="-1.75668996 -0.217734285 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0195_acrylic" type="box" class="rc_acrylic" pos="-1.7150443 -0.205101212 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0196_acrylic" type="box" class="rc_acrylic" pos="-1.67666343 -0.184586214 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0197_acrylic" type="box" class="rc_acrylic" pos="-1.64302233 -0.156977671 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0198_acrylic" type="box" class="rc_acrylic" pos="-1.61541379 -0.123336565 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0199_acrylic" type="box" class="rc_acrylic" pos="-1.59489879 -0.0849557036 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0200_acrylic" type="box" class="rc_acrylic" pos="-1.58226571 -0.0433100421 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0201_acrylic" type="box" class="rc_acrylic" pos="2.02199995 0 0.3" size="0.00300049652 0.0221606099 0.3" quat="1 0 0 0" />
+      <geom name="rc2002_c0202_acrylic" type="box" class="rc_acrylic" pos="2.01773429 0.0433100421 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0203_acrylic" type="box" class="rc_acrylic" pos="2.00510121 0.0849557036 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0204_acrylic" type="box" class="rc_acrylic" pos="1.98458621 0.123336565 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0205_acrylic" type="box" class="rc_acrylic" pos="1.95697767 0.156977671 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0206_acrylic" type="box" class="rc_acrylic" pos="1.92333657 0.184586214 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0207_acrylic" type="box" class="rc_acrylic" pos="1.8849557 0.205101212 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0208_acrylic" type="box" class="rc_acrylic" pos="1.84331004 0.217734285 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0209_acrylic" type="box" class="rc_acrylic" pos="1.8 0.221999952 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0210_acrylic" type="box" class="rc_acrylic" pos="1.75668996 0.217734285 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0211_acrylic" type="box" class="rc_acrylic" pos="1.7150443 0.205101212 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0212_acrylic" type="box" class="rc_acrylic" pos="1.67666343 0.184586214 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0213_acrylic" type="box" class="rc_acrylic" pos="1.64302233 0.156977671 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0214_acrylic" type="box" class="rc_acrylic" pos="1.61541379 0.123336565 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0215_acrylic" type="box" class="rc_acrylic" pos="1.59489879 0.0849557036 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0216_acrylic" type="box" class="rc_acrylic" pos="1.58226571 0.0433100421 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0217_acrylic" type="box" class="rc_acrylic" pos="1.57800005 2.71871531e-17 0.3" size="0.00300049652 0.0221606099 0.3" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0218_acrylic" type="box" class="rc_acrylic" pos="1.58226571 -0.0433100421 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0219_acrylic" type="box" class="rc_acrylic" pos="1.59489879 -0.0849557036 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0220_acrylic" type="box" class="rc_acrylic" pos="1.61541379 -0.123336565 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0221_acrylic" type="box" class="rc_acrylic" pos="1.64302233 -0.156977671 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0222_acrylic" type="box" class="rc_acrylic" pos="1.67666343 -0.184586214 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0223_acrylic" type="box" class="rc_acrylic" pos="1.7150443 -0.205101212 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0224_acrylic" type="box" class="rc_acrylic" pos="1.75668996 -0.217734285 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0225_acrylic" type="box" class="rc_acrylic" pos="1.8 -0.221999952 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0226_acrylic" type="box" class="rc_acrylic" pos="1.84331004 -0.217734285 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0227_acrylic" type="box" class="rc_acrylic" pos="1.8849557 -0.205101212 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0228_acrylic" type="box" class="rc_acrylic" pos="1.92333657 -0.184586214 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0229_acrylic" type="box" class="rc_acrylic" pos="1.95697767 -0.156977671 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0230_acrylic" type="box" class="rc_acrylic" pos="1.98458621 -0.123336565 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0231_acrylic" type="box" class="rc_acrylic" pos="2.00510121 -0.0849557036 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0232_acrylic" type="box" class="rc_acrylic" pos="2.01773429 -0.0433100421 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0233_acrylic" type="box" class="rc_acrylic" pos="-1.57800005 -1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="1 0 0 0" />
+      <geom name="rc2002_c0234_acrylic" type="box" class="rc_acrylic" pos="-1.58226571 -1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0235_acrylic" type="box" class="rc_acrylic" pos="-1.59489879 -1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0236_acrylic" type="box" class="rc_acrylic" pos="-1.61541379 -1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0237_acrylic" type="box" class="rc_acrylic" pos="-1.64302233 -1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0238_acrylic" type="box" class="rc_acrylic" pos="-1.67666343 -1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0239_acrylic" type="box" class="rc_acrylic" pos="-1.7150443 -1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0240_acrylic" type="box" class="rc_acrylic" pos="-1.75668996 -1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0241_acrylic" type="box" class="rc_acrylic" pos="-1.8 -1.57800005 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0242_acrylic" type="box" class="rc_acrylic" pos="-1.84331004 -1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0243_acrylic" type="box" class="rc_acrylic" pos="-1.8849557 -1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0244_acrylic" type="box" class="rc_acrylic" pos="-1.92333657 -1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0245_acrylic" type="box" class="rc_acrylic" pos="-1.95697767 -1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0246_acrylic" type="box" class="rc_acrylic" pos="-1.98458621 -1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0247_acrylic" type="box" class="rc_acrylic" pos="-2.00510121 -1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0248_acrylic" type="box" class="rc_acrylic" pos="-2.01773429 -1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0249_acrylic" type="box" class="rc_acrylic" pos="-2.02199995 -1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0250_acrylic" type="box" class="rc_acrylic" pos="-2.01773429 -1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0251_acrylic" type="box" class="rc_acrylic" pos="-2.00510121 -1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0252_acrylic" type="box" class="rc_acrylic" pos="-1.98458621 -1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0253_acrylic" type="box" class="rc_acrylic" pos="-1.95697767 -1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0254_acrylic" type="box" class="rc_acrylic" pos="-1.92333657 -1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0255_acrylic" type="box" class="rc_acrylic" pos="-1.8849557 -2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0256_acrylic" type="box" class="rc_acrylic" pos="-1.84331004 -2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0257_acrylic" type="box" class="rc_acrylic" pos="-1.8 -2.02199995 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0258_acrylic" type="box" class="rc_acrylic" pos="-1.75668996 -2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0259_acrylic" type="box" class="rc_acrylic" pos="-1.7150443 -2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0260_acrylic" type="box" class="rc_acrylic" pos="-1.67666343 -1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0261_acrylic" type="box" class="rc_acrylic" pos="-1.64302233 -1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0262_acrylic" type="box" class="rc_acrylic" pos="-1.61541379 -1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0263_acrylic" type="box" class="rc_acrylic" pos="-1.59489879 -1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0264_acrylic" type="box" class="rc_acrylic" pos="-1.58226571 -1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0265_acrylic" type="box" class="rc_acrylic" pos="0.221999952 -1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="1 0 0 0" />
+      <geom name="rc2002_c0266_acrylic" type="box" class="rc_acrylic" pos="0.217734285 -1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0267_acrylic" type="box" class="rc_acrylic" pos="0.205101212 -1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0268_acrylic" type="box" class="rc_acrylic" pos="0.184586214 -1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0269_acrylic" type="box" class="rc_acrylic" pos="0.156977671 -1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0270_acrylic" type="box" class="rc_acrylic" pos="0.123336565 -1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0271_acrylic" type="box" class="rc_acrylic" pos="0.0849557036 -1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0272_acrylic" type="box" class="rc_acrylic" pos="0.0433100421 -1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0273_acrylic" type="box" class="rc_acrylic" pos="1.35935765e-17 -1.57800005 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0274_acrylic" type="box" class="rc_acrylic" pos="-0.0433100421 -1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0275_acrylic" type="box" class="rc_acrylic" pos="-0.0849557036 -1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0276_acrylic" type="box" class="rc_acrylic" pos="-0.123336565 -1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0277_acrylic" type="box" class="rc_acrylic" pos="-0.156977671 -1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0278_acrylic" type="box" class="rc_acrylic" pos="-0.184586214 -1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0279_acrylic" type="box" class="rc_acrylic" pos="-0.205101212 -1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0280_acrylic" type="box" class="rc_acrylic" pos="-0.217734285 -1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0281_acrylic" type="box" class="rc_acrylic" pos="-0.221999952 -1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0282_acrylic" type="box" class="rc_acrylic" pos="-0.217734285 -1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0283_acrylic" type="box" class="rc_acrylic" pos="-0.205101212 -1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0284_acrylic" type="box" class="rc_acrylic" pos="-0.184586214 -1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0285_acrylic" type="box" class="rc_acrylic" pos="-0.156977671 -1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0286_acrylic" type="box" class="rc_acrylic" pos="-0.123336565 -1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0287_acrylic" type="box" class="rc_acrylic" pos="-0.0849557036 -2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0288_acrylic" type="box" class="rc_acrylic" pos="-0.0433100421 -2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0289_acrylic" type="box" class="rc_acrylic" pos="-4.07807296e-17 -2.02199995 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0290_acrylic" type="box" class="rc_acrylic" pos="0.0433100421 -2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0291_acrylic" type="box" class="rc_acrylic" pos="0.0849557036 -2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0292_acrylic" type="box" class="rc_acrylic" pos="0.123336565 -1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0293_acrylic" type="box" class="rc_acrylic" pos="0.156977671 -1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0294_acrylic" type="box" class="rc_acrylic" pos="0.184586214 -1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0295_acrylic" type="box" class="rc_acrylic" pos="0.205101212 -1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0296_acrylic" type="box" class="rc_acrylic" pos="0.217734285 -1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0297_acrylic" type="box" class="rc_acrylic" pos="2.02199995 -1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="1 0 0 0" />
+      <geom name="rc2002_c0298_acrylic" type="box" class="rc_acrylic" pos="2.01773429 -1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0299_acrylic" type="box" class="rc_acrylic" pos="2.00510121 -1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0300_acrylic" type="box" class="rc_acrylic" pos="1.98458621 -1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0301_acrylic" type="box" class="rc_acrylic" pos="1.95697767 -1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0302_acrylic" type="box" class="rc_acrylic" pos="1.92333657 -1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0303_acrylic" type="box" class="rc_acrylic" pos="1.8849557 -1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0304_acrylic" type="box" class="rc_acrylic" pos="1.84331004 -1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0305_acrylic" type="box" class="rc_acrylic" pos="1.8 -1.57800005 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0306_acrylic" type="box" class="rc_acrylic" pos="1.75668996 -1.58226571 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0307_acrylic" type="box" class="rc_acrylic" pos="1.7150443 -1.59489879 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0308_acrylic" type="box" class="rc_acrylic" pos="1.67666343 -1.61541379 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0309_acrylic" type="box" class="rc_acrylic" pos="1.64302233 -1.64302233 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0310_acrylic" type="box" class="rc_acrylic" pos="1.61541379 -1.67666343 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0311_acrylic" type="box" class="rc_acrylic" pos="1.59489879 -1.7150443 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0312_acrylic" type="box" class="rc_acrylic" pos="1.58226571 -1.75668996 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0313_acrylic" type="box" class="rc_acrylic" pos="1.57800005 -1.8 0.3" size="0.00300049652 0.0221606099 0.3" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0314_acrylic" type="box" class="rc_acrylic" pos="1.58226571 -1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0315_acrylic" type="box" class="rc_acrylic" pos="1.59489879 -1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0316_acrylic" type="box" class="rc_acrylic" pos="1.61541379 -1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0317_acrylic" type="box" class="rc_acrylic" pos="1.64302233 -1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0318_acrylic" type="box" class="rc_acrylic" pos="1.67666343 -1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0319_acrylic" type="box" class="rc_acrylic" pos="1.7150443 -2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0320_acrylic" type="box" class="rc_acrylic" pos="1.75668996 -2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0321_acrylic" type="box" class="rc_acrylic" pos="1.8 -2.02199995 0.3" size="0.00300049652 0.0221606099 0.3" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0322_acrylic" type="box" class="rc_acrylic" pos="1.84331004 -2.01773429 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0323_acrylic" type="box" class="rc_acrylic" pos="1.8849557 -2.00510121 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0324_acrylic" type="box" class="rc_acrylic" pos="1.92333657 -1.98458621 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0325_acrylic" type="box" class="rc_acrylic" pos="1.95697767 -1.95697767 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0326_acrylic" type="box" class="rc_acrylic" pos="1.98458621 -1.92333657 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0327_acrylic" type="box" class="rc_acrylic" pos="2.00510121 -1.8849557 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0328_acrylic" type="box" class="rc_acrylic" pos="2.01773429 -1.84331004 0.3" size="0.00300049652 0.0221606099 0.3" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0329_acrylic" type="box" class="rc_acrylic" pos="-3.37800013 3.6 0.15" size="0.00300061034 0.0221606128 0.15" quat="1 0 0 0" />
+      <geom name="rc2002_c0330_acrylic" type="box" class="rc_acrylic" pos="-3.3822658 3.64331003 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0331_acrylic" type="box" class="rc_acrylic" pos="-3.39489887 3.68495567 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0332_acrylic" type="box" class="rc_acrylic" pos="-3.41541386 3.72333652 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0333_acrylic" type="box" class="rc_acrylic" pos="-3.44302239 3.75697761 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0334_acrylic" type="box" class="rc_acrylic" pos="-3.47666348 3.78458614 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0335_acrylic" type="box" class="rc_acrylic" pos="-3.51504433 3.80510113 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0336_acrylic" type="box" class="rc_acrylic" pos="-3.55668997 3.8177342 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0337_acrylic" type="box" class="rc_acrylic" pos="-3.6 3.82199987 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0338_acrylic" type="box" class="rc_acrylic" pos="-3.64331003 3.8177342 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0339_acrylic" type="box" class="rc_acrylic" pos="-3.68495567 3.80510113 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0340_acrylic" type="box" class="rc_acrylic" pos="-3.72333652 3.78458614 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0341_acrylic" type="box" class="rc_acrylic" pos="-3.75697761 3.75697761 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0342_acrylic" type="box" class="rc_acrylic" pos="-3.78458614 3.72333652 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0343_acrylic" type="box" class="rc_acrylic" pos="-3.80510113 3.68495567 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0344_acrylic" type="box" class="rc_acrylic" pos="-3.8177342 3.64331003 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0345_acrylic" type="box" class="rc_acrylic" pos="-3.82199987 3.6 0.15" size="0.00300061034 0.0221606128 0.15" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0346_acrylic" type="box" class="rc_acrylic" pos="-3.8177342 3.55668997 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0347_acrylic" type="box" class="rc_acrylic" pos="-3.80510113 3.51504433 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0348_acrylic" type="box" class="rc_acrylic" pos="-3.78458614 3.47666348 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0349_acrylic" type="box" class="rc_acrylic" pos="-3.75697761 3.44302239 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0350_acrylic" type="box" class="rc_acrylic" pos="-3.72333652 3.41541386 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0351_acrylic" type="box" class="rc_acrylic" pos="-3.68495567 3.39489887 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0352_acrylic" type="box" class="rc_acrylic" pos="-3.64331003 3.3822658 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0353_acrylic" type="box" class="rc_acrylic" pos="-3.6 3.37800013 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0354_acrylic" type="box" class="rc_acrylic" pos="-3.55668997 3.3822658 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0355_acrylic" type="box" class="rc_acrylic" pos="-3.51504433 3.39489887 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0356_acrylic" type="box" class="rc_acrylic" pos="-3.47666348 3.41541386 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0357_acrylic" type="box" class="rc_acrylic" pos="-3.44302239 3.44302239 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0358_acrylic" type="box" class="rc_acrylic" pos="-3.41541386 3.47666348 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0359_acrylic" type="box" class="rc_acrylic" pos="-3.39489887 3.51504433 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0360_acrylic" type="box" class="rc_acrylic" pos="-3.3822658 3.55668997 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0361_acrylic" type="box" class="rc_acrylic" pos="0.221999967 3.6 0.15" size="0.0030005113 0.0221606128 0.15" quat="1 0 0 0" />
+      <geom name="rc2002_c0362_acrylic" type="box" class="rc_acrylic" pos="0.2177343 3.64331004 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0363_acrylic" type="box" class="rc_acrylic" pos="0.205101225 3.68495571 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0364_acrylic" type="box" class="rc_acrylic" pos="0.184586226 3.72333657 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0365_acrylic" type="box" class="rc_acrylic" pos="0.156977682 3.75697768 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0366_acrylic" type="box" class="rc_acrylic" pos="0.123336573 3.78458623 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0367_acrylic" type="box" class="rc_acrylic" pos="0.0849557092 3.80510123 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0368_acrylic" type="box" class="rc_acrylic" pos="0.043310045 3.8177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0369_acrylic" type="box" class="rc_acrylic" pos="1.35935774e-17 3.82199997 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0370_acrylic" type="box" class="rc_acrylic" pos="-0.043310045 3.8177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0371_acrylic" type="box" class="rc_acrylic" pos="-0.0849557092 3.80510123 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0372_acrylic" type="box" class="rc_acrylic" pos="-0.123336573 3.78458623 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0373_acrylic" type="box" class="rc_acrylic" pos="-0.156977682 3.75697768 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0374_acrylic" type="box" class="rc_acrylic" pos="-0.184586226 3.72333657 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0375_acrylic" type="box" class="rc_acrylic" pos="-0.205101225 3.68495571 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0376_acrylic" type="box" class="rc_acrylic" pos="-0.2177343 3.64331004 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0377_acrylic" type="box" class="rc_acrylic" pos="-0.221999967 3.6 0.15" size="0.0030005113 0.0221606128 0.15" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0378_acrylic" type="box" class="rc_acrylic" pos="-0.2177343 3.55668996 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0379_acrylic" type="box" class="rc_acrylic" pos="-0.205101225 3.51504429 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0380_acrylic" type="box" class="rc_acrylic" pos="-0.184586226 3.47666343 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0381_acrylic" type="box" class="rc_acrylic" pos="-0.156977682 3.44302232 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0382_acrylic" type="box" class="rc_acrylic" pos="-0.123336573 3.41541377 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0383_acrylic" type="box" class="rc_acrylic" pos="-0.0849557092 3.39489877 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0384_acrylic" type="box" class="rc_acrylic" pos="-0.043310045 3.3822657 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0385_acrylic" type="box" class="rc_acrylic" pos="-4.07807323e-17 3.37800003 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0386_acrylic" type="box" class="rc_acrylic" pos="0.043310045 3.3822657 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0387_acrylic" type="box" class="rc_acrylic" pos="0.0849557092 3.39489877 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0388_acrylic" type="box" class="rc_acrylic" pos="0.123336573 3.41541377 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0389_acrylic" type="box" class="rc_acrylic" pos="0.156977682 3.44302232 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0390_acrylic" type="box" class="rc_acrylic" pos="0.184586226 3.47666343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0391_acrylic" type="box" class="rc_acrylic" pos="0.205101225 3.51504429 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0392_acrylic" type="box" class="rc_acrylic" pos="0.2177343 3.55668996 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0393_acrylic" type="box" class="rc_acrylic" pos="3.82199987 3.6 0.15" size="0.00300061034 0.0221606128 0.15" quat="1 0 0 0" />
+      <geom name="rc2002_c0394_acrylic" type="box" class="rc_acrylic" pos="3.8177342 3.64331003 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0395_acrylic" type="box" class="rc_acrylic" pos="3.80510113 3.68495567 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0396_acrylic" type="box" class="rc_acrylic" pos="3.78458614 3.72333652 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0397_acrylic" type="box" class="rc_acrylic" pos="3.75697761 3.75697761 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0398_acrylic" type="box" class="rc_acrylic" pos="3.72333652 3.78458614 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0399_acrylic" type="box" class="rc_acrylic" pos="3.68495567 3.80510113 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0400_acrylic" type="box" class="rc_acrylic" pos="3.64331003 3.8177342 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0401_acrylic" type="box" class="rc_acrylic" pos="3.6 3.82199987 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0402_acrylic" type="box" class="rc_acrylic" pos="3.55668997 3.8177342 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0403_acrylic" type="box" class="rc_acrylic" pos="3.51504433 3.80510113 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0404_acrylic" type="box" class="rc_acrylic" pos="3.47666348 3.78458614 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0405_acrylic" type="box" class="rc_acrylic" pos="3.44302239 3.75697761 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0406_acrylic" type="box" class="rc_acrylic" pos="3.41541386 3.72333652 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0407_acrylic" type="box" class="rc_acrylic" pos="3.39489887 3.68495567 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0408_acrylic" type="box" class="rc_acrylic" pos="3.3822658 3.64331003 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0409_acrylic" type="box" class="rc_acrylic" pos="3.37800013 3.6 0.15" size="0.00300061034 0.0221606128 0.15" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0410_acrylic" type="box" class="rc_acrylic" pos="3.3822658 3.55668997 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0411_acrylic" type="box" class="rc_acrylic" pos="3.39489887 3.51504433 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0412_acrylic" type="box" class="rc_acrylic" pos="3.41541386 3.47666348 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0413_acrylic" type="box" class="rc_acrylic" pos="3.44302239 3.44302239 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0414_acrylic" type="box" class="rc_acrylic" pos="3.47666348 3.41541386 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0415_acrylic" type="box" class="rc_acrylic" pos="3.51504433 3.39489887 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0416_acrylic" type="box" class="rc_acrylic" pos="3.55668997 3.3822658 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0417_acrylic" type="box" class="rc_acrylic" pos="3.6 3.37800013 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0418_acrylic" type="box" class="rc_acrylic" pos="3.64331003 3.3822658 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0419_acrylic" type="box" class="rc_acrylic" pos="3.68495567 3.39489887 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0420_acrylic" type="box" class="rc_acrylic" pos="3.72333652 3.41541386 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0421_acrylic" type="box" class="rc_acrylic" pos="3.75697761 3.44302239 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0422_acrylic" type="box" class="rc_acrylic" pos="3.78458614 3.47666348 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0423_acrylic" type="box" class="rc_acrylic" pos="3.80510113 3.51504433 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0424_acrylic" type="box" class="rc_acrylic" pos="3.8177342 3.55668997 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0425_acrylic" type="box" class="rc_acrylic" pos="-3.37800003 0 0.15" size="0.0030005113 0.0221606128 0.15" quat="1 0 0 0" />
+      <geom name="rc2002_c0426_acrylic" type="box" class="rc_acrylic" pos="-3.3822657 0.043310045 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0427_acrylic" type="box" class="rc_acrylic" pos="-3.39489877 0.0849557092 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0428_acrylic" type="box" class="rc_acrylic" pos="-3.41541377 0.123336573 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0429_acrylic" type="box" class="rc_acrylic" pos="-3.44302232 0.156977682 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0430_acrylic" type="box" class="rc_acrylic" pos="-3.47666343 0.184586226 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0431_acrylic" type="box" class="rc_acrylic" pos="-3.51504429 0.205101225 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0432_acrylic" type="box" class="rc_acrylic" pos="-3.55668996 0.2177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0433_acrylic" type="box" class="rc_acrylic" pos="-3.6 0.221999967 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0434_acrylic" type="box" class="rc_acrylic" pos="-3.64331004 0.2177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0435_acrylic" type="box" class="rc_acrylic" pos="-3.68495571 0.205101225 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0436_acrylic" type="box" class="rc_acrylic" pos="-3.72333657 0.184586226 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0437_acrylic" type="box" class="rc_acrylic" pos="-3.75697768 0.156977682 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0438_acrylic" type="box" class="rc_acrylic" pos="-3.78458623 0.123336573 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0439_acrylic" type="box" class="rc_acrylic" pos="-3.80510123 0.0849557092 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0440_acrylic" type="box" class="rc_acrylic" pos="-3.8177343 0.043310045 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0441_acrylic" type="box" class="rc_acrylic" pos="-3.82199997 2.71871549e-17 0.15" size="0.0030005113 0.0221606128 0.15" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0442_acrylic" type="box" class="rc_acrylic" pos="-3.8177343 -0.043310045 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0443_acrylic" type="box" class="rc_acrylic" pos="-3.80510123 -0.0849557092 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0444_acrylic" type="box" class="rc_acrylic" pos="-3.78458623 -0.123336573 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0445_acrylic" type="box" class="rc_acrylic" pos="-3.75697768 -0.156977682 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0446_acrylic" type="box" class="rc_acrylic" pos="-3.72333657 -0.184586226 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0447_acrylic" type="box" class="rc_acrylic" pos="-3.68495571 -0.205101225 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0448_acrylic" type="box" class="rc_acrylic" pos="-3.64331004 -0.2177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0449_acrylic" type="box" class="rc_acrylic" pos="-3.6 -0.221999967 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0450_acrylic" type="box" class="rc_acrylic" pos="-3.55668996 -0.2177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0451_acrylic" type="box" class="rc_acrylic" pos="-3.51504429 -0.205101225 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0452_acrylic" type="box" class="rc_acrylic" pos="-3.47666343 -0.184586226 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0453_acrylic" type="box" class="rc_acrylic" pos="-3.44302232 -0.156977682 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0454_acrylic" type="box" class="rc_acrylic" pos="-3.41541377 -0.123336573 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0455_acrylic" type="box" class="rc_acrylic" pos="-3.39489877 -0.0849557092 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0456_acrylic" type="box" class="rc_acrylic" pos="-3.3822657 -0.043310045 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0457_acrylic" type="box" class="rc_acrylic" pos="3.82199997 0 0.15" size="0.0030005113 0.0221606128 0.15" quat="1 0 0 0" />
+      <geom name="rc2002_c0458_acrylic" type="box" class="rc_acrylic" pos="3.8177343 0.043310045 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0459_acrylic" type="box" class="rc_acrylic" pos="3.80510123 0.0849557092 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0460_acrylic" type="box" class="rc_acrylic" pos="3.78458623 0.123336573 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0461_acrylic" type="box" class="rc_acrylic" pos="3.75697768 0.156977682 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0462_acrylic" type="box" class="rc_acrylic" pos="3.72333657 0.184586226 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0463_acrylic" type="box" class="rc_acrylic" pos="3.68495571 0.205101225 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0464_acrylic" type="box" class="rc_acrylic" pos="3.64331004 0.2177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0465_acrylic" type="box" class="rc_acrylic" pos="3.6 0.221999967 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0466_acrylic" type="box" class="rc_acrylic" pos="3.55668996 0.2177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0467_acrylic" type="box" class="rc_acrylic" pos="3.51504429 0.205101225 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0468_acrylic" type="box" class="rc_acrylic" pos="3.47666343 0.184586226 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0469_acrylic" type="box" class="rc_acrylic" pos="3.44302232 0.156977682 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0470_acrylic" type="box" class="rc_acrylic" pos="3.41541377 0.123336573 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0471_acrylic" type="box" class="rc_acrylic" pos="3.39489877 0.0849557092 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0472_acrylic" type="box" class="rc_acrylic" pos="3.3822657 0.043310045 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0473_acrylic" type="box" class="rc_acrylic" pos="3.37800003 2.71871549e-17 0.15" size="0.0030005113 0.0221606128 0.15" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0474_acrylic" type="box" class="rc_acrylic" pos="3.3822657 -0.043310045 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0475_acrylic" type="box" class="rc_acrylic" pos="3.39489877 -0.0849557092 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0476_acrylic" type="box" class="rc_acrylic" pos="3.41541377 -0.123336573 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0477_acrylic" type="box" class="rc_acrylic" pos="3.44302232 -0.156977682 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0478_acrylic" type="box" class="rc_acrylic" pos="3.47666343 -0.184586226 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0479_acrylic" type="box" class="rc_acrylic" pos="3.51504429 -0.205101225 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0480_acrylic" type="box" class="rc_acrylic" pos="3.55668996 -0.2177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0481_acrylic" type="box" class="rc_acrylic" pos="3.6 -0.221999967 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0482_acrylic" type="box" class="rc_acrylic" pos="3.64331004 -0.2177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0483_acrylic" type="box" class="rc_acrylic" pos="3.68495571 -0.205101225 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0484_acrylic" type="box" class="rc_acrylic" pos="3.72333657 -0.184586226 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0485_acrylic" type="box" class="rc_acrylic" pos="3.75697768 -0.156977682 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0486_acrylic" type="box" class="rc_acrylic" pos="3.78458623 -0.123336573 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0487_acrylic" type="box" class="rc_acrylic" pos="3.80510123 -0.0849557092 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0488_acrylic" type="box" class="rc_acrylic" pos="3.8177343 -0.043310045 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0489_acrylic" type="box" class="rc_acrylic" pos="-3.37800013 -3.6 0.15" size="0.00300061034 0.0221606128 0.15" quat="1 0 0 0" />
+      <geom name="rc2002_c0490_acrylic" type="box" class="rc_acrylic" pos="-3.3822658 -3.55668997 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0491_acrylic" type="box" class="rc_acrylic" pos="-3.39489887 -3.51504433 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0492_acrylic" type="box" class="rc_acrylic" pos="-3.41541386 -3.47666348 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0493_acrylic" type="box" class="rc_acrylic" pos="-3.44302239 -3.44302239 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0494_acrylic" type="box" class="rc_acrylic" pos="-3.47666348 -3.41541386 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0495_acrylic" type="box" class="rc_acrylic" pos="-3.51504433 -3.39489887 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0496_acrylic" type="box" class="rc_acrylic" pos="-3.55668997 -3.3822658 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0497_acrylic" type="box" class="rc_acrylic" pos="-3.6 -3.37800013 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0498_acrylic" type="box" class="rc_acrylic" pos="-3.64331003 -3.3822658 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0499_acrylic" type="box" class="rc_acrylic" pos="-3.68495567 -3.39489887 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0500_acrylic" type="box" class="rc_acrylic" pos="-3.72333652 -3.41541386 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0501_acrylic" type="box" class="rc_acrylic" pos="-3.75697761 -3.44302239 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0502_acrylic" type="box" class="rc_acrylic" pos="-3.78458614 -3.47666348 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0503_acrylic" type="box" class="rc_acrylic" pos="-3.80510113 -3.51504433 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0504_acrylic" type="box" class="rc_acrylic" pos="-3.8177342 -3.55668997 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0505_acrylic" type="box" class="rc_acrylic" pos="-3.82199987 -3.6 0.15" size="0.00300061034 0.0221606128 0.15" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0506_acrylic" type="box" class="rc_acrylic" pos="-3.8177342 -3.64331003 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0507_acrylic" type="box" class="rc_acrylic" pos="-3.80510113 -3.68495567 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0508_acrylic" type="box" class="rc_acrylic" pos="-3.78458614 -3.72333652 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0509_acrylic" type="box" class="rc_acrylic" pos="-3.75697761 -3.75697761 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0510_acrylic" type="box" class="rc_acrylic" pos="-3.72333652 -3.78458614 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0511_acrylic" type="box" class="rc_acrylic" pos="-3.68495567 -3.80510113 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0512_acrylic" type="box" class="rc_acrylic" pos="-3.64331003 -3.8177342 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0513_acrylic" type="box" class="rc_acrylic" pos="-3.6 -3.82199987 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0514_acrylic" type="box" class="rc_acrylic" pos="-3.55668997 -3.8177342 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0515_acrylic" type="box" class="rc_acrylic" pos="-3.51504433 -3.80510113 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0516_acrylic" type="box" class="rc_acrylic" pos="-3.47666348 -3.78458614 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0517_acrylic" type="box" class="rc_acrylic" pos="-3.44302239 -3.75697761 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0518_acrylic" type="box" class="rc_acrylic" pos="-3.41541386 -3.72333652 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0519_acrylic" type="box" class="rc_acrylic" pos="-3.39489887 -3.68495567 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0520_acrylic" type="box" class="rc_acrylic" pos="-3.3822658 -3.64331003 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0521_acrylic" type="box" class="rc_acrylic" pos="0.221999967 -3.6 0.15" size="0.0030005113 0.0221606128 0.15" quat="1 0 0 0" />
+      <geom name="rc2002_c0522_acrylic" type="box" class="rc_acrylic" pos="0.2177343 -3.55668996 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0523_acrylic" type="box" class="rc_acrylic" pos="0.205101225 -3.51504429 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0524_acrylic" type="box" class="rc_acrylic" pos="0.184586226 -3.47666343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0525_acrylic" type="box" class="rc_acrylic" pos="0.156977682 -3.44302232 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0526_acrylic" type="box" class="rc_acrylic" pos="0.123336573 -3.41541377 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0527_acrylic" type="box" class="rc_acrylic" pos="0.0849557092 -3.39489877 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0528_acrylic" type="box" class="rc_acrylic" pos="0.043310045 -3.3822657 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0529_acrylic" type="box" class="rc_acrylic" pos="1.35935774e-17 -3.37800003 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0530_acrylic" type="box" class="rc_acrylic" pos="-0.043310045 -3.3822657 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0531_acrylic" type="box" class="rc_acrylic" pos="-0.0849557092 -3.39489877 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0532_acrylic" type="box" class="rc_acrylic" pos="-0.123336573 -3.41541377 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0533_acrylic" type="box" class="rc_acrylic" pos="-0.156977682 -3.44302232 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0534_acrylic" type="box" class="rc_acrylic" pos="-0.184586226 -3.47666343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0535_acrylic" type="box" class="rc_acrylic" pos="-0.205101225 -3.51504429 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0536_acrylic" type="box" class="rc_acrylic" pos="-0.2177343 -3.55668996 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0537_acrylic" type="box" class="rc_acrylic" pos="-0.221999967 -3.6 0.15" size="0.0030005113 0.0221606128 0.15" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0538_acrylic" type="box" class="rc_acrylic" pos="-0.2177343 -3.64331004 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0539_acrylic" type="box" class="rc_acrylic" pos="-0.205101225 -3.68495571 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0540_acrylic" type="box" class="rc_acrylic" pos="-0.184586226 -3.72333657 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0541_acrylic" type="box" class="rc_acrylic" pos="-0.156977682 -3.75697768 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0542_acrylic" type="box" class="rc_acrylic" pos="-0.123336573 -3.78458623 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0543_acrylic" type="box" class="rc_acrylic" pos="-0.0849557092 -3.80510123 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0544_acrylic" type="box" class="rc_acrylic" pos="-0.043310045 -3.8177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0545_acrylic" type="box" class="rc_acrylic" pos="-4.07807323e-17 -3.82199997 0.15" size="0.0030005113 0.0221606128 0.15" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0546_acrylic" type="box" class="rc_acrylic" pos="0.043310045 -3.8177343 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0547_acrylic" type="box" class="rc_acrylic" pos="0.0849557092 -3.80510123 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0548_acrylic" type="box" class="rc_acrylic" pos="0.123336573 -3.78458623 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0549_acrylic" type="box" class="rc_acrylic" pos="0.156977682 -3.75697768 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0550_acrylic" type="box" class="rc_acrylic" pos="0.184586226 -3.72333657 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0551_acrylic" type="box" class="rc_acrylic" pos="0.205101225 -3.68495571 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0552_acrylic" type="box" class="rc_acrylic" pos="0.2177343 -3.64331004 0.15" size="0.0030005113 0.0221606128 0.15" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0553_acrylic" type="box" class="rc_acrylic" pos="3.82199987 -3.6 0.15" size="0.00300061034 0.0221606128 0.15" quat="1 0 0 0" />
+      <geom name="rc2002_c0554_acrylic" type="box" class="rc_acrylic" pos="3.8177342 -3.55668997 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2002_c0555_acrylic" type="box" class="rc_acrylic" pos="3.80510113 -3.51504433 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2002_c0556_acrylic" type="box" class="rc_acrylic" pos="3.78458614 -3.47666348 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2002_c0557_acrylic" type="box" class="rc_acrylic" pos="3.75697761 -3.44302239 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2002_c0558_acrylic" type="box" class="rc_acrylic" pos="3.72333652 -3.41541386 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2002_c0559_acrylic" type="box" class="rc_acrylic" pos="3.68495567 -3.39489887 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2002_c0560_acrylic" type="box" class="rc_acrylic" pos="3.64331003 -3.3822658 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2002_c0561_acrylic" type="box" class="rc_acrylic" pos="3.6 -3.37800013 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0562_acrylic" type="box" class="rc_acrylic" pos="3.55668997 -3.3822658 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0563_acrylic" type="box" class="rc_acrylic" pos="3.51504433 -3.39489887 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0564_acrylic" type="box" class="rc_acrylic" pos="3.47666348 -3.41541386 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0565_acrylic" type="box" class="rc_acrylic" pos="3.44302239 -3.44302239 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0566_acrylic" type="box" class="rc_acrylic" pos="3.41541386 -3.47666348 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0567_acrylic" type="box" class="rc_acrylic" pos="3.39489887 -3.51504433 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0568_acrylic" type="box" class="rc_acrylic" pos="3.3822658 -3.55668997 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0569_acrylic" type="box" class="rc_acrylic" pos="3.37800013 -3.6 0.15" size="0.00300061034 0.0221606128 0.15" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2002_c0570_acrylic" type="box" class="rc_acrylic" pos="3.3822658 -3.64331003 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2002_c0571_acrylic" type="box" class="rc_acrylic" pos="3.39489887 -3.68495567 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2002_c0572_acrylic" type="box" class="rc_acrylic" pos="3.41541386 -3.72333652 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2002_c0573_acrylic" type="box" class="rc_acrylic" pos="3.44302239 -3.75697761 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2002_c0574_acrylic" type="box" class="rc_acrylic" pos="3.47666348 -3.78458614 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2002_c0575_acrylic" type="box" class="rc_acrylic" pos="3.51504433 -3.80510113 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2002_c0576_acrylic" type="box" class="rc_acrylic" pos="3.55668997 -3.8177342 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2002_c0577_acrylic" type="box" class="rc_acrylic" pos="3.6 -3.82199987 0.15" size="0.00300061034 0.0221606128 0.15" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2002_c0578_acrylic" type="box" class="rc_acrylic" pos="3.64331003 -3.8177342 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2002_c0579_acrylic" type="box" class="rc_acrylic" pos="3.68495567 -3.80510113 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2002_c0580_acrylic" type="box" class="rc_acrylic" pos="3.72333652 -3.78458614 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2002_c0581_acrylic" type="box" class="rc_acrylic" pos="3.75697761 -3.75697761 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2002_c0582_acrylic" type="box" class="rc_acrylic" pos="3.78458614 -3.72333652 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2002_c0583_acrylic" type="box" class="rc_acrylic" pos="3.80510113 -3.68495567 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2002_c0584_acrylic" type="box" class="rc_acrylic" pos="3.8177342 -3.64331003 0.15" size="0.00300061034 0.0221606128 0.15" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2002_c0585_acrylic" type="box" class="rc_acrylic" pos="-8.5 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0586_acrylic" type="box" class="rc_acrylic" pos="-7.7 -8.65 0.075" size="0.81 0.01 0.075" />
+      <geom name="rc2002_c0587_acrylic" type="box" class="rc_acrylic" pos="-6.9 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0588_acrylic" type="box" class="rc_acrylic" pos="-7.7 -7.05 0.075" size="0.81 0.01 0.075" />
+      <geom name="rc2002_c0589_acrylic" type="box" class="rc_acrylic" pos="-8.1 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0590_acrylic" type="box" class="rc_acrylic" pos="-8.3 -8.25 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0591_acrylic" type="box" class="rc_acrylic" pos="-7.9 -8.25 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0592_acrylic" type="box" class="rc_acrylic" pos="-7.5 -8.25 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0593_acrylic" type="box" class="rc_acrylic" pos="-7.1 -8.25 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0594_acrylic" type="box" class="rc_acrylic" pos="-7.7 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0595_acrylic" type="box" class="rc_acrylic" pos="-8.3 -7.85 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0596_acrylic" type="box" class="rc_acrylic" pos="-7.9 -7.85 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0597_acrylic" type="box" class="rc_acrylic" pos="-7.5 -7.85 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0598_acrylic" type="box" class="rc_acrylic" pos="-7.1 -7.85 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0599_acrylic" type="box" class="rc_acrylic" pos="-7.3 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0600_acrylic" type="box" class="rc_acrylic" pos="-8.3 -7.45 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0601_acrylic" type="box" class="rc_acrylic" pos="-7.9 -7.45 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0602_acrylic" type="box" class="rc_acrylic" pos="-7.5 -7.45 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0603_acrylic" type="box" class="rc_acrylic" pos="-7.1 -7.45 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0604_acrylic" type="box" class="rc_acrylic" pos="6.9 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0605_acrylic" type="box" class="rc_acrylic" pos="7.7 -8.65 0.075" size="0.81 0.01 0.075" />
+      <geom name="rc2002_c0606_acrylic" type="box" class="rc_acrylic" pos="8.5 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0607_acrylic" type="box" class="rc_acrylic" pos="7.7 -7.05 0.075" size="0.81 0.01 0.075" />
+      <geom name="rc2002_c0608_acrylic" type="box" class="rc_acrylic" pos="7.3 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0609_acrylic" type="box" class="rc_acrylic" pos="7.1 -8.25 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0610_acrylic" type="box" class="rc_acrylic" pos="7.5 -8.25 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0611_acrylic" type="box" class="rc_acrylic" pos="7.9 -8.25 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0612_acrylic" type="box" class="rc_acrylic" pos="8.3 -8.25 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0613_acrylic" type="box" class="rc_acrylic" pos="7.7 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0614_acrylic" type="box" class="rc_acrylic" pos="7.1 -7.85 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0615_acrylic" type="box" class="rc_acrylic" pos="7.5 -7.85 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0616_acrylic" type="box" class="rc_acrylic" pos="7.9 -7.85 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0617_acrylic" type="box" class="rc_acrylic" pos="8.3 -7.85 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0618_acrylic" type="box" class="rc_acrylic" pos="8.1 -7.85 0.075" size="0.01 0.79 0.075" />
+      <geom name="rc2002_c0619_acrylic" type="box" class="rc_acrylic" pos="7.1 -7.45 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0620_acrylic" type="box" class="rc_acrylic" pos="7.5 -7.45 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0621_acrylic" type="box" class="rc_acrylic" pos="7.9 -7.45 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_c0622_acrylic" type="box" class="rc_acrylic" pos="8.3 -7.45 0.075" size="0.19 0.01 0.075" />
+      <geom name="rc2002_v032" type="mesh" mesh="rc2002_v032" group="2" mass="0" contype="0" conaffinity="0" rgba="0.76863 0.85098 0.41569 1" />
+      <geom name="rc2002_v033" type="mesh" mesh="rc2002_v033" group="2" mass="0" contype="0" conaffinity="0" rgba="0.03137 0.46667 0.32549 1" />
+      <geom name="rc2002_v034" type="mesh" mesh="rc2002_v034" group="2" mass="0" contype="0" conaffinity="0" rgba="1 1 1 1" />
+      <geom name="rc2002_v035" type="mesh" mesh="rc2002_v035" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.85882 0.33333 1" />
+      <geom name="rc2002_v036" type="mesh" mesh="rc2002_v036" group="2" mass="0" contype="0" conaffinity="0" rgba="0.92941 0.1451 0.18824 1" />
+      <geom name="rc2002_v037" type="mesh" mesh="rc2002_v037" group="2" mass="0" contype="0" conaffinity="0" rgba="0 0.72549 0.31373 1" />
+      <geom name="rc2002_v038" type="mesh" mesh="rc2002_v038" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.81176 0.03922 1" />
+      <geom name="rc2002_v039" type="mesh" mesh="rc2002_v039" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+      <geom name="rc2002_v040" type="mesh" mesh="rc2002_v040" group="2" mass="0" contype="0" conaffinity="0" rgba="0.6902 0.87451 0.9098 1" />
+      <geom name="rc2002_v041" type="mesh" mesh="rc2002_v041" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_01" pos="-8.3 -8.45 0.15">
+      <freejoint name="rc2002_beach_01_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0000_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v000" type="mesh" mesh="rc2002_v000" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_02" pos="-8.3 -8.05 0.15">
+      <freejoint name="rc2002_beach_02_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0001_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v001" type="mesh" mesh="rc2002_v001" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_03" pos="-8.3 -7.65 0.15">
+      <freejoint name="rc2002_beach_03_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0002_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v002" type="mesh" mesh="rc2002_v002" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_04" pos="-8.3 -7.25 0.15">
+      <freejoint name="rc2002_beach_04_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0003_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v003" type="mesh" mesh="rc2002_v003" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_05" pos="-7.9 -8.45 0.15">
+      <freejoint name="rc2002_beach_05_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0004_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v004" type="mesh" mesh="rc2002_v004" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_06" pos="-7.9 -8.05 0.15">
+      <freejoint name="rc2002_beach_06_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0005_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v005" type="mesh" mesh="rc2002_v005" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_07" pos="-7.9 -7.65 0.15">
+      <freejoint name="rc2002_beach_07_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0006_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v006" type="mesh" mesh="rc2002_v006" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_08" pos="-7.9 -7.25 0.15">
+      <freejoint name="rc2002_beach_08_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0007_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v007" type="mesh" mesh="rc2002_v007" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_09" pos="-7.5 -8.45 0.15">
+      <freejoint name="rc2002_beach_09_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0008_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v008" type="mesh" mesh="rc2002_v008" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_10" pos="-7.5 -8.05 0.15">
+      <freejoint name="rc2002_beach_10_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0009_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v009" type="mesh" mesh="rc2002_v009" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_11" pos="-7.5 -7.65 0.15">
+      <freejoint name="rc2002_beach_11_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0010_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v010" type="mesh" mesh="rc2002_v010" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_12" pos="-7.5 -7.25 0.15">
+      <freejoint name="rc2002_beach_12_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0011_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v011" type="mesh" mesh="rc2002_v011" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_13" pos="-7.1 -8.45 0.15">
+      <freejoint name="rc2002_beach_13_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0012_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v012" type="mesh" mesh="rc2002_v012" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_14" pos="-7.1 -8.05 0.15">
+      <freejoint name="rc2002_beach_14_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0013_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v013" type="mesh" mesh="rc2002_v013" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_15" pos="-7.1 -7.65 0.15">
+      <freejoint name="rc2002_beach_15_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0014_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v014" type="mesh" mesh="rc2002_v014" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_16" pos="-7.1 -7.25 0.15">
+      <freejoint name="rc2002_beach_16_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0015_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v015" type="mesh" mesh="rc2002_v015" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.11373 0.21176 1" />
+    </body>
+    <body name="rc2002_beach_17" pos="7.1 -8.45 0.15">
+      <freejoint name="rc2002_beach_17_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0016_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v016" type="mesh" mesh="rc2002_v016" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_18" pos="7.1 -8.05 0.15">
+      <freejoint name="rc2002_beach_18_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0017_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v017" type="mesh" mesh="rc2002_v017" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_19" pos="7.1 -7.65 0.15">
+      <freejoint name="rc2002_beach_19_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0018_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v018" type="mesh" mesh="rc2002_v018" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_20" pos="7.1 -7.25 0.15">
+      <freejoint name="rc2002_beach_20_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0019_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v019" type="mesh" mesh="rc2002_v019" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_21" pos="7.5 -8.45 0.15">
+      <freejoint name="rc2002_beach_21_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0020_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v020" type="mesh" mesh="rc2002_v020" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_22" pos="7.5 -8.05 0.15">
+      <freejoint name="rc2002_beach_22_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0021_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v021" type="mesh" mesh="rc2002_v021" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_23" pos="7.5 -7.65 0.15">
+      <freejoint name="rc2002_beach_23_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0022_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v022" type="mesh" mesh="rc2002_v022" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_24" pos="7.5 -7.25 0.15">
+      <freejoint name="rc2002_beach_24_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0023_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v023" type="mesh" mesh="rc2002_v023" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_25" pos="7.9 -8.45 0.15">
+      <freejoint name="rc2002_beach_25_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0024_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v024" type="mesh" mesh="rc2002_v024" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_26" pos="7.9 -8.05 0.15">
+      <freejoint name="rc2002_beach_26_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0025_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v025" type="mesh" mesh="rc2002_v025" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_27" pos="7.9 -7.65 0.15">
+      <freejoint name="rc2002_beach_27_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0026_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v026" type="mesh" mesh="rc2002_v026" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_28" pos="7.9 -7.25 0.15">
+      <freejoint name="rc2002_beach_28_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0027_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v027" type="mesh" mesh="rc2002_v027" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_29" pos="8.3 -8.45 0.15">
+      <freejoint name="rc2002_beach_29_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0028_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v028" type="mesh" mesh="rc2002_v028" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_30" pos="8.3 -8.05 0.15">
+      <freejoint name="rc2002_beach_30_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0029_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v029" type="mesh" mesh="rc2002_v029" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_31" pos="8.3 -7.65 0.15">
+      <freejoint name="rc2002_beach_31_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0030_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v030" type="mesh" mesh="rc2002_v030" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+    <body name="rc2002_beach_32" pos="8.3 -7.25 0.15">
+      <freejoint name="rc2002_beach_32_joint" />
+      <inertial mass="0.05" pos="0 0 0" diaginertia="0.00075 0.00075 0.00075" />
+      <geom name="rc2002_c0031_vinyl" type="sphere" class="rc_vinyl" size="0.15" pos="0 0 0" condim="6" priority="3" friction="0.6 0.003 0.003" solref="-29000 -95" solimp="0.4 0.78 0.014 0.45 2" />
+      <geom name="rc2002_v031" type="mesh" mesh="rc2002_v031" group="2" mass="0" contype="0" conaffinity="0" rgba="0.0902 0.29412 0.89804 1" />
+    </body>
+  </worldbody>
+  <statistic center="0 0.899999619 0.499" extent="22.8620002" />
+</mujoco>

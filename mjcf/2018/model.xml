@@ -1,0 +1,1497 @@
+<mujoco model="ROBOCON 2018">
+  <compiler angle="radian" inertiafromgeom="auto" autolimits="true" />
+  <option timestep="0.001" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" impratio="5" iterations="60" tolerance="1e-9" density="1.2" viscosity="0.000018" />
+  <visual>
+    <global azimuth="110" elevation="-52" offwidth="1600" offheight="1200" />
+    <map znear="0.002" zfar="8" />
+    <headlight ambient="0.52 0.52 0.52" diffuse="0.45 0.45 0.45" specular="0.05 0.05 0.05" />
+    <rgba fog="0.13 0.16 0.2 1" />
+    <quality shadowsize="2048" />
+  </visual>
+  <default>
+    <default class="rc_vinyl">
+      <geom group="3" priority="1" condim="4" friction="0.82 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_painted_wood">
+      <geom group="3" priority="1" condim="4" friction="0.68 0.0025 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plywood">
+      <geom group="3" priority="1" condim="4" friction="0.74 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_concrete">
+      <geom group="3" priority="1" condim="4" friction="0.9 0.0035 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_steel">
+      <geom group="3" priority="1" condim="4" friction="0.46 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_aluminum">
+      <geom group="3" priority="1" condim="4" friction="0.5 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plastic">
+      <geom group="3" priority="1" condim="4" friction="0.52 0.002 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_acrylic">
+      <geom group="3" priority="1" condim="4" friction="0.48 0.0015 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_rubber">
+      <geom group="3" priority="1" condim="4" friction="1.05 0.005 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_carpet">
+      <geom group="3" priority="1" condim="4" friction="0.85 0.004 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_foam">
+      <geom group="3" priority="1" condim="4" friction="0.83 0.005 0" solref="0.014 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_cardboard">
+      <geom group="3" priority="1" condim="4" friction="0.57 0.003 0" solref="0.008 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="rc2018_h0121" vertex="-2.6975 0.025 -0.1 -2.6975 0.025 0.1 -2.6475 -0.025 -0.1 -2.6475 -0.025 0.1 2.6975 -0.025 -0.1 2.6975 -0.025 0.1 2.6975 0.025 -0.1 2.6975 0.025 0.1" inertia="convex" />
+    <mesh name="rc2018_h0122" vertex="-0.025 -7.0125 -0.1 -0.025 -7.0125 0.1 -0.025 7.0125 -0.1 -0.025 7.0125 0.1 0.025 -7.0125 -0.1 0.025 -7.0125 0.1 0.025 6.9625 -0.1 0.025 6.9625 0.1" inertia="convex" />
+    <mesh name="rc2018_h0125" vertex="-0.025 -3.4625 -0.05 -0.025 -3.4625 0.05 -0.025 3.5125 -0.05 -0.025 3.5125 0.05 0.025 -3.5125 -0.05 0.025 -3.5125 0.05 0.025 3.5125 -0.05 0.025 3.5125 0.05" inertia="convex" />
+    <mesh name="rc2018_h0126" vertex="-0.025 -1.0275 -0.05 -0.025 -1.0275 0.05 -0.025 0.9775 -0.05 -0.025 0.9775 0.05 0.025 -1.0275 -0.05 0.025 -1.0275 0.05 0.025 1.0275 -0.05 0.025 1.0275 0.05" inertia="convex" />
+    <mesh name="rc2018_h0127" vertex="-1.655 0.025 -0.05 -1.655 0.025 0.05 -1.605 -0.025 -0.05 -1.605 -0.025 0.05 1.605 0.025 -0.05 1.605 0.025 0.05 1.655 -0.025 -0.05 1.655 -0.025 0.05" inertia="convex" />
+    <mesh name="rc2018_h0128" vertex="-1.655 -0.025 -0.05 -1.655 -0.025 0.05 -1.605 0.025 -0.05 -1.605 0.025 0.05 1.605 -0.025 -0.05 1.605 -0.025 0.05 1.655 0.025 -0.05 1.655 0.025 0.05" inertia="convex" />
+    <mesh name="rc2018_h0129" vertex="-0.025 -1.51 -0.05 -0.025 -1.51 0.05 -0.025 1.51 -0.05 -0.025 1.51 0.05 0.025 -1.46 -0.05 0.025 -1.46 0.05 0.025 1.46 -0.05 0.025 1.46 0.05" inertia="convex" />
+    <mesh name="rc2018_h0130" vertex="-0.025 -1.025 -0.05 -0.025 -1.025 0.05 -0.025 0.975 -0.05 -0.025 0.975 0.05 0.025 -0.975 -0.05 0.025 -0.975 0.05 0.025 1.025 -0.05 0.025 1.025 0.05" inertia="convex" />
+    <mesh name="rc2018_h0131" vertex="-1.655 -0.025 -0.05 -1.655 -0.025 0.05 -1.605 0.025 -0.05 -1.605 0.025 0.05 1.605 -0.025 -0.05 1.605 -0.025 0.05 1.655 0.025 -0.05 1.655 0.025 0.05" inertia="convex" />
+    <mesh name="rc2018_h0132" vertex="-0.025 -6.9625 -0.1 -0.025 -6.9625 0.1 -0.025 7.0125 -0.1 -0.025 7.0125 0.1 0.025 -7.0125 -0.1 0.025 -7.0125 0.1 0.025 7.0125 -0.1 0.025 7.0125 0.1" inertia="convex" />
+    <mesh name="rc2018_h0133" vertex="-2.6975 -0.025 -0.1 -2.6975 -0.025 0.1 -2.6975 0.025 -0.1 -2.6975 0.025 0.1 2.6475 0.025 -0.1 2.6475 0.025 0.1 2.6975 -0.025 -0.1 2.6975 -0.025 0.1" inertia="convex" />
+    <mesh name="rc2018_h0134" vertex="-1.63 -0.0250005 -0.1 -1.63 -0.0250005 0.1 -1.63 0.0249995 -0.1 -1.63 0.0249995 0.1 1.63 -0.0249995 -0.1 1.63 -0.0249995 0.1 1.63 0.0250005 -0.1 1.63 0.0250005 0.1" inertia="convex" />
+    <mesh name="rc2018_h0136" vertex="-0.025 -3.5125 -0.05 -0.025 -3.5125 0.05 -0.025 3.5125 -0.05 -0.025 3.5125 0.05 0.025 -3.5125 -0.05 0.025 -3.5125 0.05 0.025 3.4625 -0.05 0.025 3.4625 0.05" inertia="convex" />
+    <mesh name="rc2018_h0137" vertex="-0.025 -1.0275 -0.05 -0.025 -1.0275 0.05 -0.025 1.0275 -0.05 -0.025 1.0275 0.05 0.025 -0.9775 -0.05 0.025 -0.9775 0.05 0.025 1.0275 -0.05 0.025 1.0275 0.05" inertia="convex" />
+    <mesh name="rc2018_h0138" vertex="-1.655 0.025 -0.05 -1.655 0.025 0.05 -1.605 -0.025 -0.05 -1.605 -0.025 0.05 1.605 0.025 -0.05 1.605 0.025 0.05 1.655 -0.025 -0.05 1.655 -0.025 0.05" inertia="convex" />
+    <mesh name="rc2018_h0139" vertex="-1.655 -0.025 -0.05 -1.655 -0.025 0.05 -1.605 0.025 -0.05 -1.605 0.025 0.05 1.605 -0.025 -0.05 1.605 -0.025 0.05 1.655 0.025 -0.05 1.655 0.025 0.05" inertia="convex" />
+    <mesh name="rc2018_h0140" vertex="-0.025 -1.46 -0.05 -0.025 -1.46 0.05 -0.025 1.46 -0.05 -0.025 1.46 0.05 0.025 -1.51 -0.05 0.025 -1.51 0.05 0.025 1.51 -0.05 0.025 1.51 0.05" inertia="convex" />
+    <mesh name="rc2018_h0141" vertex="-0.025 -1.025 -0.05 -0.025 -1.025 0.05 -0.025 0.975 -0.05 -0.025 0.975 0.05 0.025 -0.975 -0.05 0.025 -0.975 0.05 0.025 1.025 -0.05 0.025 1.025 0.05" inertia="convex" />
+    <mesh name="rc2018_h0142" vertex="-1.655 -0.025 -0.05 -1.655 -0.025 0.05 -1.605 0.025 -0.05 -1.605 0.025 0.05 1.605 -0.025 -0.05 1.605 -0.025 0.05 1.655 0.025 -0.05 1.655 0.025 0.05" inertia="convex" />
+    <mesh name="rc2018_h0145" vertex="-0.6 0 -0.01 -0.6 0 0.01 -0.59872 -0.03924 -0.01 -0.59872 -0.03924 0.01 -0.59872 0.03924 -0.01 -0.59872 0.03924 0.01 -0.59487 -0.07832 -0.01 -0.59487 -0.07832 0.01 -0.59487 0.07832 -0.01 -0.59487 0.07832 0.01 -0.58847 -0.11705 -0.01 -0.58847 -0.11705 0.01 -0.58847 0.11705 -0.01 -0.58847 0.11705 0.01 -0.57956 -0.15529 -0.01 -0.57956 -0.15529 0.01 -0.57956 0.15529 -0.01 -0.57956 0.15529 0.01 -0.56816 -0.19286 -0.01 -0.56816 -0.19286 0.01 -0.56816 0.19286 -0.01 -0.56816 0.19286 0.01 -0.55433 -0.22961 -0.01 -0.55433 -0.22961 0.01 -0.55433 0.22961 -0.01 -0.55433 0.22961 0.01 -0.53812 -0.26537 -0.01 -0.53812 -0.26537 0.01 -0.53812 0.26537 -0.01 -0.53812 0.26537 0.01 -0.51962 -0.3 -0.01 -0.51962 -0.3 0.01 -0.51962 0.3 -0.01 -0.51962 0.3 0.01 -0.49888 -0.33334 -0.01 -0.49888 -0.33334 0.01 -0.49888 0.33334 -0.01 -0.49888 0.33334 0.01 -0.47601 -0.36526 -0.01 -0.47601 -0.36526 0.01 -0.47601 0.36526 -0.01 -0.47601 0.36526 0.01 -0.4511 -0.39561 -0.01 -0.4511 -0.39561 0.01 -0.4511 0.39561 -0.01 -0.4511 0.39561 0.01 -0.42426 -0.42426 -0.01 -0.42426 -0.42426 0.01 -0.42426 0.42426 -0.01 -0.42426 0.42426 0.01 -0.39561 -0.4511 -0.01 -0.39561 -0.4511 0.01 -0.39561 0.4511 -0.01 -0.39561 0.4511 0.01 -0.36526 -0.47601 -0.01 -0.36526 -0.47601 0.01 -0.36526 0.47601 -0.01 -0.36526 0.47601 0.01 -0.33334 -0.49888 -0.01 -0.33334 -0.49888 0.01 -0.33334 0.49888 -0.01 -0.33334 0.49888 0.01 -0.3 -0.51961 -0.01 -0.3 -0.51961 0.01 -0.3 0.51962 -0.01 -0.3 0.51962 0.01 -0.26537 -0.53812 -0.01 -0.26537 -0.53812 0.01 -0.26537 0.53812 -0.01 -0.26537 0.53812 0.01 -0.22961 -0.55433 -0.01 -0.22961 -0.55433 0.01 -0.22961 0.55433 -0.01 -0.22961 0.55433 0.01 -0.19286 -0.56816 -0.01 -0.19286 -0.56816 0.01 -0.19286 0.56816 -0.01 -0.19286 0.56816 0.01 -0.15529 -0.57956 -0.01 -0.15529 -0.57956 0.01 -0.15529 0.57956 -0.01 -0.15529 0.57956 0.01 -0.11705 -0.58847 -0.01 -0.11705 -0.58847 0.01 -0.11705 0.58847 -0.01 -0.11705 0.58847 0.01 -0.07832 -0.59487 -0.01 -0.07832 -0.59487 0.01 -0.07832 0.59487 -0.01 -0.07832 0.59487 0.01 -0.03924 -0.59872 -0.01 -0.03924 -0.59872 0.01 -0.03924 0.59872 -0.01 -0.03924 0.59872 0.01 -0 -0.6 -0.01 -0 -0.6 0.01 0 0.6 -0.01 0 0.6 0.01 0.03924 -0.59872 -0.01 0.03924 -0.59872 0.01 0.03924 0.59872 -0.01 0.03924 0.59872 0.01 0.07832 -0.59487 -0.01 0.07832 -0.59487 0.01 0.07832 0.59487 -0.01 0.07832 0.59487 0.01 0.11705 -0.58847 -0.01 0.11705 -0.58847 0.01 0.11705 0.58847 -0.01 0.11705 0.58847 0.01 0.15529 -0.57956 -0.01 0.15529 -0.57956 0.01 0.15529 0.57956 -0.01 0.15529 0.57956 0.01 0.19286 -0.56816 -0.01 0.19286 -0.56816 0.01 0.19286 0.56816 -0.01 0.19286 0.56816 0.01 0.22961 -0.55433 -0.01 0.22961 -0.55433 0.01 0.22961 0.55433 -0.01 0.22961 0.55433 0.01 0.26537 -0.53812 -0.01 0.26537 -0.53812 0.01 0.26537 0.53812 -0.01 0.26537 0.53812 0.01 0.3 -0.51961 -0.01 0.3 -0.51961 0.01 0.3 0.51962 -0.01 0.3 0.51962 0.01 0.33334 -0.49888 -0.01 0.33334 -0.49888 0.01 0.33334 0.49888 -0.01 0.33334 0.49888 0.01 0.36526 -0.47601 -0.01 0.36526 -0.47601 0.01 0.36526 0.47601 -0.01 0.36526 0.47601 0.01 0.39561 -0.4511 -0.01 0.39561 -0.4511 0.01 0.39561 0.4511 -0.01 0.39561 0.4511 0.01 0.42426 -0.42426 -0.01 0.42426 -0.42426 0.01 0.42426 0.42426 -0.01 0.42426 0.42426 0.01 0.4511 -0.39561 -0.01 0.4511 -0.39561 0.01 0.4511 0.39561 -0.01 0.4511 0.39561 0.01 0.47601 -0.36526 -0.01 0.47601 -0.36526 0.01 0.47601 0.36526 -0.01 0.47601 0.36526 0.01 0.49888 -0.33334 -0.01 0.49888 -0.33334 0.01 0.49888 0.33334 -0.01 0.49888 0.33334 0.01 0.51962 -0.3 -0.01 0.51962 -0.3 0.01 0.51962 0.3 -0.01 0.51962 0.3 0.01 0.53812 -0.26537 -0.01 0.53812 -0.26537 0.01 0.53812 0.26537 -0.01 0.53812 0.26537 0.01 0.55433 -0.22961 -0.01 0.55433 -0.22961 0.01 0.55433 0.22961 -0.01 0.55433 0.22961 0.01 0.56816 -0.19286 -0.01 0.56816 -0.19286 0.01 0.56816 0.19286 -0.01 0.56816 0.19286 0.01 0.57956 -0.15529 -0.01 0.57956 -0.15529 0.01 0.57956 0.15529 -0.01 0.57956 0.15529 0.01 0.58847 -0.11705 -0.01 0.58847 -0.11705 0.01 0.58847 0.11705 -0.01 0.58847 0.11705 0.01 0.59487 -0.07832 -0.01 0.59487 -0.07832 0.01 0.59487 0.07832 -0.01 0.59487 0.07832 0.01 0.59872 -0.03924 -0.01 0.59872 -0.03924 0.01 0.59872 0.03924 -0.01 0.59872 0.03924 0.01 0.6 0 -0.01 0.6 0 0.01" inertia="convex" />
+    <mesh name="rc2018_h0178" vertex="-0.15 -0.0025 -0.025 -0.15 -0.0025 0.025 -0.15 0.0025 -0.025 -0.15 0.0025 0.025 0.15 -0.0025 0.025 0.15 0.0025 0.025" inertia="convex" />
+    <mesh name="rc2018_h0179" vertex="-0.0025 -0.15 -0.025 -0.0025 -0.15 0.025 -0.0025 0.15 0.025 0.0025 -0.15 -0.025 0.0025 -0.15 0.025 0.0025 0.15 0.025" inertia="convex" />
+    <mesh name="rc2018_h0180" vertex="-0.15 -0.0025 0.025 -0.15 0.0025 0.025 0.15 -0.0025 -0.025 0.15 -0.0025 0.025 0.15 0.0025 -0.025 0.15 0.0025 0.025" inertia="convex" />
+    <mesh name="rc2018_h0181" vertex="-0.0025 -0.15 0.025 -0.0025 0.15 -0.025 -0.0025 0.15 0.025 0.0025 -0.15 0.025 0.0025 0.15 -0.025 0.0025 0.15 0.025" inertia="convex" />
+    <mesh name="rc2018_h0184" vertex="-0.6 0 -0.01 -0.6 0 0.01 -0.59872 -0.03924 -0.01 -0.59872 -0.03924 0.01 -0.59872 0.03924 -0.01 -0.59872 0.03924 0.01 -0.59487 -0.07832 -0.01 -0.59487 -0.07832 0.01 -0.59487 0.07832 -0.01 -0.59487 0.07832 0.01 -0.58847 -0.11705 -0.01 -0.58847 -0.11705 0.01 -0.58847 0.11705 -0.01 -0.58847 0.11705 0.01 -0.57956 -0.15529 -0.01 -0.57956 -0.15529 0.01 -0.57956 0.15529 -0.01 -0.57956 0.15529 0.01 -0.56816 -0.19286 -0.01 -0.56816 -0.19286 0.01 -0.56816 0.19286 -0.01 -0.56816 0.19286 0.01 -0.55433 -0.22961 -0.01 -0.55433 -0.22961 0.01 -0.55433 0.22961 -0.01 -0.55433 0.22961 0.01 -0.53812 -0.26537 -0.01 -0.53812 -0.26537 0.01 -0.53812 0.26537 -0.01 -0.53812 0.26537 0.01 -0.51961 -0.3 -0.01 -0.51961 -0.3 0.01 -0.51961 0.3 -0.01 -0.51961 0.3 0.01 -0.49888 -0.33334 -0.01 -0.49888 -0.33334 0.01 -0.49888 0.33334 -0.01 -0.49888 0.33334 0.01 -0.47601 -0.36526 -0.01 -0.47601 -0.36526 0.01 -0.47601 0.36526 -0.01 -0.47601 0.36526 0.01 -0.4511 -0.39561 -0.01 -0.4511 -0.39561 0.01 -0.4511 0.39561 -0.01 -0.4511 0.39561 0.01 -0.42426 -0.42426 -0.01 -0.42426 -0.42426 0.01 -0.42426 0.42426 -0.01 -0.42426 0.42426 0.01 -0.39561 -0.4511 -0.01 -0.39561 -0.4511 0.01 -0.39561 0.4511 -0.01 -0.39561 0.4511 0.01 -0.36526 -0.47601 -0.01 -0.36526 -0.47601 0.01 -0.36526 0.47601 -0.01 -0.36526 0.47601 0.01 -0.33334 -0.49888 -0.01 -0.33334 -0.49888 0.01 -0.33334 0.49888 -0.01 -0.33334 0.49888 0.01 -0.3 -0.51962 -0.01 -0.3 -0.51962 0.01 -0.3 0.51961 -0.01 -0.3 0.51961 0.01 -0.26537 -0.53812 -0.01 -0.26537 -0.53812 0.01 -0.26537 0.53812 -0.01 -0.26537 0.53812 0.01 -0.22961 -0.55433 -0.01 -0.22961 -0.55433 0.01 -0.22961 0.55433 -0.01 -0.22961 0.55433 0.01 -0.19286 -0.56816 -0.01 -0.19286 -0.56816 0.01 -0.19286 0.56816 -0.01 -0.19286 0.56816 0.01 -0.15529 -0.57956 -0.01 -0.15529 -0.57956 0.01 -0.15529 0.57956 -0.01 -0.15529 0.57956 0.01 -0.11705 -0.58847 -0.01 -0.11705 -0.58847 0.01 -0.11705 0.58847 -0.01 -0.11705 0.58847 0.01 -0.07832 -0.59487 -0.01 -0.07832 -0.59487 0.01 -0.07832 0.59487 -0.01 -0.07832 0.59487 0.01 -0.03924 -0.59872 -0.01 -0.03924 -0.59872 0.01 -0.03924 0.59872 -0.01 -0.03924 0.59872 0.01 0 -0.6 -0.01 0 -0.6 0.01 0 0.6 -0.01 0 0.6 0.01 0.03924 -0.59872 -0.01 0.03924 -0.59872 0.01 0.03924 0.59872 -0.01 0.03924 0.59872 0.01 0.07832 -0.59487 -0.01 0.07832 -0.59487 0.01 0.07832 0.59487 -0.01 0.07832 0.59487 0.01 0.11705 -0.58847 -0.01 0.11705 -0.58847 0.01 0.11705 0.58847 -0.01 0.11705 0.58847 0.01 0.15529 -0.57956 -0.01 0.15529 -0.57956 0.01 0.15529 0.57956 -0.01 0.15529 0.57956 0.01 0.19286 -0.56816 -0.01 0.19286 -0.56816 0.01 0.19286 0.56816 -0.01 0.19286 0.56816 0.01 0.22961 -0.55433 -0.01 0.22961 -0.55433 0.01 0.22961 0.55433 -0.01 0.22961 0.55433 0.01 0.26537 -0.53812 -0.01 0.26537 -0.53812 0.01 0.26537 0.53812 -0.01 0.26537 0.53812 0.01 0.3 -0.51962 -0.01 0.3 -0.51962 0.01 0.3 0.51961 -0.01 0.3 0.51961 0.01 0.33334 -0.49888 -0.01 0.33334 -0.49888 0.01 0.33334 0.49888 -0.01 0.33334 0.49888 0.01 0.36526 -0.47601 -0.01 0.36526 -0.47601 0.01 0.36526 0.47601 -0.01 0.36526 0.47601 0.01 0.39561 -0.4511 -0.01 0.39561 -0.4511 0.01 0.39561 0.4511 -0.01 0.39561 0.4511 0.01 0.42426 -0.42426 -0.01 0.42426 -0.42426 0.01 0.42426 0.42426 -0.01 0.42426 0.42426 0.01 0.4511 -0.39561 -0.01 0.4511 -0.39561 0.01 0.4511 0.39561 -0.01 0.4511 0.39561 0.01 0.47601 -0.36526 -0.01 0.47601 -0.36526 0.01 0.47601 0.36526 -0.01 0.47601 0.36526 0.01 0.49888 -0.33334 -0.01 0.49888 -0.33334 0.01 0.49888 0.33334 -0.01 0.49888 0.33334 0.01 0.51962 -0.3 -0.01 0.51962 -0.3 0.01 0.51962 0.3 -0.01 0.51962 0.3 0.01 0.53812 -0.26537 -0.01 0.53812 -0.26537 0.01 0.53812 0.26537 -0.01 0.53812 0.26537 0.01 0.55433 -0.22961 -0.01 0.55433 -0.22961 0.01 0.55433 0.22961 -0.01 0.55433 0.22961 0.01 0.56816 -0.19286 -0.01 0.56816 -0.19286 0.01 0.56816 0.19286 -0.01 0.56816 0.19286 0.01 0.57956 -0.15529 -0.01 0.57956 -0.15529 0.01 0.57956 0.15529 -0.01 0.57956 0.15529 0.01 0.58847 -0.11705 -0.01 0.58847 -0.11705 0.01 0.58847 0.11705 -0.01 0.58847 0.11705 0.01 0.59487 -0.07832 -0.01 0.59487 -0.07832 0.01 0.59487 0.07832 -0.01 0.59487 0.07832 0.01 0.59872 -0.03924 -0.01 0.59872 -0.03924 0.01 0.59872 0.03924 -0.01 0.59872 0.03924 0.01 0.6 0 -0.01 0.6 0 0.01" inertia="convex" />
+    <mesh name="rc2018_h0217" vertex="-0.15 -0.0025 0.025 -0.15 0.0025 0.025 0.15 -0.0025 -0.025 0.15 -0.0025 0.025 0.15 0.0025 -0.025 0.15 0.0025 0.025" inertia="convex" />
+    <mesh name="rc2018_h0218" vertex="-0.0025 -0.15 0.025 -0.0025 0.15 -0.025 -0.0025 0.15 0.025 0.0025 -0.15 0.025 0.0025 0.15 -0.025 0.0025 0.15 0.025" inertia="convex" />
+    <mesh name="rc2018_h0219" vertex="-0.15 -0.0025 -0.025 -0.15 -0.0025 0.025 -0.15 0.0025 -0.025 -0.15 0.0025 0.025 0.15 -0.0025 0.025 0.15 0.0025 0.025" inertia="convex" />
+    <mesh name="rc2018_h0220" vertex="-0.0025 -0.15 -0.025 -0.0025 -0.15 0.025 -0.0025 0.15 0.025 0.0025 -0.15 -0.025 0.0025 -0.15 0.025 0.0025 0.15 0.025" inertia="convex" />
+    <mesh name="rc2018_v000" file="meshes/rc2018_v000.obj" inertia="shell" />
+    <mesh name="rc2018_v001" file="meshes/rc2018_v001.obj" inertia="shell" />
+    <mesh name="rc2018_v002" file="meshes/rc2018_v002.obj" inertia="shell" />
+    <mesh name="rc2018_v003" file="meshes/rc2018_v003.obj" inertia="shell" />
+    <mesh name="rc2018_v004" file="meshes/rc2018_v004.obj" inertia="shell" />
+    <mesh name="rc2018_v005" file="meshes/rc2018_v005.obj" inertia="shell" />
+    <mesh name="rc2018_v006" file="meshes/rc2018_v006.obj" inertia="shell" />
+    <mesh name="rc2018_v007" file="meshes/rc2018_v007.obj" inertia="shell" />
+    <mesh name="rc2018_v008" file="meshes/rc2018_v008.obj" inertia="shell" />
+    <mesh name="rc2018_v009" file="meshes/rc2018_v009.obj" inertia="shell" />
+    <mesh name="rc2018_v010" file="meshes/rc2018_v010.obj" inertia="shell" />
+    <mesh name="rc2018_v011" file="meshes/rc2018_v011.obj" inertia="shell" />
+    <mesh name="rc2018_v012" file="meshes/rc2018_v012.obj" inertia="shell" />
+    <mesh name="rc2018_v013" file="meshes/rc2018_v013.obj" inertia="shell" />
+    <mesh name="rc2018_v014" file="meshes/rc2018_v014.obj" inertia="shell" />
+    <mesh name="rc2018_v015" file="meshes/rc2018_v015.obj" inertia="shell" />
+    <mesh name="rc2018_v016" file="meshes/rc2018_v016.obj" inertia="shell" />
+    <mesh name="rc2018_v017" file="meshes/rc2018_v017.obj" inertia="shell" />
+    <mesh name="rc2018_v018" file="meshes/rc2018_v018.obj" inertia="shell" />
+    <mesh name="rc2018_v019" file="meshes/rc2018_v019.obj" inertia="shell" />
+    <mesh name="rc2018_v020" file="meshes/rc2018_v020.obj" inertia="shell" />
+    <mesh name="rc2018_v021" file="meshes/rc2018_v021.obj" inertia="shell" />
+    <mesh name="rc2018_v022" file="meshes/rc2018_v022.obj" inertia="shell" />
+    <mesh name="rc2018_v023" file="meshes/rc2018_v023.obj" inertia="shell" />
+    <mesh name="rc2018_v024" file="meshes/rc2018_v024.obj" inertia="shell" />
+    <mesh name="rc2018_v025" file="meshes/rc2018_v025.obj" inertia="shell" />
+    <mesh name="rc2018_v026" file="meshes/rc2018_v026.obj" inertia="shell" />
+    <mesh name="rc2018_v027" file="meshes/rc2018_v027.obj" inertia="shell" />
+    <mesh name="rc2018_v028" file="meshes/rc2018_v028.obj" inertia="shell" />
+    <mesh name="rc2018_v029" file="meshes/rc2018_v029.obj" inertia="shell" />
+    <mesh name="rc2018_v030" file="meshes/rc2018_v030.obj" inertia="shell" />
+    <mesh name="rc2018_v031" file="meshes/rc2018_v031.obj" inertia="shell" />
+    <mesh name="rc2018_v032" file="meshes/rc2018_v032.obj" inertia="shell" />
+    <mesh name="rc2018_v033" file="meshes/rc2018_v033.obj" inertia="shell" />
+    <mesh name="rc2018_v034" file="meshes/rc2018_v034.obj" inertia="shell" />
+    <mesh name="rc2018_v035" file="meshes/rc2018_v035.obj" inertia="shell" />
+    <mesh name="rc2018_v036" file="meshes/rc2018_v036.obj" inertia="shell" />
+    <mesh name="rc2018_v037" file="meshes/rc2018_v037.obj" inertia="shell" />
+    <mesh name="rc2018_v038" file="meshes/rc2018_v038.obj" inertia="shell" />
+    <mesh name="rc2018_v039" file="meshes/rc2018_v039.obj" inertia="shell" />
+    <mesh name="rc2018_v040" file="meshes/rc2018_v040.obj" inertia="shell" />
+    <mesh name="rc2018_v041" file="meshes/rc2018_v041.obj" inertia="shell" />
+    <mesh name="rc2018_v042" file="meshes/rc2018_v042.obj" inertia="shell" />
+    <mesh name="rc2018_v043" file="meshes/rc2018_v043.obj" inertia="shell" />
+    <mesh name="rc2018_v044" file="meshes/rc2018_v044.obj" inertia="shell" />
+    <mesh name="rc2018_v045" file="meshes/rc2018_v045.obj" inertia="shell" />
+    <mesh name="rc2018_v046" file="meshes/rc2018_v046.obj" inertia="shell" />
+    <mesh name="rc2018_v047" file="meshes/rc2018_v047.obj" inertia="shell" />
+    <mesh name="rc2018_v048" file="meshes/rc2018_v048.obj" inertia="shell" />
+    <mesh name="rc2018_v049" file="meshes/rc2018_v049.obj" inertia="shell" />
+    <mesh name="rc2018_v050" file="meshes/rc2018_v050.obj" inertia="shell" />
+    <mesh name="rc2018_v051" file="meshes/rc2018_v051.obj" inertia="shell" />
+    <mesh name="rc2018_v052" file="meshes/rc2018_v052.obj" inertia="shell" />
+    <mesh name="rc2018_v053" file="meshes/rc2018_v053.obj" inertia="shell" />
+    <mesh name="rc2018_v054" file="meshes/rc2018_v054.obj" inertia="shell" />
+    <mesh name="rc2018_v055" file="meshes/rc2018_v055.obj" inertia="shell" />
+    <mesh name="rc2018_v056" file="meshes/rc2018_v056.obj" inertia="shell" />
+    <mesh name="rc2018_v057" file="meshes/rc2018_v057.obj" inertia="shell" />
+    <mesh name="rc2018_v058" file="meshes/rc2018_v058.obj" inertia="shell" />
+    <mesh name="rc2018_v059" file="meshes/rc2018_v059.obj" inertia="shell" />
+    <mesh name="rc2018_v060" file="meshes/rc2018_v060.obj" inertia="shell" />
+    <mesh name="rc2018_v061" file="meshes/rc2018_v061.obj" inertia="shell" />
+    <mesh name="rc2018_v062" file="meshes/rc2018_v062.obj" inertia="shell" />
+    <mesh name="rc2018_v063" file="meshes/rc2018_v063.obj" inertia="shell" />
+    <mesh name="rc2018_v064" file="meshes/rc2018_v064.obj" inertia="shell" />
+    <mesh name="rc2018_v065" file="meshes/rc2018_v065.obj" inertia="shell" />
+    <mesh name="rc2018_v066" file="meshes/rc2018_v066.obj" inertia="shell" />
+    <mesh name="rc2018_v067" file="meshes/rc2018_v067.obj" inertia="shell" />
+    <mesh name="rc2018_v068" file="meshes/rc2018_v068.obj" inertia="shell" />
+    <mesh name="rc2018_v069" file="meshes/rc2018_v069.obj" inertia="shell" />
+    <mesh name="rc2018_v070" file="meshes/rc2018_v070.obj" inertia="shell" />
+    <mesh name="rc2018_v071" file="meshes/rc2018_v071.obj" inertia="shell" />
+    <mesh name="rc2018_v072" file="meshes/rc2018_v072.obj" inertia="shell" />
+    <mesh name="rc2018_v073" file="meshes/rc2018_v073.obj" inertia="shell" />
+    <mesh name="rc2018_v074" file="meshes/rc2018_v074.obj" inertia="shell" />
+    <mesh name="rc2018_v075" file="meshes/rc2018_v075.obj" inertia="shell" />
+    <mesh name="rc2018_v076" file="meshes/rc2018_v076.obj" inertia="shell" />
+    <mesh name="rc2018_v077" file="meshes/rc2018_v077.obj" inertia="shell" />
+    <mesh name="rc2018_v078" file="meshes/rc2018_v078.obj" inertia="shell" />
+    <mesh name="rc2018_v079" file="meshes/rc2018_v079.obj" inertia="shell" />
+    <mesh name="rc2018_v080" file="meshes/rc2018_v080.obj" inertia="shell" />
+    <mesh name="rc2018_v081" file="meshes/rc2018_v081.obj" inertia="shell" />
+    <mesh name="rc2018_v082" file="meshes/rc2018_v082.obj" inertia="shell" />
+    <mesh name="rc2018_v083" file="meshes/rc2018_v083.obj" inertia="shell" />
+    <mesh name="rc2018_v084" file="meshes/rc2018_v084.obj" inertia="shell" />
+    <mesh name="rc2018_v085" file="meshes/rc2018_v085.obj" inertia="shell" />
+    <mesh name="rc2018_v086" file="meshes/rc2018_v086.obj" inertia="shell" />
+    <mesh name="rc2018_v087" file="meshes/rc2018_v087.obj" inertia="shell" />
+    <mesh name="rc2018_v088" file="meshes/rc2018_v088.obj" inertia="shell" />
+    <mesh name="rc2018_v089" file="meshes/rc2018_v089.obj" inertia="shell" />
+    <mesh name="rc2018_v090" file="meshes/rc2018_v090.obj" inertia="shell" />
+    <mesh name="rc2018_v091" file="meshes/rc2018_v091.obj" inertia="shell" />
+    <mesh name="rc2018_v092" file="meshes/rc2018_v092.obj" inertia="shell" />
+    <mesh name="rc2018_v093" file="meshes/rc2018_v093.obj" inertia="shell" />
+    <mesh name="rc2018_v094" file="meshes/rc2018_v094.obj" inertia="shell" />
+    <mesh name="rc2018_v095" file="meshes/rc2018_v095.obj" inertia="shell" />
+    <mesh name="rc2018_v096" file="meshes/rc2018_v096.obj" inertia="shell" />
+    <mesh name="rc2018_v097" file="meshes/rc2018_v097.obj" inertia="shell" />
+    <mesh name="rc2018_v098" file="meshes/rc2018_v098.obj" inertia="shell" />
+    <mesh name="rc2018_v099" file="meshes/rc2018_v099.obj" inertia="shell" />
+    <mesh name="rc2018_v100" file="meshes/rc2018_v100.obj" inertia="shell" />
+    <mesh name="rc2018_v101" file="meshes/rc2018_v101.obj" inertia="shell" />
+    <mesh name="rc2018_v102" file="meshes/rc2018_v102.obj" inertia="shell" />
+    <mesh name="rc2018_v103" file="meshes/rc2018_v103.obj" inertia="shell" />
+    <mesh name="rc2018_v104" file="meshes/rc2018_v104.obj" inertia="shell" />
+    <mesh name="rc2018_v105" file="meshes/rc2018_v105.obj" inertia="shell" />
+    <mesh name="rc2018_v106" file="meshes/rc2018_v106.obj" inertia="shell" />
+    <mesh name="rc2018_v107" file="meshes/rc2018_v107.obj" inertia="shell" />
+    <mesh name="rc2018_v108" file="meshes/rc2018_v108.obj" inertia="shell" />
+    <mesh name="rc2018_v109" file="meshes/rc2018_v109.obj" inertia="shell" />
+    <mesh name="rc2018_v110" file="meshes/rc2018_v110.obj" inertia="shell" />
+    <mesh name="rc2018_v111" file="meshes/rc2018_v111.obj" inertia="shell" />
+    <mesh name="rc2018_v112" file="meshes/rc2018_v112.obj" inertia="shell" />
+    <mesh name="rc2018_v113" file="meshes/rc2018_v113.obj" inertia="shell" />
+    <mesh name="rc2018_v114" file="meshes/rc2018_v114.obj" inertia="shell" />
+    <mesh name="rc2018_v115" file="meshes/rc2018_v115.obj" inertia="shell" />
+    <mesh name="rc2018_v116" file="meshes/rc2018_v116.obj" inertia="shell" />
+    <mesh name="rc2018_v117" file="meshes/rc2018_v117.obj" inertia="shell" />
+    <mesh name="rc2018_v118" file="meshes/rc2018_v118.obj" inertia="shell" />
+    <mesh name="rc2018_v119" file="meshes/rc2018_v119.obj" inertia="shell" />
+    <mesh name="rc2018_v120" file="meshes/rc2018_v120.obj" inertia="shell" />
+    <mesh name="rc2018_v121" file="meshes/rc2018_v121.obj" inertia="shell" />
+    <mesh name="rc2018_v122" file="meshes/rc2018_v122.obj" inertia="shell" />
+    <mesh name="rc2018_v123" file="meshes/rc2018_v123.obj" inertia="shell" />
+    <mesh name="rc2018_v124" file="meshes/rc2018_v124.obj" inertia="shell" />
+    <mesh name="rc2018_v125" file="meshes/rc2018_v125.obj" inertia="shell" />
+    <mesh name="rc2018_v126" file="meshes/rc2018_v126.obj" inertia="shell" />
+    <mesh name="rc2018_v127" file="meshes/rc2018_v127.obj" inertia="shell" />
+    <mesh name="rc2018_v128" file="meshes/rc2018_v128.obj" inertia="shell" />
+    <mesh name="rc2018_v129" file="meshes/rc2018_v129.obj" inertia="shell" />
+    <mesh name="rc2018_v130" file="meshes/rc2018_v130.obj" inertia="shell" />
+    <mesh name="rc2018_v131" file="meshes/rc2018_v131.obj" inertia="shell" />
+    <mesh name="rc2018_v132" file="meshes/rc2018_v132.obj" inertia="shell" />
+    <mesh name="rc2018_v133" file="meshes/rc2018_v133.obj" inertia="shell" />
+    <mesh name="rc2018_v134" file="meshes/rc2018_v134.obj" inertia="shell" />
+    <mesh name="rc2018_v135" file="meshes/rc2018_v135.obj" inertia="shell" />
+    <mesh name="rc2018_v136" file="meshes/rc2018_v136.obj" inertia="shell" />
+    <mesh name="rc2018_v137" file="meshes/rc2018_v137.obj" inertia="shell" />
+    <mesh name="rc2018_v138" file="meshes/rc2018_v138.obj" inertia="shell" />
+    <mesh name="rc2018_v139" file="meshes/rc2018_v139.obj" inertia="shell" />
+    <mesh name="rc2018_v140" file="meshes/rc2018_v140.obj" inertia="shell" />
+    <mesh name="rc2018_v141" file="meshes/rc2018_v141.obj" inertia="shell" />
+    <mesh name="rc2018_v142" file="meshes/rc2018_v142.obj" inertia="shell" />
+    <mesh name="rc2018_v143" file="meshes/rc2018_v143.obj" inertia="shell" />
+    <mesh name="rc2018_v144" file="meshes/rc2018_v144.obj" inertia="shell" />
+    <mesh name="rc2018_v145" file="meshes/rc2018_v145.obj" inertia="shell" />
+    <mesh name="rc2018_v146" file="meshes/rc2018_v146.obj" inertia="shell" />
+    <mesh name="rc2018_v147" file="meshes/rc2018_v147.obj" inertia="shell" />
+    <mesh name="rc2018_v148" file="meshes/rc2018_v148.obj" inertia="shell" />
+    <mesh name="rc2018_v149" file="meshes/rc2018_v149.obj" inertia="shell" />
+    <mesh name="rc2018_v150" file="meshes/rc2018_v150.obj" inertia="shell" />
+    <mesh name="rc2018_v151" file="meshes/rc2018_v151.obj" inertia="shell" />
+    <mesh name="rc2018_v152" file="meshes/rc2018_v152.obj" inertia="shell" />
+    <mesh name="rc2018_v153" file="meshes/rc2018_v153.obj" inertia="shell" />
+    <mesh name="rc2018_v154" file="meshes/rc2018_v154.obj" inertia="shell" />
+    <mesh name="rc2018_v155" file="meshes/rc2018_v155.obj" inertia="shell" />
+    <mesh name="rc2018_v156" file="meshes/rc2018_v156.obj" inertia="shell" />
+    <mesh name="rc2018_v157" file="meshes/rc2018_v157.obj" inertia="shell" />
+    <mesh name="rc2018_v158" file="meshes/rc2018_v158.obj" inertia="shell" />
+    <mesh name="rc2018_v159" file="meshes/rc2018_v159.obj" inertia="shell" />
+    <mesh name="rc2018_v160" file="meshes/rc2018_v160.obj" inertia="shell" />
+    <mesh name="rc2018_v161" file="meshes/rc2018_v161.obj" inertia="shell" />
+    <mesh name="rc2018_v162" file="meshes/rc2018_v162.obj" inertia="shell" />
+    <mesh name="rc2018_v163" file="meshes/rc2018_v163.obj" inertia="shell" />
+    <mesh name="rc2018_v164" file="meshes/rc2018_v164.obj" inertia="shell" />
+    <mesh name="rc2018_v165" file="meshes/rc2018_v165.obj" inertia="shell" />
+    <mesh name="rc2018_v166" file="meshes/rc2018_v166.obj" inertia="shell" />
+    <mesh name="rc2018_v167" file="meshes/rc2018_v167.obj" inertia="shell" />
+    <mesh name="rc2018_v168" file="meshes/rc2018_v168.obj" inertia="shell" />
+    <mesh name="rc2018_v169" file="meshes/rc2018_v169.obj" inertia="shell" />
+    <mesh name="rc2018_v170" file="meshes/rc2018_v170.obj" inertia="shell" />
+    <mesh name="rc2018_v171" file="meshes/rc2018_v171.obj" inertia="shell" />
+    <mesh name="rc2018_v172" file="meshes/rc2018_v172.obj" inertia="shell" />
+    <mesh name="rc2018_v173" file="meshes/rc2018_v173.obj" inertia="shell" />
+    <mesh name="rc2018_v174" file="meshes/rc2018_v174.obj" inertia="shell" />
+    <mesh name="rc2018_v175" file="meshes/rc2018_v175.obj" inertia="shell" />
+    <mesh name="rc2018_v176" file="meshes/rc2018_v176.obj" inertia="shell" />
+    <mesh name="rc2018_v177" file="meshes/rc2018_v177.obj" inertia="shell" />
+    <mesh name="rc2018_v178" file="meshes/rc2018_v178.obj" inertia="shell" />
+    <mesh name="rc2018_v179" file="meshes/rc2018_v179.obj" inertia="shell" />
+    <mesh name="rc2018_v180" file="meshes/rc2018_v180.obj" inertia="shell" />
+    <mesh name="rc2018_v181" file="meshes/rc2018_v181.obj" inertia="shell" />
+    <mesh name="rc2018_v182" file="meshes/rc2018_v182.obj" inertia="shell" />
+    <mesh name="rc2018_v183" file="meshes/rc2018_v183.obj" inertia="shell" />
+    <mesh name="rc2018_v184" file="meshes/rc2018_v184.obj" inertia="shell" />
+    <mesh name="rc2018_v185" file="meshes/rc2018_v185.obj" inertia="shell" />
+    <mesh name="rc2018_v186" file="meshes/rc2018_v186.obj" inertia="shell" />
+    <mesh name="rc2018_v187" file="meshes/rc2018_v187.obj" inertia="shell" />
+    <mesh name="rc2018_v188" file="meshes/rc2018_v188.obj" inertia="shell" />
+    <mesh name="rc2018_v189" file="meshes/rc2018_v189.obj" inertia="shell" />
+  </asset>
+  <worldbody>
+    <camera name="rc_plan" pos="3.54210982e-07 4.4113044e-07 21.8126279" fovy="42" />
+    <camera name="rc_view" pos="6.13985116 -13.2491513 17.7133521" xyaxes="0.82 0.38 0 -0.3724 0.8036 0.8168" fovy="47" />
+    <light pos="3.54210982e-07 4.4113044e-07 18.0365022" dir="0.3 0.4 -1" diffuse="0.3 0.3 0.3" specular="0.04 0.04 0.04" castshadow="false" />
+    <body name="rc2018_field">
+      <geom name="rc2018_c0120_painted_wood" type="box" class="rc_painted_wood" pos="0 5e-07 -0.05" size="7.000001 7.0000005 0.05" />
+      <geom name="rc2018_c0121_steel" type="mesh" class="rc_steel" pos="-4.3275 7 0" mesh="rc2018_h0121" />
+      <geom name="rc2018_c0122_steel" type="mesh" class="rc_steel" pos="-7 0.0125 0" mesh="rc2018_h0122" />
+      <geom name="rc2018_c0123_steel" type="box" class="rc_steel" pos="0 -7 0" size="1.63 0.025 0.1" />
+      <geom name="rc2018_c0124_steel" type="box" class="rc_steel" pos="-4.315 -7 0" size="2.685 0.025 0.1" />
+      <geom name="rc2018_c0125_steel" type="mesh" class="rc_steel" pos="-1.63 3.4875 0.05" mesh="rc2018_h0125" />
+      <geom name="rc2018_c0126_steel" type="mesh" class="rc_steel" pos="1.63 -5.9725 0.05" mesh="rc2018_h0126" />
+      <geom name="rc2018_c0127_steel" type="mesh" class="rc_steel" pos="-3.26 0 0.05" mesh="rc2018_h0127" />
+      <geom name="rc2018_c0128_steel" type="mesh" class="rc_steel" pos="0 -4.97 0.05" mesh="rc2018_h0128" />
+      <geom name="rc2018_c0129_steel" type="mesh" class="rc_steel" pos="-4.89 -1.485 0.05" mesh="rc2018_h0129" />
+      <geom name="rc2018_c0130_steel" type="mesh" class="rc_steel" pos="-1.63 -3.97 0.05" mesh="rc2018_h0130" />
+      <geom name="rc2018_c0131_steel" type="mesh" class="rc_steel" pos="-3.26 -2.97 0.05" mesh="rc2018_h0131" />
+      <geom name="rc2018_c0132_steel" type="mesh" class="rc_steel" pos="7 -0.0125 0" mesh="rc2018_h0132" />
+      <geom name="rc2018_c0133_steel" type="mesh" class="rc_steel" pos="4.3275 -7 0" mesh="rc2018_h0133" />
+      <geom name="rc2018_c0134_steel" type="mesh" class="rc_steel" pos="-1e-06 7.0000005 0" mesh="rc2018_h0134" />
+      <geom name="rc2018_c0135_steel" type="box" class="rc_steel" pos="4.315 7.000001 0" size="2.685 0.025 0.1" />
+      <geom name="rc2018_c0136_steel" type="mesh" class="rc_steel" pos="1.63 -3.4875 0.05" mesh="rc2018_h0136" />
+      <geom name="rc2018_c0137_steel" type="mesh" class="rc_steel" pos="-1.63 5.9725 0.05" mesh="rc2018_h0137" />
+      <geom name="rc2018_c0138_steel" type="mesh" class="rc_steel" pos="3.26 0 0.05" mesh="rc2018_h0138" />
+      <geom name="rc2018_c0139_steel" type="mesh" class="rc_steel" pos="0 4.97 0.05" mesh="rc2018_h0139" />
+      <geom name="rc2018_c0140_steel" type="mesh" class="rc_steel" pos="4.89 1.485 0.05" mesh="rc2018_h0140" />
+      <geom name="rc2018_c0141_steel" type="mesh" class="rc_steel" pos="1.63 3.97 0.05" mesh="rc2018_h0141" />
+      <geom name="rc2018_c0142_steel" type="mesh" class="rc_steel" pos="3.26 2.97 0.05" mesh="rc2018_h0142" />
+      <geom name="rc2018_c0143_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 3.7 0.0025" size="0.200000495 0.0025" zaxis="0 0 1" />
+      <geom name="rc2018_c0144_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 3.7 0.1525" size="0.0300007575 0.1475" zaxis="0 0 1" />
+      <geom name="rc2018_c0145_painted_wood" type="mesh" class="rc_painted_wood" pos="0 3.7 0.31" mesh="rc2018_h0145" />
+      <geom name="rc2018_c0146_painted_wood" type="box" class="rc_painted_wood" pos="0.598499951 3.7 0.36" size="0.00150070501 0.0590949066 0.04" quat="1 0 0 0" />
+      <geom name="rc2018_c0147_painted_wood" type="box" class="rc_painted_wood" pos="0.586999942 3.81676155 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2018_c0148_painted_wood" type="box" class="rc_painted_wood" pos="0.552941855 3.92903602 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2018_c0149_painted_wood" type="box" class="rc_painted_wood" pos="0.497634522 4.03250876 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2018_c0150_painted_wood" type="box" class="rc_painted_wood" pos="0.423203374 4.12320337 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2018_c0151_painted_wood" type="box" class="rc_painted_wood" pos="0.332508757 4.19763452 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2018_c0152_painted_wood" type="box" class="rc_painted_wood" pos="0.229036016 4.25294186 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2018_c0153_painted_wood" type="box" class="rc_painted_wood" pos="0.116761548 4.28699994 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2018_c0154_painted_wood" type="box" class="rc_painted_wood" pos="3.66475525e-17 4.29849995 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2018_c0155_painted_wood" type="box" class="rc_painted_wood" pos="-0.116761548 4.28699994 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2018_c0156_painted_wood" type="box" class="rc_painted_wood" pos="-0.229036016 4.25294186 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2018_c0157_painted_wood" type="box" class="rc_painted_wood" pos="-0.332508757 4.19763452 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2018_c0158_painted_wood" type="box" class="rc_painted_wood" pos="-0.423203374 4.12320337 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2018_c0159_painted_wood" type="box" class="rc_painted_wood" pos="-0.497634522 4.03250876 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2018_c0160_painted_wood" type="box" class="rc_painted_wood" pos="-0.552941855 3.92903602 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2018_c0161_painted_wood" type="box" class="rc_painted_wood" pos="-0.586999942 3.81676155 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2018_c0162_painted_wood" type="box" class="rc_painted_wood" pos="-0.598499951 3.7 0.36" size="0.00150070501 0.0590949066 0.04" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2018_c0163_painted_wood" type="box" class="rc_painted_wood" pos="-0.586999942 3.58323845 0.36" size="0.00150070501 0.0590949066 0.04" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2018_c0164_painted_wood" type="box" class="rc_painted_wood" pos="-0.552941855 3.47096398 0.36" size="0.00150070501 0.0590949066 0.04" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2018_c0165_painted_wood" type="box" class="rc_painted_wood" pos="-0.497634522 3.36749124 0.36" size="0.00150070501 0.0590949066 0.04" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2018_c0166_painted_wood" type="box" class="rc_painted_wood" pos="-0.423203374 3.27679663 0.36" size="0.00150070501 0.0590949066 0.04" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2018_c0167_painted_wood" type="box" class="rc_painted_wood" pos="-0.332508757 3.20236548 0.36" size="0.00150070501 0.0590949066 0.04" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2018_c0168_painted_wood" type="box" class="rc_painted_wood" pos="-0.229036016 3.14705814 0.36" size="0.00150070501 0.0590949066 0.04" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2018_c0169_painted_wood" type="box" class="rc_painted_wood" pos="-0.116761548 3.11300006 0.36" size="0.00150070501 0.0590949066 0.04" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2018_c0170_painted_wood" type="box" class="rc_painted_wood" pos="-1.09942657e-16 3.10150005 0.36" size="0.00150070501 0.0590949066 0.04" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2018_c0171_painted_wood" type="box" class="rc_painted_wood" pos="0.116761548 3.11300006 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2018_c0172_painted_wood" type="box" class="rc_painted_wood" pos="0.229036016 3.14705814 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2018_c0173_painted_wood" type="box" class="rc_painted_wood" pos="0.332508757 3.20236548 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2018_c0174_painted_wood" type="box" class="rc_painted_wood" pos="0.423203374 3.27679663 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2018_c0175_painted_wood" type="box" class="rc_painted_wood" pos="0.497634522 3.36749124 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2018_c0176_painted_wood" type="box" class="rc_painted_wood" pos="0.552941855 3.47096398 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2018_c0177_painted_wood" type="box" class="rc_painted_wood" pos="0.586999942 3.58323845 0.36" size="0.00150070501 0.0590949066 0.04" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2018_c0178_painted_wood" type="mesh" class="rc_painted_wood" pos="0.18 3.7 0.275" mesh="rc2018_h0178" />
+      <geom name="rc2018_c0179_painted_wood" type="mesh" class="rc_painted_wood" pos="0 3.88 0.275" mesh="rc2018_h0179" />
+      <geom name="rc2018_c0180_painted_wood" type="mesh" class="rc_painted_wood" pos="-0.18 3.7 0.275" mesh="rc2018_h0180" />
+      <geom name="rc2018_c0181_painted_wood" type="mesh" class="rc_painted_wood" pos="0 3.52 0.275" mesh="rc2018_h0181" />
+      <geom name="rc2018_c0182_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 -3.7 0.0025" size="0.200000967 0.0025" zaxis="0 0 1" />
+      <geom name="rc2018_c0183_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 -3.7 0.1525" size="0.0300008894 0.1475" zaxis="0 0 1" />
+      <geom name="rc2018_c0184_painted_wood" type="mesh" class="rc_painted_wood" pos="0 -3.7 0.31" mesh="rc2018_h0184" />
+      <geom name="rc2018_c0185_painted_wood" type="box" class="rc_painted_wood" pos="0.59849986 -3.7 0.36" size="0.00150091822 0.0590949186 0.04" quat="1 0 0 0" />
+      <geom name="rc2018_c0186_painted_wood" type="box" class="rc_painted_wood" pos="0.586999853 -3.58323847 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2018_c0187_painted_wood" type="box" class="rc_painted_wood" pos="0.552941771 -3.47096402 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2018_c0188_painted_wood" type="box" class="rc_painted_wood" pos="0.497634446 -3.36749129 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2018_c0189_painted_wood" type="box" class="rc_painted_wood" pos="0.423203309 -3.27679669 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2018_c0190_painted_wood" type="box" class="rc_painted_wood" pos="0.332508707 -3.20236555 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2018_c0191_painted_wood" type="box" class="rc_painted_wood" pos="0.229035981 -3.14705823 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2018_c0192_painted_wood" type="box" class="rc_painted_wood" pos="0.11676153 -3.11300015 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2018_c0193_painted_wood" type="box" class="rc_painted_wood" pos="3.66475469e-17 -3.10150014 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2018_c0194_painted_wood" type="box" class="rc_painted_wood" pos="-0.11676153 -3.11300015 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2018_c0195_painted_wood" type="box" class="rc_painted_wood" pos="-0.229035981 -3.14705823 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2018_c0196_painted_wood" type="box" class="rc_painted_wood" pos="-0.332508707 -3.20236555 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2018_c0197_painted_wood" type="box" class="rc_painted_wood" pos="-0.423203309 -3.27679669 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2018_c0198_painted_wood" type="box" class="rc_painted_wood" pos="-0.497634446 -3.36749129 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2018_c0199_painted_wood" type="box" class="rc_painted_wood" pos="-0.552941771 -3.47096402 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2018_c0200_painted_wood" type="box" class="rc_painted_wood" pos="-0.586999853 -3.58323847 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2018_c0201_painted_wood" type="box" class="rc_painted_wood" pos="-0.59849986 -3.7 0.36" size="0.00150091822 0.0590949186 0.04" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2018_c0202_painted_wood" type="box" class="rc_painted_wood" pos="-0.586999853 -3.81676153 0.36" size="0.00150091822 0.0590949186 0.04" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2018_c0203_painted_wood" type="box" class="rc_painted_wood" pos="-0.552941771 -3.92903598 0.36" size="0.00150091822 0.0590949186 0.04" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2018_c0204_painted_wood" type="box" class="rc_painted_wood" pos="-0.497634446 -4.03250871 0.36" size="0.00150091822 0.0590949186 0.04" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2018_c0205_painted_wood" type="box" class="rc_painted_wood" pos="-0.423203309 -4.12320331 0.36" size="0.00150091822 0.0590949186 0.04" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2018_c0206_painted_wood" type="box" class="rc_painted_wood" pos="-0.332508707 -4.19763445 0.36" size="0.00150091822 0.0590949186 0.04" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2018_c0207_painted_wood" type="box" class="rc_painted_wood" pos="-0.229035981 -4.25294177 0.36" size="0.00150091822 0.0590949186 0.04" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2018_c0208_painted_wood" type="box" class="rc_painted_wood" pos="-0.11676153 -4.28699985 0.36" size="0.00150091822 0.0590949186 0.04" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2018_c0209_painted_wood" type="box" class="rc_painted_wood" pos="-1.09942641e-16 -4.29849986 0.36" size="0.00150091822 0.0590949186 0.04" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2018_c0210_painted_wood" type="box" class="rc_painted_wood" pos="0.11676153 -4.28699985 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2018_c0211_painted_wood" type="box" class="rc_painted_wood" pos="0.229035981 -4.25294177 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2018_c0212_painted_wood" type="box" class="rc_painted_wood" pos="0.332508707 -4.19763445 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2018_c0213_painted_wood" type="box" class="rc_painted_wood" pos="0.423203309 -4.12320331 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2018_c0214_painted_wood" type="box" class="rc_painted_wood" pos="0.497634446 -4.03250871 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2018_c0215_painted_wood" type="box" class="rc_painted_wood" pos="0.552941771 -3.92903598 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2018_c0216_painted_wood" type="box" class="rc_painted_wood" pos="0.586999853 -3.81676153 0.36" size="0.00150091822 0.0590949186 0.04" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2018_c0217_painted_wood" type="mesh" class="rc_painted_wood" pos="-0.18 -3.7 0.275" mesh="rc2018_h0217" />
+      <geom name="rc2018_c0218_painted_wood" type="mesh" class="rc_painted_wood" pos="0 -3.88 0.275" mesh="rc2018_h0218" />
+      <geom name="rc2018_c0219_painted_wood" type="mesh" class="rc_painted_wood" pos="0.18 -3.7 0.275" mesh="rc2018_h0219" />
+      <geom name="rc2018_c0220_painted_wood" type="mesh" class="rc_painted_wood" pos="0 -3.52 0.275" mesh="rc2018_h0220" />
+      <geom name="rc2018_c0221_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.915 5.1 0.47" size="0.0100007348 0.47" zaxis="0 0 1" />
+      <geom name="rc2018_c0222_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.915 6.9 0.47" size="0.0100007348 0.47" zaxis="0 0 1" />
+      <geom name="rc2018_c0223_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.9150005 6.0000005 0.94" size="0.0100004213 0.899999501" zaxis="-8.74227747e-08 1 7.54978987e-08" />
+      <geom name="rc2018_c0224_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.085001 5.1 0.47" size="0.0100007348 0.47" zaxis="0 0 1" />
+      <geom name="rc2018_c0225_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.085001 6.9 0.47" size="0.0100007348 0.47" zaxis="0 0 1" />
+      <geom name="rc2018_c0226_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.0850005 6.0000005 0.94" size="0.0100004213 0.899999501" zaxis="-8.74227747e-08 1 7.54978987e-08" />
+      <geom name="rc2018_c0227_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.5000005 5.1 0.94" size="0.0100007661 0.414999503" zaxis="1 -1.94707164e-07 1.94707178e-07" />
+      <geom name="rc2018_c0228_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.5000005 6.9 0.94" size="0.0100000808 0.414999503" zaxis="1 -1.94707164e-07 1.94707178e-07" />
+      <geom name="rc2018_c0229_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.8230005 6.0000005 0.94" size="0.00600062676 0.899999501" zaxis="-8.74227747e-08 1 7.54978987e-08" />
+      <geom name="rc2018_c0230_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.747 6.0000005 0.94" size="0.00600061183 0.899999501" zaxis="-8.74227747e-08 1 7.54978987e-08" />
+      <geom name="rc2018_c0231_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.538 6.0000005 0.94" size="0.00600061183 0.899999501" zaxis="-8.74227747e-08 1 7.54978987e-08" />
+      <geom name="rc2018_c0232_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.462 6.0000005 0.94" size="0.00600069987 0.899999501" zaxis="-8.74227747e-08 1 7.54978987e-08" />
+      <geom name="rc2018_c0233_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.253 6.0000005 0.94" size="0.00600061183 0.899999501" zaxis="-8.74227747e-08 1 7.54978987e-08" />
+      <geom name="rc2018_c0234_painted_wood" type="cylinder" class="rc_painted_wood" pos="-6.1770005 6.0000005 0.94" size="0.00600049549 0.899999501" zaxis="-8.74227747e-08 1 7.54978987e-08" />
+      <geom name="rc2018_c0235_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.915001 -5.1 0.47" size="0.010000418 0.47" zaxis="0 0 1" />
+      <geom name="rc2018_c0236_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.915001 -6.9 0.47" size="0.0100007098 0.47" zaxis="0 0 1" />
+      <geom name="rc2018_c0237_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.915001 -6 0.94" size="0.0100000787 0.900000001" zaxis="8.74227676e-08 -1 7.54978987e-08" />
+      <geom name="rc2018_c0238_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.085001 -5.1 0.47" size="0.010000418 0.47" zaxis="0 0 1" />
+      <geom name="rc2018_c0239_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.085001 -6.9 0.47" size="0.0100007098 0.47" zaxis="0 0 1" />
+      <geom name="rc2018_c0240_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.085001 -6 0.94" size="0.0100000787 0.900000001" zaxis="8.74227676e-08 -1 7.54978987e-08" />
+      <geom name="rc2018_c0241_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.500001 -5.1 0.94" size="0.0100001303 0.415000003" zaxis="-1 -7.54979458e-08 3.13916482e-07" />
+      <geom name="rc2018_c0242_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.500001 -6.9 0.94" size="0.0100007383 0.415000003" zaxis="-1 -7.54979458e-08 3.13916482e-07" />
+      <geom name="rc2018_c0243_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.823001 -6 0.94" size="0.00600061183 0.900000001" zaxis="8.74227676e-08 -1 7.54978987e-08" />
+      <geom name="rc2018_c0244_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.747001 -6 0.94" size="0.00600069987 0.900000001" zaxis="8.74227676e-08 -1 7.54978987e-08" />
+      <geom name="rc2018_c0245_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.538001 -6 0.94" size="0.00600069987 0.900000001" zaxis="8.74227676e-08 -1 7.54978987e-08" />
+      <geom name="rc2018_c0246_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.462001 -6 0.94" size="0.00600061183 0.900000001" zaxis="8.74227676e-08 -1 7.54978987e-08" />
+      <geom name="rc2018_c0247_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.253001 -6 0.94" size="0.00600061183 0.900000001" zaxis="8.74227676e-08 -1 7.54978987e-08" />
+      <geom name="rc2018_c0248_painted_wood" type="cylinder" class="rc_painted_wood" pos="6.177001 -6 0.94" size="0.00600061183 0.900000001" zaxis="8.74227676e-08 -1 7.54978987e-08" />
+      <geom name="rc2018_c0249_steel" type="cylinder" class="rc_steel" pos="-3.26 0 0.0025" size="0.200000206 0.0025" zaxis="0 0 1" />
+      <geom name="rc2018_c0250_steel" type="cylinder" class="rc_steel" pos="-3.26 0 0.3025" size="0.040000653 0.2975" zaxis="0 0 1" />
+      <geom name="rc2018_c0251_steel" type="cylinder" class="rc_steel" pos="-3.26 0 1.25" size="0.0300007575 0.65" zaxis="0 0 1" />
+      <geom name="rc2018_c0252_steel" type="capsule" class="rc_steel" fromto="-3.67148143 -3.59728484e-08 2.37900004 -3.66357492 -4.13423123e-08 2.45927608" size="0.00950064995" />
+      <geom name="rc2018_c0253_steel" type="capsule" class="rc_steel" fromto="-3.66357492 -4.13423123e-08 2.45927608 -3.64015926 -4.51230144e-08 2.53646716" size="0.00950064995" />
+      <geom name="rc2018_c0254_steel" type="capsule" class="rc_steel" fromto="-3.64015926 -4.51230144e-08 2.53646716 -3.60213429 -4.71696643e-08 2.60760686" size="0.00950064995" />
+      <geom name="rc2018_c0255_steel" type="capsule" class="rc_steel" fromto="-3.60213429 -4.71696643e-08 2.60760686 -3.55096128 -4.74036105e-08 2.66996134" size="0.00950064995" />
+      <geom name="rc2018_c0256_steel" type="capsule" class="rc_steel" fromto="-3.55096128 -4.74036105e-08 2.66996134 -3.4886068 -4.58158625e-08 2.72113433" size="0.00950064995" />
+      <geom name="rc2018_c0257_steel" type="capsule" class="rc_steel" fromto="-3.4886068 -4.58158625e-08 2.72113433 -3.41746709 -4.24674366e-08 2.75915929" size="0.00950064995" />
+      <geom name="rc2018_c0258_steel" type="capsule" class="rc_steel" fromto="-3.41746709 -4.24674366e-08 2.75915929 -3.34027601 -3.74870109e-08 2.78257494" size="0.00950064995" />
+      <geom name="rc2018_c0259_steel" type="capsule" class="rc_steel" fromto="-3.34027601 -3.74870109e-08 2.78257494 -3.25999996 -3.10659804e-08 2.79048143" size="0.00950064995" />
+      <geom name="rc2018_c0260_steel" type="capsule" class="rc_steel" fromto="-3.25999996 -3.10659804e-08 2.79048143 -3.17972392 -2.34511018e-08 2.78257492" size="0.00950064995" />
+      <geom name="rc2018_c0261_steel" type="capsule" class="rc_steel" fromto="-3.17972392 -2.34511018e-08 2.78257492 -3.10253284 -1.49350104e-08 2.75915926" size="0.00950064995" />
+      <geom name="rc2018_c0262_steel" type="capsule" class="rc_steel" fromto="-3.10253284 -1.49350104e-08 2.75915926 -3.03139314 -5.84497494e-09 2.72113429" size="0.00950064995" />
+      <geom name="rc2018_c0263_steel" type="capsule" class="rc_steel" fromto="-3.03139314 -5.84497494e-09 2.72113429 -2.96903866 3.46967962e-09 2.66996128" size="0.00950064995" />
+      <geom name="rc2018_c0264_steel" type="capsule" class="rc_steel" fromto="-2.96903866 3.46967962e-09 2.66996128 -2.91786567 1.26509963e-08 2.6076068" size="0.00950064995" />
+      <geom name="rc2018_c0265_steel" type="capsule" class="rc_steel" fromto="-2.91786567 1.26509963e-08 2.6076068 -2.87984071 2.13461424e-08 2.53646709" size="0.00950064995" />
+      <geom name="rc2018_c0266_steel" type="capsule" class="rc_steel" fromto="-2.87984071 2.13461424e-08 2.53646709 -2.85642506 2.92209681e-08 2.45927601" size="0.00950064995" />
+      <geom name="rc2018_c0267_steel" type="capsule" class="rc_steel" fromto="-2.85642506 2.92209681e-08 2.45927601 -2.84851857 3.59728484e-08 2.37899996" size="0.00950064995" />
+      <geom name="rc2018_c0268_steel" type="capsule" class="rc_steel" fromto="-2.84851857 3.59728484e-08 2.37899996 -2.85642508 4.13423123e-08 2.29872392" size="0.00950064995" />
+      <geom name="rc2018_c0269_steel" type="capsule" class="rc_steel" fromto="-2.85642508 4.13423123e-08 2.29872392 -2.87984074 4.51230144e-08 2.22153284" size="0.00950064995" />
+      <geom name="rc2018_c0270_steel" type="capsule" class="rc_steel" fromto="-2.87984074 4.51230144e-08 2.22153284 -2.91786571 4.71696643e-08 2.15039314" size="0.00950064995" />
+      <geom name="rc2018_c0271_steel" type="capsule" class="rc_steel" fromto="-2.91786571 4.71696643e-08 2.15039314 -2.96903872 4.74036105e-08 2.08803866" size="0.00950064995" />
+      <geom name="rc2018_c0272_steel" type="capsule" class="rc_steel" fromto="-2.96903872 4.74036105e-08 2.08803866 -3.0313932 4.58158625e-08 2.03686567" size="0.00950064995" />
+      <geom name="rc2018_c0273_steel" type="capsule" class="rc_steel" fromto="-3.0313932 4.58158625e-08 2.03686567 -3.10253291 4.24674366e-08 1.99884071" size="0.00950064995" />
+      <geom name="rc2018_c0274_steel" type="capsule" class="rc_steel" fromto="-3.10253291 4.24674366e-08 1.99884071 -3.17972399 3.74870109e-08 1.97542506" size="0.00950064995" />
+      <geom name="rc2018_c0275_steel" type="capsule" class="rc_steel" fromto="-3.17972399 3.74870109e-08 1.97542506 -3.26000004 3.10659804e-08 1.96751857" size="0.00950064995" />
+      <geom name="rc2018_c0276_steel" type="capsule" class="rc_steel" fromto="-3.26000004 3.10659804e-08 1.96751857 -3.34027608 2.34511018e-08 1.97542508" size="0.00950064995" />
+      <geom name="rc2018_c0277_steel" type="capsule" class="rc_steel" fromto="-3.34027608 2.34511018e-08 1.97542508 -3.41746716 1.49350104e-08 1.99884074" size="0.00950064995" />
+      <geom name="rc2018_c0278_steel" type="capsule" class="rc_steel" fromto="-3.41746716 1.49350104e-08 1.99884074 -3.48860686 5.84497494e-09 2.03686571" size="0.00950064995" />
+      <geom name="rc2018_c0279_steel" type="capsule" class="rc_steel" fromto="-3.48860686 5.84497494e-09 2.03686571 -3.55096134 -3.46967962e-09 2.08803872" size="0.00950064995" />
+      <geom name="rc2018_c0280_steel" type="capsule" class="rc_steel" fromto="-3.55096134 -3.46967962e-09 2.08803872 -3.60213433 -1.26509963e-08 2.1503932" size="0.00950064995" />
+      <geom name="rc2018_c0281_steel" type="capsule" class="rc_steel" fromto="-3.60213433 -1.26509963e-08 2.1503932 -3.64015929 -2.13461424e-08 2.22153291" size="0.00950064995" />
+      <geom name="rc2018_c0282_steel" type="capsule" class="rc_steel" fromto="-3.64015929 -2.13461424e-08 2.22153291 -3.66357494 -2.92209681e-08 2.29872399" size="0.00950064995" />
+      <geom name="rc2018_c0283_steel" type="capsule" class="rc_steel" fromto="-3.66357494 -2.92209681e-08 2.29872399 -3.67148143 -3.59728484e-08 2.37900004" size="0.00950064995" />
+      <geom name="rc2018_c0284_steel" type="capsule" class="rc_steel" fromto="-3.73177171 -4.12435919e-08 2.37900004 -3.72270674 -4.739979e-08 2.47103814" size="0.00950068596" />
+      <geom name="rc2018_c0285_steel" type="capsule" class="rc_steel" fromto="-3.72270674 -4.739979e-08 2.47103814 -3.69586021 -5.17344407e-08 2.55953926" size="0.00950068596" />
+      <geom name="rc2018_c0286_steel" type="capsule" class="rc_steel" fromto="-3.69586021 -5.17344407e-08 2.55953926 -3.65226382 -5.40809658e-08 2.64110235" size="0.00950068596" />
+      <geom name="rc2018_c0287_steel" type="capsule" class="rc_steel" fromto="-3.65226382 -5.40809658e-08 2.64110235 -3.59359295 -5.43491898e-08 2.712593" size="0.00950068596" />
+      <geom name="rc2018_c0288_steel" type="capsule" class="rc_steel" fromto="-3.59359295 -5.43491898e-08 2.712593 -3.52210228 -5.25288049e-08 2.77126386" size="0.00950068596" />
+      <geom name="rc2018_c0289_steel" type="capsule" class="rc_steel" fromto="-3.52210228 -5.25288049e-08 2.77126386 -3.44053918 -4.86897675e-08 2.81486024" size="0.00950068596" />
+      <geom name="rc2018_c0290_steel" type="capsule" class="rc_steel" fromto="-3.44053918 -4.86897675e-08 2.81486024 -3.35203805 -4.29796096e-08 2.84170676" size="0.00950068596" />
+      <geom name="rc2018_c0291_steel" type="capsule" class="rc_steel" fromto="-3.35203805 -4.29796096e-08 2.84170676 -3.25999996 -3.56177694e-08 2.85077171" size="0.00950068596" />
+      <geom name="rc2018_c0292_steel" type="capsule" class="rc_steel" fromto="-3.25999996 -3.56177694e-08 2.85077171 -3.16796186 -2.68871583e-08 2.84170674" size="0.00950068596" />
+      <geom name="rc2018_c0293_steel" type="capsule" class="rc_steel" fromto="-3.16796186 -2.68871583e-08 2.84170674 -3.07946074 -1.71232888e-08 2.81486021" size="0.00950068596" />
+      <geom name="rc2018_c0294_steel" type="capsule" class="rc_steel" fromto="-3.07946074 -1.71232888e-08 2.81486021 -2.99789765 -6.70138095e-09 2.77126382" size="0.00950068596" />
+      <geom name="rc2018_c0295_steel" type="capsule" class="rc_steel" fromto="-2.99789765 -6.70138095e-09 2.77126382 -2.926407 3.97805724e-09 2.71259295" size="0.00950068596" />
+      <geom name="rc2018_c0296_steel" type="capsule" class="rc_steel" fromto="-2.926407 3.97805724e-09 2.71259295 -2.86773614 1.45046209e-08 2.64110228" size="0.00950068596" />
+      <geom name="rc2018_c0297_steel" type="capsule" class="rc_steel" fromto="-2.86773614 1.45046209e-08 2.64110228 -2.82413976 2.44737802e-08 2.55953918" size="0.00950068596" />
+      <geom name="rc2018_c0298_steel" type="capsule" class="rc_steel" fromto="-2.82413976 2.44737802e-08 2.55953918 -2.79729324 3.35024258e-08 2.47103805" size="0.00950068596" />
+      <geom name="rc2018_c0299_steel" type="capsule" class="rc_steel" fromto="-2.79729324 3.35024258e-08 2.47103805 -2.78822829 4.12435919e-08 2.37899996" size="0.00950068596" />
+      <geom name="rc2018_c0300_steel" type="capsule" class="rc_steel" fromto="-2.78822829 4.12435919e-08 2.37899996 -2.79729326 4.739979e-08 2.28696186" size="0.00950068596" />
+      <geom name="rc2018_c0301_steel" type="capsule" class="rc_steel" fromto="-2.79729326 4.739979e-08 2.28696186 -2.82413979 5.17344407e-08 2.19846074" size="0.00950068596" />
+      <geom name="rc2018_c0302_steel" type="capsule" class="rc_steel" fromto="-2.82413979 5.17344407e-08 2.19846074 -2.86773618 5.40809658e-08 2.11689765" size="0.00950068596" />
+      <geom name="rc2018_c0303_steel" type="capsule" class="rc_steel" fromto="-2.86773618 5.40809658e-08 2.11689765 -2.92640705 5.43491898e-08 2.045407" size="0.00950068596" />
+      <geom name="rc2018_c0304_steel" type="capsule" class="rc_steel" fromto="-2.92640705 5.43491898e-08 2.045407 -2.99789772 5.25288049e-08 1.98673614" size="0.00950068596" />
+      <geom name="rc2018_c0305_steel" type="capsule" class="rc_steel" fromto="-2.99789772 5.25288049e-08 1.98673614 -3.07946082 4.86897675e-08 1.94313976" size="0.00950068596" />
+      <geom name="rc2018_c0306_steel" type="capsule" class="rc_steel" fromto="-3.07946082 4.86897675e-08 1.94313976 -3.16796195 4.29796096e-08 1.91629324" size="0.00950068596" />
+      <geom name="rc2018_c0307_steel" type="capsule" class="rc_steel" fromto="-3.16796195 4.29796096e-08 1.91629324 -3.26000004 3.56177694e-08 1.90722829" size="0.00950068596" />
+      <geom name="rc2018_c0308_steel" type="capsule" class="rc_steel" fromto="-3.26000004 3.56177694e-08 1.90722829 -3.35203814 2.68871583e-08 1.91629326" size="0.00950068596" />
+      <geom name="rc2018_c0309_steel" type="capsule" class="rc_steel" fromto="-3.35203814 2.68871583e-08 1.91629326 -3.44053926 1.71232888e-08 1.94313979" size="0.00950068596" />
+      <geom name="rc2018_c0310_steel" type="capsule" class="rc_steel" fromto="-3.44053926 1.71232888e-08 1.94313979 -3.52210235 6.70138095e-09 1.98673618" size="0.00950068596" />
+      <geom name="rc2018_c0311_steel" type="capsule" class="rc_steel" fromto="-3.52210235 6.70138095e-09 1.98673618 -3.593593 -3.97805724e-09 2.04540705" size="0.00950068596" />
+      <geom name="rc2018_c0312_steel" type="capsule" class="rc_steel" fromto="-3.593593 -3.97805724e-09 2.04540705 -3.65226386 -1.45046209e-08 2.11689772" size="0.00950068596" />
+      <geom name="rc2018_c0313_steel" type="capsule" class="rc_steel" fromto="-3.65226386 -1.45046209e-08 2.11689772 -3.69586024 -2.44737802e-08 2.19846082" size="0.00950068596" />
+      <geom name="rc2018_c0314_steel" type="capsule" class="rc_steel" fromto="-3.69586024 -2.44737802e-08 2.19846082 -3.72270676 -3.35024258e-08 2.28696195" size="0.00950068596" />
+      <geom name="rc2018_c0315_steel" type="capsule" class="rc_steel" fromto="-3.72270676 -3.35024258e-08 2.28696195 -3.73177171 -4.12435919e-08 2.37900004" size="0.00950068596" />
+      <geom name="rc2018_c0316_steel" type="cylinder" class="rc_steel" pos="-2.879382 0 2.59875" size="0.00600050318 0.0305003544" zaxis="0.866025445 -3.00411813e-08 0.499999929" />
+      <geom name="rc2018_c0317_steel" type="cylinder" class="rc_steel" pos="-3.6406185 0 2.59875" size="0.00600049547 0.0305003944" zaxis="-0.866025445 -3.00411813e-08 0.499999929" />
+      <geom name="rc2018_c0318_steel" type="cylinder" class="rc_steel" pos="-3.26 0 1.9395" size="0.0060005114 0.0305000009" zaxis="-1.83697037e-16 -1.50995806e-07 -1" />
+      <geom name="rc2018_c0319_steel" type="cylinder" class="rc_steel" pos="0 0 0.0025" size="0.200000206 0.0025" zaxis="0 0 1" />
+      <geom name="rc2018_c0320_steel" type="cylinder" class="rc_steel" pos="0 0 0.3025" size="0.0400002851 0.2975" zaxis="0 0 1" />
+      <geom name="rc2018_c0321_steel" type="cylinder" class="rc_steel" pos="0 0 1.75" size="0.0300005036 1.15" zaxis="0 0 1" />
+      <geom name="rc2018_c0322_steel" type="capsule" class="rc_steel" fromto="-0.411481431 -3.59728484e-08 3.37900004 -0.403574924 -4.13423123e-08 3.45927608" size="0.00950064995" />
+      <geom name="rc2018_c0323_steel" type="capsule" class="rc_steel" fromto="-0.403574924 -4.13423123e-08 3.45927608 -0.380159258 -4.51230144e-08 3.53646716" size="0.00950064995" />
+      <geom name="rc2018_c0324_steel" type="capsule" class="rc_steel" fromto="-0.380159258 -4.51230144e-08 3.53646716 -0.342134286 -4.71696643e-08 3.60760686" size="0.00950064995" />
+      <geom name="rc2018_c0325_steel" type="capsule" class="rc_steel" fromto="-0.342134286 -4.71696643e-08 3.60760686 -0.290961285 -4.74036105e-08 3.66996134" size="0.00950064995" />
+      <geom name="rc2018_c0326_steel" type="capsule" class="rc_steel" fromto="-0.290961285 -4.74036105e-08 3.66996134 -0.228606805 -4.58158625e-08 3.72113433" size="0.00950064995" />
+      <geom name="rc2018_c0327_steel" type="capsule" class="rc_steel" fromto="-0.228606805 -4.58158625e-08 3.72113433 -0.157467093 -4.24674366e-08 3.75915929" size="0.00950064995" />
+      <geom name="rc2018_c0328_steel" type="capsule" class="rc_steel" fromto="-0.157467093 -4.24674366e-08 3.75915929 -0.0802760096 -3.74870109e-08 3.78257494" size="0.00950064995" />
+      <geom name="rc2018_c0329_steel" type="capsule" class="rc_steel" fromto="-0.0802760096 -3.74870109e-08 3.78257494 3.59728542e-08 -3.10659804e-08 3.79048143" size="0.00950064995" />
+      <geom name="rc2018_c0330_steel" type="capsule" class="rc_steel" fromto="3.59728542e-08 -3.10659804e-08 3.79048143 0.0802760801 -2.34511018e-08 3.78257492" size="0.00950064995" />
+      <geom name="rc2018_c0331_steel" type="capsule" class="rc_steel" fromto="0.0802760801 -2.34511018e-08 3.78257492 0.15746716 -1.49350104e-08 3.75915926" size="0.00950064995" />
+      <geom name="rc2018_c0332_steel" type="capsule" class="rc_steel" fromto="0.15746716 -1.49350104e-08 3.75915926 0.228606864 -5.84497494e-09 3.72113429" size="0.00950064995" />
+      <geom name="rc2018_c0333_steel" type="capsule" class="rc_steel" fromto="0.228606864 -5.84497494e-09 3.72113429 0.290961336 3.46967962e-09 3.66996128" size="0.00950064995" />
+      <geom name="rc2018_c0334_steel" type="capsule" class="rc_steel" fromto="0.290961336 3.46967962e-09 3.66996128 0.342134326 1.26509963e-08 3.6076068" size="0.00950064995" />
+      <geom name="rc2018_c0335_steel" type="capsule" class="rc_steel" fromto="0.342134326 1.26509963e-08 3.6076068 0.380159286 2.13461424e-08 3.53646709" size="0.00950064995" />
+      <geom name="rc2018_c0336_steel" type="capsule" class="rc_steel" fromto="0.380159286 2.13461424e-08 3.53646709 0.403574938 2.92209681e-08 3.45927601" size="0.00950064995" />
+      <geom name="rc2018_c0337_steel" type="capsule" class="rc_steel" fromto="0.403574938 2.92209681e-08 3.45927601 0.411481431 3.59728484e-08 3.37899996" size="0.00950064995" />
+      <geom name="rc2018_c0338_steel" type="capsule" class="rc_steel" fromto="0.411481431 3.59728484e-08 3.37899996 0.403574924 4.13423123e-08 3.29872392" size="0.00950064995" />
+      <geom name="rc2018_c0339_steel" type="capsule" class="rc_steel" fromto="0.403574924 4.13423123e-08 3.29872392 0.380159258 4.51230144e-08 3.22153284" size="0.00950064995" />
+      <geom name="rc2018_c0340_steel" type="capsule" class="rc_steel" fromto="0.380159258 4.51230144e-08 3.22153284 0.342134286 4.71696643e-08 3.15039314" size="0.00950064995" />
+      <geom name="rc2018_c0341_steel" type="capsule" class="rc_steel" fromto="0.342134286 4.71696643e-08 3.15039314 0.290961285 4.74036105e-08 3.08803866" size="0.00950064995" />
+      <geom name="rc2018_c0342_steel" type="capsule" class="rc_steel" fromto="0.290961285 4.74036105e-08 3.08803866 0.228606805 4.58158625e-08 3.03686567" size="0.00950064995" />
+      <geom name="rc2018_c0343_steel" type="capsule" class="rc_steel" fromto="0.228606805 4.58158625e-08 3.03686567 0.157467093 4.24674366e-08 2.99884071" size="0.00950064995" />
+      <geom name="rc2018_c0344_steel" type="capsule" class="rc_steel" fromto="0.157467093 4.24674366e-08 2.99884071 0.0802760096 3.74870109e-08 2.97542506" size="0.00950064995" />
+      <geom name="rc2018_c0345_steel" type="capsule" class="rc_steel" fromto="0.0802760096 3.74870109e-08 2.97542506 -3.59728542e-08 3.10659804e-08 2.96751857" size="0.00950064995" />
+      <geom name="rc2018_c0346_steel" type="capsule" class="rc_steel" fromto="-3.59728542e-08 3.10659804e-08 2.96751857 -0.0802760801 2.34511018e-08 2.97542508" size="0.00950064995" />
+      <geom name="rc2018_c0347_steel" type="capsule" class="rc_steel" fromto="-0.0802760801 2.34511018e-08 2.97542508 -0.15746716 1.49350104e-08 2.99884074" size="0.00950064995" />
+      <geom name="rc2018_c0348_steel" type="capsule" class="rc_steel" fromto="-0.15746716 1.49350104e-08 2.99884074 -0.228606864 5.84497494e-09 3.03686571" size="0.00950064995" />
+      <geom name="rc2018_c0349_steel" type="capsule" class="rc_steel" fromto="-0.228606864 5.84497494e-09 3.03686571 -0.290961336 -3.46967962e-09 3.08803872" size="0.00950064995" />
+      <geom name="rc2018_c0350_steel" type="capsule" class="rc_steel" fromto="-0.290961336 -3.46967962e-09 3.08803872 -0.342134326 -1.26509963e-08 3.1503932" size="0.00950064995" />
+      <geom name="rc2018_c0351_steel" type="capsule" class="rc_steel" fromto="-0.342134326 -1.26509963e-08 3.1503932 -0.380159286 -2.13461424e-08 3.22153291" size="0.00950064995" />
+      <geom name="rc2018_c0352_steel" type="capsule" class="rc_steel" fromto="-0.380159286 -2.13461424e-08 3.22153291 -0.403574938 -2.92209681e-08 3.29872399" size="0.00950064995" />
+      <geom name="rc2018_c0353_steel" type="capsule" class="rc_steel" fromto="-0.403574938 -2.92209681e-08 3.29872399 -0.411481431 -3.59728484e-08 3.37900004" size="0.00950064995" />
+      <geom name="rc2018_c0354_steel" type="capsule" class="rc_steel" fromto="-0.471771668 -4.12435882e-08 3.37900004 -0.4627067 -4.73997857e-08 3.47103813" size="0.00950064402" />
+      <geom name="rc2018_c0355_steel" type="capsule" class="rc_steel" fromto="-0.4627067 -4.73997857e-08 3.47103813 -0.435860172 -5.17344361e-08 3.55953924" size="0.00950064402" />
+      <geom name="rc2018_c0356_steel" type="capsule" class="rc_steel" fromto="-0.435860172 -5.17344361e-08 3.55953924 -0.392263783 -5.4080961e-08 3.64110233" size="0.00950064402" />
+      <geom name="rc2018_c0357_steel" type="capsule" class="rc_steel" fromto="-0.392263783 -5.4080961e-08 3.64110233 -0.333592917 -5.4349185e-08 3.71259297" size="0.00950064402" />
+      <geom name="rc2018_c0358_steel" type="capsule" class="rc_steel" fromto="-0.333592917 -5.4349185e-08 3.71259297 -0.262102261 -5.25288002e-08 3.77126383" size="0.00950064402" />
+      <geom name="rc2018_c0359_steel" type="capsule" class="rc_steel" fromto="-0.262102261 -5.25288002e-08 3.77126383 -0.180539163 -4.86897631e-08 3.8148602" size="0.00950064402" />
+      <geom name="rc2018_c0360_steel" type="capsule" class="rc_steel" fromto="-0.180539163 -4.86897631e-08 3.8148602 -0.0920380462 -4.29796058e-08 3.84170672" size="0.00950064402" />
+      <geom name="rc2018_c0361_steel" type="capsule" class="rc_steel" fromto="-0.0920380462 -4.29796058e-08 3.84170672 4.12435949e-08 -3.56177662e-08 3.85077167" size="0.00950064402" />
+      <geom name="rc2018_c0362_steel" type="capsule" class="rc_steel" fromto="4.12435949e-08 -3.56177662e-08 3.85077167 0.0920381271 -2.68871559e-08 3.8417067" size="0.00950064402" />
+      <geom name="rc2018_c0363_steel" type="capsule" class="rc_steel" fromto="0.0920381271 -2.68871559e-08 3.8417067 0.180539239 -1.71232873e-08 3.81486017" size="0.00950064402" />
+      <geom name="rc2018_c0364_steel" type="capsule" class="rc_steel" fromto="0.180539239 -1.71232873e-08 3.81486017 0.26210233 -6.70138035e-09 3.77126378" size="0.00950064402" />
+      <geom name="rc2018_c0365_steel" type="capsule" class="rc_steel" fromto="0.26210233 -6.70138035e-09 3.77126378 0.333592975 3.97805689e-09 3.71259292" size="0.00950064402" />
+      <geom name="rc2018_c0366_steel" type="capsule" class="rc_steel" fromto="0.333592975 3.97805689e-09 3.71259292 0.392263829 1.45046196e-08 3.64110226" size="0.00950064402" />
+      <geom name="rc2018_c0367_steel" type="capsule" class="rc_steel" fromto="0.392263829 1.45046196e-08 3.64110226 0.435860204 2.4473778e-08 3.55953916" size="0.00950064402" />
+      <geom name="rc2018_c0368_steel" type="capsule" class="rc_steel" fromto="0.435860204 2.4473778e-08 3.55953916 0.462706716 3.35024228e-08 3.47103805" size="0.00950064402" />
+      <geom name="rc2018_c0369_steel" type="capsule" class="rc_steel" fromto="0.462706716 3.35024228e-08 3.47103805 0.471771668 4.12435882e-08 3.37899996" size="0.00950064402" />
+      <geom name="rc2018_c0370_steel" type="capsule" class="rc_steel" fromto="0.471771668 4.12435882e-08 3.37899996 0.4627067 4.73997857e-08 3.28696187" size="0.00950064402" />
+      <geom name="rc2018_c0371_steel" type="capsule" class="rc_steel" fromto="0.4627067 4.73997857e-08 3.28696187 0.435860172 5.17344361e-08 3.19846076" size="0.00950064402" />
+      <geom name="rc2018_c0372_steel" type="capsule" class="rc_steel" fromto="0.435860172 5.17344361e-08 3.19846076 0.392263783 5.4080961e-08 3.11689767" size="0.00950064402" />
+      <geom name="rc2018_c0373_steel" type="capsule" class="rc_steel" fromto="0.392263783 5.4080961e-08 3.11689767 0.333592917 5.4349185e-08 3.04540703" size="0.00950064402" />
+      <geom name="rc2018_c0374_steel" type="capsule" class="rc_steel" fromto="0.333592917 5.4349185e-08 3.04540703 0.262102261 5.25288002e-08 2.98673617" size="0.00950064402" />
+      <geom name="rc2018_c0375_steel" type="capsule" class="rc_steel" fromto="0.262102261 5.25288002e-08 2.98673617 0.180539163 4.86897631e-08 2.9431398" size="0.00950064402" />
+      <geom name="rc2018_c0376_steel" type="capsule" class="rc_steel" fromto="0.180539163 4.86897631e-08 2.9431398 0.0920380462 4.29796058e-08 2.91629328" size="0.00950064402" />
+      <geom name="rc2018_c0377_steel" type="capsule" class="rc_steel" fromto="0.0920380462 4.29796058e-08 2.91629328 -4.12435949e-08 3.56177662e-08 2.90722833" size="0.00950064402" />
+      <geom name="rc2018_c0378_steel" type="capsule" class="rc_steel" fromto="-4.12435949e-08 3.56177662e-08 2.90722833 -0.0920381271 2.68871559e-08 2.9162933" size="0.00950064402" />
+      <geom name="rc2018_c0379_steel" type="capsule" class="rc_steel" fromto="-0.0920381271 2.68871559e-08 2.9162933 -0.180539239 1.71232873e-08 2.94313983" size="0.00950064402" />
+      <geom name="rc2018_c0380_steel" type="capsule" class="rc_steel" fromto="-0.180539239 1.71232873e-08 2.94313983 -0.26210233 6.70138035e-09 2.98673622" size="0.00950064402" />
+      <geom name="rc2018_c0381_steel" type="capsule" class="rc_steel" fromto="-0.26210233 6.70138035e-09 2.98673622 -0.333592975 -3.97805689e-09 3.04540708" size="0.00950064402" />
+      <geom name="rc2018_c0382_steel" type="capsule" class="rc_steel" fromto="-0.333592975 -3.97805689e-09 3.04540708 -0.392263829 -1.45046196e-08 3.11689774" size="0.00950064402" />
+      <geom name="rc2018_c0383_steel" type="capsule" class="rc_steel" fromto="-0.392263829 -1.45046196e-08 3.11689774 -0.435860204 -2.4473778e-08 3.19846084" size="0.00950064402" />
+      <geom name="rc2018_c0384_steel" type="capsule" class="rc_steel" fromto="-0.435860204 -2.4473778e-08 3.19846084 -0.462706716 -3.35024228e-08 3.28696195" size="0.00950064402" />
+      <geom name="rc2018_c0385_steel" type="capsule" class="rc_steel" fromto="-0.462706716 -3.35024228e-08 3.28696195 -0.471771668 -4.12435882e-08 3.37900004" size="0.00950064402" />
+      <geom name="rc2018_c0386_steel" type="cylinder" class="rc_steel" pos="0.380618 0 3.59875" size="0.00600050318 0.0305004655" zaxis="0.866025445 -3.00411813e-08 0.499999929" />
+      <geom name="rc2018_c0387_steel" type="cylinder" class="rc_steel" pos="-0.380618 0 3.59875" size="0.00600050318 0.0305004655" zaxis="-0.866025445 -3.00411813e-08 0.499999929" />
+      <geom name="rc2018_c0388_steel" type="cylinder" class="rc_steel" pos="0 0 2.9395" size="0.0060005114 0.0305000009" zaxis="-1.83697037e-16 -1.50995806e-07 -1" />
+      <geom name="rc2018_c0389_steel" type="cylinder" class="rc_steel" pos="3.26 0 0.0025" size="0.200000206 0.0025" zaxis="0 0 1" />
+      <geom name="rc2018_c0390_steel" type="cylinder" class="rc_steel" pos="3.26 0 0.3025" size="0.040000653 0.2975" zaxis="0 0 1" />
+      <geom name="rc2018_c0391_steel" type="cylinder" class="rc_steel" pos="3.26 0 1.25" size="0.0300007575 0.65" zaxis="0 0 1" />
+      <geom name="rc2018_c0392_steel" type="capsule" class="rc_steel" fromto="2.84851857 -3.59728484e-08 2.37900004 2.85642508 -4.13423123e-08 2.45927608" size="0.00950064995" />
+      <geom name="rc2018_c0393_steel" type="capsule" class="rc_steel" fromto="2.85642508 -4.13423123e-08 2.45927608 2.87984074 -4.51230144e-08 2.53646716" size="0.00950064995" />
+      <geom name="rc2018_c0394_steel" type="capsule" class="rc_steel" fromto="2.87984074 -4.51230144e-08 2.53646716 2.91786571 -4.71696643e-08 2.60760686" size="0.00950064995" />
+      <geom name="rc2018_c0395_steel" type="capsule" class="rc_steel" fromto="2.91786571 -4.71696643e-08 2.60760686 2.96903872 -4.74036105e-08 2.66996134" size="0.00950064995" />
+      <geom name="rc2018_c0396_steel" type="capsule" class="rc_steel" fromto="2.96903872 -4.74036105e-08 2.66996134 3.0313932 -4.58158625e-08 2.72113433" size="0.00950064995" />
+      <geom name="rc2018_c0397_steel" type="capsule" class="rc_steel" fromto="3.0313932 -4.58158625e-08 2.72113433 3.10253291 -4.24674366e-08 2.75915929" size="0.00950064995" />
+      <geom name="rc2018_c0398_steel" type="capsule" class="rc_steel" fromto="3.10253291 -4.24674366e-08 2.75915929 3.17972399 -3.74870109e-08 2.78257494" size="0.00950064995" />
+      <geom name="rc2018_c0399_steel" type="capsule" class="rc_steel" fromto="3.17972399 -3.74870109e-08 2.78257494 3.26000004 -3.10659804e-08 2.79048143" size="0.00950064995" />
+      <geom name="rc2018_c0400_steel" type="capsule" class="rc_steel" fromto="3.26000004 -3.10659804e-08 2.79048143 3.34027608 -2.34511018e-08 2.78257492" size="0.00950064995" />
+      <geom name="rc2018_c0401_steel" type="capsule" class="rc_steel" fromto="3.34027608 -2.34511018e-08 2.78257492 3.41746716 -1.49350104e-08 2.75915926" size="0.00950064995" />
+      <geom name="rc2018_c0402_steel" type="capsule" class="rc_steel" fromto="3.41746716 -1.49350104e-08 2.75915926 3.48860686 -5.84497494e-09 2.72113429" size="0.00950064995" />
+      <geom name="rc2018_c0403_steel" type="capsule" class="rc_steel" fromto="3.48860686 -5.84497494e-09 2.72113429 3.55096134 3.46967962e-09 2.66996128" size="0.00950064995" />
+      <geom name="rc2018_c0404_steel" type="capsule" class="rc_steel" fromto="3.55096134 3.46967962e-09 2.66996128 3.60213433 1.26509963e-08 2.6076068" size="0.00950064995" />
+      <geom name="rc2018_c0405_steel" type="capsule" class="rc_steel" fromto="3.60213433 1.26509963e-08 2.6076068 3.64015929 2.13461424e-08 2.53646709" size="0.00950064995" />
+      <geom name="rc2018_c0406_steel" type="capsule" class="rc_steel" fromto="3.64015929 2.13461424e-08 2.53646709 3.66357494 2.92209681e-08 2.45927601" size="0.00950064995" />
+      <geom name="rc2018_c0407_steel" type="capsule" class="rc_steel" fromto="3.66357494 2.92209681e-08 2.45927601 3.67148143 3.59728484e-08 2.37899996" size="0.00950064995" />
+      <geom name="rc2018_c0408_steel" type="capsule" class="rc_steel" fromto="3.67148143 3.59728484e-08 2.37899996 3.66357492 4.13423123e-08 2.29872392" size="0.00950064995" />
+      <geom name="rc2018_c0409_steel" type="capsule" class="rc_steel" fromto="3.66357492 4.13423123e-08 2.29872392 3.64015926 4.51230144e-08 2.22153284" size="0.00950064995" />
+      <geom name="rc2018_c0410_steel" type="capsule" class="rc_steel" fromto="3.64015926 4.51230144e-08 2.22153284 3.60213429 4.71696643e-08 2.15039314" size="0.00950064995" />
+      <geom name="rc2018_c0411_steel" type="capsule" class="rc_steel" fromto="3.60213429 4.71696643e-08 2.15039314 3.55096128 4.74036105e-08 2.08803866" size="0.00950064995" />
+      <geom name="rc2018_c0412_steel" type="capsule" class="rc_steel" fromto="3.55096128 4.74036105e-08 2.08803866 3.4886068 4.58158625e-08 2.03686567" size="0.00950064995" />
+      <geom name="rc2018_c0413_steel" type="capsule" class="rc_steel" fromto="3.4886068 4.58158625e-08 2.03686567 3.41746709 4.24674366e-08 1.99884071" size="0.00950064995" />
+      <geom name="rc2018_c0414_steel" type="capsule" class="rc_steel" fromto="3.41746709 4.24674366e-08 1.99884071 3.34027601 3.74870109e-08 1.97542506" size="0.00950064995" />
+      <geom name="rc2018_c0415_steel" type="capsule" class="rc_steel" fromto="3.34027601 3.74870109e-08 1.97542506 3.25999996 3.10659804e-08 1.96751857" size="0.00950064995" />
+      <geom name="rc2018_c0416_steel" type="capsule" class="rc_steel" fromto="3.25999996 3.10659804e-08 1.96751857 3.17972392 2.34511018e-08 1.97542508" size="0.00950064995" />
+      <geom name="rc2018_c0417_steel" type="capsule" class="rc_steel" fromto="3.17972392 2.34511018e-08 1.97542508 3.10253284 1.49350104e-08 1.99884074" size="0.00950064995" />
+      <geom name="rc2018_c0418_steel" type="capsule" class="rc_steel" fromto="3.10253284 1.49350104e-08 1.99884074 3.03139314 5.84497494e-09 2.03686571" size="0.00950064995" />
+      <geom name="rc2018_c0419_steel" type="capsule" class="rc_steel" fromto="3.03139314 5.84497494e-09 2.03686571 2.96903866 -3.46967962e-09 2.08803872" size="0.00950064995" />
+      <geom name="rc2018_c0420_steel" type="capsule" class="rc_steel" fromto="2.96903866 -3.46967962e-09 2.08803872 2.91786567 -1.26509963e-08 2.1503932" size="0.00950064995" />
+      <geom name="rc2018_c0421_steel" type="capsule" class="rc_steel" fromto="2.91786567 -1.26509963e-08 2.1503932 2.87984071 -2.13461424e-08 2.22153291" size="0.00950064995" />
+      <geom name="rc2018_c0422_steel" type="capsule" class="rc_steel" fromto="2.87984071 -2.13461424e-08 2.22153291 2.85642506 -2.92209681e-08 2.29872399" size="0.00950064995" />
+      <geom name="rc2018_c0423_steel" type="capsule" class="rc_steel" fromto="2.85642506 -2.92209681e-08 2.29872399 2.84851857 -3.59728484e-08 2.37900004" size="0.00950064995" />
+      <geom name="rc2018_c0424_steel" type="capsule" class="rc_steel" fromto="2.78822819 -4.1243601e-08 2.37900004 2.79729316 -4.73998004e-08 2.47103816" size="0.00950078956" />
+      <geom name="rc2018_c0425_steel" type="capsule" class="rc_steel" fromto="2.79729316 -4.73998004e-08 2.47103816 2.82413969 -5.17344521e-08 2.5595393" size="0.00950078956" />
+      <geom name="rc2018_c0426_steel" type="capsule" class="rc_steel" fromto="2.82413969 -5.17344521e-08 2.5595393 2.8677361 -5.40809778e-08 2.64110241" size="0.00950078956" />
+      <geom name="rc2018_c0427_steel" type="capsule" class="rc_steel" fromto="2.8677361 -5.40809778e-08 2.64110241 2.92640698 -5.43492018e-08 2.71259308" size="0.00950078956" />
+      <geom name="rc2018_c0428_steel" type="capsule" class="rc_steel" fromto="2.92640698 -5.43492018e-08 2.71259308 2.99789766 -5.25288165e-08 2.77126395" size="0.00950078956" />
+      <geom name="rc2018_c0429_steel" type="capsule" class="rc_steel" fromto="2.99789766 -5.25288165e-08 2.77126395 3.07946078 -4.86897782e-08 2.81486034" size="0.00950078956" />
+      <geom name="rc2018_c0430_steel" type="capsule" class="rc_steel" fromto="3.07946078 -4.86897782e-08 2.81486034 3.16796193 -4.29796191e-08 2.84170686" size="0.00950078956" />
+      <geom name="rc2018_c0431_steel" type="capsule" class="rc_steel" fromto="3.16796193 -4.29796191e-08 2.84170686 3.26000004 -3.56177773e-08 2.85077181" size="0.00950078956" />
+      <geom name="rc2018_c0432_steel" type="capsule" class="rc_steel" fromto="3.26000004 -3.56177773e-08 2.85077181 3.35203816 -2.68871643e-08 2.84170684" size="0.00950078956" />
+      <geom name="rc2018_c0433_steel" type="capsule" class="rc_steel" fromto="3.35203816 -2.68871643e-08 2.84170684 3.4405393 -1.71232926e-08 2.81486031" size="0.00950078956" />
+      <geom name="rc2018_c0434_steel" type="capsule" class="rc_steel" fromto="3.4405393 -1.71232926e-08 2.81486031 3.52210241 -6.70138243e-09 2.7712639" size="0.00950078956" />
+      <geom name="rc2018_c0435_steel" type="capsule" class="rc_steel" fromto="3.52210241 -6.70138243e-09 2.7712639 3.59359308 3.97805812e-09 2.71259302" size="0.00950078956" />
+      <geom name="rc2018_c0436_steel" type="capsule" class="rc_steel" fromto="3.59359308 3.97805812e-09 2.71259302 3.65226395 1.45046241e-08 2.64110234" size="0.00950078956" />
+      <geom name="rc2018_c0437_steel" type="capsule" class="rc_steel" fromto="3.65226395 1.45046241e-08 2.64110234 3.69586034 2.44737856e-08 2.55953922" size="0.00950078956" />
+      <geom name="rc2018_c0438_steel" type="capsule" class="rc_steel" fromto="3.69586034 2.44737856e-08 2.55953922 3.72270686 3.35024332e-08 2.47103807" size="0.00950078956" />
+      <geom name="rc2018_c0439_steel" type="capsule" class="rc_steel" fromto="3.72270686 3.35024332e-08 2.47103807 3.73177181 4.1243601e-08 2.37899996" size="0.00950078956" />
+      <geom name="rc2018_c0440_steel" type="capsule" class="rc_steel" fromto="3.73177181 4.1243601e-08 2.37899996 3.72270684 4.73998004e-08 2.28696184" size="0.00950078956" />
+      <geom name="rc2018_c0441_steel" type="capsule" class="rc_steel" fromto="3.72270684 4.73998004e-08 2.28696184 3.69586031 5.17344521e-08 2.1984607" size="0.00950078956" />
+      <geom name="rc2018_c0442_steel" type="capsule" class="rc_steel" fromto="3.69586031 5.17344521e-08 2.1984607 3.6522639 5.40809778e-08 2.11689759" size="0.00950078956" />
+      <geom name="rc2018_c0443_steel" type="capsule" class="rc_steel" fromto="3.6522639 5.40809778e-08 2.11689759 3.59359302 5.43492018e-08 2.04540692" size="0.00950078956" />
+      <geom name="rc2018_c0444_steel" type="capsule" class="rc_steel" fromto="3.59359302 5.43492018e-08 2.04540692 3.52210234 5.25288165e-08 1.98673605" size="0.00950078956" />
+      <geom name="rc2018_c0445_steel" type="capsule" class="rc_steel" fromto="3.52210234 5.25288165e-08 1.98673605 3.44053922 4.86897782e-08 1.94313966" size="0.00950078956" />
+      <geom name="rc2018_c0446_steel" type="capsule" class="rc_steel" fromto="3.44053922 4.86897782e-08 1.94313966 3.35203807 4.29796191e-08 1.91629314" size="0.00950078956" />
+      <geom name="rc2018_c0447_steel" type="capsule" class="rc_steel" fromto="3.35203807 4.29796191e-08 1.91629314 3.25999996 3.56177773e-08 1.90722819" size="0.00950078956" />
+      <geom name="rc2018_c0448_steel" type="capsule" class="rc_steel" fromto="3.25999996 3.56177773e-08 1.90722819 3.16796184 2.68871643e-08 1.91629316" size="0.00950078956" />
+      <geom name="rc2018_c0449_steel" type="capsule" class="rc_steel" fromto="3.16796184 2.68871643e-08 1.91629316 3.0794607 1.71232926e-08 1.94313969" size="0.00950078956" />
+      <geom name="rc2018_c0450_steel" type="capsule" class="rc_steel" fromto="3.0794607 1.71232926e-08 1.94313969 2.99789759 6.70138243e-09 1.9867361" size="0.00950078956" />
+      <geom name="rc2018_c0451_steel" type="capsule" class="rc_steel" fromto="2.99789759 6.70138243e-09 1.9867361 2.92640692 -3.97805812e-09 2.04540698" size="0.00950078956" />
+      <geom name="rc2018_c0452_steel" type="capsule" class="rc_steel" fromto="2.92640692 -3.97805812e-09 2.04540698 2.86773605 -1.45046241e-08 2.11689766" size="0.00950078956" />
+      <geom name="rc2018_c0453_steel" type="capsule" class="rc_steel" fromto="2.86773605 -1.45046241e-08 2.11689766 2.82413966 -2.44737856e-08 2.19846078" size="0.00950078956" />
+      <geom name="rc2018_c0454_steel" type="capsule" class="rc_steel" fromto="2.82413966 -2.44737856e-08 2.19846078 2.79729314 -3.35024332e-08 2.28696193" size="0.00950078956" />
+      <geom name="rc2018_c0455_steel" type="capsule" class="rc_steel" fromto="2.79729314 -3.35024332e-08 2.28696193 2.78822819 -4.1243601e-08 2.37900004" size="0.00950078956" />
+      <geom name="rc2018_c0456_steel" type="cylinder" class="rc_steel" pos="3.6406185 0 2.59875" size="0.00600049547 0.0305003944" zaxis="0.866025445 -3.00411813e-08 0.499999929" />
+      <geom name="rc2018_c0457_steel" type="cylinder" class="rc_steel" pos="2.879382 0 2.59875" size="0.00600050318 0.0305003544" zaxis="-0.866025445 -3.00411813e-08 0.499999929" />
+      <geom name="rc2018_c0458_steel" type="cylinder" class="rc_steel" pos="3.26 0 1.9395" size="0.0060005114 0.0305000009" zaxis="-1.83697037e-16 -1.50995806e-07 -1" />
+      <geom name="rc2018_v180" type="mesh" mesh="rc2018_v180" group="2" mass="0" contype="0" conaffinity="0" rgba="0.28235 0.63529 0.24706 1" />
+      <geom name="rc2018_v181" type="mesh" mesh="rc2018_v181" group="2" mass="0" contype="0" conaffinity="0" rgba="0.15294 0.78824 0.87451 1" />
+      <geom name="rc2018_v182" type="mesh" mesh="rc2018_v182" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+      <geom name="rc2018_v183" type="mesh" mesh="rc2018_v183" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95686 0.21176 0.29804 1" />
+      <geom name="rc2018_v184" type="mesh" mesh="rc2018_v184" group="2" mass="0" contype="0" conaffinity="0" rgba="0.2902 0.46667 0.23529 1" />
+      <geom name="rc2018_v185" type="mesh" mesh="rc2018_v185" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+      <geom name="rc2018_v186" type="mesh" mesh="rc2018_v186" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+      <geom name="rc2018_v187" type="mesh" mesh="rc2018_v187" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.88235 0.90196 1" />
+      <geom name="rc2018_v188" type="mesh" mesh="rc2018_v188" group="2" mass="0" contype="0" conaffinity="0" rgba="0.63922 0.71373 0.76863 1" />
+      <geom name="rc2018_v189" type="mesh" mesh="rc2018_v189" group="2" mass="0" contype="0" conaffinity="0" rgba="0.94118 0.15294 0.27843 1" />
+    </body>
+    <body name="embroidered_01" pos="-6.785 5.28 0.99397295">
+      <freejoint name="embroidered_01_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0000_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_01_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_01_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0001_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_01_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_01_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0002_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_01_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_01_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0003_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v001" type="mesh" mesh="rc2018_v001" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v002" type="mesh" mesh="rc2018_v002" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v003" type="mesh" mesh="rc2018_v003" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v004" type="mesh" mesh="rc2018_v004" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v005" type="mesh" mesh="rc2018_v005" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v000" type="mesh" mesh="rc2018_v000" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_02" pos="-6.785 5.64 0.99397295">
+      <freejoint name="embroidered_02_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0004_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_02_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_02_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0005_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_02_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_02_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0006_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_02_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_02_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0007_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v007" type="mesh" mesh="rc2018_v007" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v008" type="mesh" mesh="rc2018_v008" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v009" type="mesh" mesh="rc2018_v009" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v010" type="mesh" mesh="rc2018_v010" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v011" type="mesh" mesh="rc2018_v011" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v006" type="mesh" mesh="rc2018_v006" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_03" pos="-6.785 6 0.99397295">
+      <freejoint name="embroidered_03_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0008_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_03_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_03_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0009_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_03_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_03_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0010_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_03_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_03_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0011_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v013" type="mesh" mesh="rc2018_v013" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v014" type="mesh" mesh="rc2018_v014" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v015" type="mesh" mesh="rc2018_v015" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v016" type="mesh" mesh="rc2018_v016" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v017" type="mesh" mesh="rc2018_v017" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v012" type="mesh" mesh="rc2018_v012" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_04" pos="-6.785 6.36 0.99397295">
+      <freejoint name="embroidered_04_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0012_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_04_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_04_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0013_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_04_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_04_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0014_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_04_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_04_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0015_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v019" type="mesh" mesh="rc2018_v019" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v020" type="mesh" mesh="rc2018_v020" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v021" type="mesh" mesh="rc2018_v021" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v022" type="mesh" mesh="rc2018_v022" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v023" type="mesh" mesh="rc2018_v023" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v018" type="mesh" mesh="rc2018_v018" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_05" pos="-6.785 6.72 0.99397295">
+      <freejoint name="embroidered_05_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0016_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_05_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_05_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0017_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_05_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_05_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0018_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_05_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_05_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0019_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v025" type="mesh" mesh="rc2018_v025" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v026" type="mesh" mesh="rc2018_v026" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v027" type="mesh" mesh="rc2018_v027" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v028" type="mesh" mesh="rc2018_v028" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v029" type="mesh" mesh="rc2018_v029" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v024" type="mesh" mesh="rc2018_v024" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_06" pos="-6.5 5.28 0.99397295">
+      <freejoint name="embroidered_06_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0020_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_06_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_06_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0021_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_06_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_06_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0022_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_06_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_06_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0023_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v031" type="mesh" mesh="rc2018_v031" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v032" type="mesh" mesh="rc2018_v032" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v033" type="mesh" mesh="rc2018_v033" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v034" type="mesh" mesh="rc2018_v034" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v035" type="mesh" mesh="rc2018_v035" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v030" type="mesh" mesh="rc2018_v030" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_07" pos="-6.5 5.64 0.99397295">
+      <freejoint name="embroidered_07_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0024_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_07_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_07_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0025_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_07_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_07_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0026_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_07_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_07_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0027_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v037" type="mesh" mesh="rc2018_v037" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v038" type="mesh" mesh="rc2018_v038" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v039" type="mesh" mesh="rc2018_v039" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v040" type="mesh" mesh="rc2018_v040" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v041" type="mesh" mesh="rc2018_v041" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v036" type="mesh" mesh="rc2018_v036" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_08" pos="-6.5 6 0.99397295">
+      <freejoint name="embroidered_08_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0028_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_08_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_08_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0029_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_08_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_08_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0030_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_08_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_08_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0031_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v043" type="mesh" mesh="rc2018_v043" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v044" type="mesh" mesh="rc2018_v044" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v045" type="mesh" mesh="rc2018_v045" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v046" type="mesh" mesh="rc2018_v046" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v047" type="mesh" mesh="rc2018_v047" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v042" type="mesh" mesh="rc2018_v042" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_09" pos="-6.5 6.36 0.99397295">
+      <freejoint name="embroidered_09_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0032_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_09_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_09_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0033_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_09_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_09_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0034_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_09_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_09_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0035_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v049" type="mesh" mesh="rc2018_v049" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v050" type="mesh" mesh="rc2018_v050" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v051" type="mesh" mesh="rc2018_v051" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v052" type="mesh" mesh="rc2018_v052" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v053" type="mesh" mesh="rc2018_v053" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v048" type="mesh" mesh="rc2018_v048" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_10" pos="-6.5 6.72 0.99397295">
+      <freejoint name="embroidered_10_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0036_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_10_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_10_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0037_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_10_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_10_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0038_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_10_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_10_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0039_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v055" type="mesh" mesh="rc2018_v055" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v056" type="mesh" mesh="rc2018_v056" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v057" type="mesh" mesh="rc2018_v057" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v058" type="mesh" mesh="rc2018_v058" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v059" type="mesh" mesh="rc2018_v059" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v054" type="mesh" mesh="rc2018_v054" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_11" pos="-6.215 5.28 0.99397295">
+      <freejoint name="embroidered_11_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0040_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_11_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_11_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0041_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_11_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_11_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0042_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_11_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_11_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0043_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v061" type="mesh" mesh="rc2018_v061" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v062" type="mesh" mesh="rc2018_v062" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v063" type="mesh" mesh="rc2018_v063" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v064" type="mesh" mesh="rc2018_v064" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v065" type="mesh" mesh="rc2018_v065" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v060" type="mesh" mesh="rc2018_v060" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_12" pos="-6.215 5.64 0.99397295">
+      <freejoint name="embroidered_12_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0044_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_12_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_12_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0045_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_12_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_12_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0046_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_12_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_12_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0047_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v067" type="mesh" mesh="rc2018_v067" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v068" type="mesh" mesh="rc2018_v068" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v069" type="mesh" mesh="rc2018_v069" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v070" type="mesh" mesh="rc2018_v070" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v071" type="mesh" mesh="rc2018_v071" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v066" type="mesh" mesh="rc2018_v066" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_13" pos="-6.215 6 0.99397295">
+      <freejoint name="embroidered_13_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0048_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_13_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_13_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0049_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_13_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_13_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0050_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_13_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_13_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0051_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v073" type="mesh" mesh="rc2018_v073" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v074" type="mesh" mesh="rc2018_v074" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v075" type="mesh" mesh="rc2018_v075" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v076" type="mesh" mesh="rc2018_v076" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v077" type="mesh" mesh="rc2018_v077" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v072" type="mesh" mesh="rc2018_v072" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_14" pos="-6.215 6.36 0.99397295">
+      <freejoint name="embroidered_14_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0052_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_14_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_14_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0053_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_14_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_14_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0054_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_14_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_14_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0055_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v079" type="mesh" mesh="rc2018_v079" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v080" type="mesh" mesh="rc2018_v080" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v081" type="mesh" mesh="rc2018_v081" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v082" type="mesh" mesh="rc2018_v082" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v083" type="mesh" mesh="rc2018_v083" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v078" type="mesh" mesh="rc2018_v078" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_15" pos="-6.215 6.72 0.99397295">
+      <freejoint name="embroidered_15_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0056_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_15_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_15_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0057_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_15_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_15_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0058_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_15_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_15_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0059_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v085" type="mesh" mesh="rc2018_v085" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v086" type="mesh" mesh="rc2018_v086" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v087" type="mesh" mesh="rc2018_v087" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v088" type="mesh" mesh="rc2018_v088" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v089" type="mesh" mesh="rc2018_v089" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v084" type="mesh" mesh="rc2018_v084" group="2" mass="0" contype="0" conaffinity="0" rgba="0.97255 0.28235 0.36863 1" />
+    </body>
+    <body name="embroidered_16" pos="6.785001 -5.28 0.99397295">
+      <freejoint name="embroidered_16_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0060_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_16_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_16_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0061_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_16_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_16_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0062_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_16_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_16_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0063_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v091" type="mesh" mesh="rc2018_v091" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v092" type="mesh" mesh="rc2018_v092" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v093" type="mesh" mesh="rc2018_v093" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v094" type="mesh" mesh="rc2018_v094" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v095" type="mesh" mesh="rc2018_v095" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v090" type="mesh" mesh="rc2018_v090" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+    <body name="embroidered_17" pos="6.785001 -5.64 0.99397295">
+      <freejoint name="embroidered_17_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0064_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_17_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_17_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0065_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_17_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_17_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0066_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_17_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_17_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0067_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v097" type="mesh" mesh="rc2018_v097" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v098" type="mesh" mesh="rc2018_v098" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v099" type="mesh" mesh="rc2018_v099" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v100" type="mesh" mesh="rc2018_v100" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v101" type="mesh" mesh="rc2018_v101" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v096" type="mesh" mesh="rc2018_v096" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+    <body name="embroidered_18" pos="6.785001 -6 0.99397295">
+      <freejoint name="embroidered_18_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0068_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_18_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_18_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0069_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_18_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_18_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0070_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_18_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_18_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0071_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v103" type="mesh" mesh="rc2018_v103" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v104" type="mesh" mesh="rc2018_v104" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v105" type="mesh" mesh="rc2018_v105" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v106" type="mesh" mesh="rc2018_v106" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v107" type="mesh" mesh="rc2018_v107" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v102" type="mesh" mesh="rc2018_v102" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+    <body name="embroidered_19" pos="6.785001 -6.36 0.99397295">
+      <freejoint name="embroidered_19_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0072_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_19_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_19_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0073_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_19_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_19_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0074_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_19_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_19_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0075_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v109" type="mesh" mesh="rc2018_v109" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v110" type="mesh" mesh="rc2018_v110" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v111" type="mesh" mesh="rc2018_v111" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v112" type="mesh" mesh="rc2018_v112" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v113" type="mesh" mesh="rc2018_v113" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v108" type="mesh" mesh="rc2018_v108" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+    <body name="embroidered_20" pos="6.785001 -6.72 0.99397295">
+      <freejoint name="embroidered_20_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0076_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_20_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_20_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0077_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_20_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_20_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0078_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_20_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_20_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0079_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v115" type="mesh" mesh="rc2018_v115" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v116" type="mesh" mesh="rc2018_v116" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v117" type="mesh" mesh="rc2018_v117" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v118" type="mesh" mesh="rc2018_v118" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v119" type="mesh" mesh="rc2018_v119" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v114" type="mesh" mesh="rc2018_v114" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+    <body name="embroidered_21" pos="6.500001 -5.28 0.99397295">
+      <freejoint name="embroidered_21_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0080_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_21_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_21_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0081_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_21_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_21_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0082_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_21_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_21_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0083_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v121" type="mesh" mesh="rc2018_v121" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v122" type="mesh" mesh="rc2018_v122" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v123" type="mesh" mesh="rc2018_v123" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v124" type="mesh" mesh="rc2018_v124" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v125" type="mesh" mesh="rc2018_v125" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v120" type="mesh" mesh="rc2018_v120" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_22" pos="6.500001 -5.64 0.99397295">
+      <freejoint name="embroidered_22_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0084_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_22_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_22_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0085_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_22_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_22_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0086_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_22_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_22_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0087_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v127" type="mesh" mesh="rc2018_v127" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v128" type="mesh" mesh="rc2018_v128" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v129" type="mesh" mesh="rc2018_v129" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v130" type="mesh" mesh="rc2018_v130" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v131" type="mesh" mesh="rc2018_v131" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v126" type="mesh" mesh="rc2018_v126" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_23" pos="6.500001 -6 0.99397295">
+      <freejoint name="embroidered_23_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0088_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_23_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_23_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0089_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_23_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_23_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0090_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_23_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_23_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0091_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v133" type="mesh" mesh="rc2018_v133" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v134" type="mesh" mesh="rc2018_v134" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v135" type="mesh" mesh="rc2018_v135" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v136" type="mesh" mesh="rc2018_v136" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v137" type="mesh" mesh="rc2018_v137" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v132" type="mesh" mesh="rc2018_v132" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_24" pos="6.500001 -6.36 0.99397295">
+      <freejoint name="embroidered_24_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0092_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_24_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_24_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0093_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_24_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_24_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0094_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_24_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_24_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0095_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v139" type="mesh" mesh="rc2018_v139" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v140" type="mesh" mesh="rc2018_v140" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v141" type="mesh" mesh="rc2018_v141" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v142" type="mesh" mesh="rc2018_v142" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v143" type="mesh" mesh="rc2018_v143" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v138" type="mesh" mesh="rc2018_v138" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_25" pos="6.500001 -6.72 0.99397295">
+      <freejoint name="embroidered_25_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0096_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_25_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_25_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0097_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_25_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_25_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0098_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_25_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_25_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0099_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v145" type="mesh" mesh="rc2018_v145" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v146" type="mesh" mesh="rc2018_v146" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v147" type="mesh" mesh="rc2018_v147" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v148" type="mesh" mesh="rc2018_v148" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v149" type="mesh" mesh="rc2018_v149" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v144" type="mesh" mesh="rc2018_v144" group="2" mass="0" contype="0" conaffinity="0" rgba="0.95294 0.91765 0.36471 1" />
+    </body>
+    <body name="embroidered_26" pos="6.215001 -5.28 0.99397295">
+      <freejoint name="embroidered_26_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0100_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_26_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_26_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0101_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_26_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_26_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0102_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_26_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_26_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0103_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v151" type="mesh" mesh="rc2018_v151" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v152" type="mesh" mesh="rc2018_v152" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v153" type="mesh" mesh="rc2018_v153" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v154" type="mesh" mesh="rc2018_v154" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v155" type="mesh" mesh="rc2018_v155" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v150" type="mesh" mesh="rc2018_v150" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+    <body name="embroidered_27" pos="6.215001 -5.64 0.99397295">
+      <freejoint name="embroidered_27_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0104_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_27_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_27_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0105_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_27_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_27_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0106_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_27_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_27_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0107_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v157" type="mesh" mesh="rc2018_v157" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v158" type="mesh" mesh="rc2018_v158" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v159" type="mesh" mesh="rc2018_v159" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v160" type="mesh" mesh="rc2018_v160" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v161" type="mesh" mesh="rc2018_v161" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v156" type="mesh" mesh="rc2018_v156" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+    <body name="embroidered_28" pos="6.215001 -6 0.99397295">
+      <freejoint name="embroidered_28_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0108_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_28_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_28_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0109_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_28_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_28_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0110_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_28_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_28_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0111_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v163" type="mesh" mesh="rc2018_v163" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v164" type="mesh" mesh="rc2018_v164" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v165" type="mesh" mesh="rc2018_v165" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v166" type="mesh" mesh="rc2018_v166" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v167" type="mesh" mesh="rc2018_v167" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v162" type="mesh" mesh="rc2018_v162" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+    <body name="embroidered_29" pos="6.215001 -6.36 0.99397295">
+      <freejoint name="embroidered_29_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0112_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_29_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_29_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0113_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_29_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_29_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0114_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_29_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_29_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0115_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v169" type="mesh" mesh="rc2018_v169" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v170" type="mesh" mesh="rc2018_v170" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v171" type="mesh" mesh="rc2018_v171" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v172" type="mesh" mesh="rc2018_v172" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v173" type="mesh" mesh="rc2018_v173" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v168" type="mesh" mesh="rc2018_v168" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+    <body name="embroidered_30" pos="6.215001 -6.72 0.99397295">
+      <freejoint name="embroidered_30_joint" />
+      <inertial mass="0.065" pos="0 0 0" fullinertia="9.36e-05 9.36e-05 9.36e-05 0 0 0" />
+      <geom name="rc2018_c0116_rubber" type="sphere" class="rc_rubber" size="0.06" condim="6" friction="0.66 0.003 0.0007" solref="0.006 0.9" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+      <body name="embroidered_30_cord0" pos="0 0 -0.054">
+        <joint name="embroidered_30_flex0" type="ball" damping="8e-05" armature="2e-06" />
+        <inertial mass="0.008" pos="0 0 -0.065" fullinertia="1.12986667e-05 1.12986667e-05 6.4e-08 0 0 0" />
+        <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+        <geom name="rc2018_c0117_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+        <body name="embroidered_30_cord1" pos="0 0 -0.13">
+          <joint name="embroidered_30_flex1" type="ball" damping="8e-05" armature="2e-06" />
+          <inertial mass="0.004" pos="0 0 -0.065" fullinertia="5.64933333e-06 5.64933333e-06 3.2e-08 0 0 0" />
+          <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" />
+          <geom name="rc2018_c0118_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1275" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          <body name="embroidered_30_cord2" pos="0 0 -0.13">
+            <joint name="embroidered_30_flex2" type="ball" damping="8e-05" armature="2e-06" />
+            <inertial mass="0.003" pos="0 0 -0.06" fullinertia="3.612e-06 3.612e-06 2.4e-08 0 0 0" />
+            <geom group="2" mass="0" contype="0" conaffinity="0" rgba="0.95 0.96 0.96 1" type="capsule" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" />
+            <geom name="rc2018_c0119_carpet" type="capsule" class="rc_carpet" size="0.0025" fromto="0 0 -0.0025 0 0 -0.1175" fluidshape="ellipsoid" fluidcoef="0.55 0.18 1.3 1 0.65" priority="2" />
+          </body>
+        </body>
+        <geom name="rc2018_v175" type="mesh" mesh="rc2018_v175" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.52157 0.15294 1" />
+        <geom name="rc2018_v176" type="mesh" mesh="rc2018_v176" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+        <geom name="rc2018_v177" type="mesh" mesh="rc2018_v177" group="2" mass="0" contype="0" conaffinity="0" rgba="0.13333 0.68235 0.38431 1" />
+        <geom name="rc2018_v178" type="mesh" mesh="rc2018_v178" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+        <geom name="rc2018_v179" type="mesh" mesh="rc2018_v179" group="2" mass="0" contype="0" conaffinity="0" rgba="0.79608 0.24706 0.87059 1" />
+      </body>
+      <geom name="rc2018_v174" type="mesh" mesh="rc2018_v174" group="2" mass="0" contype="0" conaffinity="0" rgba="0.18824 0.49804 0.88627 1" />
+    </body>
+  </worldbody>
+  <statistic center="3.54210982e-07 4.4113044e-07 1.87900008" extent="16.1575021" />
+</mujoco>

@@ -1,0 +1,171 @@
+﻿source,collection,mode,profile,count,collision_geoms
+三分区,01 · 场地,deck,painted_wood,1,rc2025_c0000_painted_wood
+中场白线,01 · 场地,graphic/detail,,0,
+两分区与油漆区,01 · 场地,surface/detail,,0,
+两分区与油漆区.001,01 · 场地,surface/detail,,0,
+操作区,01 · 场地,extrusion,painted_wood,2,rc2025_c0001_painted_wood rc2025_c0002_painted_wood
+备件区,01 · 场地,convex approx,painted_wood,1,rc2025_c0003_painted_wood
+操作区.001,01 · 场地,extrusion,painted_wood,2,rc2025_c0004_painted_wood rc2025_c0005_painted_wood
+备件区.001,01 · 场地,convex approx,painted_wood,1,rc2025_c0006_painted_wood
+三分白线,02 · 标线,graphic/detail,,0,
+限制区白线,02 · 标线,graphic/detail,,0,
+三分白线.001,02 · 标线,graphic/detail,,0,
+限制区白线.001,02 · 标线,graphic/detail,,0,
+中场印刷,02 · 标线,graphic/detail,,0,
+球场木栏,03 · 围栏,extrusion,painted_wood,4,rc2025_c0007_painted_wood rc2025_c0008_painted_wood rc2025_c0009_painted_wood rc2025_c0010_painted_wood
+篮板,04 · 篮架,convex approx,acrylic,1,rc2025_c0011_acrylic
+篮板白框,04 · 篮架,graphic/detail,,0,
+篮板白框.001,04 · 篮架,graphic/detail,,0,
+篮板白框.002,04 · 篮架,graphic/detail,,0,
+篮板白框.003,04 · 篮架,graphic/detail,,0,
+篮圈,04 · 篮架,oriented hoop,steel,32,rc2025_c0012_steel rc2025_c0013_steel rc2025_c0014_steel rc2025_c0015_steel rc2025_c0016_steel rc2025_c0017_steel rc2025_c0018_steel rc2025_c0019_steel rc2025_c0020_steel rc2025_c0021_steel rc2025_c0022_steel rc2025_c0023_steel rc2025_c0024_steel rc2025_c0025_steel rc2025_c0026_steel rc2025_c0027_steel rc2025_c0028_steel rc2025_c0029_steel rc2025_c0030_steel rc2025_c0031_steel rc2025_c0032_steel rc2025_c0033_steel rc2025_c0034_steel rc2025_c0035_steel rc2025_c0036_steel rc2025_c0037_steel rc2025_c0038_steel rc2025_c0039_steel rc2025_c0040_steel rc2025_c0041_steel rc2025_c0042_steel rc2025_c0043_steel
+篮圈支座,04 · 篮架,convex approx,steel,1,rc2025_c0044_steel
+篮网,04 · 篮架,graphic/detail,,0,
+网底绳,04 · 篮架,graphic/detail,,0,
+篮板内框贴纸,04 · 篮架,graphic/detail,,0,
+篮板印刷,04 · 篮架,graphic/detail,,0,
+柱座,04 · 篮架,round post,painted_wood,1,rc2025_c0045_painted_wood
+护垫,04 · 篮架,round post,foam,1,rc2025_c0046_foam
+支柱卡箍,04 · 篮架,convex approx,steel,1,rc2025_c0047_steel
+弯管,04 · 篮架,tubular support,steel,26,rc2025_c0048_steel rc2025_c0049_steel rc2025_c0050_steel rc2025_c0051_steel rc2025_c0052_steel rc2025_c0053_steel rc2025_c0054_steel rc2025_c0055_steel rc2025_c0056_steel rc2025_c0057_steel rc2025_c0058_steel rc2025_c0059_steel rc2025_c0060_steel rc2025_c0061_steel rc2025_c0062_steel rc2025_c0063_steel rc2025_c0064_steel rc2025_c0065_steel rc2025_c0066_steel rc2025_c0067_steel rc2025_c0068_steel rc2025_c0069_steel rc2025_c0070_steel rc2025_c0071_steel rc2025_c0072_steel rc2025_c0073_steel
+四点撑杆,04 · 篮架,convex approx,steel,1,rc2025_c0074_steel
+四点撑杆.001,04 · 篮架,convex approx,steel,1,rc2025_c0075_steel
+四点撑杆.002,04 · 篮架,convex approx,steel,1,rc2025_c0076_steel
+四点撑杆.003,04 · 篮架,convex approx,steel,1,rc2025_c0077_steel
+计时器支架,04 · 篮架,convex approx,steel,1,rc2025_c0078_steel
+计时牌,04 · 篮架,convex approx,painted_wood,1,rc2025_c0079_painted_wood
+计时段,04 · 篮架,graphic/detail,,0,
+计时段.001,04 · 篮架,graphic/detail,,0,
+计时段.002,04 · 篮架,graphic/detail,,0,
+计时段.003,04 · 篮架,graphic/detail,,0,
+计时段.004,04 · 篮架,graphic/detail,,0,
+计时段.005,04 · 篮架,graphic/detail,,0,
+计时段.006,04 · 篮架,graphic/detail,,0,
+计时段.007,04 · 篮架,graphic/detail,,0,
+计时段.008,04 · 篮架,graphic/detail,,0,
+计时段.009,04 · 篮架,graphic/detail,,0,
+计时段.010,04 · 篮架,graphic/detail,,0,
+篮板.001,04 · 篮架,convex approx,acrylic,1,rc2025_c0080_acrylic
+篮板白框.004,04 · 篮架,graphic/detail,,0,
+篮板白框.005,04 · 篮架,graphic/detail,,0,
+篮板白框.006,04 · 篮架,graphic/detail,,0,
+篮板白框.007,04 · 篮架,graphic/detail,,0,
+篮圈.001,04 · 篮架,oriented hoop,steel,32,rc2025_c0081_steel rc2025_c0082_steel rc2025_c0083_steel rc2025_c0084_steel rc2025_c0085_steel rc2025_c0086_steel rc2025_c0087_steel rc2025_c0088_steel rc2025_c0089_steel rc2025_c0090_steel rc2025_c0091_steel rc2025_c0092_steel rc2025_c0093_steel rc2025_c0094_steel rc2025_c0095_steel rc2025_c0096_steel rc2025_c0097_steel rc2025_c0098_steel rc2025_c0099_steel rc2025_c0100_steel rc2025_c0101_steel rc2025_c0102_steel rc2025_c0103_steel rc2025_c0104_steel rc2025_c0105_steel rc2025_c0106_steel rc2025_c0107_steel rc2025_c0108_steel rc2025_c0109_steel rc2025_c0110_steel rc2025_c0111_steel rc2025_c0112_steel
+篮圈支座.001,04 · 篮架,convex approx,steel,1,rc2025_c0113_steel
+篮网.001,04 · 篮架,graphic/detail,,0,
+网底绳.001,04 · 篮架,graphic/detail,,0,
+篮板内框贴纸.001,04 · 篮架,graphic/detail,,0,
+篮板印刷.001,04 · 篮架,graphic/detail,,0,
+柱座.001,04 · 篮架,round post,painted_wood,1,rc2025_c0114_painted_wood
+护垫.001,04 · 篮架,round post,foam,1,rc2025_c0115_foam
+支柱卡箍.001,04 · 篮架,convex approx,steel,1,rc2025_c0116_steel
+弯管.001,04 · 篮架,tubular support,steel,26,rc2025_c0117_steel rc2025_c0118_steel rc2025_c0119_steel rc2025_c0120_steel rc2025_c0121_steel rc2025_c0122_steel rc2025_c0123_steel rc2025_c0124_steel rc2025_c0125_steel rc2025_c0126_steel rc2025_c0127_steel rc2025_c0128_steel rc2025_c0129_steel rc2025_c0130_steel rc2025_c0131_steel rc2025_c0132_steel rc2025_c0133_steel rc2025_c0134_steel rc2025_c0135_steel rc2025_c0136_steel rc2025_c0137_steel rc2025_c0138_steel rc2025_c0139_steel rc2025_c0140_steel rc2025_c0141_steel rc2025_c0142_steel
+四点撑杆.004,04 · 篮架,convex approx,steel,1,rc2025_c0143_steel
+四点撑杆.005,04 · 篮架,convex approx,steel,1,rc2025_c0144_steel
+四点撑杆.006,04 · 篮架,convex approx,steel,1,rc2025_c0145_steel
+四点撑杆.007,04 · 篮架,convex approx,steel,1,rc2025_c0146_steel
+计时器支架.001,04 · 篮架,convex approx,steel,1,rc2025_c0147_steel
+计时牌.001,04 · 篮架,convex approx,painted_wood,1,rc2025_c0148_painted_wood
+计时段.011,04 · 篮架,graphic/detail,,0,
+计时段.012,04 · 篮架,graphic/detail,,0,
+计时段.013,04 · 篮架,graphic/detail,,0,
+计时段.014,04 · 篮架,graphic/detail,,0,
+计时段.015,04 · 篮架,graphic/detail,,0,
+计时段.016,04 · 篮架,graphic/detail,,0,
+计时段.017,04 · 篮架,graphic/detail,,0,
+计时段.018,04 · 篮架,graphic/detail,,0,
+计时段.019,04 · 篮架,graphic/detail,,0,
+计时段.020,04 · 篮架,graphic/detail,,0,
+计时段.021,04 · 篮架,graphic/detail,,0,
+球架腿,04 · 设施,round post,steel,1,rc2025_c0149_steel
+脚轮,04 · 设施,convex approx,rubber,1,rc2025_c0150_rubber
+球架腿.001,04 · 设施,round post,steel,1,rc2025_c0151_steel
+脚轮.001,04 · 设施,convex approx,rubber,1,rc2025_c0152_rubber
+球架端杆,04 · 设施,round post,painted_wood,1,rc2025_c0153_painted_wood
+球架端杆.001,04 · 设施,round post,painted_wood,1,rc2025_c0154_painted_wood
+球架腿.002,04 · 设施,round post,steel,1,rc2025_c0155_steel
+脚轮.002,04 · 设施,convex approx,rubber,1,rc2025_c0156_rubber
+球架腿.003,04 · 设施,round post,steel,1,rc2025_c0157_steel
+脚轮.003,04 · 设施,convex approx,rubber,1,rc2025_c0158_rubber
+球架端杆.002,04 · 设施,round post,painted_wood,1,rc2025_c0159_painted_wood
+球架端杆.003,04 · 设施,round post,painted_wood,1,rc2025_c0160_painted_wood
+托球管,04 · 设施,round post,steel,1,rc2025_c0161_steel
+托球管.001,04 · 设施,round post,steel,1,rc2025_c0162_steel
+托球管.002,04 · 设施,round post,steel,1,rc2025_c0163_steel
+托球管.003,04 · 设施,round post,steel,1,rc2025_c0164_steel
+球架腿.004,04 · 设施,round post,steel,1,rc2025_c0165_steel
+脚轮.004,04 · 设施,convex approx,rubber,1,rc2025_c0166_rubber
+球架腿.005,04 · 设施,round post,steel,1,rc2025_c0167_steel
+脚轮.005,04 · 设施,convex approx,rubber,1,rc2025_c0168_rubber
+球架端杆.004,04 · 设施,round post,painted_wood,1,rc2025_c0169_painted_wood
+球架端杆.005,04 · 设施,round post,painted_wood,1,rc2025_c0170_painted_wood
+球架腿.006,04 · 设施,round post,steel,1,rc2025_c0171_steel
+脚轮.006,04 · 设施,convex approx,rubber,1,rc2025_c0172_rubber
+球架腿.007,04 · 设施,round post,steel,1,rc2025_c0173_steel
+脚轮.007,04 · 设施,convex approx,rubber,1,rc2025_c0174_rubber
+球架端杆.006,04 · 设施,round post,painted_wood,1,rc2025_c0175_painted_wood
+球架端杆.007,04 · 设施,round post,painted_wood,1,rc2025_c0176_painted_wood
+托球管.004,04 · 设施,round post,steel,1,rc2025_c0177_steel
+托球管.005,04 · 设施,round post,steel,1,rc2025_c0178_steel
+托球管.006,04 · 设施,round post,steel,1,rc2025_c0179_steel
+托球管.007,04 · 设施,round post,steel,1,rc2025_c0180_steel
+篮球,05 · 道具,dynamic basketball_01,ball25,1,basketball_01_col
+球面黑线,05 · 道具,graphic/detail basketball_01,,0,
+球面黑线.001,05 · 道具,graphic/detail basketball_01,,0,
+球面黑线.002,05 · 道具,graphic/detail basketball_01,,0,
+侧缝,05 · 道具,graphic/detail basketball_01,,0,
+侧缝.001,05 · 道具,graphic/detail basketball_01,,0,
+篮球.001,05 · 道具,dynamic basketball_02,ball25,1,basketball_02_col
+球面黑线.003,05 · 道具,graphic/detail basketball_02,,0,
+球面黑线.004,05 · 道具,graphic/detail basketball_02,,0,
+球面黑线.005,05 · 道具,graphic/detail basketball_02,,0,
+侧缝.002,05 · 道具,graphic/detail basketball_02,,0,
+侧缝.003,05 · 道具,graphic/detail basketball_02,,0,
+篮球.002,05 · 道具,dynamic basketball_03,ball25,1,basketball_03_col
+球面黑线.006,05 · 道具,graphic/detail basketball_03,,0,
+球面黑线.007,05 · 道具,graphic/detail basketball_03,,0,
+球面黑线.008,05 · 道具,graphic/detail basketball_03,,0,
+侧缝.004,05 · 道具,graphic/detail basketball_03,,0,
+侧缝.005,05 · 道具,graphic/detail basketball_03,,0,
+篮球.003,05 · 道具,dynamic basketball_04,ball25,1,basketball_04_col
+球面黑线.009,05 · 道具,graphic/detail basketball_04,,0,
+球面黑线.010,05 · 道具,graphic/detail basketball_04,,0,
+球面黑线.011,05 · 道具,graphic/detail basketball_04,,0,
+侧缝.006,05 · 道具,graphic/detail basketball_04,,0,
+侧缝.007,05 · 道具,graphic/detail basketball_04,,0,
+篮球.004,05 · 道具,dynamic basketball_05,ball25,1,basketball_05_col
+球面黑线.012,05 · 道具,graphic/detail basketball_05,,0,
+球面黑线.013,05 · 道具,graphic/detail basketball_05,,0,
+球面黑线.014,05 · 道具,graphic/detail basketball_05,,0,
+侧缝.008,05 · 道具,graphic/detail basketball_05,,0,
+侧缝.009,05 · 道具,graphic/detail basketball_05,,0,
+篮球.005,05 · 道具,dynamic basketball_06,ball25,1,basketball_06_col
+球面黑线.015,05 · 道具,graphic/detail basketball_06,,0,
+球面黑线.016,05 · 道具,graphic/detail basketball_06,,0,
+球面黑线.017,05 · 道具,graphic/detail basketball_06,,0,
+侧缝.010,05 · 道具,graphic/detail basketball_06,,0,
+侧缝.011,05 · 道具,graphic/detail basketball_06,,0,
+篮球.006,05 · 道具,dynamic basketball_07,ball25,1,basketball_07_col
+球面黑线.018,05 · 道具,graphic/detail basketball_07,,0,
+球面黑线.019,05 · 道具,graphic/detail basketball_07,,0,
+球面黑线.020,05 · 道具,graphic/detail basketball_07,,0,
+侧缝.012,05 · 道具,graphic/detail basketball_07,,0,
+侧缝.013,05 · 道具,graphic/detail basketball_07,,0,
+篮球.007,05 · 道具,dynamic basketball_08,ball25,1,basketball_08_col
+球面黑线.021,05 · 道具,graphic/detail basketball_08,,0,
+球面黑线.022,05 · 道具,graphic/detail basketball_08,,0,
+球面黑线.023,05 · 道具,graphic/detail basketball_08,,0,
+侧缝.014,05 · 道具,graphic/detail basketball_08,,0,
+侧缝.015,05 · 道具,graphic/detail basketball_08,,0,
+篮球.008,05 · 道具,dynamic basketball_09,ball25,1,basketball_09_col
+球面黑线.024,05 · 道具,graphic/detail basketball_09,,0,
+球面黑线.025,05 · 道具,graphic/detail basketball_09,,0,
+球面黑线.026,05 · 道具,graphic/detail basketball_09,,0,
+侧缝.016,05 · 道具,graphic/detail basketball_09,,0,
+侧缝.017,05 · 道具,graphic/detail basketball_09,,0,
+篮球.009,05 · 道具,dynamic basketball_10,ball25,1,basketball_10_col
+球面黑线.027,05 · 道具,graphic/detail basketball_10,,0,
+球面黑线.028,05 · 道具,graphic/detail basketball_10,,0,
+球面黑线.029,05 · 道具,graphic/detail basketball_10,,0,
+侧缝.018,05 · 道具,graphic/detail basketball_10,,0,
+侧缝.019,05 · 道具,graphic/detail basketball_10,,0,

@@ -8,7 +8,7 @@
 
 两台机器人配合运球、传球、投篮或扣篮。球场按比赛图纸布置，篮圈上沿距地 2 430 mm。
 
-**[中国赛 V4](rules/zh/2025-China-Rulebook-V4.pdf)**　·　**[English rules](rules/en/2025-ABU-Rulebook-20241121.pdf)**　·　[场地图](drawings/abu/2025-ABU-Appendix-2.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2025/model/ROBOCON-2025.blend)
+**[中国赛 V4](rules/zh/2025-China-Rulebook-V4.pdf)**　·　**[English rules](rules/en/2025-ABU-Rulebook-20241121.pdf)**　·　[场地图](drawings/abu/2025-ABU-Appendix-2.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2025/model/ROBOCON-2025.blend)　·　[MuJoCo MJCF](../../mjcf/2025/)
 
 [![2025 年飞身上篮比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

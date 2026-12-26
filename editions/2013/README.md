@@ -8,7 +8,7 @@
 
 手动与自动机器人把树叶带到地球的南、北半球。完成种植任务后，自动机器人把花蕾送往月球。
 
-**[中国赛](rules/zh/2013-China-Selection-20121108.pdf)**　·　**[English rules](rules/en/2013-ABU-Rulebook-English-VTV.pdf)**　·　[场地图](drawings/abu/2013-ABU-Field-Colors-pp17-25.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2013/model/ROBOCON-2013.blend)
+**[中国赛](rules/zh/2013-China-Selection-20121108.pdf)**　·　**[English rules](rules/en/2013-ABU-Rulebook-English-VTV.pdf)**　·　[场地图](drawings/abu/2013-ABU-Field-Colors-pp17-25.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2013/model/ROBOCON-2013.blend)　·　[MuJoCo MJCF](../../mjcf/2013/)
 
 [![2013 年绿化星球比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

@@ -1,0 +1,545 @@
+<mujoco model="ROBOCON 2004">
+  <compiler angle="radian" inertiafromgeom="auto" autolimits="true" />
+  <option timestep="0.002" gravity="0 0 -9.81" integrator="implicitfast" cone="elliptic" impratio="5" iterations="60" tolerance="1e-9">
+    <flag multiccd="enable" />
+  </option>
+  <visual>
+    <global azimuth="110" elevation="-52" offwidth="1600" offheight="1200" />
+    <map znear="0.002" zfar="8" />
+    <headlight ambient="0.52 0.52 0.52" diffuse="0.45 0.45 0.45" specular="0.05 0.05 0.05" />
+    <rgba fog="0.13 0.16 0.2 1" />
+    <quality shadowsize="2048" />
+  </visual>
+  <default>
+    <default class="rc_vinyl">
+      <geom group="3" priority="1" condim="4" friction="0.82 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_painted_wood">
+      <geom group="3" priority="1" condim="4" friction="0.68 0.0025 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plywood">
+      <geom group="3" priority="1" condim="4" friction="0.74 0.003 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_concrete">
+      <geom group="3" priority="1" condim="4" friction="0.9 0.0035 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_steel">
+      <geom group="3" priority="1" condim="4" friction="0.46 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_aluminum">
+      <geom group="3" priority="1" condim="4" friction="0.5 0.0015 0" solref="0.005 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_plastic">
+      <geom group="3" priority="1" condim="4" friction="0.52 0.002 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_acrylic">
+      <geom group="3" priority="1" condim="4" friction="0.48 0.0015 0" solref="0.006 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_rubber">
+      <geom group="3" priority="1" condim="4" friction="1.05 0.005 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_carpet">
+      <geom group="3" priority="1" condim="4" friction="0.85 0.004 0" solref="0.01 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_foam">
+      <geom group="3" priority="1" condim="4" friction="0.83 0.005 0" solref="0.014 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+    <default class="rc_cardboard">
+      <geom group="3" priority="1" condim="4" friction="0.57 0.003 0" solref="0.008 1" solimp="0.92 0.98 0.002" rgba="0.1 0.6 0.8 0.25" mass="0" />
+    </default>
+  </default>
+  <asset>
+    <mesh name="rc2004_h0043" vertex="-0.3 0.3999995 -0.04965 -0.3 0.3999995 0.04965 -0.2 -0.3999995 -0.04965 -0.2 -0.3999995 0.04965 0.2 -0.3999995 -0.04965 0.2 -0.3999995 0.04965 0.3 0.3999995 -0.04965 0.3 0.3999995 0.04965" inertia="convex" />
+    <mesh name="rc2004_h0045" vertex="-0.3 0.3999995 -0.04965 -0.3 0.3999995 0.04965 -0.2 -0.3999995 -0.04965 -0.2 -0.3999995 0.04965 0.2 -0.3999995 -0.04965 0.2 -0.3999995 0.04965 0.3 0.3999995 -0.04965 0.3 0.3999995 0.04965" inertia="convex" />
+    <mesh name="rc2004_h0047" vertex="-0.3 0.3999995 -0.04965 -0.3 0.3999995 0.04965 -0.2 -0.3999995 -0.04965 -0.2 -0.3999995 0.04965 0.2 -0.3999995 -0.04965 0.2 -0.3999995 0.04965 0.3 0.3999995 -0.04965 0.3 0.3999995 0.04965" inertia="convex" />
+    <mesh name="rc2004_h0049" vertex="-0.3 0.3999995 -0.04965 -0.3 0.3999995 0.04965 -0.2 -0.3999995 -0.04965 -0.2 -0.3999995 0.04965 0.2 -0.3999995 -0.04965 0.2 -0.3999995 0.04965 0.3 0.3999995 -0.04965 0.3 0.3999995 0.04965" inertia="convex" />
+    <mesh name="rc2004_h0051" vertex="-0.3 0.3999995 -0.04965 -0.3 0.3999995 0.04965 -0.2 -0.3999995 -0.04965 -0.2 -0.3999995 0.04965 0.2 -0.3999995 -0.04965 0.2 -0.3999995 0.04965 0.3 0.3999995 -0.04965 0.3 0.3999995 0.04965" inertia="convex" />
+    <mesh name="rc2004_h0053" vertex="-0.3 0.1925 -0.04965 -0.3 0.1925 0.04965 -0.252 -0.1925 -0.04965 -0.252 -0.1925 0.04965 0.252 -0.1925 -0.04965 0.252 -0.1925 0.04965 0.3 0.1925 -0.04965 0.3 0.1925 0.04965" inertia="convex" />
+    <mesh name="rc2004_h0055" vertex="-0.248 0.1925 -0.04965 -0.248 0.1925 0.04965 -0.2 -0.1925 -0.04965 -0.2 -0.1925 0.04965 0.2 -0.1925 -0.04965 0.2 -0.1925 0.04965 0.248 0.1925 -0.04965 0.248 0.1925 0.04965" inertia="convex" />
+    <mesh name="rc2004_h0057" vertex="-0.3 0.1925 -0.04965 -0.3 0.1925 0.04965 -0.252 -0.1925 -0.04965 -0.252 -0.1925 0.04965 0.252 -0.1925 -0.04965 0.252 -0.1925 0.04965 0.3 0.1925 -0.04965 0.3 0.1925 0.04965" inertia="convex" />
+    <mesh name="rc2004_h0059" vertex="-0.248 0.1925 -0.04965 -0.248 0.1925 0.04965 -0.2 -0.1925 -0.04965 -0.2 -0.1925 0.04965 0.2 -0.1925 -0.04965 0.2 -0.1925 0.04965 0.248 0.1925 -0.04965 0.248 0.1925 0.04965" inertia="convex" />
+    <mesh name="rc2004_h0061" vertex="-0.025 -7.05 -0.075 -0.025 -7.05 0.075 -0.025 7.05 -0.075 -0.025 7.05 0.075 0.025 -7 -0.075 0.025 -7 0.075 0.025 7 -0.075 0.025 7 0.075" inertia="convex" />
+    <mesh name="rc2004_h0062" vertex="-7.05 -0.025 -0.075 -7.05 -0.025 0.075 -7 0.025 -0.075 -7 0.025 0.075 7 0.025 -0.075 7 0.025 0.075 7.05 -0.025 -0.075 7.05 -0.025 0.075" inertia="convex" />
+    <mesh name="rc2004_h0063" vertex="-7.05 0.025 -0.075 -7.05 0.025 0.075 -7 -0.025 -0.075 -7 -0.025 0.075 7 -0.025 -0.075 7 -0.025 0.075 7.05 0.025 -0.075 7.05 0.025 0.075" inertia="convex" />
+    <mesh name="rc2004_h0064" vertex="-0.025 -7 -0.075 -0.025 -7 0.075 -0.025 7 -0.075 -0.025 7 0.075 0.025 -7.05 -0.075 0.025 -7.05 0.075 0.025 7.05 -0.075 0.025 7.05 0.075" inertia="convex" />
+    <mesh name="rc2004_h0068" vertex="-0.0015 -0.5 -0.05 -0.0015 -0.5 0.05 -0.0015 0.5 -0.05 -0.0015 0.5 0.05 0.0015 -0.497 -0.05 0.0015 -0.497 0.05 0.0015 0.497 -0.05 0.0015 0.497 0.05" inertia="convex" />
+    <mesh name="rc2004_h0069" vertex="-0.5 -0.0015 -0.05 -0.5 -0.0015 0.05 -0.497 0.0015 -0.05 -0.497 0.0015 0.05 0.497 0.0015 -0.05 0.497 0.0015 0.05 0.5 -0.0015 -0.05 0.5 -0.0015 0.05" inertia="convex" />
+    <mesh name="rc2004_h0070" vertex="-0.5 0.0015 -0.05 -0.5 0.0015 0.05 -0.497 -0.0015 -0.05 -0.497 -0.0015 0.05 0.497 -0.0015 -0.05 0.497 -0.0015 0.05 0.5 0.0015 -0.05 0.5 0.0015 0.05" inertia="convex" />
+    <mesh name="rc2004_h0071" vertex="-0.0015 -0.497 -0.05 -0.0015 -0.497 0.05 -0.0015 0.497 -0.05 -0.0015 0.497 0.05 0.0015 -0.5 -0.05 0.0015 -0.5 0.05 0.0015 0.5 -0.05 0.0015 0.5 0.05" inertia="convex" />
+    <mesh name="rc2004_h0072" vertex="-0.5 -0.25 -0.0505 -0.5 -0.25 -0.0495 -0.5 0.25 -0.0505 -0.5 0.25 0.0505 0.5 -0.25 -0.0505 0.5 -0.25 -0.0495 0.5 0.25 -0.0505 0.5 0.25 0.0505" inertia="convex" />
+    <mesh name="rc2004_h0074" vertex="-0.607695 -0.361545 -0.05 -0.607695 -0.361545 0.05 -0.361535 0.607695 -0.05 -0.361535 0.607695 0.05 0.361535 -0.607695 -0.05 0.361535 -0.607695 0.05 0.607695 0.361535 -0.05 0.607695 0.361535 0.05" inertia="convex" />
+    <mesh name="rc2004_h0075" vertex="-0.67799 -0.20083 -0.05 -0.67799 -0.20083 0.05 -0.20083 0.67799 -0.05 -0.20083 0.67799 0.05 0.20083 -0.67799 -0.05 0.20083 -0.67799 0.05 0.67799 0.20083 -0.05 0.67799 0.20083 0.05" inertia="convex" />
+    <mesh name="rc2004_h0076" vertex="-0.70656 -0.027765 -0.05 -0.70656 -0.027765 0.05 -0.02776 0.706565 -0.05 -0.02776 0.706565 0.05 0.02776 -0.706565 -0.05 0.02776 -0.706565 0.05 0.70656 0.027765 -0.05 0.70656 0.027765 0.05" inertia="convex" />
+    <mesh name="rc2004_h0077" vertex="-0.0015 -0.5 -0.05 -0.0015 -0.5 0.05 -0.0015 0.5 -0.05 -0.0015 0.5 0.05 0.0015 -0.497 -0.05 0.0015 -0.497 0.05 0.0015 0.497 -0.05 0.0015 0.497 0.05" inertia="convex" />
+    <mesh name="rc2004_h0078" vertex="-0.5 -0.0015 -0.05 -0.5 -0.0015 0.05 -0.497 0.0015 -0.05 -0.497 0.0015 0.05 0.497 0.0015 -0.05 0.497 0.0015 0.05 0.5 -0.0015 -0.05 0.5 -0.0015 0.05" inertia="convex" />
+    <mesh name="rc2004_h0079" vertex="-0.5 0.0015 -0.05 -0.5 0.0015 0.05 -0.497 -0.0015 -0.05 -0.497 -0.0015 0.05 0.497 -0.0015 -0.05 0.497 -0.0015 0.05 0.5 0.0015 -0.05 0.5 0.0015 0.05" inertia="convex" />
+    <mesh name="rc2004_h0080" vertex="-0.0015 -0.497 -0.05 -0.0015 -0.497 0.05 -0.0015 0.497 -0.05 -0.0015 0.497 0.05 0.0015 -0.5 -0.05 0.0015 -0.5 0.05 0.0015 0.5 -0.05 0.0015 0.5 0.05" inertia="convex" />
+    <mesh name="rc2004_h0081" vertex="-0.5 -0.25 -0.0505 -0.5 -0.25 -0.0495 -0.5 0.25 -0.0505 -0.5 0.25 0.0505 0.5 -0.25 -0.0505 0.5 -0.25 -0.0495 0.5 0.25 -0.0505 0.5 0.25 0.0505" inertia="convex" />
+    <mesh name="rc2004_h0083" vertex="-0.607695 0.361535 -0.05 -0.607695 0.361535 0.05 -0.361535 -0.607695 -0.05 -0.361535 -0.607695 0.05 0.361535 0.607695 -0.05 0.361535 0.607695 0.05 0.607695 -0.361545 -0.05 0.607695 -0.361545 0.05" inertia="convex" />
+    <mesh name="rc2004_h0084" vertex="-0.67799 0.20083 -0.05 -0.67799 0.20083 0.05 -0.20083 -0.67799 -0.05 -0.20083 -0.67799 0.05 0.20083 0.67799 -0.05 0.20083 0.67799 0.05 0.67799 -0.20083 -0.05 0.67799 -0.20083 0.05" inertia="convex" />
+    <mesh name="rc2004_h0085" vertex="-0.70656 0.027765 -0.05 -0.70656 0.027765 0.05 -0.02776 -0.706565 -0.05 -0.02776 -0.706565 0.05 0.02776 0.706565 -0.05 0.02776 0.706565 0.05 0.70656 -0.027765 -0.05 0.70656 -0.027765 0.05" inertia="convex" />
+    <mesh name="rc2004_v000" file="meshes/rc2004_v000.obj" inertia="shell" />
+    <mesh name="rc2004_v001" file="meshes/rc2004_v001.obj" inertia="shell" />
+    <mesh name="rc2004_v002" file="meshes/rc2004_v002.obj" inertia="shell" />
+    <mesh name="rc2004_v003" file="meshes/rc2004_v003.obj" inertia="shell" />
+    <mesh name="rc2004_v004" file="meshes/rc2004_v004.obj" inertia="shell" />
+    <mesh name="rc2004_v005" file="meshes/rc2004_v005.obj" inertia="shell" />
+    <mesh name="rc2004_v006" file="meshes/rc2004_v006.obj" inertia="shell" />
+    <mesh name="rc2004_v007" file="meshes/rc2004_v007.obj" inertia="shell" />
+    <mesh name="rc2004_v008" file="meshes/rc2004_v008.obj" inertia="shell" />
+    <mesh name="rc2004_v009" file="meshes/rc2004_v009.obj" inertia="shell" />
+    <mesh name="rc2004_v010" file="meshes/rc2004_v010.obj" inertia="shell" />
+    <mesh name="rc2004_v011" file="meshes/rc2004_v011.obj" inertia="shell" />
+    <mesh name="rc2004_v012" file="meshes/rc2004_v012.obj" inertia="shell" />
+    <mesh name="rc2004_v013" file="meshes/rc2004_v013.obj" inertia="shell" />
+    <mesh name="rc2004_v014" file="meshes/rc2004_v014.obj" inertia="shell" />
+    <mesh name="rc2004_v015" file="meshes/rc2004_v015.obj" inertia="shell" />
+    <mesh name="rc2004_v016" file="meshes/rc2004_v016.obj" inertia="shell" />
+    <mesh name="rc2004_v017" file="meshes/rc2004_v017.obj" inertia="shell" />
+    <mesh name="rc2004_v018" file="meshes/rc2004_v018.obj" inertia="shell" />
+    <mesh name="rc2004_v019" file="meshes/rc2004_v019.obj" inertia="shell" />
+    <mesh name="rc2004_v020" file="meshes/rc2004_v020.obj" inertia="shell" />
+    <mesh name="rc2004_v021" file="meshes/rc2004_v021.obj" inertia="shell" />
+    <mesh name="rc2004_v022" file="meshes/rc2004_v022.obj" inertia="shell" />
+    <mesh name="rc2004_v023" file="meshes/rc2004_v023.obj" inertia="shell" />
+    <mesh name="rc2004_v024" file="meshes/rc2004_v024.obj" inertia="shell" />
+    <mesh name="rc2004_v025" file="meshes/rc2004_v025.obj" inertia="shell" />
+    <mesh name="rc2004_v026" file="meshes/rc2004_v026.obj" inertia="shell" />
+    <mesh name="rc2004_v027" file="meshes/rc2004_v027.obj" inertia="shell" />
+    <mesh name="rc2004_v028" file="meshes/rc2004_v028.obj" inertia="shell" />
+    <mesh name="rc2004_v029" file="meshes/rc2004_v029.obj" inertia="shell" />
+    <mesh name="rc2004_v030" file="meshes/rc2004_v030.obj" inertia="shell" />
+    <mesh name="rc2004_v031" file="meshes/rc2004_v031.obj" inertia="shell" />
+    <mesh name="rc2004_v032" file="meshes/rc2004_v032.obj" inertia="shell" />
+    <mesh name="rc2004_v033" file="meshes/rc2004_v033.obj" inertia="shell" />
+    <mesh name="rc2004_v034" file="meshes/rc2004_v034.obj" inertia="shell" />
+    <mesh name="rc2004_v035" file="meshes/rc2004_v035.obj" inertia="shell" />
+    <mesh name="rc2004_v036" file="meshes/rc2004_v036.obj" inertia="shell" />
+    <mesh name="rc2004_v037" file="meshes/rc2004_v037.obj" inertia="shell" />
+    <mesh name="rc2004_v038" file="meshes/rc2004_v038.obj" inertia="shell" />
+    <mesh name="rc2004_v039" file="meshes/rc2004_v039.obj" inertia="shell" />
+    <mesh name="rc2004_v040" file="meshes/rc2004_v040.obj" inertia="shell" />
+    <mesh name="rc2004_v041" file="meshes/rc2004_v041.obj" inertia="shell" />
+    <mesh name="rc2004_v042" file="meshes/rc2004_v042.obj" inertia="shell" />
+    <mesh name="rc2004_v043" file="meshes/rc2004_v043.obj" inertia="shell" />
+    <mesh name="rc2004_v044" file="meshes/rc2004_v044.obj" inertia="shell" />
+    <mesh name="rc2004_v045" file="meshes/rc2004_v045.obj" inertia="shell" />
+    <mesh name="rc2004_v046" file="meshes/rc2004_v046.obj" inertia="shell" />
+    <mesh name="rc2004_v047" file="meshes/rc2004_v047.obj" inertia="shell" />
+    <mesh name="rc2004_v048" file="meshes/rc2004_v048.obj" inertia="shell" />
+    <mesh name="rc2004_v049" file="meshes/rc2004_v049.obj" inertia="shell" />
+    <mesh name="rc2004_v050" file="meshes/rc2004_v050.obj" inertia="shell" />
+    <mesh name="rc2004_v051" file="meshes/rc2004_v051.obj" inertia="shell" />
+    <mesh name="rc2004_v052" file="meshes/rc2004_v052.obj" inertia="shell" />
+    <mesh name="rc2004_v053" file="meshes/rc2004_v053.obj" inertia="shell" />
+    <mesh name="rc2004_v054" file="meshes/rc2004_v054.obj" inertia="shell" />
+    <mesh name="rc2004_v055" file="meshes/rc2004_v055.obj" inertia="shell" />
+    <mesh name="rc2004_v056" file="meshes/rc2004_v056.obj" inertia="shell" />
+    <mesh name="rc2004_v057" file="meshes/rc2004_v057.obj" inertia="shell" />
+    <mesh name="rc2004_v058" file="meshes/rc2004_v058.obj" inertia="shell" />
+    <mesh name="rc2004_v059" file="meshes/rc2004_v059.obj" inertia="shell" />
+    <mesh name="rc2004_v060" file="meshes/rc2004_v060.obj" inertia="shell" />
+    <mesh name="rc2004_v061" file="meshes/rc2004_v061.obj" inertia="shell" />
+    <mesh name="rc2004_v062" file="meshes/rc2004_v062.obj" inertia="shell" />
+    <mesh name="rc2004_v063" file="meshes/rc2004_v063.obj" inertia="shell" />
+    <mesh name="rc2004_v064" file="meshes/rc2004_v064.obj" inertia="shell" />
+  </asset>
+  <worldbody>
+    <camera name="rc_plan" pos="0 0 21.8902506" fovy="42" />
+    <camera name="rc_view" pos="6.16170017 -13.2963004 16.1902004" xyaxes="0.82 0.38 0 -0.3724 0.8036 0.8168" fovy="47" />
+    <light pos="0 0 16.5145004" dir="0.3 0.4 -1" diffuse="0.3 0.3 0.3" specular="0.04 0.04 0.04" castshadow="false" />
+    <body name="rc2004_field">
+      <geom name="rc2004_c0060_painted_wood" type="box" class="rc_painted_wood" pos="0 0 -0.01" size="7 7 0.01" />
+      <geom name="rc2004_c0061_painted_wood" type="mesh" class="rc_painted_wood" pos="-7.025 0 0.075" mesh="rc2004_h0061" />
+      <geom name="rc2004_c0062_painted_wood" type="mesh" class="rc_painted_wood" pos="0 -7.025 0.075" mesh="rc2004_h0062" />
+      <geom name="rc2004_c0063_painted_wood" type="mesh" class="rc_painted_wood" pos="0 7.025 0.075" mesh="rc2004_h0063" />
+      <geom name="rc2004_c0064_painted_wood" type="mesh" class="rc_painted_wood" pos="7.025 0 0.075" mesh="rc2004_h0064" />
+      <geom name="rc2004_c0065_painted_wood" type="box" class="rc_painted_wood" pos="-5.025 -4.5 0.05" size="0.025 2.5 0.05" />
+      <geom name="rc2004_c0066_painted_wood" type="box" class="rc_painted_wood" pos="0 -4.5 0.05" size="0.025 2.5 0.05" />
+      <geom name="rc2004_c0067_painted_wood" type="box" class="rc_painted_wood" pos="5.025 -4.5 0.05" size="0.025 2.5 0.05" />
+      <geom name="rc2004_c0068_plastic" type="mesh" class="rc_plastic" pos="-4.9985 -1.5 0.05" mesh="rc2004_h0068" />
+      <geom name="rc2004_c0069_plastic" type="mesh" class="rc_plastic" pos="-4.5 -1.9985 0.05" mesh="rc2004_h0069" />
+      <geom name="rc2004_c0070_plastic" type="mesh" class="rc_plastic" pos="-4.5 -1.0015 0.05" mesh="rc2004_h0070" />
+      <geom name="rc2004_c0071_plastic" type="mesh" class="rc_plastic" pos="-4.0015 -1.5 0.05" mesh="rc2004_h0071" />
+      <geom name="rc2004_c0072_painted_wood" type="mesh" class="rc_painted_wood" pos="-2.5 -1.75 0.0495" mesh="rc2004_h0072" />
+      <geom name="rc2004_c0073_painted_wood" type="box" class="rc_painted_wood" pos="-2.5 -1 0.05" size="0.5 0.5 0.05" />
+      <geom name="rc2004_c0074_painted_wood" type="mesh" class="rc_painted_wood" pos="-2.315385 0.476925 0.05" mesh="rc2004_h0074" />
+      <geom name="rc2004_c0075_painted_wood" type="mesh" class="rc_painted_wood" pos="-1.7729 1.86296 0.05" mesh="rc2004_h0075" />
+      <geom name="rc2004_c0076_painted_wood" type="mesh" class="rc_painted_wood" pos="-0.90593 3.072815 0.05" mesh="rc2004_h0076" />
+      <geom name="rc2004_c0077_plastic" type="mesh" class="rc_plastic" pos="4.0015 -1.5 0.05" mesh="rc2004_h0077" />
+      <geom name="rc2004_c0078_plastic" type="mesh" class="rc_plastic" pos="4.5 -1.9985 0.05" mesh="rc2004_h0078" />
+      <geom name="rc2004_c0079_plastic" type="mesh" class="rc_plastic" pos="4.5 -1.0015 0.05" mesh="rc2004_h0079" />
+      <geom name="rc2004_c0080_plastic" type="mesh" class="rc_plastic" pos="4.9985 -1.5 0.05" mesh="rc2004_h0080" />
+      <geom name="rc2004_c0081_painted_wood" type="mesh" class="rc_painted_wood" pos="2.5 -1.75 0.0495" mesh="rc2004_h0081" />
+      <geom name="rc2004_c0082_painted_wood" type="box" class="rc_painted_wood" pos="2.5 -1 0.05" size="0.5 0.5 0.05" />
+      <geom name="rc2004_c0083_painted_wood" type="mesh" class="rc_painted_wood" pos="2.315385 0.476925 0.05" mesh="rc2004_h0083" />
+      <geom name="rc2004_c0084_painted_wood" type="mesh" class="rc_painted_wood" pos="1.7729 1.86296 0.05" mesh="rc2004_h0084" />
+      <geom name="rc2004_c0085_painted_wood" type="mesh" class="rc_painted_wood" pos="0.90593 3.072815 0.05" mesh="rc2004_h0085" />
+      <geom name="rc2004_c0086_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 4.1 0.0505" size="1.00000079 0.0505" zaxis="0 0 1" />
+      <geom name="rc2004_c0087_plastic" type="box" class="rc_plastic" pos="0.698500035 4.1 0.151" size="0.00150083988 0.0689440685 0.05" quat="1 0 0 0" />
+      <geom name="rc2004_c0088_plastic" type="box" class="rc_plastic" pos="0.685078553 4.2362706 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.995184727 0 0 0.0980171403" />
+      <geom name="rc2004_c0089_plastic" type="box" class="rc_plastic" pos="0.645329886 4.36730439 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.98078528 0 0 0.195090322" />
+      <geom name="rc2004_c0090_plastic" type="box" class="rc_plastic" pos="0.580781553 4.48806583 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.956940336 0 0 0.290284677" />
+      <geom name="rc2004_c0091_plastic" type="box" class="rc_plastic" pos="0.493914111 4.59391411 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.923879533 0 0 0.382683432" />
+      <geom name="rc2004_c0092_plastic" type="box" class="rc_plastic" pos="0.388065827 4.68078155 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.881921264 0 0 0.471396737" />
+      <geom name="rc2004_c0093_plastic" type="box" class="rc_plastic" pos="0.267304391 4.74532989 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.831469612 0 0 0.555570233" />
+      <geom name="rc2004_c0094_plastic" type="box" class="rc_plastic" pos="0.136270597 4.78507855 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.773010453 0 0 0.634393284" />
+      <geom name="rc2004_c0095_plastic" type="box" class="rc_plastic" pos="4.27707916e-17 4.79850003 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.707106781 0 0 0.707106781" />
+      <geom name="rc2004_c0096_plastic" type="box" class="rc_plastic" pos="-0.136270597 4.78507855 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.634393284 0 0 0.773010453" />
+      <geom name="rc2004_c0097_plastic" type="box" class="rc_plastic" pos="-0.267304391 4.74532989 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.555570233 0 0 0.831469612" />
+      <geom name="rc2004_c0098_plastic" type="box" class="rc_plastic" pos="-0.388065827 4.68078155 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.471396737 0 0 0.881921264" />
+      <geom name="rc2004_c0099_plastic" type="box" class="rc_plastic" pos="-0.493914111 4.59391411 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.382683432 0 0 0.923879533" />
+      <geom name="rc2004_c0100_plastic" type="box" class="rc_plastic" pos="-0.580781553 4.48806583 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.290284677 0 0 0.956940336" />
+      <geom name="rc2004_c0101_plastic" type="box" class="rc_plastic" pos="-0.645329886 4.36730439 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.195090322 0 0 0.98078528" />
+      <geom name="rc2004_c0102_plastic" type="box" class="rc_plastic" pos="-0.685078553 4.2362706 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.0980171403 0 0 0.995184727" />
+      <geom name="rc2004_c0103_plastic" type="box" class="rc_plastic" pos="-0.698500035 4.1 0.151" size="0.00150083988 0.0689440685 0.05" quat="6.123234e-17 0 0 1" />
+      <geom name="rc2004_c0104_plastic" type="box" class="rc_plastic" pos="-0.685078553 3.9637294 0.151" size="0.00150083988 0.0689440685 0.05" quat="-0.0980171403 0 0 0.995184727" />
+      <geom name="rc2004_c0105_plastic" type="box" class="rc_plastic" pos="-0.645329886 3.83269561 0.151" size="0.00150083988 0.0689440685 0.05" quat="-0.195090322 0 0 0.98078528" />
+      <geom name="rc2004_c0106_plastic" type="box" class="rc_plastic" pos="-0.580781553 3.71193417 0.151" size="0.00150083988 0.0689440685 0.05" quat="-0.290284677 0 0 0.956940336" />
+      <geom name="rc2004_c0107_plastic" type="box" class="rc_plastic" pos="-0.493914111 3.60608589 0.151" size="0.00150083988 0.0689440685 0.05" quat="-0.382683432 0 0 0.923879533" />
+      <geom name="rc2004_c0108_plastic" type="box" class="rc_plastic" pos="-0.388065827 3.51921845 0.151" size="0.00150083988 0.0689440685 0.05" quat="-0.471396737 0 0 0.881921264" />
+      <geom name="rc2004_c0109_plastic" type="box" class="rc_plastic" pos="-0.267304391 3.45467011 0.151" size="0.00150083988 0.0689440685 0.05" quat="-0.555570233 0 0 0.831469612" />
+      <geom name="rc2004_c0110_plastic" type="box" class="rc_plastic" pos="-0.136270597 3.41492145 0.151" size="0.00150083988 0.0689440685 0.05" quat="-0.634393284 0 0 0.773010453" />
+      <geom name="rc2004_c0111_plastic" type="box" class="rc_plastic" pos="-1.28312375e-16 3.40149997 0.151" size="0.00150083988 0.0689440685 0.05" quat="-0.707106781 0 0 0.707106781" />
+      <geom name="rc2004_c0112_plastic" type="box" class="rc_plastic" pos="0.136270597 3.41492145 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.773010453 -0 0 -0.634393284" />
+      <geom name="rc2004_c0113_plastic" type="box" class="rc_plastic" pos="0.267304391 3.45467011 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.831469612 -0 0 -0.555570233" />
+      <geom name="rc2004_c0114_plastic" type="box" class="rc_plastic" pos="0.388065827 3.51921845 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.881921264 -0 0 -0.471396737" />
+      <geom name="rc2004_c0115_plastic" type="box" class="rc_plastic" pos="0.493914111 3.60608589 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.923879533 -0 0 -0.382683432" />
+      <geom name="rc2004_c0116_plastic" type="box" class="rc_plastic" pos="0.580781553 3.71193417 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.956940336 -0 0 -0.290284677" />
+      <geom name="rc2004_c0117_plastic" type="box" class="rc_plastic" pos="0.645329886 3.83269561 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.98078528 -0 0 -0.195090322" />
+      <geom name="rc2004_c0118_plastic" type="box" class="rc_plastic" pos="0.685078553 3.9637294 0.151" size="0.00150083988 0.0689440685 0.05" quat="0.995184727 -0 0 -0.0980171403" />
+      <geom name="rc2004_c0119_steel" type="cylinder" class="rc_steel" pos="0 4.1 0.346" size="0.100000924 0.245" zaxis="0 0 1" />
+      <geom name="rc2004_c0120_painted_wood" type="cylinder" class="rc_painted_wood" pos="0 4.1 0.596" size="0.200000495 0.005" zaxis="0 0 1" />
+      <geom name="rc2004_v056" type="mesh" mesh="rc2004_v056" group="2" mass="0" contype="0" conaffinity="0" rgba="0.4 0.86275 0.31765 1" />
+      <geom name="rc2004_v057" type="mesh" mesh="rc2004_v057" group="2" mass="0" contype="0" conaffinity="0" rgba="0.33333 0.72549 0.30588 1" />
+      <geom name="rc2004_v058" type="mesh" mesh="rc2004_v058" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+      <geom name="rc2004_v059" type="mesh" mesh="rc2004_v059" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+      <geom name="rc2004_v060" type="mesh" mesh="rc2004_v060" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+      <geom name="rc2004_v061" type="mesh" mesh="rc2004_v061" group="2" mass="0" contype="0" conaffinity="0" rgba="0.09804 0.12941 0.16863 1" />
+      <geom name="rc2004_v062" type="mesh" mesh="rc2004_v062" group="2" mass="0" contype="0" conaffinity="0" rgba="1 1 1 1" />
+      <geom name="rc2004_v063" type="mesh" mesh="rc2004_v063" group="2" mass="0" contype="0" conaffinity="0" rgba="0.73725 0.95294 0.98824 1" />
+      <geom name="rc2004_v064" type="mesh" mesh="rc2004_v064" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.88235 0.38039 1" />
+    </body>
+    <body name="rc2004_gold_01" pos="-2.5 -4 0.2">
+      <freejoint name="rc2004_gold_01_joint" />
+      <inertial mass="2.3" pos="0 0 0" diaginertia="0.0773333333 0.0773333333 0.0773333333" />
+      <geom name="rc2004_c0000_foam" type="box" class="rc_foam" pos="0 0 0" size="0.2 0.2 0.2" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v000" type="mesh" mesh="rc2004_v000" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.74118 0.01961 1" />
+    </body>
+    <body name="rc2004_gift_01" pos="-1 -4 0.1">
+      <freejoint name="rc2004_gift_01_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0001_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v001" type="mesh" mesh="rc2004_v001" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_02" pos="-1 -4 0.3">
+      <freejoint name="rc2004_gift_02_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0002_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v002" type="mesh" mesh="rc2004_v002" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_03" pos="-4 -4 0.1">
+      <freejoint name="rc2004_gift_03_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0003_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v003" type="mesh" mesh="rc2004_v003" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_04" pos="-4 -4 0.3">
+      <freejoint name="rc2004_gift_04_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0004_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v004" type="mesh" mesh="rc2004_v004" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_05" pos="-1 -2.5 0.1">
+      <freejoint name="rc2004_gift_05_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0005_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v005" type="mesh" mesh="rc2004_v005" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_06" pos="-1 -2.5 0.3">
+      <freejoint name="rc2004_gift_06_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0006_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v006" type="mesh" mesh="rc2004_v006" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_07" pos="-1 -2.5 0.5">
+      <freejoint name="rc2004_gift_07_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0007_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v007" type="mesh" mesh="rc2004_v007" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_08" pos="-1 -5.5 0.1">
+      <freejoint name="rc2004_gift_08_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0008_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v008" type="mesh" mesh="rc2004_v008" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_09" pos="-2.5 -2.5 0.1">
+      <freejoint name="rc2004_gift_09_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0009_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v009" type="mesh" mesh="rc2004_v009" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_10" pos="-2.5 -2.5 0.3">
+      <freejoint name="rc2004_gift_10_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0010_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v010" type="mesh" mesh="rc2004_v010" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_11" pos="-2.5 -2.5 0.5">
+      <freejoint name="rc2004_gift_11_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0011_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v011" type="mesh" mesh="rc2004_v011" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_12" pos="-2.5 -5.5 0.1">
+      <freejoint name="rc2004_gift_12_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0012_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v012" type="mesh" mesh="rc2004_v012" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_13" pos="-4 -2.5 0.1">
+      <freejoint name="rc2004_gift_13_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0013_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v013" type="mesh" mesh="rc2004_v013" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_14" pos="-4 -2.5 0.3">
+      <freejoint name="rc2004_gift_14_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0014_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v014" type="mesh" mesh="rc2004_v014" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_15" pos="-4 -2.5 0.5">
+      <freejoint name="rc2004_gift_15_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0015_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v015" type="mesh" mesh="rc2004_v015" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_16" pos="-4 -5.5 0.1">
+      <freejoint name="rc2004_gift_16_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0016_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v016" type="mesh" mesh="rc2004_v016" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_17" pos="-2 -3.5 0.1">
+      <freejoint name="rc2004_gift_17_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0017_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v017" type="mesh" mesh="rc2004_v017" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_18" pos="-2 -4.5 0.1">
+      <freejoint name="rc2004_gift_18_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0018_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v018" type="mesh" mesh="rc2004_v018" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_19" pos="-3 -3.5 0.1">
+      <freejoint name="rc2004_gift_19_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0019_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v019" type="mesh" mesh="rc2004_v019" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gift_20" pos="-3 -4.5 0.1">
+      <freejoint name="rc2004_gift_20_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0020_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v020" type="mesh" mesh="rc2004_v020" group="2" mass="0" contype="0" conaffinity="0" rgba="0.89804 0.1451 0.21176 1" />
+    </body>
+    <body name="rc2004_gold_02" pos="2.5 -4 0.2">
+      <freejoint name="rc2004_gold_02_joint" />
+      <inertial mass="2.3" pos="0 0 0" diaginertia="0.0773333333 0.0773333333 0.0773333333" />
+      <geom name="rc2004_c0021_foam" type="box" class="rc_foam" pos="0 0 0" size="0.2 0.2 0.2" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v021" type="mesh" mesh="rc2004_v021" group="2" mass="0" contype="0" conaffinity="0" rgba="1 0.74118 0.01961 1" />
+    </body>
+    <body name="rc2004_gift_21" pos="1 -4 0.1">
+      <freejoint name="rc2004_gift_21_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0022_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v022" type="mesh" mesh="rc2004_v022" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_22" pos="1 -4 0.3">
+      <freejoint name="rc2004_gift_22_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0023_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v023" type="mesh" mesh="rc2004_v023" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_23" pos="4 -4 0.1">
+      <freejoint name="rc2004_gift_23_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0024_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v024" type="mesh" mesh="rc2004_v024" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_24" pos="4 -4 0.3">
+      <freejoint name="rc2004_gift_24_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0025_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v025" type="mesh" mesh="rc2004_v025" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_25" pos="1 -2.5 0.1">
+      <freejoint name="rc2004_gift_25_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0026_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v026" type="mesh" mesh="rc2004_v026" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_26" pos="1 -2.5 0.3">
+      <freejoint name="rc2004_gift_26_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0027_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v027" type="mesh" mesh="rc2004_v027" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_27" pos="1 -2.5 0.5">
+      <freejoint name="rc2004_gift_27_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0028_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v028" type="mesh" mesh="rc2004_v028" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_28" pos="1 -5.5 0.1">
+      <freejoint name="rc2004_gift_28_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0029_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v029" type="mesh" mesh="rc2004_v029" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_29" pos="2.5 -2.5 0.1">
+      <freejoint name="rc2004_gift_29_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0030_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v030" type="mesh" mesh="rc2004_v030" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_30" pos="2.5 -2.5 0.3">
+      <freejoint name="rc2004_gift_30_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0031_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v031" type="mesh" mesh="rc2004_v031" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_31" pos="2.5 -2.5 0.5">
+      <freejoint name="rc2004_gift_31_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0032_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v032" type="mesh" mesh="rc2004_v032" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_32" pos="2.5 -5.5 0.1">
+      <freejoint name="rc2004_gift_32_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0033_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v033" type="mesh" mesh="rc2004_v033" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_33" pos="4 -2.5 0.1">
+      <freejoint name="rc2004_gift_33_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0034_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v034" type="mesh" mesh="rc2004_v034" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_34" pos="4 -2.5 0.3">
+      <freejoint name="rc2004_gift_34_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0035_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v035" type="mesh" mesh="rc2004_v035" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_35" pos="4 -2.5 0.5">
+      <freejoint name="rc2004_gift_35_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0036_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v036" type="mesh" mesh="rc2004_v036" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_36" pos="4 -5.5 0.1">
+      <freejoint name="rc2004_gift_36_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0037_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v037" type="mesh" mesh="rc2004_v037" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_37" pos="2 -3.5 0.1">
+      <freejoint name="rc2004_gift_37_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0038_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v038" type="mesh" mesh="rc2004_v038" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_38" pos="2 -4.5 0.1">
+      <freejoint name="rc2004_gift_38_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0039_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v039" type="mesh" mesh="rc2004_v039" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_39" pos="3 -3.5 0.1">
+      <freejoint name="rc2004_gift_39_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0040_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v040" type="mesh" mesh="rc2004_v040" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_gift_40" pos="3 -4.5 0.1">
+      <freejoint name="rc2004_gift_40_joint" />
+      <inertial mass="0.4" pos="0 0 0" diaginertia="0.00366666667 0.00366666667 0.00366666667" />
+      <geom name="rc2004_c0041_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1 0.1 0.1" priority="2" friction="0.77 0.002 0" solref="0.006 1" />
+      <geom name="rc2004_v041" type="mesh" mesh="rc2004_v041" group="2" mass="0" contype="0" conaffinity="0" rgba="0.08627 0.35686 0.84706 1" />
+    </body>
+    <body name="rc2004_bridge_01" pos="-4.7000005 6.5500005 0.05">
+      <freejoint name="rc2004_bridge_01_joint" />
+      <inertial mass="3.2" pos="5e-07 0.0266661667 0" fullinertia="0.171057778 0.072 0.237724444 7.91826516e-18 0 0" />
+      <geom name="rc2004_c0042_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1989995 0.3990005 0.05" />
+      <geom name="rc2004_c0043_foam" type="mesh" class="rc_foam" pos="0 -5e-07 0" mesh="rc2004_h0043" />
+      <geom name="rc2004_v042" type="mesh" mesh="rc2004_v042" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+    </body>
+    <body name="rc2004_bridge_02" pos="-4.7000005 6.5500005 0.15">
+      <freejoint name="rc2004_bridge_02_joint" />
+      <inertial mass="3.2" pos="5e-07 0.0266661667 0" fullinertia="0.171057778 0.072 0.237724444 7.91826516e-18 0 0" />
+      <geom name="rc2004_c0044_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1989995 0.3990005 0.05" />
+      <geom name="rc2004_c0045_foam" type="mesh" class="rc_foam" pos="0 -5e-07 0" mesh="rc2004_h0045" />
+      <geom name="rc2004_v043" type="mesh" mesh="rc2004_v043" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+      <geom name="rc2004_v051" type="mesh" mesh="rc2004_v051" group="2" mass="0" contype="0" conaffinity="0" rgba="1 1 1 1" />
+    </body>
+    <body name="rc2004_bridge_03" pos="0 6.5500005 0.05">
+      <freejoint name="rc2004_bridge_03_joint" />
+      <inertial mass="3.2" pos="0 0.0266661667 0" fullinertia="0.171057778 0.072 0.237724444 -3.70074342e-18 0 0" />
+      <geom name="rc2004_c0046_foam" type="box" class="rc_foam" pos="0 0 0" size="0.199 0.3990005 0.05" />
+      <geom name="rc2004_c0047_foam" type="mesh" class="rc_foam" pos="0 -5e-07 0" mesh="rc2004_h0047" />
+      <geom name="rc2004_v044" type="mesh" mesh="rc2004_v044" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+      <geom name="rc2004_v052" type="mesh" mesh="rc2004_v052" group="2" mass="0" contype="0" conaffinity="0" rgba="1 1 1 1" />
+    </body>
+    <body name="rc2004_bridge_04" pos="4.7000005 6.5500005 0.05">
+      <freejoint name="rc2004_bridge_04_joint" />
+      <inertial mass="3.2" pos="-5e-07 0.0266661667 0" fullinertia="0.171057778 0.072 0.237724444 -9.70077718e-18 0 0" />
+      <geom name="rc2004_c0048_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1989995 0.3990005 0.05" />
+      <geom name="rc2004_c0049_foam" type="mesh" class="rc_foam" pos="0 -5e-07 0" mesh="rc2004_h0049" />
+      <geom name="rc2004_v045" type="mesh" mesh="rc2004_v045" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+    </body>
+    <body name="rc2004_bridge_05" pos="4.7000005 6.5500005 0.15">
+      <freejoint name="rc2004_bridge_05_joint" />
+      <inertial mass="3.2" pos="-5e-07 0.0266661667 0" fullinertia="0.171057778 0.072 0.237724444 -9.70077718e-18 0 0" />
+      <geom name="rc2004_c0050_foam" type="box" class="rc_foam" pos="0 0 0" size="0.1989995 0.3990005 0.05" />
+      <geom name="rc2004_c0051_foam" type="mesh" class="rc_foam" pos="0 -5e-07 0" mesh="rc2004_h0051" />
+      <geom name="rc2004_v046" type="mesh" mesh="rc2004_v046" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+      <geom name="rc2004_v053" type="mesh" mesh="rc2004_v053" group="2" mass="0" contype="0" conaffinity="0" rgba="1 1 1 1" />
+    </body>
+    <body name="rc2004_partial_01" pos="-1.575 6.7600005 0.05">
+      <freejoint name="rc2004_partial_01_joint" />
+      <inertial mass="1.7664" pos="0 0.00557921014 0" fullinertia="0.0232357264 0.0466635776 0.066955304 9.57567359e-19 0 0" />
+      <geom name="rc2004_c0052_foam" type="box" class="rc_foam" pos="0 0 0" size="0.251 0.1915005 0.05" />
+      <geom name="rc2004_c0053_foam" type="mesh" class="rc_foam" pos="0 -1e-06 0" mesh="rc2004_h0053" />
+      <geom name="rc2004_v047" type="mesh" mesh="rc2004_v047" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+      <geom name="rc2004_v054" type="mesh" mesh="rc2004_v054" group="2" mass="0" contype="0" conaffinity="0" rgba="1 1 1 1" />
+    </body>
+    <body name="rc2004_partial_02" pos="-3.15 6.7600005 0.05">
+      <freejoint name="rc2004_partial_02_joint" />
+      <inertial mass="1.4336" pos="2.22044605e-16 0.0068745 0" fullinertia="0.0188348533 0.0254473557 0.0418928757 6.40857441e-20 0 0" />
+      <geom name="rc2004_c0054_foam" type="box" class="rc_foam" pos="0 0 0" size="0.199 0.1915005 0.05" />
+      <geom name="rc2004_c0055_foam" type="mesh" class="rc_foam" pos="0 -1e-06 0" mesh="rc2004_h0055" />
+      <geom name="rc2004_v048" type="mesh" mesh="rc2004_v048" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+    </body>
+    <body name="rc2004_partial_03" pos="1.575 6.7600005 0.05">
+      <freejoint name="rc2004_partial_03_joint" />
+      <inertial mass="1.7664" pos="0 0.00557921014 0" fullinertia="0.0232357264 0.0466635776 0.066955304 9.57567359e-19 0 0" />
+      <geom name="rc2004_c0056_foam" type="box" class="rc_foam" pos="0 0 0" size="0.251 0.1915005 0.05" />
+      <geom name="rc2004_c0057_foam" type="mesh" class="rc_foam" pos="0 -1e-06 0" mesh="rc2004_h0057" />
+      <geom name="rc2004_v049" type="mesh" mesh="rc2004_v049" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+      <geom name="rc2004_v055" type="mesh" mesh="rc2004_v055" group="2" mass="0" contype="0" conaffinity="0" rgba="1 1 1 1" />
+    </body>
+    <body name="rc2004_partial_04" pos="3.15 6.7600005 0.05">
+      <freejoint name="rc2004_partial_04_joint" />
+      <inertial mass="1.4336" pos="-2.22044605e-16 0.0068745 0" fullinertia="0.0188348533 0.0254473557 0.0418928757 -4.26758599e-19 0 0" />
+      <geom name="rc2004_c0058_foam" type="box" class="rc_foam" pos="0 0 0" size="0.199 0.1915005 0.05" />
+      <geom name="rc2004_c0059_foam" type="mesh" class="rc_foam" pos="0 -1e-06 0" mesh="rc2004_h0059" />
+      <geom name="rc2004_v050" type="mesh" mesh="rc2004_v050" group="2" mass="0" contype="0" conaffinity="0" rgba="0.26275 0.53333 0.28627 1" />
+    </body>
+  </worldbody>
+  <statistic center="0 0 0.299500008" extent="16.2150004" />
+</mujoco>

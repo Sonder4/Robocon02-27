@@ -8,7 +8,7 @@
 
 手动与自动机器人分工运送石块，在三座塔基上逐层搭建金字塔。模型保留开场石块与可切换的完工示例。
 
-**[辉煌金塔](rules/zh/2010-China-CCTV-20100125.pdf)**　·　**[English rules](rules/en/2010-ABU-rules-20100125.pdf)**　·　[场地图](drawings/abu/2010-ABU-figures-20091204.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2010/model/ROBOCON-2010.blend)
+**[辉煌金塔](rules/zh/2010-China-CCTV-20100125.pdf)**　·　**[English rules](rules/en/2010-ABU-rules-20100125.pdf)**　·　[场地图](drawings/abu/2010-ABU-figures-20091204.pdf)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2010/model/ROBOCON-2010.blend)　·　[MuJoCo MJCF](../../mjcf/2010/)
 
 [![2010 年埃及金字塔比赛场地全景](views/preview.jpg)](views/overview.jpg)
 

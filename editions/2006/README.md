@@ -8,7 +8,7 @@
 
 把有开口的积木套上立杆，建成本方高塔和天桥桥墩。模型展示开赛储存区，未预装在机器人上的积木按每侧 2、3、2 摆放。
 
-**[中国赛](rules/zh/2006-China-CCTV-20051020.pdf)**　·　**[English rules](rules/en/2006-ABU-Rulebook.pdf)**　·　[A1 总图](drawings/abu/2006-field-top-view-A1.jpg)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2006/model/ROBOCON-2006.blend)
+**[中国赛](rules/zh/2006-China-CCTV-20051020.pdf)**　·　**[English rules](rules/en/2006-ABU-Rulebook.pdf)**　·　[A1 总图](drawings/abu/2006-field-top-view-A1.jpg)　·　[全部图纸](drawings/README.md)　·　[下载 Blender 模型](https://raw.githubusercontent.com/Sonder4/Robocon02-27/main/editions/2006/model/ROBOCON-2006.blend)　·　[MuJoCo MJCF](../../mjcf/2006/)
 
 [![2006 年修建双子高塔比赛场地全景](views/preview.jpg)](views/overview.jpg)
 
