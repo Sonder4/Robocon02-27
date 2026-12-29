@@ -1,0 +1,105 @@
+# 图片来源与原件校验
+
+[返回图片索引](README.md)
+
+年份按中国赛旧站专题归档，年份链接指向原来的图集页面。SHA-256 对应保存时的图片文件。2013、2014 年照片已移除相机元数据，像素未改动。入库文件的校验值见[仓库总表](../../SHA256SUMS)。
+
+| 年份 | 图号 | 原件字节 | 原件 SHA-256 |
+| --- | --- | ---: | --- |
+| [2002](http://www.cnrobocon.net/h-col-146.html) | [01](2002/2002-01.jpg) | 712143 | `ff1fa39e60a624e275ca2e4526a36596415467d50f808cdb633e1f7b707462e1` |
+| [2002](http://www.cnrobocon.net/h-col-146.html) | [02](2002/2002-02.jpg) | 928631 | `16cb3558eecac7a3506d531641a5dac2d6b7b7b44689fc3ec40b848f88aa1f40` |
+| [2002](http://www.cnrobocon.net/h-col-146.html) | [03](2002/2002-03.jpg) | 252550 | `3695d5b5a74e3c6be47b141ff88a4636970e1e267830ec0329f1d685f4334f39` |
+| [2002](http://www.cnrobocon.net/h-col-146.html) | [04](2002/2002-04.jpg) | 174096 | `66818d5952663c869921d7794a7ec894796c9ec6a1ce503ec5625da8bb1c0ec3` |
+| [2002](http://www.cnrobocon.net/h-col-146.html) | [05](2002/2002-05.jpg) | 245355 | `b61a3bb3b49e7b3d623426fb5e863174b9c5190fc02d607f1a630a4c0222c160` |
+| [2002](http://www.cnrobocon.net/h-col-146.html) | [06](2002/2002-06.jpg) | 166083 | `04a1ca490c7a0a3a2e0c2614f8fb79fb2200b7c4a6c9fc71d5177edf17cc31da` |
+| [2002](http://www.cnrobocon.net/h-col-146.html) | [07](2002/2002-07.jpg) | 741236 | `18477a0ec9a51d6ffe275693fb2e897696514045fbc2ff97a7735051f79d8dd1` |
+| [2002](http://www.cnrobocon.net/h-col-146.html) | [08](2002/2002-08.jpg) | 737086 | `c457ae9957d8039bd2f37d9858f38faeb19a0fa9f015968a223aaa289e97380f` |
+| [2003](http://www.cnrobocon.net/h-col-147.html) | [01](2003/2003-01.webp) | 189284 | `26c68d7196b197fecb13b7a46f68f89c6608c8faf007678e4bc403ee4ca13555` |
+| [2003](http://www.cnrobocon.net/h-col-147.html) | [02](2003/2003-02.webp) | 136072 | `8769c32d7a5350d946eac0d98757975bf665fcd9ff985d5d1978b111d1d46e60` |
+| [2003](http://www.cnrobocon.net/h-col-147.html) | [03](2003/2003-03.webp) | 121948 | `b850fd63b7752588528542360de8938602183b1f8e68aa8941a44fc6f17fc0ca` |
+| [2003](http://www.cnrobocon.net/h-col-147.html) | [05](2003/2003-05.webp) | 92560 | `3214ac9e104ef89066f9b700237f9d245bdc6010030e62769b3bc5684e211fe3` |
+| [2003](http://www.cnrobocon.net/h-col-147.html) | [06](2003/2003-06.webp) | 97076 | `228ca9ea5df4855790f2a3d0c9f2372b4786dc50f3cec38a6f0f369cb0a0c0b8` |
+| [2003](http://www.cnrobocon.net/h-col-147.html) | [07](2003/2003-07.webp) | 124936 | `41b08a8b877760c48f1830bbe48bac12ab0ec9ef182e8aa656ea6b6c900a4400` |
+| [2003](http://www.cnrobocon.net/h-col-147.html) | [08](2003/2003-08.webp) | 147188 | `810edceb16bda3e72c0ade329e569f63aba3062b64c37616fa2e019ae90b28e9` |
+| [2004](http://www.cnrobocon.net/h-col-148.html) | [01](2004/2004-01.webp) | 118954 | `54045ff4c8ac7cbc17e3e0509c14e71ce6210aa3dff6e9a517e754c982308ccb` |
+| [2004](http://www.cnrobocon.net/h-col-148.html) | [02](2004/2004-02.webp) | 211972 | `6acfe1b035024b2af386552c14410335d5499218604f68498fc2d3280200b5f1` |
+| [2004](http://www.cnrobocon.net/h-col-148.html) | [03](2004/2004-03.webp) | 134946 | `657acfed7997a74b9cea99856d5133e4c36986925ada3f2bb3362aa355a4e4a7` |
+| [2004](http://www.cnrobocon.net/h-col-148.html) | [04](2004/2004-04.webp) | 118900 | `467e218f2cf951b816ac3a5f412e85a99380116c02242bc84c2bb452bfa4d409` |
+| [2004](http://www.cnrobocon.net/h-col-148.html) | [05](2004/2004-05.webp) | 86106 | `da012fb8415bf0ffd5612c18ec81910c4226b8dd9d1b64b21d14d63cf5dbe8dd` |
+| [2004](http://www.cnrobocon.net/h-col-148.html) | [06](2004/2004-06.webp) | 246496 | `b2e6fccc6ac1b2167d674887ecc8c0159d6fa1520bebbead7b884e733057aa69` |
+| [2004](http://www.cnrobocon.net/h-col-148.html) | [07](2004/2004-07.webp) | 108818 | `419bbf09c5372156c76cff20b3fb62309f3f894cc804831bed459b70a11c48d7` |
+| [2004](http://www.cnrobocon.net/h-col-148.html) | [08](2004/2004-08.webp) | 92728 | `4281bd6252e0c990b1ddd48adea68e94b1a9bf1e09d4967c1d9b2c2891b2884b` |
+| [2005](http://www.cnrobocon.net/h-col-149.html) | [01](2005/2005-01.webp) | 113896 | `b18c283bee7c36116f6f884d8e5971b6b6d24ac5fa5ac9cfd0d2496bf01765b6` |
+| [2005](http://www.cnrobocon.net/h-col-149.html) | [02](2005/2005-02.webp) | 126390 | `0e604a26eac851ea2a9a990c0d44fda2d1d4acbeccdf21695ae99892a040deb7` |
+| [2005](http://www.cnrobocon.net/h-col-149.html) | [03](2005/2005-03.webp) | 83008 | `a26ee888248ea25b6d249c32a6c579401cff305f5a6b5d54ecfc5bb9d3a5bb3d` |
+| [2005](http://www.cnrobocon.net/h-col-149.html) | [04](2005/2005-04.webp) | 105884 | `20c3e93f0ee120a135f5301cb81b8bff4fb5f646c26a0b5e1e3ce51cffadc2bf` |
+| [2005](http://www.cnrobocon.net/h-col-149.html) | [05](2005/2005-05.webp) | 109926 | `c415f9a0ab2b533f5227d541278aad9676e16f935fdfc12b6dad5a67f73a4755` |
+| [2005](http://www.cnrobocon.net/h-col-149.html) | [06](2005/2005-06.webp) | 178108 | `cf38cfb55048d99d2e214b541426457ea484a7061f1b385f69fad3c7b4227775` |
+| [2005](http://www.cnrobocon.net/h-col-149.html) | [07](2005/2005-07.webp) | 157568 | `5e8739c01299940a39f8f0bc74cb90f626b929fe93aacd28293b4df127c5ca75` |
+| [2005](http://www.cnrobocon.net/h-col-149.html) | [08](2005/2005-08.webp) | 35992 | `29277cc11604639c2761ecad8aeebff2e4d1ae19135b1c4fc57d3173b1d49900` |
+| [2006](http://www.cnrobocon.net/h-col-151.html) | [01](2006/2006-01.webp) | 264984 | `caab1011e04833262f7cd0d31e4bfd3370e32ca65abd4d2bd82c19ed6bacfb58` |
+| [2008](http://www.cnrobocon.net/h-col-153.html) | [01](2008/2008-01.webp) | 274714 | `e0e42c0585268c5945b617bb1f2f811aae31fd0c2cb1214439495a1cabd533ab` |
+| [2013](http://www.cnrobocon.net/h-col-158.html) | [01](2013/2013-01.jpg) | 606604 | `31ac03ae03f0334c6f0e83f220ef079004018c81ca643ab9a0d0856228d8699e` |
+| [2013](http://www.cnrobocon.net/h-col-158.html) | [02](2013/2013-02.jpg) | 620452 | `f210c36f9d79b80c641798d772785be745d652f86f1cf0565b1a9f759a9ff64a` |
+| [2013](http://www.cnrobocon.net/h-col-158.html) | [03](2013/2013-03.jpg) | 479566 | `996e0c1fe3a3798dd71d9be85c9b23fa9a5fd1dd7d88927193da78909c7b632a` |
+| [2013](http://www.cnrobocon.net/h-col-158.html) | [04](2013/2013-04.jpg) | 529384 | `a9aed841b7615e58cf67f018b65298ce29484dba3dd7ad07b3c567183266b646` |
+| [2013](http://www.cnrobocon.net/h-col-158.html) | [05](2013/2013-05.jpg) | 502302 | `a08f8e8d693922a4718070de8bfb4a0ff72a956f607242f778c1fbb0735ad32b` |
+| [2013](http://www.cnrobocon.net/h-col-158.html) | [06](2013/2013-06.jpg) | 571828 | `afe3c6db2b6fc6298b6dd872913aa4eaf190de71b842bdbba0e8ab9a64c5efed` |
+| [2013](http://www.cnrobocon.net/h-col-158.html) | [07](2013/2013-07.jpg) | 447961 | `51d78e88bdf482e4e95d84fb4c8b60b78ce086231147a2675f6f4b8746391f9d` |
+| [2013](http://www.cnrobocon.net/h-col-158.html) | [08](2013/2013-08.jpg) | 512228 | `b7796f2b2abfe315d0d08ce53fd54ec8e613d81088e6b5c9254707fafbaad87e` |
+| [2014](http://www.cnrobocon.net/h-col-159.html) | [01](2014/2014-01.jpg) | 508891 | `3c2d095df044bbb2a1bf9819b4c049392574d90efb70610bd55cc6921ed0346a` |
+| [2014](http://www.cnrobocon.net/h-col-159.html) | [02](2014/2014-02.jpg) | 483863 | `8446606d2cbbcee0a10ea9c6aa58828398d934c671591c34848085ee6676af45` |
+| [2014](http://www.cnrobocon.net/h-col-159.html) | [03](2014/2014-03.jpg) | 498977 | `b723eca9650dd4ee17c8ebfedd7db68444fdfffafcf5dd408cab33a56b854706` |
+| [2014](http://www.cnrobocon.net/h-col-159.html) | [04](2014/2014-04.jpg) | 524407 | `bb19d22e27c8f4c4bbc299c594e52b6c6d7f7972881abfe5e06b4737024c041a` |
+| [2014](http://www.cnrobocon.net/h-col-159.html) | [05](2014/2014-05.jpg) | 526649 | `b72553c2046c14d11a5991376a1aa4a20e782ba435cd29e11137f7d9648b6338` |
+| [2014](http://www.cnrobocon.net/h-col-159.html) | [06](2014/2014-06.jpg) | 532949 | `88a3bb75dead3d3e85df9527ded0d3daed8adcd21d3b65fc57e8d36ca6b47489` |
+| [2014](http://www.cnrobocon.net/h-col-159.html) | [07](2014/2014-07.jpg) | 516038 | `305f3539d7e3fcfdc38670420689ad99c5c608db6c315a6eedacdeca4dc6d9ce` |
+| [2014](http://www.cnrobocon.net/h-col-159.html) | [08](2014/2014-08.jpg) | 590328 | `9275090fe7298d0af84dbd916dc6e0e31cb1ffeeade0c6dde86263295e6ce326` |
+| [2015](http://www.cnrobocon.net/h-col-160.html) | [01](2015/2015-01.webp) | 2012412 | `212987dc1d86356486dc3079e8174d07231948bfc9edef2f6d56c14bcdf530ba` |
+| [2015](http://www.cnrobocon.net/h-col-160.html) | [02](2015/2015-02.webp) | 729526 | `19f6a641f995ce70f014ccb5fc93a8a7354672eb0b6345e43f09dc8f16f1b612` |
+| [2015](http://www.cnrobocon.net/h-col-160.html) | [04](2015/2015-04.webp) | 1294982 | `3ed943f920dc204f19ae32f7b82efe2f8a96536a08b46ffae668046ac29c374f` |
+| [2015](http://www.cnrobocon.net/h-col-160.html) | [05](2015/2015-05.webp) | 1218556 | `07812870cf8cd59ed1e5c5f317ed45ef920af0ea602415882d93e720c2ae025b` |
+| [2015](http://www.cnrobocon.net/h-col-160.html) | [06](2015/2015-06.webp) | 1046892 | `0d51869176f4f2df44d01d40e34ce87e0f8a81856597893f499ad9a36bc20d2f` |
+| [2015](http://www.cnrobocon.net/h-col-160.html) | [07](2015/2015-07.webp) | 313756 | `fa6ac9c6ad620145682a6761a6e34efdc57e0322624b93c666c5fcd5152524fd` |
+| [2015](http://www.cnrobocon.net/h-col-160.html) | [08](2015/2015-08.webp) | 606582 | `8d9837273f5cd51f8465af55a71d06e8e5e5459272d9d6b759a340676e887154` |
+| [2016](http://www.cnrobocon.net/h-col-161.html) | [01](2016/2016-01.webp) | 62022 | `6f3832ebce0a7ef5bd064fd96c35a982a4a00f7fa4ab4ab8528f872fc4528b6d` |
+| [2016](http://www.cnrobocon.net/h-col-161.html) | [02](2016/2016-02.webp) | 175998 | `0ebcf08452654f9139aa4e288a1d81a17ceeab41c88948b6c01572ef4c0b5609` |
+| [2016](http://www.cnrobocon.net/h-col-161.html) | [03](2016/2016-03.webp) | 100236 | `e51d5a73daedd794de70b5a102c6c1d554dd132737d56ad9d472c097450c26eb` |
+| [2016](http://www.cnrobocon.net/h-col-161.html) | [04](2016/2016-04.webp) | 85552 | `7c85e2c5ab8763747f62f1eb3f587b94f416ba6d4ff756d49c676330980f413d` |
+| [2016](http://www.cnrobocon.net/h-col-161.html) | [05](2016/2016-05.webp) | 79484 | `4daed52c47890c2ad8ec2db3896411e30f07638c56f43539a27ddb1b1cb019b0` |
+| [2016](http://www.cnrobocon.net/h-col-161.html) | [06](2016/2016-06.webp) | 98580 | `f915c0f5227ceacd4463447ab0f1e4b0edceb97cb2fdf0c7d4e5f40cac41a1e9` |
+| [2016](http://www.cnrobocon.net/h-col-161.html) | [07](2016/2016-07.webp) | 80328 | `88588dd99b1c1846f4493a0e9caa0b20403fb58197cf756bf3da25367c38ddf6` |
+| [2017](http://www.cnrobocon.net/h-col-162.html) | [01](2017/2017-01.webp) | 287860 | `5d07db4d3e6c3a84917813c70702c03c2ca523c9ab16876dbd026b4c6e28f1f5` |
+| [2017](http://www.cnrobocon.net/h-col-162.html) | [02](2017/2017-02.webp) | 444906 | `7a5c373cda3bd7d413a5c8bf2f11055507a611ac684d5dd0aa8cd8052095789d` |
+| [2017](http://www.cnrobocon.net/h-col-162.html) | [03](2017/2017-03.webp) | 200852 | `2629aa7a9c7dbaa9d91ba6a6643c53642876346e003a0a5b000dd3a44cea0bac` |
+| [2017](http://www.cnrobocon.net/h-col-162.html) | [04](2017/2017-04.webp) | 263592 | `25af19b40e0acf393a34830661ab5513406343b67923420bc018f8c31c5653f2` |
+| [2017](http://www.cnrobocon.net/h-col-162.html) | [05](2017/2017-05.webp) | 334290 | `fa901becb21f008a6d18b977a4d99d28bb6518f94acd73e5777a2f735bcb661e` |
+| [2017](http://www.cnrobocon.net/h-col-162.html) | [06](2017/2017-06.webp) | 146426 | `d910c0ac3dd5da1ddfbe73ceea9cb4863ad9cbfcd8c1da70dc87d574d348fffb` |
+| [2017](http://www.cnrobocon.net/h-col-162.html) | [07](2017/2017-07.webp) | 298146 | `41f12210f650c8bf188ba0d40adca58674f24721e4c6d87bb8f9cc21e5a3989a` |
+| [2017](http://www.cnrobocon.net/h-col-162.html) | [08](2017/2017-08.webp) | 281336 | `03e25f11aa16bd06be70d0b31f7182ceb545e574ee6da6ce6c30702e342cddb3` |
+| [2018](http://www.cnrobocon.net/h-col-163.html) | [01](2018/2018-01.webp) | 254718 | `cae615954c3a465444268f854fa8ca3e9c5b10218fa80b7b4ff5d58adaa439cd` |
+| [2018](http://www.cnrobocon.net/h-col-163.html) | [02](2018/2018-02.webp) | 313274 | `aecc35bab12f78baa11279eaaa37a7c595634514492c6857f1f7b5ad41c4d080` |
+| [2018](http://www.cnrobocon.net/h-col-163.html) | [03](2018/2018-03.webp) | 337822 | `3604c0673305fb613a84b9d93fa4db1528227090211040fd750365cb49309c55` |
+| [2018](http://www.cnrobocon.net/h-col-163.html) | [04](2018/2018-04.webp) | 265638 | `626498d39198b6d5f55f0b73534275d692edfdfbde339474670a2b26c84bf8f5` |
+| [2018](http://www.cnrobocon.net/h-col-163.html) | [05](2018/2018-05.webp) | 345714 | `1dc2d5533cb4344794edb82d3470ceb0982c015c5ef16c0b2db64528fa9b279f` |
+| [2018](http://www.cnrobocon.net/h-col-163.html) | [06](2018/2018-06.webp) | 124996 | `1621392934cd337307a6a7c9c4e92bcb87268580bf19743e057698d40aad25c0` |
+| [2018](http://www.cnrobocon.net/h-col-163.html) | [07](2018/2018-07.webp) | 152042 | `e871cff9d36b7a478d0a2eb3393f32032eb949681c4f4b3099f10b24d6558e8e` |
+| [2018](http://www.cnrobocon.net/h-col-163.html) | [08](2018/2018-08.webp) | 479434 | `c38a0e7e37cda9b57a196484944d41d5492611bd056ccc6dc57b293ed45d87b3` |
+| [2019](http://www.cnrobocon.net/h-col-164.html) | [01](2019/2019-01.webp) | 931090 | `5f3d0e5aef48a172504886f4100c592abee9ca7760369317c1a185739625853d` |
+| [2019](http://www.cnrobocon.net/h-col-164.html) | [02](2019/2019-02.webp) | 844932 | `71020bd283cfc6a84552b367a672621df144a8f283e7f60a9c70b87f3661954e` |
+| [2019](http://www.cnrobocon.net/h-col-164.html) | [03](2019/2019-03.webp) | 836834 | `8fce036b9ada868b32452e9e2b573aa04f6eaf55d50002de85473e6c581bb1fa` |
+| [2019](http://www.cnrobocon.net/h-col-164.html) | [04](2019/2019-04.webp) | 825076 | `d3e80dc46589741ebd51af4802d70bf7ee55ee8fe515c97e4106b28ac7d779f4` |
+| [2019](http://www.cnrobocon.net/h-col-164.html) | [05](2019/2019-05.webp) | 801204 | `e3889e1cddacf6da3f0895dbc2d568815f35e71c8f3d0876dfb8087656a7a2f5` |
+| [2019](http://www.cnrobocon.net/h-col-164.html) | [06](2019/2019-06.webp) | 849998 | `51c5c589aad4b32571a539d29d5e9665890c4535de9309ae7690432272edb828` |
+| [2019](http://www.cnrobocon.net/h-col-164.html) | [07](2019/2019-07.webp) | 959494 | `3f56dcdb3fc66dfb374d9b24bdf1ef3f3d68af62c6bd06592a7a7945c5e47290` |
+| [2019](http://www.cnrobocon.net/h-col-164.html) | [08](2019/2019-08.webp) | 733834 | `3801f72a8148f5c27db0bc85a9d076275771fe3903611e4474f7a9b93443c2b9` |
+| [2021](http://www.cnrobocon.net/h-col-166.html) | [01](2021/2021-01.webp) | 499140 | `57119b9c46eb2bf948b4a035e8d64d1c3512177ab4c1d43d36aba893b18ddc55` |
+| [2021](http://www.cnrobocon.net/h-col-166.html) | [02](2021/2021-02.webp) | 1001260 | `ce766acc6a8947e57ddd3977b677113c93ebbf7054e97583423ba360e7fb526b` |
+| [2021](http://www.cnrobocon.net/h-col-166.html) | [03](2021/2021-03.webp) | 2625580 | `c9b582bd094a4707dc95eb970608c89b3e3ceead1e7222ef3a31b727ab47585c` |
+| [2021](http://www.cnrobocon.net/h-col-166.html) | [04](2021/2021-04.webp) | 2087876 | `1f8c2b689fbb7656d101193f69d879f910c06e1724ec547d2f06588cdd496f15` |
+| [2021](http://www.cnrobocon.net/h-col-166.html) | [05](2021/2021-05.webp) | 1303196 | `c36a85caeffd7a3e249b6a2c8c01cd9f937c1e78f3264dbd630bc5344efe7e16` |
+| [2021](http://www.cnrobocon.net/h-col-166.html) | [06](2021/2021-06.webp) | 2413190 | `4d57cc05c3cea373e10b9b4ce45803c5738c00cde98ab050f0e2c18bb2f76932` |
+| [2021](http://www.cnrobocon.net/h-col-166.html) | [07](2021/2021-07.webp) | 1395004 | `f2e98a0924b41dee2a05219da04bc5040ddad7ae2e59aeff9c1548a056aa8ebe` |
+| [2021](http://www.cnrobocon.net/h-col-166.html) | [08](2021/2021-08.webp) | 1686660 | `8583877507669963bcfbb671ca12bbe121b50df9bffc2f3d3e21c2414fbdf784` |
+
+2003 年图 04 与 2002 年图 02 同画面，另一个编码版本的原件 SHA-256 为 `1002e21db2f0ab4b58ff345367283e3cdf44653c9eec3a4d8fed1abbec960e99`。

@@ -5,7 +5,7 @@
 
 # ROBOCON 2002–2027 · Field archive
 
-[中文图鉴](README.md) · [ROBOCON China](https://www.robocon.org.cn/) · [Rule notices](https://www.robocon.org.cn/sys-nr/?g=3) · [Sources](SOURCES.csv) · [Credits](CREDITS.md)
+[中文图鉴](README.md) · [ROBOCON China](https://www.robocon.org.cn/) · [Rule notices](https://www.robocon.org.cn/sys-nr/?g=3) · [Sources](SOURCES.csv) · [Results and footage (Chinese)](history/README.md) · [Credits](CREDITS.md)
 
 Explore 26 competition fields at a common scale. Each year links to a field overview, game rules, plans and an editable Blender scene. Click the overview for the full-size image.
 

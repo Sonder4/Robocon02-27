@@ -5,7 +5,7 @@
 
 # ROBOCON 2002–2027 · 历届赛场图鉴
 
-[English](README.en.md)　·　[中国 ROBOCON 官网](https://www.robocon.org.cn/)　·　[赛事规则公告](https://www.robocon.org.cn/sys-nr/?g=3)　·　[历届文件索引](editions/README.md)　·　[模型来源与致谢](CREDITS.md)
+[English](README.en.md)　·　[中国 ROBOCON 官网](https://www.robocon.org.cn/)　·　[赛事规则公告](https://www.robocon.org.cn/sys-nr/?g=3)　·　[历届文件索引](editions/README.md)　·　[历届赛果与影像](history/README.md)　·　[模型来源与致谢](CREDITS.md)
 
 从 2002 年东京的 17 个投球筒，到 2027 年梭罗的分层建造场，26 届赛场按同一比例排列。点击总览查看大图，点击下方年份查看该届规则、图纸、局部视图和建模依据。
 
